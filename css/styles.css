@@ -101,6 +101,40 @@ html[data-initial-view="home"] #homeMainView {
   display: block !important;
 }
 
+/* Blindatura esclusività viste principali tramite data-active-view (Desktop e Mobile) */
+html[data-active-view="home"] #simulatorMainView,
+html[data-active-view="home"] #simulatorSetupView,
+html[data-active-view="home"] #simulatorCaseView,
+html[data-active-view="home"] #statsFullscreenView,
+html[data-active-view="home"] #repositoryFullscreenView {
+  display: none !important;
+}
+html[data-active-view="repository"] #homeMainView,
+html[data-active-view="repository"] #simulatorMainView,
+html[data-active-view="repository"] #simulatorSetupView,
+html[data-active-view="repository"] #simulatorCaseView,
+html[data-active-view="repository"] #statsFullscreenView {
+  display: none !important;
+}
+html[data-active-view="stats"] #homeMainView,
+html[data-active-view="stats"] #simulatorMainView,
+html[data-active-view="stats"] #simulatorSetupView,
+html[data-active-view="stats"] #simulatorCaseView,
+html[data-active-view="stats"] #repositoryFullscreenView {
+  display: none !important;
+}
+html[data-active-view="simulator"] #homeMainView,
+html[data-active-view="simulator"] #statsFullscreenView,
+html[data-active-view="simulator"] #repositoryFullscreenView {
+  display: none !important;
+}
+html[data-active-view="simulator"][data-subview="setup"] #simulatorCaseView {
+  display: none !important;
+}
+html[data-active-view="simulator"][data-subview="case"] #simulatorSetupView {
+  display: none !important;
+}
+
 
 /* Preload Anti-Flash per ricaricamento F5 */
 html.preload-active-app #homeMainView {

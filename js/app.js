@@ -66,12 +66,22 @@ window.DEV_MODE = false;
 
   // Generazione immediata Favicon dinamico Retina (64x64) e anti-flash sessione
   try {
-    const v = sessionStorage.getItem('logosim_active_view') || 'home';
+    const rawV = sessionStorage.getItem('logosim_active_view') || 'home';
+    const v = ['home', 'simulator', 'stats', 'repository'].includes(rawV) ? rawV : 'home';
+    const savedSubEarly = sessionStorage.getItem('logosim_sim_subview');
     const savedCaseIdEarly = sessionStorage.getItem('logosim_active_case_id');
-    const sub = savedCaseIdEarly ? 'case' : 'setup';
+    const sub = (savedSubEarly === 'setup')
+      ? 'setup'
+      : ((savedSubEarly === 'case' && savedCaseIdEarly) || savedCaseIdEarly ? 'case' : 'setup');
+    if (sub === 'setup') {
+      sessionStorage.removeItem('logosim_active_case_id');
+      sessionStorage.removeItem('logosim_active_stats_case_id');
+    }
     const mode = (sub === 'case') ? (sessionStorage.getItem('logosim_sim_view_mode') || 'neutral') : 'neutral';
     document.documentElement.setAttribute('data-initial-view', v);
+    document.documentElement.setAttribute('data-active-view', v);
     document.documentElement.setAttribute('data-initial-subview', sub);
+    document.documentElement.setAttribute('data-subview', sub);
     document.documentElement.setAttribute('data-initial-viewmode', mode);
 
     const canvas = document.createElement('canvas');
@@ -1851,29 +1861,41 @@ historyDifficultyFilters: [],
     let savedCustomCase = null;
     try {
       const savedSessionView = sessionStorage.getItem('logosim_active_view');
-      if (savedSessionView && (savedSessionView === 'simulator' || savedSessionView === 'stats' || savedSessionView === 'repository')) {
+      if (savedSessionView && ['home', 'simulator', 'stats', 'repository'].includes(savedSessionView)) {
         initialView = savedSessionView;
       }
       const savedSub = sessionStorage.getItem('logosim_sim_subview');
-      if (savedSub === 'setup' || savedSub === 'case') {
-        initialSubView = savedSub;
-      }
-      const savedMode = sessionStorage.getItem('logosim_sim_view_mode');
-      if (savedMode === 'corrections' || savedMode === 'corrections_beside_patient') {
-        savedViewMode = savedMode;
-      }
       savedCaseId = sessionStorage.getItem('logosim_active_case_id');
       savedStatsCaseId = sessionStorage.getItem('logosim_active_stats_case_id');
-      if (savedCaseId) {
+
+      if (savedSub === 'setup') {
+        initialSubView = 'setup';
+        savedCaseId = null;
+        savedStatsCaseId = null;
+        sessionStorage.removeItem('logosim_active_case_id');
+        sessionStorage.removeItem('logosim_active_stats_case_id');
+      } else if (savedSub === 'case' && savedCaseId) {
         initialSubView = 'case';
+      } else if (savedCaseId) {
+        initialSubView = 'case';
+      } else {
+        initialSubView = 'setup';
       }
+
+      const savedMode = sessionStorage.getItem('logosim_sim_view_mode');
+      if (initialSubView === 'case' && (savedMode === 'corrections' || savedMode === 'corrections_beside_patient')) {
+        savedViewMode = savedMode;
+      } else {
+        savedViewMode = 'neutral';
+      }
+
       const savedTier = sessionStorage.getItem('logosim_active_tier');
       if (savedTier) {
         state.questionTierMode = savedTier;
         state.questionCountMode = savedTier;
       }
       const customJson = sessionStorage.getItem('logosim_active_custom_case');
-      if (customJson) savedCustomCase = JSON.parse(customJson);
+      if (customJson && initialSubView === 'case') savedCustomCase = JSON.parse(customJson);
     } catch (e) {}
 
     function isViewCurrentlyActive(viewName) {
@@ -1977,48 +1999,24 @@ historyDifficultyFilters: [],
     navBtnRepository?.addEventListener('click', () => switchMainView('repository'));
     
     function startSimulationFromHome() {
-      var homeView = document.getElementById('homeMainView');
-      var simView = document.getElementById('simulatorMainView');
-      var setupView = document.getElementById('simulatorSetupView');
-      var appHeader = document.querySelector('.app-header');
-      var navHome = document.getElementById('navBtnHome');
-      var navSim = document.getElementById('navBtnSimulator');
-
-      if (homeView) {
-        homeView.style.setProperty('display', 'none', 'important');
-        homeView.classList.remove('active');
-      }
-      if (simView) {
-        simView.style.setProperty('display', 'block', 'important');
-        simView.classList.add('active');
-      }
-      if (setupView) {
-        setupView.style.setProperty('display', 'block', 'important');
-        setupView.classList.add('active');
-      }
-      if (appHeader) {
-        appHeader.style.setProperty('display', 'grid', 'important');
-      }
-      if (navHome) navHome.classList.remove('active');
-      if (navSim) navSim.classList.add('active');
-
+      state.currentCase = null;
       state.simulatorSubView = 'setup';
       try {
+        sessionStorage.removeItem('logosim_active_case_id');
+        sessionStorage.removeItem('logosim_active_stats_case_id');
         sessionStorage.setItem('logosim_active_view', 'simulator');
         sessionStorage.setItem('logosim_sim_subview', 'setup');
+        sessionStorage.setItem('logosim_sim_view_mode', 'neutral');
       } catch (e) {}
+
+      renderEmptyCasePlaceholder();
+      switchMainView('simulator', { instantScroll: true });
+      setSimulatorSubView('setup', { skipScroll: true });
+      renderCaseList();
 
       window.scrollTo(0, 0);
       document.documentElement.scrollTop = 0;
       if (document.body) document.body.scrollTop = 0;
-
-      if (typeof switchMainView === 'function') {
-        switchMainView('simulator', { instantScroll: true });
-        setSimulatorSubView('setup', { skipScroll: true });
-      }
-      if (typeof renderCaseList === 'function') {
-        renderCaseList();
-      }
     }
     window.startSimulationFromHome = startSimulationFromHome;
     btnStartSimulationFromHome?.addEventListener('click', startSimulationFromHome);
@@ -2363,6 +2361,11 @@ historyDifficultyFilters: [],
     document.documentElement.setAttribute('data-subview', subView);
     try {
       sessionStorage.setItem('logosim_sim_subview', subView);
+      if (subView === 'setup') {
+        sessionStorage.removeItem('logosim_active_case_id');
+        sessionStorage.removeItem('logosim_active_stats_case_id');
+        sessionStorage.setItem('logosim_sim_view_mode', 'neutral');
+      }
     } catch (e) {}
 
     const setupView = document.getElementById('simulatorSetupView');
@@ -2372,10 +2375,21 @@ historyDifficultyFilters: [],
     const correctionsSec = document.getElementById('correctionsSection');
     const btnConfigSession = document.getElementById('btnConfigSession');
 
+    let activeView = 'home';
+    try {
+      activeView = sessionStorage.getItem('logosim_active_view') || document.documentElement.getAttribute('data-active-view') || 'home';
+    } catch (e) {}
+    const isSimulatorActive = activeView === 'simulator';
+
     if (subView === 'setup') {
       if (setupView) {
-        setupView.style.display = 'block';
-        triggerViewTransition(setupView, 'view-entering');
+        if (isSimulatorActive) {
+          setupView.style.removeProperty('display');
+          setupView.style.display = 'block';
+          triggerViewTransition(setupView, 'view-entering');
+        } else {
+          setupView.style.setProperty('display', 'none', 'important');
+        }
       }
       if (caseView) {
         caseView.classList.remove('corrections-mode', 'corrections-beside-mode');
@@ -2388,20 +2402,22 @@ historyDifficultyFilters: [],
       renderCaseList();
     } else {
       // 'case'
-      if (setupView) setupView.style.display = 'none';
-      if (caseView) {
-        caseView.style.removeProperty('display');
-        caseView.style.display = 'grid';
-        // Rimuovi animazione isolata sulla singola scheda così si aggiorna visivamente l'intera pagina del caso
-        tabPanes.forEach(p => p.classList.remove('pane-entering'));
-        triggerViewTransition(caseView, 'view-entering');
+      if (setupView) {
+        setupView.style.setProperty('display', 'none', 'important');
+        setupView.classList.remove('active');
       }
-      // Mostra il tasto 'Configura la Sessione' solo se la vista principale attiva è il simulatore
-      let activeView = 'home';
-      try {
-        activeView = sessionStorage.getItem('logosim_active_view') || 'home';
-      } catch (e) {}
-      if (activeView === 'simulator') {
+      if (caseView) {
+        if (isSimulatorActive) {
+          caseView.style.removeProperty('display');
+          caseView.style.display = 'grid';
+          // Rimuovi animazione isolata sulla singola scheda così si aggiorna visivamente l'intera pagina del caso
+          tabPanes.forEach(p => p.classList.remove('pane-entering'));
+          triggerViewTransition(caseView, 'view-entering');
+        } else {
+          caseView.style.setProperty('display', 'none', 'important');
+        }
+      }
+      if (isSimulatorActive) {
         if (btnConfigSession) btnConfigSession.style.display = 'inline-flex';
       } else {
         if (btnConfigSession) btnConfigSession.style.display = 'none';
@@ -2413,7 +2429,7 @@ historyDifficultyFilters: [],
       } catch(e) {}
       setSimulatorViewMode(savedMode);
     }
-    if (!options.skipScroll) {
+    if (!options.skipScroll && isSimulatorActive) {
       smoothScrollToTop();
     }
     updateBackToTopTag();
@@ -2438,6 +2454,8 @@ historyDifficultyFilters: [],
     document.documentElement.classList.remove('preload-active-app');
     const homeView = document.getElementById('homeMainView');
     const simView = document.getElementById('simulatorMainView');
+    const setupView = document.getElementById('simulatorSetupView');
+    const caseView = document.getElementById('simulatorCaseView');
     const statsView = document.getElementById('statsFullscreenView');
     const repoView = document.getElementById('repositoryFullscreenView');
     const appHeader = document.querySelector('.app-header');
@@ -2463,41 +2481,51 @@ historyDifficultyFilters: [],
     document.body.classList.toggle('view-home', viewName === 'home');
     document.documentElement.setAttribute('data-active-view', viewName);
 
+    const hideAllMainViews = () => {
+      if (homeView) {
+        homeView.style.setProperty('display', 'none', 'important');
+        homeView.classList.remove('active');
+      }
+      if (simView) {
+        simView.style.setProperty('display', 'none', 'important');
+        simView.classList.remove('active');
+      }
+      if (setupView) {
+        setupView.style.setProperty('display', 'none', 'important');
+        setupView.classList.remove('active');
+      }
+      if (caseView) {
+        caseView.style.setProperty('display', 'none', 'important');
+      }
+      if (statsView) {
+        statsView.style.setProperty('display', 'none', 'important');
+        statsView.classList.remove('active');
+      }
+      if (repoView) {
+        repoView.style.setProperty('display', 'none', 'important');
+        repoView.classList.remove('active');
+      }
+      if (btnConfigSession) {
+        btnConfigSession.style.display = 'none';
+      }
+    };
+
+    hideAllMainViews();
+
     if (viewName === 'home') {
       if (homeView) {
+        homeView.style.removeProperty('display');
         homeView.style.display = 'block';
         homeView.classList.add('active');
         if (!options.isInitialLoad) {
           triggerViewTransition(homeView, 'view-entering');
         }
       }
-      if (simView) simView.style.display = 'none';
-      const setupView = document.getElementById('simulatorSetupView');
-      const caseView = document.getElementById('simulatorCaseView');
-      if (setupView) setupView.style.display = 'none';
-      if (caseView) caseView.style.display = 'none';
-      if (statsView) {
-        statsView.style.display = 'none';
-        statsView.classList.remove('active');
-      }
-      if (repoView) {
-        repoView.style.display = 'none';
-        repoView.classList.remove('active');
-      }
       if (appHeader) appHeader.style.setProperty('display', 'none', 'important');
-      if (btnConfigSession) btnConfigSession.style.display = 'none';
       navHome?.classList.add('active');
     } else if (viewName === 'stats') {
-      if (homeView) {
-        homeView.style.display = 'none';
-        homeView.classList.remove('active');
-      }
-      if (simView) simView.style.display = 'none';
-      if (repoView) {
-        repoView.style.display = 'none';
-        repoView.classList.remove('active');
-      }
       if (statsView) {
+        statsView.style.removeProperty('display');
         statsView.style.display = 'flex';
         statsView.classList.add('active');
         triggerViewTransition(statsView, 'view-entering');
@@ -2505,35 +2533,16 @@ historyDifficultyFilters: [],
       if (appHeader) appHeader.style.removeProperty('display');
       navStats?.classList.add('active');
 
-      if (btnConfigSession) btnConfigSession.style.display = 'none';
-
       renderStatsDashboard();
     } else if (viewName === 'repository') {
-      if (homeView) {
-        homeView.style.display = 'none';
-        homeView.classList.remove('active');
-      }
-      if (simView) {
-        simView.style.display = 'none';
-        simView.classList.remove('active');
-      }
-      const setupView = document.getElementById('simulatorSetupView');
-      const caseView = document.getElementById('simulatorCaseView');
-      if (setupView) setupView.style.display = 'none';
-      if (caseView) caseView.style.setProperty('display', 'none', 'important');
-      if (statsView) {
-        statsView.style.display = 'none';
-        statsView.classList.remove('active');
-      }
       if (repoView) {
+        repoView.style.removeProperty('display');
         repoView.style.display = 'flex';
         repoView.classList.add('active');
         triggerViewTransition(repoView, 'view-entering');
       }
       if (appHeader) appHeader.style.removeProperty('display');
       navRepo?.classList.add('active');
-
-      if (btnConfigSession) btnConfigSession.style.display = 'none';
 
       // Reset automatico dei filtri e della ricerca della repository al ritorno da altre pagine
       if (!options.preserveRepoFilters) {
@@ -2550,19 +2559,11 @@ historyDifficultyFilters: [],
       renderRepositoryView();
     } else {
       // Simulator view (default per simulazione)
-      if (homeView) {
-        homeView.style.display = 'none';
-        homeView.classList.remove('active');
+      if (simView) {
+        simView.style.removeProperty('display');
+        simView.style.display = 'block';
+        simView.classList.add('active');
       }
-      if (statsView) {
-        statsView.style.display = 'none';
-        statsView.classList.remove('active');
-      }
-      if (repoView) {
-        repoView.style.display = 'none';
-        repoView.classList.remove('active');
-      }
-      if (simView) simView.style.display = 'block';
       if (appHeader) appHeader.style.removeProperty('display');
       navSim?.classList.add('active');
 
@@ -6815,12 +6816,18 @@ historyDifficultyFilters: [],
     // Assicura che il cambio sotto-tab mantenga sempre visibile la Repository e nascosto il Simulatore
     const repoViewEl = document.getElementById('repositoryFullscreenView');
     const simViewEl = document.getElementById('simulatorMainView');
+    const simSetupEl = document.getElementById('simulatorSetupView');
     const simCaseEl = document.getElementById('simulatorCaseView');
     if (repoViewEl && repoViewEl.classList.contains('active')) {
+      repoViewEl.style.removeProperty('display');
       repoViewEl.style.display = 'flex';
       if (simViewEl) {
-        simViewEl.style.display = 'none';
+        simViewEl.style.setProperty('display', 'none', 'important');
         simViewEl.classList.remove('active');
+      }
+      if (simSetupEl) {
+        simSetupEl.style.setProperty('display', 'none', 'important');
+        simSetupEl.classList.remove('active');
       }
       if (simCaseEl) {
         simCaseEl.style.setProperty('display', 'none', 'important');
