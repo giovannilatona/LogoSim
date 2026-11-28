@@ -1,0 +1,3492 @@
+[
+  {
+    "match": "Sindrome di Wallenberg",
+    "label": "Sindrome di Wallenberg (Ictus Bulbare Laterale)",
+    "def": "Ictus della parte laterale del bulbo cerebrale (territorio PICA): colpisce il Nucleo Ambiguo (IX e X n.c.) causando disfagia severa con mancata apertura dell'UES e paralisi velo-laringea omolaterale.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Nucleo Ambiguo",
+    "label": "Nucleo Ambiguo",
+    "def": "Centro motorio nel bulbo cerebrale da cui originano le fibre dei nervi cranici IX (Glossofaringeo) e X (Vago) per i muscoli di palato molle, faringe, laringe e sfintere esofageo superiore.",
+    "subjects": [
+      "Deglutologia",
+      "Otorinolaringoiatria",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Nervo Vago",
+    "label": "Nervo Vago (X n.c.)",
+    "def": "Nervo cranico misto: assicura il comando motorio di palato, faringe e laringe (tramite nervo ricorrente e laringeo superiore) e la sensibilità viscerale toraco-addominale.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "orl_anat_nervi_cranici_posteriori"
+  },
+  {
+    "match": "Nervo Ricorrente",
+    "label": "Nervo Laringeo Ricorrente (Inferiore)",
+    "def": "Ramo del X n.c. (Vago): innerva tutti i muscoli intrinseci laringei eccetto il cricotiroideo. La sua lesione monolaterale provoca paralisi della corda vocale in abduzione o posizione paramediana.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_anat_tiroide_paratiroidi_nervo_ricorrente"
+  },
+  {
+    "match": "Nervo Laringeo Superiore",
+    "label": "Nervo Laringeo Superiore (NLS)",
+    "def": "Ramo del X n.c.: il ramo interno fornisce la sensibilità a vestibolo e mucosa sopraglottica; il ramo esterno innerva il muscolo cricotiroideo (tensione e tono acuto della voce).",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_anat_tiroide_paratiroidi_nervo_ricorrente"
+  },
+  {
+    "match": "Nervo Ipoglosso",
+    "label": "Nervo Ipoglosso (XII n.c.)",
+    "def": "Nervo motore puro per la muscolatura linguale: una lesione unilaterale provoca ipotrofia e deviazione della lingua protrusa verso il lato patologico.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "orl_anat_nervi_cranici_posteriori"
+  },
+  {
+    "match": "Nervo Glossofaringeo",
+    "label": "Nervo Glossofaringeo (IX n.c.)",
+    "def": "Innerva il muscolo stilofaringeo e fornisce sensibilità al terzo posteriore linguale e faringe: essenziale per l'innesco riflesso della fase faringea della deglutizione.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "orl_anat_nervi_cranici_posteriori"
+  },
+  {
+    "match": "Nervo Facciale",
+    "label": "Nervo Facciale (VII n.c.)",
+    "def": "Innerva i muscoli pellicciai del volto (orbicolare della bocca, buccinatore) indispensabili per la continenza labiale anteriore, oltre alla gustazione dei 2/3 anteriori della lingua.",
+    "subjects": [
+      "Audiologia",
+      "Deglutologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "anat_nerv_nervi_cranici"
+  },
+  {
+    "match": "Nervo Trigemino",
+    "label": "Nervo Trigemino (V n.c.)",
+    "def": "Fornisce la sensibilità generale della faccia e cavità orale e innerva i muscoli masticatori (massetere, temporale, pterigoidei) e il muscolo miloioideo.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "anat_nerv_nervi_cranici"
+  },
+  {
+    "match": "segno della tendina",
+    "label": "Segno della Tendina (di Vernet)",
+    "def": "Quando un lato della faringe/velo è paralizzato (lesione IX-X n.c.), dicendo \"A\" il lato sano tira tutta la parete posteriore e l'ugola verso di sé come una tenda.",
+    "subjects": [
+      "Deglutologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sindromi_paralitiche_posteriori"
+  },
+  {
+    "match": "Afasia di Broca",
+    "label": "Afasia di Broca (Non Fluente)",
+    "def": "Disturbo del linguaggio caratterizzato da eloquio lento, faticoso, con agrammatismo e anomie, a fronte di una comprensione verbale contestualmente preservata.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "fis_aree_linguaggio_afasie"
+  },
+  {
+    "match": "Afasia di Wernicke",
+    "label": "Afasia di Wernicke (Fluente)",
+    "def": "Disturbo del linguaggio conseguente a lesione temporale sinistra posteriore: eloquio fluente e prosodico ma privo di significato (gergoafasia), con grave deficit di comprensione.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "fis_aree_linguaggio_afasie"
+  },
+  {
+    "match": "Disartria Spastica",
+    "label": "Disartria Spastica (Pseudobulbare)",
+    "def": "Disturbo motorio dell'eloquio da lesione bilaterale del fascio cortico-bulbare (primo motoneurone): voce tesa, strozzata, articolazione lenta e iperreflessia velo-palatina.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Disartria Flaccida",
+    "label": "Disartria Flaccida (Bulbare)",
+    "def": "Disturbo articolatorio da lesione del secondo motoneurone o dei nuclei motori del tronco: ipotonia, atrofia muscolare, fascicolazioni linguali e ipernasalità da fuga aerea velare.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Aprassia dell'Eloquio",
+    "label": "Aprassia dell'Eloquio (AOS)",
+    "def": "Disordine della programmazione neuromotoria dei comandi articolatori per la produzione dei fonemi, in assenza di paralisi o debolezza muscolare primaria.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "GCS",
+    "label": "GCS (Glasgow Coma Scale)",
+    "def": "Scala clinica obiettiva per la valutazione dello stato di coscienza (da 3 a 15) basata su apertura occhi, risposta verbale e risposta motoria: valori <=8 indicano coma profondo e controindicano la nutrizione orale.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "spillage pre-deglutitorio",
+    "label": "Spillage pre-deglutitorio",
+    "def": "Caduta prematura del liquido o del cibo in gola (faringe) prima ancora che parta il riflesso della deglutizione, per scarso contenimento posteriore della lingua.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "spillage prematuro",
+    "label": "Spillage prematuro",
+    "def": "Scivolamento precoce del bolo dalla bocca alla faringe mentre la laringe è ancora aperta, tipico dei liquidi sottili quando il riflesso faringeo parte in ritardo.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "white-out",
+    "label": "White-out Endoscopico (FEES)",
+    "def": "Fase di oscuramento momentaneo del campo visivo durante l'apice della deglutizione (riflesso faringeo): dura circa 0.5-0.7 secondi per collabimento delle pareti faringee e laringee.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "spill-over",
+    "label": "Spill-over Faringeo Post-Deglutitorio",
+    "def": "Traboccamento di residui di bolo ristagnanti nelle vallecole o nei seni piriformi all'interno del vestibolo laringeo al momento della riapertura respiratoria.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "penetrazione laringea",
+    "label": "Penetrazione Laringea",
+    "def": "Ingresso del materiale alimentare nel vestibolo laringeo al di sopra delle corde vocali vere (PAS 2-5): non supera il piano glottico in trachea.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "deg_fis_fasi_deglutizione_timing"
+  },
+  {
+    "match": "aspirazione tracheale",
+    "label": "Aspirazione Tracheale",
+    "def": "Passaggio del bolo o delle secrezioni al di sotto del piano delle corde vocali vere all'interno della trachea e dell'albero bronchiale (PAS 6-8).",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_anat_incrocio_aerodigestivo_apparato"
+  },
+  {
+    "match": "Aspirazione Silente",
+    "label": "Aspirazione Silente (Silent Aspiration)",
+    "def": "Inalazione di bolo al di sotto delle corde vocali in trachea senza che il paziente manifesti tosse, soffocamento o segni visibili di distress respiratorio (PAS 8).",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "wet voice",
+    "label": "Wet Voice (Voce Umida / Gorgogliante)",
+    "def": "Timbro vocale gemente e gorgogliante dopo il degluto causato da secrezioni o bolo che ristagnano sopra le corde vocali; segno clinico cardinale di penetrazione laringea.",
+    "subjects": [
+      "Deglutologia",
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Water Swallow Test",
+    "label": "Water Swallow Test (WST / Test dei 3 Bicchieri)",
+    "def": "Test di screening al letto del paziente: deglutizione sequenziale di boli d'acqua crescenti per valutare tosse immediata, comparsa di voce gorgogliante o desaturazione.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "Polmonite ab ingestis",
+    "label": "Polmonite ab Ingestis (Polmonite da Aspirazione)",
+    "def": "Infezione polmonare grave conseguente all'inalazione nelle vie aeree inferiori di cibo, liquidi o secrezioni orofaringee colonizzate da batteri.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_anat_incrocio_aerodigestivo_apparato"
+  },
+  {
+    "match": "Sfintere Esofageo Superiore",
+    "label": "Sfintere Esofageo Superiore (UES)",
+    "def": "Valvola muscolare (formata principalmente dal muscolo cricofaringeo) posta tra faringe ed esofago: a riposo è chiusa e deve rilassarsi e aprirsi al passaggio del bolo.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_anat_incrocio_aerodigestivo_apparato"
+  },
+  {
+    "match": "UES IRP",
+    "label": "UES IRP (Pressione Residua Faringo-Esofagea)",
+    "def": "Misura manometrica (in mmHg) di quanto lo sfintere esofageo superiore resta contratto durante la deglutizione: se è alta (>12 mmHg), la valvola non si apre adeguatamente.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_diag_manometria_alta_risoluzione_hrm"
+  },
+  {
+    "match": "Spasmo Cricofaringeo",
+    "label": "Spasmo Cricofaringeo",
+    "def": "Ipertono o mancato rilassamento del muscolo cricofaringeo all'apertura dell'UES: la manometria mostra elevata pressione residua (IRP > 12 mmHg).",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_pat_diverticoli_esofagei_classificazione_fisiopatologia"
+  },
+  {
+    "match": "Diverticolo di Zenker",
+    "label": "Diverticolo di Zenker",
+    "def": "Erniazione mucosa posteriore dell'ipofaringe attraverso il triangolo di Killian causata da ipertono cricofaringeo: causa disfagia e rigurgito tardivo di cibo indigerito (pertinenza chirurgica).",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_pat_diverticolo_zenker_clinica_gestione"
+  },
+  {
+    "match": "Triangolo di Killian",
+    "label": "Triangolo di Killian",
+    "def": "Area di debolezza anatomica della parete ipofaringea posteriore tra il muscolo tireofaringeo e il muscolo cricofaringeo: tipica sede di estroflessione del Diverticolo di Zenker.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_anat_esofago_parete_ues_diverticoli"
+  },
+  {
+    "match": "seni piriformi",
+    "label": "Seni Piriformi",
+    "def": "Le due fosse laterali in fondo alla gola (ipofaringe), ai lati della laringe, che convogliano il bolo verso l'ingresso dell'esofago.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "deg_fis_fasi_deglutizione_timing"
+  },
+  {
+    "match": "seno piriforme",
+    "label": "Seno Piriforme",
+    "def": "Fossa laterale dell'ipofaringe: se lo sfintere esofageo non si apre o la faringe spinge poco, il cibo ristagna qui rischiando di traboccare in laringe.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "deg_fis_fasi_deglutizione_timing"
+  },
+  {
+    "match": "vallecole",
+    "label": "Vallecole Glosso-Epiglottiche",
+    "def": "Piccole fossette tra la base della lingua e l'epiglottide: un ristagno qui indica spesso una ridotta spinta all'indietro della base della lingua.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Acalasia Esofagea",
+    "label": "Acalasia Esofagea",
+    "def": "Patologia motoria dell'esofago inferiore (muscolatura liscia): manca la peristalsi e la valvola in basso verso lo stomaco (LES) non si apre. È di competenza gastroenterologica/chirurgica.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "becco d'uccello",
+    "label": "Segno del \"Becco d'Uccello\"",
+    "def": "Immagine radiologica tipica dell'Acalasia: l'esofago dilatato si restringe a punta in basso perché lo sfintere esofageo inferiore (LES) non si rilascia.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Disfagia Lusoria",
+    "label": "Disfagia Lusoria",
+    "def": "Compressione estrinseca posteriore dell'esofago da parte di un'arteria succlavia destra aberrante retroesofagea: quadro di pertinenza vascolare e chirurgica (Caso Trabocchetto).",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Reflusso Laringo-Faringeo",
+    "label": "Reflusso Laringo-Faringeo (LPR)",
+    "def": "Risalita di secreto acido e pepsina gastrica fino alla laringe posteriore: determina iperemia aritenoidea, muco denso, tosse stizzosa e laringite cronica posteriore.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_fenotipi_reflusso_ipersensibilita_pirosi_funzionale"
+  },
+  {
+    "match": "SNG",
+    "label": "SNG (Sondino Naso-Gastrico)",
+    "def": "Tubicino flessibile inserito dal naso fino allo stomaco per nutrire in sicurezza il paziente quando deglutire per bocca comporta un alto rischio di polmonite ab ingestis.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "PEG",
+    "label": "PEG (Gastrostomia Endoscopica Percutanea)",
+    "def": "Via di nutrizione enterale a lungo termine posizionata per via percutanea direttamente nello stomaco quando l'alimentazione orale autonoma non garantisce la sicurezza respiratoria.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "PAS 3",
+    "label": "Scala PAS (Grado 3)",
+    "def": "Penetration-Aspiration Scale (da 1 a 8): il grado 3 indica che il liquido entra nel vestibolo della laringe (sopra le corde vocali) senza essere espulso con la tosse.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "PAS 7",
+    "label": "Scala PAS (Grado 7)",
+    "def": "Penetration-Aspiration Scale: il grado 7 indica Aspirazione (il bolo scende sotto le corde vocali in trachea) nonostante il paziente provi a tossire.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "PAS 8",
+    "label": "Scala PAS (Grado 8 — Aspirazione Silente)",
+    "def": "Massimo grado di rischio della scala PAS: il cibo o liquido scende in trachea sotto le corde vocali senza alcun colpo di tosse protettivo.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Scala Yale",
+    "label": "Scala Yale (Pharyngeal Residue)",
+    "def": "Scala visiva validata (Tracce, Lieve, Moderato, Grave) per quantificare i residui post-deglutitori nelle vallecole e nei seni piriformi all'esame FEES.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Scala DOSS",
+    "label": "Scala DOSS (Dysphagia Outcome Severity Scale)",
+    "def": "Scala a 7 livelli che correla il grado di disfagia con il livello di sicurezza alimentare e la necessità di supervisione o consistenze modificate.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 0",
+    "label": "Livello IDDSI 0 (Liquidi Sottili / Thin)",
+    "def": "Classificazione internazionale delle consistenze: il livello 0 corrisponde all'acqua naturale (scorre velocissima e richiede un innesco immediato del riflesso).",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 1",
+    "label": "Livello IDDSI 1 (Leggermente Denso / Slightly Thick)",
+    "def": "Liquido a densità lievemente superiore all'acqua: scorre agevolmente da una cannuccia normale ma riduce la velocità di scivolamento orofaringeo.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 2",
+    "label": "Livello IDDSI 2 (Moderatamente Denso / Mildly Thick)",
+    "def": "Consistenza comparabile a nettare o sciroppo fluido: scorre lentamente dalla punta del cucchiaio e permette un migliore controllo motorio linguale.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 3",
+    "label": "Livello IDDSI 3 (Molto Denso / Moderately Thick)",
+    "def": "Consistenza assimilabile a frullato denso o yogurt bevibile: richiede una cannuccia larga o viene assunto a cucchiaio, non mantiene la forma.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 4",
+    "label": "Livello IDDSI 4 (Semisolido / Omogeneizzato / Pureed)",
+    "def": "Consistenza densa tipo budino o purè omogeneo: scende lentamente e aiuta i pazienti che hanno un ritardo d'innesco coi liquidi.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 5",
+    "label": "Livello IDDSI 5 (Tritato e Umido / Minced & Moist)",
+    "def": "Alimento solido ridotto in pezzettini minimi (<=4 mm negli adulti) immersi in sugo legante, che non richiede masticazione complessa.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 6",
+    "label": "Livello IDDSI 6 (Morbido a Pezzetti / Soft & Bite-Sized)",
+    "def": "Cibo morbido sminuzzato in bocconi da 15 mm facilmente schiacciabili con una forchetta o con la lingua contro il palato duro.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "IDDSI 7",
+    "label": "Livello IDDSI 7 (Dieta Regolare / Regular)",
+    "def": "Alimentazione solida normale senza alcuna limitazione di consistenza; presuppone corretta forza dei masseteri e dentizione integra.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "FEES",
+    "label": "FEES (Valutazione Endoscopica a Fibre Ottiche)",
+    "def": "Esame endoscopico transnasale che consente la visualizzazione diretta di faringe e laringe prima, durante e dopo la deglutizione di boli colorati.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini",
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Videofluoroscopia",
+    "label": "Videofluoroscopia (VFS)",
+    "def": "Esame radiologico dinamico con bolo baritato in tempo reale: gold standard per valutare l'elevazione laringea, i tempi di transito orale e faringeo e l'apertura dell'UES.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_diag_indicazioni_manometria_vs_vfg"
+  },
+  {
+    "match": "Manometria HRM",
+    "label": "Manometria ad Alta Risoluzione (HRM)",
+    "def": "Tracciato pressorio dinamico a 36 sensori che mappa l'ampiezza peristaltica faringea e il gradiente di rilasciamento trans-sfinterico dell'UES.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ],
+    "kb_ref": "deg_diag_manometria_alta_risoluzione_hrm"
+  },
+  {
+    "match": "Manovra di Mendelsohn",
+    "label": "Manovra di Mendelsohn",
+    "def": "Tecnica riabilitativa in cui il paziente mantiene volontariamente la laringe sollevata all'apice del degluto per 2-3 secondi per prolungare l'apertura dell'UES.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Deglutizione di Sforzo",
+    "label": "Deglutizione di Sforzo (Effortful Swallow)",
+    "def": "Manovra di rinforzo muscolare: deglutire stringendo con forza tutti i muscoli orofaringei per aumentare la pressione della base linguale contro la parete posteriore.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Chin-Tuck",
+    "label": "Chin-Tuck (Flessione Anteriore del Capo)",
+    "def": "Postura compensatoria che flette il mento verso lo sterno: allarga le vallecole, arretra l'epiglottide e restringe l'ingresso del vestibolo laringeo riducendo il rischio di penetrazione.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Rotazione del Capo",
+    "label": "Rotazione del Capo verso il Lato Leso",
+    "def": "Postura compensatoria per paralisi faringea o cordale unilaterale: occlude il seno piriforme paretico incanalando il bolo lungo il lato sano ed efficiente.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Inclinazione del Capo",
+    "label": "Inclinazione del Capo",
+    "def": "Postura che sfrutta la gravità per veicolare il bolo lungo la metà orale e faringea indenne nei deficit motori e sensitivi monolaterali.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Esercizio di Shaker",
+    "label": "Esercizio di Shaker (Head-Raise)",
+    "def": "Sollevamento isometrico e isocinetico del capo da posizione supina per potenziare i muscoli sopraioidei e favorire l'apertura dello sfintere cricofaringeo.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Manovra di Masako",
+    "label": "Manovra di Masako (Tongue-Hold Swallow)",
+    "def": "Deglutizione a vuoto trattenendo la punta della lingua tra gli incisivi: costringe la parete faringea posteriore a una maggiore escursione anteriore per compensare deficit di spinta linguale.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Deglutizione sopraglottica",
+    "label": "Manovra di Deglutizione Sopraglottica",
+    "def": "Strategia di protezione delle vie aeree: apnea volontaria a glottide chiusa prima di deglutire, degluto mantenendo l'apnea e immediato colpo di tosse post-deglutitorio.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "Deglutizione super-sopraglottica",
+    "label": "Deglutizione Super-Sopraglottica",
+    "def": "Variante ad alta pressione: apnea a forte spinta espiratoria (Valsalva) prima del degluto per serrare le false corde vocali e basculare gli aritenoidi in avanti.",
+    "subjects": [
+      "Deglutologia",
+      "Diagnostica per Immagini"
+    ]
+  },
+  {
+    "match": "CTAR",
+    "label": "CTAR (Chin Tuck Against Resistance)",
+    "def": "Esercizio riabilitativo isometrico e isocinetico di flessione del mento contro resistenza elastica mirato al potenziamento selettivo dei muscoli sopraioidei.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "JOST",
+    "label": "JOST (Jaw Opening Against Resistance)",
+    "def": "Esercizio di apertura mandibolare contro resistenza mirato al potenziamento della muscolatura sopraioidea e all'apertura meccanica dell'UES.",
+    "subjects": [
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "PTA",
+    "label": "PTA (Pure Tone Average / Audiometria Tonale)",
+    "def": "Media dei livelli di soglia uditiva alle frequenze fondamentali del parlato (500, 1000, 2000 e 4000 Hz) per quantificare l'entità del deficit uditivo.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_classificazione_gradi_pta"
+  },
+  {
+    "match": "Audiometria Vocale",
+    "label": "Audiometria Vocale",
+    "def": "Test audiometrico soggettivo con parole bisillabiche bilanciate: valuta la soglia di percezione (50%) e la massima percentuale di discriminazione/intelligibilità (100%).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Gap Aereo-Osseo",
+    "label": "Gap Aereo-Osseo (Air-Bone Gap)",
+    "def": "Distanza audiometrica (>10-15 dB) tra la soglia per via ossea e la soglia per via aerea, indicativa di alterazione nella trasmissione meccano-acustica dell'orecchio medio.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_classificazione_sede"
+  },
+  {
+    "match": "Ipoacusia Trasmissiva",
+    "label": "Ipoacusia Trasmissiva",
+    "def": "Deficit uditivo per danno all'orecchio esterno o medio: la via ossea è normale mentre la via aerea è decaduta, con gap aereo-osseo (>15 dB).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_classificazione_sede"
+  },
+  {
+    "match": "Ipoacusia Neurosensoriale",
+    "label": "Ipoacusia Neurosensoriale",
+    "def": "Deficit uditivo da danno cocleare o del nervo acustico: le soglie per via aerea e per via ossea sono sovrapposte e decadute insieme.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_classificazione_sede"
+  },
+  {
+    "match": "Otosclerosi",
+    "label": "Otosclerosi",
+    "def": "Distrofia ossea focale della capsula labirintica con anchilosi della platina della staffa: tipica ipoacusia trasmissiva bilaterale asimmetrica con tacca di Carhart a 2000 Hz.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_orecchio_esterno_medio"
+  },
+  {
+    "match": "tacca di Carhart",
+    "label": "Tacca (Nicchia) di Carhart",
+    "def": "Calo apparente della via ossea intorno a 2000 Hz tipico dell'Otosclerosi, dovuto al blocco meccanico della staffa nella finestra ovale.",
+    "subjects": [
+      "Audiologia"
+    ]
+  },
+  {
+    "match": "Paracusis Willisii",
+    "label": "Paracusis di Willis",
+    "def": "Paradosso clinico in cui il paziente riferisce di comprendere meglio la voce parlata in ambienti rumorosi, tipico dell'Otosclerosi.",
+    "subjects": [
+      "Audiologia"
+    ]
+  },
+  {
+    "match": "Presbiacusia",
+    "label": "Presbiacusia (Invecchiamento Uditivo)",
+    "def": "Ipoacusia neurosensoriale bilaterale e simmetrica a lenta evoluzione correlata all'età, con tipico decadimento in caduta selettivo sulle frequenze acute (3-8 kHz).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+  },
+  {
+    "match": "Recruitment",
+    "label": "Fenomeno del Recruitment Uditivo",
+    "def": "Anomala e accelerata percezione di intensità sonora al crescere dei decibel, patognomonica di sofferenza delle cellule ciliate della coclea (assente nelle lesioni retrococleari).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_prot_principi_campo_dinamico_componenti"
+  },
+  {
+    "match": "Test di Metz",
+    "label": "Test di Metz (Soglia del Riflesso Stapediale)",
+    "def": "Test impedenzometrico diagnostico per la rilevazione del Recruitment: se la differenza tra soglia tonale e soglia del riflesso stapediale è <=60 dB, la lesione è cocleare.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_riflesso_stapediale_soglie_cocleare"
+  },
+  {
+    "match": "Roll-Over",
+    "label": "Fenomeno del Roll-Over",
+    "def": "Segno audiometrico vocale retrococleare (VIII n.c.): alzando molto il volume della voce, invece di capire meglio, il paziente capisce paradossalmente meno parole.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Neurinoma dell'Acustico",
+    "label": "Neurinoma dell'Acustico (Schwannoma Vestibolare)",
+    "def": "Tumore benigno dell'VIII n.c.: provoca ipoacusia neurosensoriale unilaterale progressiva, acufene e precoce caduta della discriminazione vocale (fenomeno del Roll-over).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Acufene",
+    "label": "Acufene (Tinnitus)",
+    "def": "Sensazione acustica endogena percepita in assenza di stimoli sonori esterni; frequentemente associata a deficit cocleare o iperattività delle vie uditive centrali.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Impedenzometria",
+    "label": "Impedenzometria (Timpanometria e Riflessi)",
+    "def": "Esame obiettivo non invasivo che valuta l'elasticità e la compliance timpano-ossiculare e la ventilazione della cassa timpanica.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Riflesso Stapediale",
+    "label": "Riflesso Stapediale (Acoustic Reflex)",
+    "def": "Contrazione bilaterale del muscolo stapedio attivata da suoni intensi (>70-80 dB SL): assente nelle ipoacusie di trasmissione e nelle lesioni del nervo facciale o cocleare.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_riflessi_stapediali"
+  },
+  {
+    "match": "Timpanogramma piatto (Tipo B)",
+    "label": "Timpanogramma Tipo B",
+    "def": "Curva impedenzometrica piatta senza picco: indica che dietro il timpano c'è liquido/catarro (es. otite media effusiva) che blocca il movimento della membrana.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Timpanogramma Tipo A",
+    "label": "Timpanogramma Tipo A (Normale)",
+    "def": "Tracciato timpanometrico normale: picco centrato a pressione fisiologica (tra -50 e +50 daPa) con compliance regolare (0.3 - 1.6 ml).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Timpanogramma Tipo As",
+    "label": "Timpanogramma Tipo As (Shallow / Rigido)",
+    "def": "Tracciato con picco pressorio centrato a 0 daPa ma di ampiezza ridotta (<0.28 ml): indica aumentata rigidità del sistema timpano-ossiculare (es. Otosclerosi).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Timpanogramma Tipo Ad",
+    "label": "Timpanogramma Tipo Ad (Deep / Ipermobile)",
+    "def": "Tracciato con picco molto alto o eccedente la scala di compliance (>1.8 ml): tipico di disarticolazione della catena ossiculare o atrofia flaccida della membrana timpanica.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Timpanogramma Tipo C",
+    "label": "Timpanogramma Tipo C (Pressione Negativa)",
+    "def": "Picco di conformità spostato su valori nettamente negativi (<-100 daPa): segnala disfunzione della Tuba di Eustachio e retrazione timpanica.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Otite Media Effusiva",
+    "label": "Otite Media Effusiva (OME)",
+    "def": "Presenza di liquido endotimpanico non purulento a membrana integra: prima causa di ipoacusia trasmissiva infantile, con timpanogramma piatto Tipo B.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_otite_media_effusiva_tuba"
+  },
+  {
+    "match": "Tuba di Eustachio",
+    "label": "Tuba di Eustachio (Tromba Uditiva)",
+    "def": "Condotto faringo-timpanico che assicura la ventilazione della cassa timpanica, il drenaggio mucociliare e il compenso pressorio tra orecchio medio e rinofaringe.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "orl_anat_rinofaringe_tuba_eustachio"
+  },
+  {
+    "match": "ABR",
+    "label": "ABR (Auditory Brainstem Response)",
+    "def": "Registrazione elettrofisiologica dei potenziali evocati uditivi del tronco encefalico (onde I-V) in risposta a stimoli click o tone-burst: studio della soglia elettrofisiologica e integrità dell'VIII n.c.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_potenziali_evocati_abr"
+  },
+  {
+    "match": "Otoemissioni Acustiche",
+    "label": "Otoemissioni Acustiche (OAE / TEOAE)",
+    "def": "Segnali acustici a bassissima intensità generati spontaneamente o su stimolo dalle cellule ciliate esterne cocleari: metodica d'elezione per lo screening neonatale universale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_otoemissioni_acustiche_teoae"
+  },
+  {
+    "match": "Test di Rinne",
+    "label": "Test di Rinne",
+    "def": "Confronto con diapason tra via aerea e via ossea sulla mastoide: positivo nell'udito normale e nella cocleopatia; negativo nell'ipoacusia trasmissiva.",
+    "subjects": [
+      "Audiologia"
+    ]
+  },
+  {
+    "match": "Test di Weber",
+    "label": "Test di Weber",
+    "def": "Prova con diapason al vertice: lateralizza verso l'orecchio patologico nell'ipoacusia trasmissiva, e verso l'orecchio sano nell'ipoacusia neurosensoriale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_test_weber_casi_audiometrici"
+  },
+  {
+    "match": "spazio di Reinke",
+    "label": "Spazio di Reinke",
+    "def": "Strato gelatinoso superficiale della lamina propria della corda vocale fondamentale per lo scorrimento e la vibrazione dell'onda mucosa durante la fonazione.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Onda Mucosa",
+    "label": "Onda Mucosa Glottica",
+    "def": "Ondulazione superficiale dello strato mucoso della corda vocale spinto dall'aria espiratoria subglottica: la sua presenza e ampiezza attestano l'integrità dello spazio di Reinke.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Stroboscopia",
+    "label": "Laringostroboscopia",
+    "def": "Esame a luce stroboscopica sincronizzata con la frequenza della voce per visualizzare al rallentatore l'onda mucosa, l'ampiezza e la simmetria vibrotica cordale.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "silenzio stroboscopico",
+    "label": "Silenzio Stroboscopico",
+    "def": "Assenza di vibrazione (onda mucosa ferma) di un tratto della corda vocale: è un campanello d'allarme (Red Flag) per infiltrazione profonda da far biopsiare all'ORL.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Sulcus Vocalis",
+    "label": "Sulcus Vocalis",
+    "def": "Invaginazione o scanalatura longitudinale della mucosa della corda vocale che aderisce al ligamento: riduce o azzera l'onda mucosa provocando disfonia soffiata e affaticamento.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Presbifonia",
+    "label": "Presbifonia (Atrofia Vocale Senile)",
+    "def": "Invecchiamento fisiologico delle corde vocali caratterizzato da atrofia del muscolo tiroaritenoideo, curvatura ad arco (bowing) e incompetenza glottica fonatoria.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Laringomalacia",
+    "label": "Laringomalacia",
+    "def": "Principale causa di stridore inspiratorio congenito nel neonato: collasso delle strutture sopraglottiche flaccide nel lume laringeo durante l'inspirazione.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Deglutologia"
+    ]
+  },
+  {
+    "match": "Disfonia Spasmodica",
+    "label": "Disfonia Spasmodica (Distonia Laringea)",
+    "def": "Distonia focale dei muscoli laringei: in adduzione produce interruzioni vocali e voce strozzata; trattata con iniezioni mirate di tossina botulinica.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Noduli Vocali",
+    "label": "Noduli Cordali (Kissing Nodules)",
+    "def": "Lesioni fibro-vascolari benigne bilaterali e simmetriche al punto di massimo impatto vibratorio (terzo anteriore e medio delle corde vocali), derivanti da surmenage vocale cronico.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Polipo Cordale",
+    "label": "Polipo Cordale Monolaterale",
+    "def": "Neoformazione benigna infiammatoria vascolarizzata a partenza dallo strato superficiale della lamina propria, sovente scatenata da trauma vocale acuto con micro-emorragia sottomucosa.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Edema di Reinke",
+    "label": "Edema di Reinke (Poliposi a Banda)",
+    "def": "Raccolta cronica di fluido mucilaginoso nello spazio di Reinke di entrambe le corde vocali: causato quasi invariabilmente da fumo prolungato e reflusso; determina voce bitonale molto grave.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Granuloma da Contatto",
+    "label": "Granuloma da Contatto dell'Aritenoide",
+    "def": "Lesione ulcerativo-reattiva del processo vocale aritenoideo scatenata da microtraumi da attacco vocale duro, tosse cronica persistente o esiti di intubazione tracheale.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+  },
+  {
+    "match": "Diplofonia",
+    "label": "Diplofonia (Bifonia Fonatoria)",
+    "def": "Emissione contemporanea di due frequenze di tono vocale distinte prodotte da dissimmetria di massa, tensione o rigidità tra le due corde vocali.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Attacco Vocale Duro",
+    "label": "Attacco Vocale Duro (Coupe de Glotte)",
+    "def": "Inizio violento della fonazione con brusca adduzione e subitaneo scoppio subglottico: sottopone i margini liberi e i processi vocali a severo traumatismo meccanico.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Raclage",
+    "label": "Raclage Glottico (Raschiare la Gola)",
+    "def": "Tentativo forzato e rumoroso di schiarire la voce serrando e strofinando i bordi cordali: aggrava l'iperemia e l'edema mucoso creando un circolo vizioso irritativo.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Sindrome di Gerhardt",
+    "label": "Sindrome di Gerhardt",
+    "def": "Paralisi laringea bilaterale dei nervi ricorrenti con entrambe le corde vocali fisse in adduzione mediana: voce quasi integra ma grave dispnea inspiratoria ostruttiva.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Jitter",
+    "label": "Jitter Fonatorio (Pitch Perturbation)",
+    "def": "Parametro acustico di instabilità della frequenza fondamentale fonatoria (F0): misura le micro-variazioni periodo-per-periodo. Valori soglia patologici: >1.04%.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Shimmer",
+    "label": "Shimmer Fonatorio (Amplitude Perturbation)",
+    "def": "Parametro acustico che misura le micro-variazioni di ampiezza picco-picco dell'onda vocale. Valori soglia patologici: >3.8% (o >0.35 dB).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "NHR",
+    "label": "NHR (Noise-to-Harmonics Ratio)",
+    "def": "Rapporto quantitativo tra rumore acustico aperiodico ed energia armonica periodica della voce: riflette la componente di soffiosità e raucedine.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "TMF",
+    "label": "TMF (Tempo Massimo di Fonazione)",
+    "def": "Durata massima (in secondi) di emissione fonatoria continua della vocale /a/ a intensità confortevole dopo inspirazione massimale: indice di efficienza aerodinamica glottica (v.n. >15-20s).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Indice s/z",
+    "label": "Indice o Rapporto s/z",
+    "def": "Rapporto tra la durata massima di espirazione sostenuta per la consonante sorda /s/ e sonora /z/: un quoziente >1.4 è suggestivo di fuga aerea da incompetenza glottica fonatoria.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "VHI",
+    "label": "VHI (Voice Handicap Index)",
+    "def": "Questionario validato di autovalutazione su 30 item (funzionale, fisico, emotivo) che quantifica l'impatto disabilitante della disfonia percepito dal paziente.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "GIRBAS",
+    "label": "Scala GIRBAS / GRBAS",
+    "def": "Scala di valutazione percettiva per la disfonia: Grado complessivo (G), Instabilità (I), Raucedine (R), Soffiosità (B), Astenia (A), Tensione/Straining (S), ciascuno graduato da 0 a 3.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "SOVTE",
+    "label": "SOVTE (Semi-Occluded Vocal Tract Exercises)",
+    "def": "Esercizi a tratto vocale semi-occluso (cannucce, lip-trill, tubo Lax-Vox): aumentano la pressione retro-glottica favorendo la risonanza e riducendo l'ipercinesia fonatoria.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ]
+  },
+  {
+    "match": "Paced Feeding",
+    "label": "Paced Feeding (Alimentazione a Ritmo Guidato)",
+    "def": "Tecnica di nutrizione con biberon orizzontale e pause cadenzate: previene l'ingurgito rapido di latte favorendo il coordinamento tra suzione, deglutizione e respirazione nel neonato disfagico.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Sequenza S-D-R",
+    "label": "Coordinazione S-D-R (Suzione-Deglutizione-Respirazione)",
+    "def": "Ritmo fisiologico 1:1:1 fondamentale nel neonato: una singola deglutizione si inserisce tra le suzioni seguita immediatamente da una fase espiratoria protettiva.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Anchiloglossia",
+    "label": "Anchiloglossia (Frenulo Linguale Corto)",
+    "def": "Anomalia congenita in cui la brevità del frenulo linguale limita la motilità e l'elevazione della lingua, interferendo con la suzione al seno e la produzione di consonanti apicali.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "deg_anat_intestino_cefalico_cavita_orale"
+  },
+  {
+    "match": "Disprassia Verbale",
+    "label": "Disprassia Verbale Infantile (CAS)",
+    "def": "Disordine neuroevolutivo della motricità verbale: deficit nella pianificazione e coordinazione temporo-spaziale dei movimenti articolatori fono-sillabici, con errori fono-articolatori incoerenti.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Ototossicità",
+    "label": "Ototossicità da Platino (Cisplatino)",
+    "def": "Danno iatrogeno irreversibile alle cellule ciliate esterne del giro basale cocleare causato da chemioterapici derivati del platino, con perdita neurosensoriale bilaterale simmetrica sulle alte frequenze (4-8 kHz).",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_tossiche_malformative_autoimmuni"
+  },
+  {
+    "match": "Cisplatino",
+    "label": "Cisplatino (Agente Chemioterapico Ototossico)",
+    "def": "Farmaco antineoplastico gravato da elevata ototossicità cocleare dose-dipendente per stress ossidativo sulle cellule ciliate esterne del giro basale.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Neuropatia Uditiva",
+    "label": "Spettro della Neuropatia Uditiva (ANSD)",
+    "def": "Disordine della sincronia di scarica tra cellule ciliate interne e fibre dell'VIII nervo cranico: si distingue per Otoemissioni Acustiche/Microfonico Cocleare presenti ma tracciato ABR assente o destrutturato.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "ANSD",
+    "label": "ANSD (Auditory Neuropathy Spectrum Disorder)",
+    "def": "Dissociazione elettrofisiologica patognomonica con OAE/Microfonico Cocleare conservati e assenza di onde sincronizzate all'ABR.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Microfonico Cocleare",
+    "label": "Microfonico Cocleare (CM)",
+    "def": "Potenziale recettoriale pre-sinaptico generato dalle cellule ciliate esterne che inverte di polarità invertendo la fase dello stimolo (rarefazione vs condensazione): persiste nella Neuropatia Uditiva (ANSD).",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "Schwannoma",
+    "label": "Schwannoma Vestibolare (Neurinoma dell'VIII n.c.)",
+    "def": "Neoplasia benigna delle cellule di Schwann del nervo vestibolococleare nell'angolo ponto-cerebellare: determina ipoacusia monolaterale, allungamento I-V all'ABR e fenomeno del Roll-over.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Idrope Endolinfatica",
+    "label": "Idrope Endolinfatica (Malattia di Ménière)",
+    "def": "Aumento patologico di pressione e volume dell'endolinfa nella scala media cocleare: causa la triade di crisi vertiginose, acufene grave, fullness auricolare e ipoacusia neurosensoriale fluttuante sulle basse frequenze.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Ménière",
+    "label": "Malattia di Ménière",
+    "def": "Sindrome vestibolo-cocleare da idrope endolinfatica caratterizzata da crisi vertiginose rotazionali, fullness auricolare, acufene a bassa frequenza e curva audiometrica in salita.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Miotomia Cricofaringea",
+    "label": "Miotomia Cricofaringea Endoscopica / Chirurgica",
+    "def": "Sezione chirurgica delle fibre ipertoniche o fibrotiche del muscolo cricofaringeo: trattamento d'elezione per il Diverticolo di Zenker sintomatico.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "deg_pat_diverticolo_zenker_clinica_gestione"
+  },
+  {
+    "match": "Tiroplastica",
+    "label": "Tiroplastica Mediana (Tipo I di Isshiki)",
+    "def": "Intervento fonochirurgico sul quadro cartilagineo tiroideo per medializzare stabilmente una corda vocale paralizzata in abduzione e correggere l'insufficienza glottica.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "DPOAE",
+    "label": "DPOAE (Prodotti di Distorsione Otoacustici)",
+    "def": "Otoemissioni evocate da due toni puri simultanei (f1 e f2) che esplorano in modo frequenza-specifico fino a 6-8 kHz la funzionalità delle cellule ciliate esterne.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "aud_diag_otoemissioni_acustiche_teoae"
+  },
+  {
+    "match": "TEOAE",
+    "label": "TEOAE (Otoemissioni Acustiche Evocate da Transienti)",
+    "def": "Risposta acustica cocleare evocata da stimoli click a banda larga: attesta l'integrità meccanica pre-neurale delle cellule ciliate esterne.",
+    "subjects": [
+      "ALL"
+    ],
+    "kb_ref": "aud_diag_otoemissioni_acustiche_teoae"
+  },
+  {
+    "match": "sEMG",
+    "label": "sEMG (Elettromiografia di Superficie Sottomentoniera)",
+    "def": "Registrazione bioelettrica non invasiva dell'ampiezza (in µV) e durata di reclutamento dei muscoli sopraioidei (miloioideo, genioioideo, ventre anteriore del digastrico) durante l'atto deglutitorio.",
+    "subjects": [
+      "ALL"
+    ]
+  },
+  {
+    "match": "AABR",
+    "label": "AABR (Automatic Auditory Brainstem Response)",
+    "def": "Potenziali evocati uditivi troncoencefalici automatici impiegati nello screening audiologico neonatale di secondo livello e nei neonati NICU per escludere anche la neuropatia uditiva.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_screening_audiologico_neonatale"
+  },
+  {
+    "match": "Air-bone gap",
+    "label": "Air-Bone Gap (Differenziale Aereo-Osseo)",
+    "def": "Divario audiometrico ≥ 15 dB HL tra soglia per via aerea (alterata) e soglia per via ossea (conservata), patognomonico di componente trasmissiva a carico dell'orecchio esterno o medio.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_classificazione_sede"
+  },
+  {
+    "match": "Allenamento acustico",
+    "label": "Allenamento Acustico Percettivo",
+    "def": "Riabilitazione logopedica strutturata dopo protesizzazione o impianto cocleare per addestrare la detezione, discriminazione, identificazione e comprensione verbale anche nel rumore.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_prove_percettive_verbali_infantili"
+  },
+  {
+    "match": "Ambo Test",
+    "label": "Ambo Test",
+    "def": "Prova percettiva verbale pediatrica in lista chiusa basata su coppie di figure bisillabiche per valutare la discriminazione uditiva nel bambino piccolo.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_prove_percettive_verbali_infantili"
+  },
+  {
+    "match": "Anotia",
+    "label": "Anotia Congenita",
+    "def": "Malformazione congenita maggiore dell'orecchio esterno caratterizzata dall'assenza completa del padiglione auricolare, spesso associata ad atresia del condotto uditivo esterno e ipoacusia trasmissiva.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_orecchio_esterno_medio"
+  },
+  {
+    "match": "Aplasia cocleare",
+    "label": "Aplasia Cocleare (di Michel / Mondini)",
+    "def": "Grave malformazione congenita dell'orecchio interno con assenza o arresto di sviluppo della chiocciola ossea e membranosa, causa di sordità neurosensoriale profonda o cofosi congenita.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_tossiche_malformative_autoimmuni"
+  },
+  {
+    "match": "Ascolto binaurale",
+    "label": "Ascolto Binaurale & Integrazione Centrale",
+    "def": "Elaborazione sinergica dei segnali provenienti dalle due orecchie nei nuclei olivari superiori: migliora la localizzazione spaziale (ITD/ILD), la sommazione di loudness (+3–6 dB) e l'ascolto nel rumore.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_fis_ascolto_binaurale_head_shadow"
+  },
+  {
+    "match": "Ascolto dicotico",
+    "label": "Ascolto Dicotico",
+    "def": "Condizione sperimentale e diagnostica in cui vengono inviati simultaneamente due stimoli acustici o verbali differenti alle due orecchie per valutare l'integrazione emisferica e la dominanza uditiva.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_campo_libero"
+  },
+  {
+    "match": "Ascolto diotico",
+    "label": "Ascolto Diotico",
+    "def": "Presentazione simultanea del medesimo segnale acustico a entrambe le orecchie, che attiva la sommazione binaurale centrale migliorando la soglia e il rapporto segnale/rumore.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_campo_libero"
+  },
+  {
+    "match": "Atresia auris congenita",
+    "label": "Atresia Auris Congenita",
+    "def": "Mancata canalizzazione embriologica del condotto uditivo esterno, spesso associata a microtia e dismorfismi ossiculari: determina un'ipoacusia trasmissiva pura massima (50–60 dB HL) con riserva cocleare integra.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_orecchio_esterno_medio"
+  },
+  {
+    "match": "Attenuazione interaurale",
+    "label": "Attenuazione Interaurale (IA)",
+    "def": "Perdita di energia sonora in dB che lo stimolo subisce attraversando il cranio dall'orecchio esaminato a quello controlaterale (~40–50 dB in cuffia per via aerea, ~0 dB per via ossea): governa le regole del mascheramento.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_mascheramento_trasmissione_crociata"
+  },
+  {
+    "match": "Audiogramma",
+    "label": "Audiogramma Tonale Liminare",
+    "def": "Tracciato cartesiano che riporta in ascissa le frequenze (125–8000 Hz) e in ordinata l'attenuazione in dB HL: utilizza il rosso (O / <) per l'orecchio destro e il blu (X / >) per il sinistro.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiogramma_procedura_simbologia"
+  },
+  {
+    "match": "Audiometria comportamentale infantile",
+    "label": "Audiometria Comportamentale Infantile",
+    "def": "Insieme di metodiche audiometriche adattate all'età evolutiva (reattometria, Boel Test, COR/VRA con rinforzo visivo, Play Audiometry condizionata al gioco) per determinare la soglia uditiva del bambino.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_comportamentale_infantile"
+  },
+  {
+    "match": "Audiometria in campo libero",
+    "label": "Audiometria in Campo Libero (Free-Field)",
+    "def": "Valutazione audiometrica tonale o vocale eseguita mediante altoparlanti in cabina silente anziché in cuffia: indispensabile nei bambini piccoli e per misurare il guadagno funzionale di protesi acustiche e impianti cocleari.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_campo_libero"
+  },
+  {
+    "match": "Autofonia",
+    "label": "Autofonia",
+    "def": "Rimbombo fastidioso della propria voce e dei suoni respiratori all'interno dell'orecchio, tipico delle ipoacusie trasmissive, dell'otite media effusiva o delle disfunzioni della tuba di Eustachio.",
+    "subjects": [
+      "Audiologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_orecchio_esterno_medio"
+  },
+  {
+    "match": "Boel Test",
+    "label": "Boel Test (Orientamento Uditivo Infantile)",
+    "def": "Test di screening comportamentale pediatrico eseguito tra 7 e 9 mesi di vita con campanellini calibrati e bastoncino rosso per osservare il riflesso di orientamento oculare e cefalico verso la sorgente sonora.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_comportamentale_infantile"
+  },
+  {
+    "match": "Campo dinamico",
+    "label": "Campo Dinamico Uditivo",
+    "def": "Escursione in decibel compresa tra la soglia minima di udibilità e la soglia del fastidio (UCL): nelle cocleopatie con recruitment il campo dinamico è patologicamente ristretto e richiede compressione protesica (WDRC).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_prot_principi_campo_dinamico_componenti"
+  },
+  {
+    "match": "Catena ossiculare",
+    "label": "Catena Ossiculare (Martello, Incudine, Staffa)",
+    "def": "Sistema di leve ossee dell'orecchio medio che adatta l'impedenza acustica tra aria e liquidi labirintici, moltiplicando la pressione sonora dalla membrana timpanica alla finestra ovale.",
+    "subjects": [
+      "Audiologia",
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_medio"
+  },
+  {
+    "match": "Cellule ciliate esterne",
+    "label": "Cellule Ciliate Esterne (CCE)",
+    "def": "Meccanorecettori dell'organo del Corti disposti su tre file: grazie all'elettromotilità della proteina prestina fungono da amplificatore cocleare attivo (+40–50 dB) e generano le otoemissioni acustiche (OAE).",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Cellule ciliate interne",
+    "label": "Cellule Ciliate Interne (CCI)",
+    "def": "Veri trasduttori sensoriali dell'organo del Corti disposti su un'unica fila mediale: convertono la vibrazione meccanica della membrana basilare in rilascio sinaptico di glutammato verso il 95% delle fibre afferenti del nervo acustico.",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Classificazione di Jerger",
+    "label": "Classificazione Timpanometrica di Jerger",
+    "def": "Sistema che classifica i tracciati timpanometrici in Tipo A (normale centrato a 0 daPa), Tipo B (piatto da versamento endotimpanico/OME) e Tipo C (picco su pressioni negative < -100 daPa da insufficienza tubarica).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Classificazione di Nottingham",
+    "label": "Scala Percettiva di Nottingham (CAP)",
+    "def": "Scala gerarchica a 8 livelli (da 0 = nessuna consapevolezza dei suoni ambientali a 7 = conversazione telefonica con interlocutore noto) per monitorare lo sviluppo percettivo uditivo nei bambini ipoacusici.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_prove_percettive_verbali_infantili"
+  },
+  {
+    "match": "Cofosi",
+    "label": "Cofosi (Anacusia)",
+    "def": "Perdita totale della funzione uditiva (> 120 dB HL su tutte le frequenze) senza alcun residuo cocleare sfruttabile con protesi acustica tradizionale; detta anacusia quando è monolaterale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_classificazione_gradi_pta"
+  },
+  {
+    "match": "Commozione labirintica",
+    "label": "Commozione Labirintica Post-Traumatica",
+    "def": "Sofferenza acuta cocleo-vestibolare da trauma cranico senza frattura della rocca petrosa: provoca ipoacusia neurosensoriale (con tipico scotoma a 4000 Hz), acufeni e vertigine.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Compliance timpanica",
+    "label": "Compliance Timpanica (Cedevolezza)",
+    "def": "Misura impedenzometrica dell'elasticità e mobilità del sistema timpano-ossiculare al variare della pressione aerea nel condotto uditivo esterno (valori fisiologici ~0,3–1,6 ml).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+  },
+  {
+    "match": "Connessina 26",
+    "label": "Connessina 26 (Gene GJB2)",
+    "def": "Proteina delle giunzioni comunicanti (gap junctions) cocleari indispensabile per il riciclo del potassio (K⁺) nell'endolinfa: le mutazioni del gene GJB2 sono la prima causa di sordità genetica prelinguale autosomica recessiva.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_otoemissioni_acustiche_teoae"
+  },
+  {
+    "match": "Gene GJB2",
+    "label": "Gene GJB2 (Sordità Congenita DFNB1)",
+    "def": "Gene sul cromosoma 13 che codifica per la Connessina 26: la sua mutazione biallelica causa oltre il 50% delle ipoacusie genetiche non sindromiche autosomiche recessive prelinguali.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_genetiche"
+  },
+  {
+    "match": "COR",
+    "label": "COR (Conditioned Orientation Reflex)",
+    "def": "Metodica di audiometria comportamentale infantile (6 mesi – 2 anni) basata sul condizionamento del riflesso di orientamento verso l'altoparlante associato all'attivazione di un pupazzo luminoso.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_comportamentale_infantile"
+  },
+  {
+    "match": "Cross hearing",
+    "label": "Cross Hearing (Trasmissione Crociata)",
+    "def": "Fenomeno per cui uno stimolo acustico inviato all'orecchio peggiore supera l'attenuazione interaurale e viene percepito dalla coclea controlaterale migliore, generando una curva fantasma se non si applica il mascheramento.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_mascheramento_trasmissione_crociata"
+  },
+  {
+    "match": "Curva di intellezione",
+    "label": "Curva di Intellezione (Audiometria Vocale)",
+    "def": "Grafico dell'audiometria vocale che correla l'intensità in dB del materiale verbale con la percentuale di parole ripetute correttamente, individuando le soglie di detezione (0%), percezione (50%) e intellezione (100%).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Effetto cocktail party",
+    "label": "Effetto Cocktail Party",
+    "def": "Capacità psicoacustica binaurale di focalizzare l'attenzione uditiva su una singola voce conversazionale filtrando il rumore di fondo multi-parlatore; viene gravemente compromessa nelle ipoacusie monolaterali e neurosensoriali.",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_ascolto_binaurale_head_shadow"
+  },
+  {
+    "match": "Effetto massa",
+    "label": "Effetto Massa Timpanico-Ossiculare",
+    "def": "Principio fisico per cui l'accumulo di liquido endotimpanico (es. nell'otite media effusiva) aumenta la massa vibrante del sistema, penalizzando soprattutto la trasmissione delle frequenze acute nell'audiogramma.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ome_quadro_clinico_fonologico"
+  },
+  {
+    "match": "Elicotrema",
+    "label": "Elicotrema (Apice Cocleare)",
+    "def": "Forame situato all'apice della chiocciola ossea in cui la scala vestibolare e la scala timpanica (contenenti perilinfa) comunicano direttamente; corrisponde alla regione tonotopica delle basse frequenze (~20–250 Hz).",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Head shadow effect",
+    "label": "Head Shadow Effect (Cono d'Ombra Acustico)",
+    "def": "Attenuazione fisica fino a 15–20 dB che il cranio esercita sui suoni ad alta frequenza (> 1500 Hz, cruciali per le consonanti) provenienti dal lato opposto all'orecchio funzionante.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_fis_ascolto_binaurale_head_shadow"
+  },
+  {
+    "match": "Cono d'ombra",
+    "label": "Cono d'Ombra Acustico del Capo (Head Shadow)",
+    "def": "Barriera fisica esercitata dalla testa che abbatte di 15–20 dB le frequenze consonantiche acute provenienti dal lato sordo nei pazienti con ipoacusia monolaterale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_fis_ascolto_binaurale_head_shadow"
+  },
+  {
+    "match": "Impianto cocleare",
+    "label": "Impianto Cocleare (Bionico)",
+    "def": "Neuroprotesi chirurgica per ipoacusie neurosensoriali gravi-profonde bilaterali con scarso beneficio protesico: bypassa le cellule ciliate danneggiate stimolando elettricamente le fibre del ganglio spirale nella scala timpanica.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_prot_classificazione_linee_guida"
+  },
+  {
+    "match": "Infezioni TORCH",
+    "label": "Complesso TORCH (Sordità Congenite Infettive)",
+    "def": "Gruppo di infezioni materno-fetali (Toxoplasmosi, Rosolia, Citomegalovirus, Herpes simplex/Sifilide) ad alto rischio di ipoacusia neurosensoriale congenita o progressiva; il CMV è la prima causa infettiva prenatale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_fattori_rischio_ipoacusia_infantile"
+  },
+  {
+    "match": "Ipoacusia pantonale",
+    "label": "Ipoacusia Pantonale (Curva Piatta)",
+    "def": "Profilo audiometrico caratterizzato da una perdita uditiva omogenea su tutte le frequenze esplorate (gravi, medie e acute), tipico dell'idrope endolinfatica stabilizzata o della presbiacusia striale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_ipoacusia_asimmetrica_pantonale_ssd"
+  },
+  {
+    "match": "Ipoacusia ski-slope",
+    "label": "Ipoacusia Ski-Slope (Caduta Ripida sugli Acuti)",
+    "def": "Configurazione audiometrica con soglia normale o quasi normale sulle basse frequenze (125–1000 Hz) e brusco precipizio neurosensoriale sulle medio-alte frequenze: alto rischio di falso negativo al click-ABR e ritardo fonologico sulle fricative.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_casi_clinici_ski_slope_abr"
+  },
+  {
+    "match": "IT-MAIS",
+    "label": "Questionario IT-MAIS",
+    "def": "Versione italiana della Meaningful Auditory Integration Scale: intervista strutturata ai genitori per valutare l'integrazione uditiva spontanea e l'uso della protesi/impianto nel bambino piccolo.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_prove_percettive_verbali_infantili"
+  },
+  {
+    "match": "Ling Six Sound Test",
+    "label": "Test dei 6 Suoni di Ling (/m, u, a, i, sh, s/)",
+    "def": "Verifica funzionale rapida che campiona l'intero spettro frequenziale del parlato dalle basse (/m, u/) alle medie (/a, i/) fino alle alte frequenze consonantiche (/sh, s/).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_prove_percettive_verbali_infantili"
+  },
+  {
+    "match": "Manovra di Valsalva",
+    "label": "Manovra di Valsalva (Autoinflazione Tubarica)",
+    "def": "Espirazione forzata a glottide, bocca e narici chiuse per insufflare aria attraverso la tuba di Eustachio nella cassa timpanica o per aumentare la pressione intratoracica.",
+    "subjects": [
+      "Audiologia",
+      "Deglutologia"
+    ],
+    "kb_ref": "aud_diag_test_funzionalita_tubarica"
+  },
+  {
+    "match": "Mascheramento",
+    "label": "Mascheramento Audiometrico",
+    "def": "Invio di un rumore a banda stretta (NBN) all'orecchio non esaminato (migliore) per impedirgli di intercettare per trasmissione transcranica lo stimolo destinato all'orecchio peggiore.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_mascheramento_trasmissione_crociata"
+  },
+  {
+    "match": "Membrana basilare",
+    "label": "Membrana Basilare & Organizzazione Tonotopica",
+    "def": "Lamina elastica su cui poggia l'organo del Corti: stretta e rigida alla base cocleare (vibra per le alte frequenze fino a 20 kHz), larga e flessibile all'apice/elicotrema (basse frequenze).",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Microtia",
+    "label": "Microtia Congenita",
+    "def": "Ipoplasia congenita del padiglione auricolare di grado variabile, frequentemente associata a stenosi o atresia del condotto uditivo esterno e ipoacusia trasmissiva.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_orecchio_esterno_medio"
+  },
+  {
+    "match": "Miringosclerosi",
+    "label": "Miringosclerosi / Timpanosclerosi",
+    "def": "Degenerazione ialina con depositi di sali di calcio nella lamina propria della membrana timpanica (placche biancastre all'otoscopia), esito cicatriziale di otiti medie ricorrenti o drenaggi transtimpanici.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_sordita_infettive"
+  },
+  {
+    "match": "Muscolo stapedio",
+    "label": "Muscolo Stapedio (VII n.c.)",
+    "def": "Il più piccolo muscolo striato del corpo umano, innervato dal nervo facciale (VII n.c.): contraendosi irrigidisce la catena ossiculare proteggendo l'orecchio interno dai suoni intensi (riflesso stapediale).",
+    "subjects": [
+      "Audiologia",
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_diag_riflessi_stapediali"
+  },
+  {
+    "match": "NICU-infant",
+    "label": "Protocollo Screening NICU-Infant (Terapia Intensiva Neonatale)",
+    "def": "Protocollo di screening audiologico per neonati ricoverati > 5 giorni in TIN: richiede obbligatoriamente l'associazione di TEOAE + AABR per intercettare anche le neuropatie uditive retro-cocleari.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_screening_audiologico_neonatale"
+  },
+  {
+    "match": "Organo del Corti",
+    "label": "Organo del Corti (Recettore Cocleare)",
+    "def": "Neuroepitelio sensoriale dell'udito situato nella scala media sopra la membrana basilare, formato dalle cellule ciliate interne ed esterne, dalle cellule di sostegno e sovrastato dalla membrana tettoria.",
+    "subjects": [
+      "Audiologia",
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Play Audiometry",
+    "label": "Play Audiometry (Audiometria Condizionata al Gioco)",
+    "def": "Tecnica di audiometria comportamentale per bambini di 2–5 anni: il bambino viene addestrato a compiere un'azione ludica (es. inserire un cubetto) ogni volta che percepisce il tono puro in cuffia o in campo libero.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_comportamentale_infantile"
+  },
+  {
+    "match": "Presbiacusia meccanica",
+    "label": "Presbiacusia Meccanica (Cocleare Conduttiva)",
+    "def": "Sottotipo di presbiacusia dovuto a irrigidimento progressivo della membrana basilare, caratterizzato da curva audiometrica in discesa lineare graduale verso gli acuti con buona discriminazione vocale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+  },
+  {
+    "match": "Presbiacusia neurale",
+    "label": "Presbiacusia Neurale (Fonemica)",
+    "def": "Sottotipo di presbiacusia da perdita primaria dei neuroni del ganglio spirale: provoca una sproporzionata caduta della discriminazione vocale (regressione fonemica / rollover) rispetto alla soglia tonale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+  },
+  {
+    "match": "Presbiacusia sensoriale",
+    "label": "Presbiacusia Sensoriale",
+    "def": "Sottotipo di presbiacusia da atrofia delle cellule ciliate esterne nel giro basale della coclea, con brusca caduta audiometrica (ski-slope) oltre i 2000–4000 Hz.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+  },
+  {
+    "match": "Presbiacusia striale",
+    "label": "Presbiacusia Striale (Metabolica)",
+    "def": "Sottotipo di presbiacusia da atrofia della stria vascolare con riduzione del potenziale endocoeleare: presenta tipica curva audiometrica piatta (pantonale) e ottima intelligibilità vocale.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+  },
+  {
+    "match": "Prestina",
+    "label": "Prestina (Proteina Motrice delle CCE)",
+    "def": "Proteina transmembrana specifica delle cellule ciliate esterne che ne media la rapida contrazione elettromeccanica (elettromotilità), base dell'amplificatore cocleare e delle otoemissioni acustiche.",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Protesi a conduzione ossea",
+    "label": "Protesi Acustica a Conduzione Ossea (BAHA)",
+    "def": "Dispositivo uditivo che trasmette la vibrazione sonora direttamente alla teca cranica e alla coclea bypassando orecchio esterno e medio: indicato in atresia auris, otorrea cronica, esiti chirurgici o SSD.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_prot_classificazione_linee_guida"
+  },
+  {
+    "match": "Reattometria",
+    "label": "Reattometria Neonatale",
+    "def": "Osservazione clinica delle reazioni riflesse incondizionate del neonato (riflesso cocleo-palpebrale, sussulto o riflesso di Moro, variazioni del ritmo respiratorio/suzione) a stimoli sonori calibrati.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_comportamentale_infantile"
+  },
+  {
+    "match": "Riflesso acustico-facciale",
+    "label": "Arco Riflesso Acustico-Facciale (Stapediale)",
+    "def": "Arco riflesso troncoencefalico polisinaptico: branca afferente dall'VIII n.c. (coclea → nucleo cocleare ventrale → complesso olivare superiore bilaterale) e branca efferente dal VII n.c. verso entrambi i muscoli stapedi.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_riflessi_stapediali"
+  },
+  {
+    "match": "Rollover",
+    "label": "Fenomeno del Rollover (Audiometria Vocale)",
+    "def": "Deterioramento paradossale della percentuale di discriminazione vocale quando l'intensità del parlato supera il livello di massima intellezione: segno patognomonico di sofferenza retrococleare (VIII n.c.).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Sindrome di Franceschetti",
+    "label": "Sindrome di Franceschetti (Treacher Collins)",
+    "def": "Disostosi mandibolo-facciale genetica con ipoplasia zigomatico-mandibolare, microtia, atresia/stenosi del condotto uditivo esterno e malformazioni ossiculari, causa di ipoacusia trasmissiva congenita.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_genetiche"
+  },
+  {
+    "match": "Sindrome di Usher",
+    "label": "Sindrome di Usher (Sordità + Retinite Pigmentosa)",
+    "def": "Malattia genetica autosomica recessiva che associa ipoacusia neurosensoriale congenita (grave-profonda nel tipo I, moderata-grave nel tipo II), retinite pigmentosa progressiva ed eventuale deficit vestibolare.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_genetiche"
+  },
+  {
+    "match": "Single Sided Deafness",
+    "label": "Single-Sided Deafness (SSD / Cofosi Monolaterale)",
+    "def": "Sordità neurosensoriale profonda o anacusia di un orecchio con udito normale nell'orecchio controlaterale: abolisce l'ascolto binaurale causando deficit di localizzazione spaziale ed effetto ombra del capo.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_ipoacusia_asimmetrica_pantonale_ssd"
+  },
+  {
+    "match": "Sistema CROS",
+    "label": "Sistema Protesico CROS / BiCROS",
+    "def": "Soluzione per la Single-Sided Deafness: un microfono sull'orecchio anacusico capta i suoni dal lato sordo e li trasmette via wireless all'orecchio normoudente (CROS) o protesizzato (BiCROS) per annullare l'effetto ombra.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_prot_classificazione_linee_guida"
+  },
+  {
+    "match": "Soglia di detezione",
+    "label": "Soglia di Detezione Vocale (SDT — 0%)",
+    "def": "Livello minimo in dB a cui il paziente avverte la presenza della voce nell'audiometria vocale senza ancora riuscire a discriminare alcuna parola (0% di intelligibilità).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Soglia di intellezione",
+    "label": "Soglia di Intellezione Vocale (100%)",
+    "def": "Intensità minima in dB nell'audiometria vocale alla quale il paziente ripete correttamente il 100% delle parole della lista foneticamente bilanciata.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Soglia di percezione",
+    "label": "Soglia di Percezione Vocale (SRT — 50%)",
+    "def": "Intensità in dB nell'audiometria vocale alla quale il paziente comprende e ripete correttamente il 50% delle parole somministrate (corrisponde strettamente alla PTA tonale).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiometria_vocale"
+  },
+  {
+    "match": "Stria vascolare",
+    "label": "Stria Vascolare Cocleare",
+    "def": "Struttura metabolica riccamente vascolarizzata della parete laterale del dotto cocleare che secerne potassio (K⁺) nell'endolinfa mantenendo il potenziale endocoeleare positivo (+80 mV).",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_orecchio_interno_coclea"
+  },
+  {
+    "match": "Test di funzionalità tubarica",
+    "label": "Prove di Funzionalità Tubarica (ETF)",
+    "def": "Test impedenzometrici che misurano lo spostamento del picco timpanometrico dopo manovra di Valsalva, manovra di Toynbee o deglutizioni ripetute per verificare la capacità di apertura della tuba di Eustachio.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_test_funzionalita_tubarica"
+  },
+  {
+    "match": "Trauma acustico acuto",
+    "label": "Trauma Acustico Acuto",
+    "def": "Lesione cocleare immediata da esposizione a un singolo evento sonoro impulsivo ad altissima intensità (> 130–140 dB), con danno meccanico-metabolico dell'organo del Corti e scotoma audiometrico a 4000 Hz.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Trauma acustico cronico",
+    "label": "Trauma Acustico Cronico (Ipoacusia da Rumore)",
+    "def": "Ipoacusia neurosensoriale bilaterale e simmetrica da esposizione lavorativa prolungata a rumore (> 80–85 dBA), caratterizzata da un tipico scotoma (incisura a V) centrato a 4000 Hz.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+  },
+  {
+    "match": "Vibratore osseo",
+    "label": "Vibratore Osseo Mastoideo",
+    "def": "Trasduttore applicato tramite archetto sulla mastoide per misurare la soglia audiometrica per via ossea (125–4000 Hz), stimolando direttamente la capsula labirintica e la coclea.",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_audiogramma_procedura_simbologia"
+  },
+  {
+    "match": "Well-infant",
+    "label": "Protocollo Screening Well-Infant (Nido)",
+    "def": "Protocollo di screening audiologico neonatale universale per i neonati sani a termine: prevede l'esecuzione delle TEOAE prima della dimissione (esito PASS vs REFER da rivalutare).",
+    "subjects": [
+      "Audiologia"
+    ],
+    "kb_ref": "aud_diag_screening_audiologico_neonatale"
+  },
+  {
+    "match": "Acalasia Tipo I",
+    "label": "Acalasia Tipo I (Classica — Chicago 4.0)",
+    "def": "Fenotipo manometrico HRM dell'acalasia caratterizzato da mancato rilasciamento del LES (IRP elevato ≥ 15 mmHg) e 100% di peristalsi fallita senza pressurizzazione panesofagea.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Acalasia Tipo II",
+    "label": "Acalasia Tipo II (Con Compressione — Chicago 4.0)",
+    "def": "Fenotipo più frequente e a miglior risposta terapeutica dell'acalasia in HRM: IRP elevato (≥ 15 mmHg), 100% di peristalsi fallita e pressurizzazione panesofagea (PEP) in ≥ 20% delle deglutizioni.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Acalasia Tipo III",
+    "label": "Acalasia Tipo III (Spastica — Chicago 4.0)",
+    "def": "Forma spastica di acalasia in HRM: mancato rilasciamento del LES (IRP elevato) associato a ≥ 20% di contrazioni esofagee premature/spastiche (DL < 4,5 s).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Pressurizzazione panesofagea",
+    "label": "Pressurizzazione Panesofagea (PEP)",
+    "def": "Aumento pressorio simultaneo lungo tutto il corpo esofageo tra UES e LES chiuso, visibile in HRM come banda verticale isobarica: definisce l'Acalasia di Tipo II (≥ 20% degli atti).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "EGJOO",
+    "label": "EGJOO (Esophagogastric Junction Outflow Obstruction)",
+    "def": "Ostruzione all'efflusso della giunzione esofago-gastrica secondo Chicago 4.0: IRP mediano persistentemente elevato in posizione supina e seduta con pressione intrabolo aumentata ma peristalsi conservata.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Spasmo esofageo distale",
+    "label": "Spasmo Esofageo Distale (DES)",
+    "def": "Disordine maggiore della peristalsi in HRM con normale rilasciamento del LES (IRP normale < 15 mmHg) ma ≥ 20% di contrazioni premature non coordinate (Distal Latency < 4,5 s).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Esofago ipercontrattile",
+    "label": "Esofago Ipercontrattile (Jackhammer Esophagus)",
+    "def": "Disordine motorio esofageo alla HRM con normale apertura del LES (IRP normale) ma vigore contrattile estremo (DCI > 8.000 mmHg·s·cm) in ≥ 20% delle deglutizioni, causa di disfagia e dolore toracico.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Jackhammer",
+    "label": "Jackhammer Esophagus (Esofago a Martello Pneumatico)",
+    "def": "Quadro manometrico di ipercontrattilità esofagea estrema (DCI > 8.000 mmHg·s·cm in ≥ 20% delle deglutizioni con IRP normale) secondo la Classificazione di Chicago 4.0.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Motilità esofagea inefficace",
+    "label": "Motilità Esofagea Inefficace (IEM)",
+    "def": "Disordine ipocinetico della peristalsi in HRM caratterizzato da IRP normale associato a > 70% di deglutizioni deboli/inefficaci (DCI < 450 mmHg·s·cm) o ≥ 50% di onde fallite: controindica la fundoplicatio totale a 360°.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "Classificazione di Chicago",
+    "label": "Classificazione di Chicago 4.0 (HRM)",
+    "def": "Sistema internazionale per la diagnosi dei disordini motori esofagei alla manometria ad alta risoluzione, basato su IRP (efflusso EGJ), DCI (vigore contrattile) e DL (latenza distale).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chicago4_disturbi_motori_esofagei"
+  },
+  {
+    "match": "DCI",
+    "label": "DCI (Distal Contractile Integral)",
+    "def": "Parametro HRM che integra ampiezza, durata ed estensione della contrazione peristaltica esofagea distale (range fisiologico 450–8.000 mmHg·s·cm; < 450 = ipocontrattile/IEM; > 8.000 = ipercontrattile).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_manometria_alta_risoluzione_hrm"
+  },
+  {
+    "match": "IRP",
+    "label": "IRP (Integrated Relaxation Pressure)",
+    "def": "Parametro cardine della HRM che misura la pressione residua media nei 4 secondi di massimo rilasciamento dello sfintere esofageo inferiore (LES: v.n. < 15 mmHg) o superiore (UES: v.n. < 12 mmHg).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_manometria_alta_risoluzione_hrm"
+  },
+  {
+    "match": "Distal Latency",
+    "label": "DL (Distal Latency / Latenza Distale)",
+    "def": "Tempo di propagazione dell'onda peristaltica in HRM dall'apertura dell'UES al punto di decelerazione contrattile distale (v.n. > 4,5 s; valori < 4,5 s indicano contrazione prematura/spastica).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_manometria_alta_risoluzione_hrm"
+  },
+  {
+    "match": "Clouse Contour Plot",
+    "label": "Clouse Contour Plot (Mappa Topografica HRM)",
+    "def": "Rappresentazione spazio-temporale a scala cromatica della manometria ad alta risoluzione: i colori freddi (blu) indicano basse pressioni/rilasciamento sfinteriale, quelli caldi (rosso/viola) alte pressioni contrattili.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_manometria_alta_risoluzione_hrm"
+  },
+  {
+    "match": "Effetto pinchcock",
+    "label": "Effetto Pinchcock Diaframmatico",
+    "def": "Azione meccanica 'a pinza' esercitata dai pilastri (crura) del diaframma sull'esofago distale durante l'inspirazione profonda, pilastro estrinseco della barriera antireflusso.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_hrm_protocollo_operativo_artefatti"
+  },
+  {
+    "match": "Punto di inversione pressoria",
+    "label": "Punto di Inversione Pressoria / Respiratoria (PIP)",
+    "def": "Repere manometrico che identifica il passaggio del catetere dal comparto addominale (pressione positiva all'inspirazione) al comparto toracico (pressione negativa all'inspirazione) a livello dello iato diaframmatico.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_hrm_protocollo_operativo_artefatti"
+  },
+  {
+    "match": "Riserva peristaltica",
+    "label": "Riserva Peristaltica Esofagea",
+    "def": "Capacità del corpo esofageo di mantenere o potenziare il vigore contrattile durante deglutizioni ripetute in HRM: fondamentale nella valutazione pre-operatoria per calibrare la plastica antireflusso.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_hrm_protocollo_operativo_artefatti"
+  },
+  {
+    "match": "Pull-through stazionario",
+    "label": "Tecnica Pull-Through Stazionario",
+    "def": "Procedura della manometria esofagea convenzionale a perfusione in cui il catetere viene ritirato dallo stomaco di 1 cm alla volta per localizzare la zona ad alta pressione del LES e il punto di inversione respiratoria.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_manometria_convenzionale_pull_through"
+  },
+  {
+    "match": "Angolo di His",
+    "label": "Angolo Acuto di His",
+    "def": "Angolo acuto anatomo-funzionale tra il margine sinistro dell'esofago addominale e il fondo gastrico: insieme alla plica mucosa di Von Gubaroff crea una valvola a lembo essenziale contro il reflusso gastroesofageo.",
+    "subjects": [
+      "Deglutologia",
+      "Anatomia"
+    ],
+    "kb_ref": "deg_anat_giunzione_eg_barriera_antireflusso_parametri"
+  },
+  {
+    "match": "Plica di Von Gubaroff",
+    "label": "Plica Mucosa di Von Gubaroff",
+    "def": "Piega mucosa interna in corrispondenza dell'angolo di His alla giunzione esofago-gastrica che funge da valvola unidirezionale passiva opponendosi alla risalita del contenuto gastrico.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_anat_giunzione_eg_barriera_antireflusso_parametri"
+  },
+  {
+    "match": "Membrana di Laimer-Bertelli",
+    "label": "Membrana Freno-Esofagea di Laimer-Bertelli",
+    "def": "Legamento fibro-elastico a doppio foglietto che ancora l'esofago distale ai margini dello iato diaframmatico: il suo sfiancamento o lacerazione consente la risalita del cardias nel torace (ernia iatale).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_anat_esofago_topografia_vasi_fissita"
+  },
+  {
+    "match": "Linea Z",
+    "label": "Linea Z (Giunzione Squamo-Colonnare)",
+    "def": "Linea endoscopica dentellata che segna la transizione istologica tra l'epitelio pavimentoso pluristratificato roseo dell'esofago e l'epitelio cilindrico semplice rosso-salmone del cardias gastrico.",
+    "subjects": [
+      "Deglutologia",
+      "Anatomia"
+    ],
+    "kb_ref": "deg_anat_giunzione_eg_barriera_antireflusso_parametri"
+  },
+  {
+    "match": "Rilasciamenti transitori del LES",
+    "label": "Rilasciamenti Transitori Inappropriati del LES (TLESR)",
+    "def": "Aperture spontanee dello sfintere esofageo inferiore (> 10 s) non innescate da una deglutizione ma da distensione del fondo gastrico: rappresentano il principale meccanismo fisiopatologico della MRGE.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_fis_les_barriera_antireflusso_ernia_iatale"
+  },
+  {
+    "match": "TLESR",
+    "label": "TLESR (Transient Lower Esophageal Sphincter Relaxations)",
+    "def": "Rilasciamenti transitori spontanei del LES di durata > 10 secondi indipendenti dalla deglutizione, responsabili della maggioranza degli episodi di reflusso gastroesofageo.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_reflusso_dieta_farmaci"
+  },
+  {
+    "match": "Ernia iatale",
+    "label": "Ernia Iatale (da Scivolamento / Paraesofagea)",
+    "def": "Risalita di parte dello stomaco attraverso lo iato esofageo del diaframma nel mediastino: la forma da scivolamento (Tipo I, 80% dei pazienti con MRGE) azzera l'angolo di His e la quota sottodiaframmatica del LES.",
+    "subjects": [
+      "Deglutologia",
+      "Anatomia"
+    ],
+    "kb_ref": "deg_pat_ernia_iatale_classificazione_hrm"
+  },
+  {
+    "match": "Ernia da scivolamento",
+    "label": "Ernia Iatale da Scivolamento (Tipo I)",
+    "def": "Forma più comune di ernia iatale in cui cardias e fondo gastrico risalgono sopra il diaframma: in HRM mostra lo sdoppiamento tra la banda pressoria del LES (in alto) e quella dei pilastri diaframmatici (in basso).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_ernia_iatale_classificazione_hrm"
+  },
+  {
+    "match": "Ernia paraesofagea",
+    "label": "Ernia Iatale Paraesofagea (Tipo II)",
+    "def": "Erniazione del fondo gastrico nel torace attraverso lo iato accanto all'esofago con cardias rimasto in sede sottodiaframmatica: non dà tipicamente reflusso ma espone a grave rischio di strangolamento e ischemia gastrica.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_ernia_iatale_classificazione_hrm"
+  },
+  {
+    "match": "Esofago di Barrett",
+    "label": "Esofago di Barrett (Metaplasia Intestinale)",
+    "def": "Lesione precancerosa dell'esofago distale indotta da reflusso cronico (acido e biliare), in cui l'epitelio squamoso viene sostituito da epitelio cilindrico con metaplasia intestinale ('lingue a fiamma' rosso-salmone), a rischio di adenocarcinoma.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_esofago_di_barrett"
+  },
+  {
+    "match": "Classificazione di Los Angeles",
+    "label": "Classificazione Endoscopica di Los Angeles (Gradi A–D)",
+    "def": "Stadiazione endoscopica dell'esofagite erosiva da reflusso: Grado A (erosioni ≤ 5 mm), Grado B (> 5 mm senza confluenza tra pliche), Grado C (confluenti su < 75% circonferenza) e Grado D (≥ 75% circonferenza).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_endoscopia_los_angeles_barrett"
+  },
+  {
+    "match": "Esofagite eosinofila",
+    "label": "Esofagite Eosinofila (EoE)",
+    "def": "Patologia infiammatoria cronica immuno-mediata dell'esofago attivata da allergeni alimentari: provoca disfagia, impattamento del bolo e spasmi ipercontrattili, diagnosticata tramite biopsia endoscopica.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_esofagite_eosinofila_dolore_toracico"
+  },
+  {
+    "match": "Score di DeMeester",
+    "label": "Score Composito di DeMeester (pH-metria 24h)",
+    "def": "Indice quantitativo globale dell'esposizione acida esofagea nelle 24 ore (soglia di normalità aggiornata ≤ 14,7; storica < 17,92) calcolato su 6 parametri pH-metrici con cut-off pH < 4.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_phmetria_bravo_demeester"
+  },
+  {
+    "match": "DeMeester",
+    "label": "Indice di DeMeester (pH-metria Esofagea)",
+    "def": "Punteggio composito della pH-metria 24 ore che quantifica la gravità del reflusso acido (pH < 4) in ortostatismo e clinostatismo: fisiologico ≤ 14,7.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_phmetria_bravo_demeester"
+  },
+  {
+    "match": "Tempo di esposizione acida",
+    "label": "AET (Acid Exposure Time / Tempo pH < 4)",
+    "def": "Percentuale del tempo totale nelle 24 ore in cui il pH esofageo distale (a 5 cm sopra il LES) scende sotto 4: secondo il Consenso di Lione è fisiologico < 4% e francamente patologico > 6%.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_ph_impedenzometria_protocollo_operativo"
+  },
+  {
+    "match": "Capsula Bravo",
+    "label": "Capsula Radiotelemetrica Bravo pH",
+    "def": "Mini-capsula wireless fissata endoscopicamente alla mucosa dell'esofago distale (5 cm sopra il LES) che trasmette il pH per 48 ore prima di staccarsi spontaneamente.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_phmetria_bravo_demeester"
+  },
+  {
+    "match": "pH-impedenzometria",
+    "label": "pH-Impedenzometria Esofagea 24 Ore (MII-pH)",
+    "def": "Esame gold standard che abbina sensori di pH a anelli di impedenza elettrica lungo il catetere: rileva tutti i reflussi (acidi, debolmente acidi e alcalini/biliari), il loro stato fisico (liquido/gas) e l'estensione prossimale faringea.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_bilimetria_ph_impedenzometria_scintigrafia"
+  },
+  {
+    "match": "HRIM",
+    "label": "HRIM (Manometria ad Alta Risoluzione con Impedenza)",
+    "def": "Metodica che integra i 36 sensori pressori della HRM con canali di impedenza elettrica, consentendo di visualizzare simultaneamente l'onda motoria e l'effettivo transito/clearance del bolo liquido o viscoso.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_hrm_protocollo_operativo_artefatti"
+  },
+  {
+    "match": "Bilitec",
+    "label": "Bilimetria Spettrofotometrica (Bilitec 2000)",
+    "def": "Monitoraggio 24 ore tramite sonda a fibre ottiche che rileva l'assorbanza spettrofotometrica della bilirubina (435–453 nm) per documentare il reflusso duodeno-gastro-esofageo (biliare).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_diag_bilimetria_ph_impedenzometria_scintigrafia"
+  },
+  {
+    "match": "Reflusso biliare",
+    "label": "Reflusso Duodeno-Gastro-Esofageo (Biliare / Alcalino)",
+    "def": "Risalita trans-pilorica di bile, acidi biliari e fosfolipasi pancreatiche nello stomaco e nell'esofago (~9% dei reflussi): emulsiona la barriera fosfolipidica mucosa, sfugge alla sola pH-metria e non risponde agli IPP.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_reflusso_gerd_biliare_marginali"
+  },
+  {
+    "match": "NERD",
+    "label": "NERD (Non-Erosive Reflux Disease)",
+    "def": "Fenotipo maggioritario della malattia da reflusso (~75% dei sintomatici) caratterizzato da sintomi tipici ed esposizione acida patologica alla pH-impedenzometria in assenza di erosioni visibili alla gastroscopia.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_fenotipi_reflusso_ipersensibilita_pirosi_funzionale"
+  },
+  {
+    "match": "Pirosi funzionale",
+    "label": "Pirosi Funzionale",
+    "def": "Bruciore retrosternale tipico refrattario agli IPP in assenza di erosioni endoscopiche, con esposizione acida fisiologica e nessuna correlazione temporale sintomo-reflusso alla pH-impedenzometria.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_fenotipi_reflusso_ipersensibilita_pirosi_funzionale"
+  },
+  {
+    "match": "Globo faringeo",
+    "label": "Globo Faringeo (Globus Pharyngeus)",
+    "def": "Sensazione persistente o intermittente di nodo, corpo estraneo o costrizione alla gola non dolorosa, più avvertita a vuoto tra i pasti e spesso correlata a reflusso laringo-faringeo o ipertono dell'UES.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_mrge_epidemiologia_clinica_fisiopatologia"
+  },
+  {
+    "match": "Odinofagia",
+    "label": "Odinofagia (Deglutizione Dolorosa)",
+    "def": "Dolore acuto orofaringeo o retrosternale evocato dall'atto deglutitorio, indicativo di flogosi mucosa severa, infezioni (tonsilliti, candidosi, herpes), lesioni caustiche, corpi estranei o neoplasie ulcerate.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+  },
+  {
+    "match": "Fundoplicatio di Nissen",
+    "label": "Fundoplicatio Totale sec. Nissen (360°)",
+    "def": "Intervento laparoscopico antireflusso che avvolge a manicotto completo (360°) il fondo gastrico attorno all'esofago distale: richiede peristalsi esofagea valida alla HRM pre-operatoria per evitare disfagia ostruttiva post-chirurgica.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_reflusso_chirurgia_endoscopia"
+  },
+  {
+    "match": "Fundoplicatio sec. Toupet",
+    "label": "Fundoplicatio Parziale Posteriore sec. Toupet (270°)",
+    "def": "Plastica antireflusso laparoscopica parziale a 270° posteriori, preferita rispetto alla Nissen (360°) nei pazienti con motilità esofagea inefficace (IEM) o ridotta riserva peristaltica per prevenire la disfagia post-operatoria.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_reflusso_chirurgia_miniinvasiva_refluxstop"
+  },
+  {
+    "match": "Fundoplicatio sec. Dor",
+    "label": "Fundoplicatio Parziale Anteriore sec. Dor (180°)",
+    "def": "Emivalva antireflusso anteriore a 180°, eseguita tipicamente a completamento della cardiomiotomia extramucosa secondo Heller nel trattamento chirurgico dell'acalasia esofagea.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_reflusso_chirurgia_miniinvasiva_refluxstop"
+  },
+  {
+    "match": "Miotomia secondo Heller",
+    "label": "Cardiomiotomia Extramucosa secondo Heller",
+    "def": "Intervento chirurgico gold standard per l'acalasia esofagea: sezione longitudinale delle fibre muscolari circolari del LES e del cardias (risparmiando la mucosa), associata a plastica antireflusso parziale sec. Dor.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_calibrazione_chirurgica_redo_complicanze_postoperatorie"
+  },
+  {
+    "match": "RefluxStop",
+    "label": "Dispositivo Antireflusso RefluxStop",
+    "def": "Protesi sferica in silicone biocompatibile impiantata laparoscopicamente nella tasca del fondo gastrico: ripristina stabilmente l'angolo di His e la sede sottodiaframmatica del LES senza avvolgere né comprimere l'esofago.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_reflusso_chirurgia_miniinvasiva_refluxstop"
+  },
+  {
+    "match": "Diverticolo da pulsione",
+    "label": "Diverticolo Esofageo da Pulsione (Falso)",
+    "def": "Estroflessione sacciforme della sola mucosa e sottomucosa (diverticolo falso) attraverso una zona di minore resistenza muscolare, generata da alte pressioni endoluminali contro uno sfintere (UES o LES) non rilasciato.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_diverticoli_esofagei_classificazione_fisiopatologia"
+  },
+  {
+    "match": "Diverticolo da trazione",
+    "label": "Diverticolo Esofageo da Trazione (Vero)",
+    "def": "Estroflessione a tutto spessore della parete esofagea (mucosa, sottomucosa e tonaca muscolare = diverticolo vero), tipicamente localizzata nell'esofago medio per retrazione cicatriziale di linfonodi mediastinici.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_diverticoli_esofagei_classificazione_fisiopatologia"
+  },
+  {
+    "match": "Diverticolo epifrenico",
+    "label": "Diverticolo Epifrenico",
+    "def": "Diverticolo da pulsione del terzo inferiore dell'esofago immediatamente sopra il diaframma, quasi sempre secondario a un disturbo motorio spastico o a mancato rilasciamento del LES (es. acalasia).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_diverticoli_esofagei_classificazione_fisiopatologia"
+  },
+  {
+    "match": "Settoplastica endoscopica",
+    "label": "Settoplastica / Miotomia Endoscopica del Diverticolo di Zenker",
+    "def": "Trattamento transorale mininvasivo del diverticolo di Zenker: sezione endoscopica del setto muscolare comune (muscolo cricofaringeo) che separa la sacca diverticolare dal lume esofageo.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_diverticolo_zenker_clinica_gestione"
+  },
+  {
+    "match": "Buccalità",
+    "label": "Buccalità (Funzioni Senso-Motorie Orali)",
+    "def": "Insieme integrato delle funzioni esplorative, sensoriali (tattili, cinestesiche, gustative, olfattive retronasali), alimentari, respiratorie, fonatorie e relazionali della cavità orale e dell'orofaringe.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_fis_buccalita_definizioni_deglutizione"
+  },
+  {
+    "match": "Dotto di Stenone",
+    "label": "Dotto Parotideo di Stenone",
+    "def": "Condotto escretore principale della ghiandola parotide che perfora il muscolo buccinatore e sbocca nel vestibolo orale di fronte al secondo dente molare superiore.",
+    "subjects": [
+      "Deglutologia",
+      "Anatomia"
+    ],
+    "kb_ref": "deg_anat_ghiandole_salivari_classificazione"
+  },
+  {
+    "match": "Dotto di Wharton",
+    "label": "Dotto Sottomandibolare di Wharton",
+    "def": "Condotto escretore della ghiandola salivare sottomandibolare che si apre nel pavimento della cavità orale ai lati del frenulo linguale (caruncola sottolinguale).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_anat_ghiandole_salivari_classificazione"
+  },
+  {
+    "match": "Xerostomia",
+    "label": "Xerostomia & Iposalivazione",
+    "def": "Sensazione soggettiva di secchezza delle fauci associata a riduzione del flusso salivare (da sindrome di Sjögren, radioterapia testa-collo o farmaci xerogenici): ostacola la coesione/lubrificazione del bolo e la fonazione.",
+    "subjects": [
+      "Deglutologia",
+      "Otorinolaringoiatria",
+      "Fisiologia"
+    ],
+    "kb_ref": "deg_pat_disfunzioni_salivari_iposalivazione"
+  },
+  {
+    "match": "Scialorrea",
+    "label": "Scialorrea (Drooling / Pseudo-Ipersalivazione)",
+    "def": "Accumulo e perdita involontaria di saliva dal cavo orale, per lo più dovuta non a iperproduzione ma a ridotta frequenza/efficacia degli atti deglutitori spontanei e a incompetenza labiale (es. Parkinson, SLA, paralisi cerebrale).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_ipersalivazione_scialorrea"
+  },
+  {
+    "match": "Sindrome di Sjögren",
+    "label": "Sindrome di Sjögren",
+    "def": "Patologia autoimmune sistemica che colpisce le ghiandole esocrine salivari e lacrimali provocando xerostomia severa, disfagia da mancata insalivazione del bolo, disfonia e cheratocongiuntivite secca.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_disfunzioni_salivari_iposalivazione"
+  },
+  {
+    "match": "Gozzo retrosternale",
+    "label": "Gozzo Tiroideo Retrosternale (Immerso)",
+    "def": "Aumento volumetrico della tiroide che si estende attraverso lo stretto toracico superiore nel mediastino anteriore/superiore, comprimendo ab estrinseco trachea (dispnea/stridore), esofago (disfagia meccanica) e nervo ricorrente.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_gozzo_tiroiditi_compressione"
+  },
+  {
+    "match": "Tiroidite di Hashimoto",
+    "label": "Tiroidite Cronica Autoimmune di Hashimoto",
+    "def": "Principale causa di ipotiroidismo acquisito: nelle fasi avanzate può determinare mixedema delle corde vocali (voce grave, roca e impastata), macroglossia, slow speech e ipotonia muscolare faringo-deglutitoria.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_gozzo_tiroiditi_compressione"
+  },
+  {
+    "match": "Struma di Riedel",
+    "label": "Tiroidite Fibrosa Invasiva (Struma di Riedel)",
+    "def": "Rara tiroidite cronica sclerosante che sostituisce il parenchima tiroideo con tessuto fibroso ligneo esteso alle strutture cervicali adiacenti, causando compressione di trachea, esofago e nervi laringei ricorrenti.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_gozzo_tiroiditi_compressione"
+  },
+  {
+    "match": "Morbo di Basedow-Graves",
+    "label": "Morbo di Basedow-Graves (Ipertiroidismo Autoimmune)",
+    "def": "Tireotossicosi autoimmune indotta da anticorpi stimolanti il recettore del TSH (TSI), caratterizzata dalla triade di gozzo diffuso ipervascolarizzato, oftalmopatia con esoftalmo e tachicardia/tremore.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_ipertiroidismo_basedow_noduli_tossici"
+  },
+  {
+    "match": "Segno di Trousseau",
+    "label": "Segno di Trousseau (Tetania Ipocalcemica)",
+    "def": "Comparsa di spasmo carpopedale ('mano da ostetrico') dopo insufflazione del bracciale dello sfigmomanometro sul braccio: segno clinico patognomonico di ipereccitabilità neuromuscolare da ipocalcemia post-tiroidectomia.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_tiroidectomia_complicanze_ricorrente_ipocalcemia"
+  },
+  {
+    "match": "Spasmo carpopedale",
+    "label": "Spasmo Carpopedale (Mano da Ostetrico)",
+    "def": "Contrazione tetanica involontaria in flessione del polso e delle articolazioni metacarpo-falangee con dita estese e pollice addotto, indotta da ipocalcemia per ipoparatiroidismo post-chirurgico.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_ter_tiroidectomia_complicanze_ricorrente_ipocalcemia"
+  },
+  {
+    "match": "Mucosite post-attinica",
+    "label": "Mucosite & Fibrosi Post-Attinica",
+    "def": "Danno infiammatorio acuto (mucosite, edema, essudati fibrinosi) e cronico (fibrosi cicatriziale, xerostomia, rigidità cordale e faringea) indotto dalla radioterapia nei tumori testa-collo, causa di disfagia e disfonia.",
+    "subjects": [
+      "Deglutologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "deg_pat_cause_extradigestive_disfagia_disfonia"
+  },
+  {
+    "match": "Osteofiti cervicali",
+    "label": "Osteofiti Cervicali Anteriori (Disfagia Cervicale)",
+    "def": "Protuberanze ossee artrosiche sul margine anteriore dei corpi vertebrali cervicali (es. malattia di Forestier/DISH) che imprimono la parete posteriore di ipofaringe ed esofago cervicale ostacolando la discesa del bolo solido.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_cause_extradigestive_disfagia_disfonia"
+  },
+  {
+    "match": "Leucoplachia cordale",
+    "label": "Leucoplachia delle Corde Vocali",
+    "def": "Placca biancastra cheratosica non asportabile dell'epitelio della corda vocale (correlata a fumo e alcol): rappresenta una lesione precancerosa che altera l'onda mucosa e impone exeresi/biopsia microlaringoscopica.",
+    "subjects": [
+      "Deglutologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+  },
+  {
+    "match": "Maschera ecchimotica di Morestin",
+    "label": "Maschera Ecchimotica Cervico-Facciale di Morestin",
+    "def": "Cianosi violacea, edema e petecchie di volto, collo e congiuntive conseguenti a violenta compressione toracica chiusa: l'improvvisa ipertensione endotoracica provoca reflusso venoso acuto nel distretto cavale superiore privo di valvole.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_traumi_collo_torace_contusione_compressione"
+  },
+  {
+    "match": "Volet costale",
+    "label": "Volet Costale (Lembo Toracico Mobile / Flail Chest)",
+    "def": "Perdita di continuità meccanica di un settore della gabbia toracica per frattura bifocale di almeno 2 coste contigue: genera respiro paradosso (rientramento in inspirazione ed espansione in espirazione) e grave deficit del mantice respiratorio-fonatorio.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_volet_costale_lembo_mobile"
+  },
+  {
+    "match": "Flail chest",
+    "label": "Flail Chest (Lembo Toracico Mobile)",
+    "def": "Instabilità traumatica della parete toracica da fratture costali multiple plurifocali con movimento paradosso del lembo e sbandieramento mediastinico.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_volet_costale_lembo_mobile"
+  },
+  {
+    "match": "Respiro paradosso",
+    "label": "Respiro Paradosso nel Volet Costale",
+    "def": "Inversione patologica della meccanica parietale toracica in cui il lembo costale fratturato viene risucchiato all'interno durante l'inspirazione e spinto all'esterno durante l'espirazione, abbattendo la ventilazione e il supporto fonatorio.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_volet_costale_lembo_mobile"
+  },
+  {
+    "match": "Pneumotorace iperteso",
+    "label": "Pneumotorace Iperteso (a Valvola)",
+    "def": "Emergenza toracica in cui l'aria entra nel cavo pleurico a ogni inspirazione senza poter uscire: collassa il polmone omolaterale e disloca il mediastino comprimendo le vene cave fino allo shock ostruttivo.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_traumi_aperti_pneumotorace_emotorace_tamponamento"
+  },
+  {
+    "match": "Chilotorace",
+    "label": "Chilotorace (Lesione del Dotto Toracico)",
+    "def": "Versamento nel cavo pleurico di chilo lattiginoso ricco di trigliceridi e linfociti per rottura traumatica, iatrogena o neoplastica del dotto toracico: causa compressione polmonare, deplezione proteica e immunodepressione.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_chilotorace_lesione_dotto_toracico"
+  },
+  {
+    "match": "Sindrome mediastinica",
+    "label": "Sindrome Mediastinica Compressiva",
+    "def": "Insieme di segni e sintomi da compressione di organi mediastinici da parte di masse (timomi, linfomi, gozzi immersi): combina disfagia (esofago), disfonia (nervo ricorrente), singhiozzo (nervo frenico), dispnea (trachea) ed edema a mantellina (vena cava superiore).",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_sindrome_mediastinica_clinica_diagnostica"
+  },
+  {
+    "match": "Sindrome della vena cava superiore",
+    "label": "Sindrome della Vena Cava Superiore",
+    "def": "Ostruzione al ritorno venoso cavale superiore nel mediastino che provoca stasi ed edema cianotico 'a mantellina' di volto, collo e tessuti faringo-laringei con turgore giugulare, disfonia e disfagia.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_pat_cause_extradigestive_disfagia_disfonia"
+  },
+  {
+    "match": "Peristalsi primaria",
+    "label": "Peristalsi Esofagea Primaria",
+    "def": "Onda motoria coordinata di contrazione circolare preceduta da inibizione/rilasciamento a valle che si propaga in direzione aborale lungo l'esofago in risposta diretta a un atto deglutitorio faringeo.",
+    "subjects": [
+      "Deglutologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "deg_fis_motilita_sensibilita_esofagea"
+  },
+  {
+    "match": "Peristalsi secondaria",
+    "label": "Peristalsi Esofagea Secondaria",
+    "def": "Onda peristaltica riflessa locale innescata direttamente dalla distensione meccanica delle pareti esofagee (residui di bolo o materiale refluito dallo stomaco) in assenza di una deglutizione volontaria, fondamentale per la clearance esofagea.",
+    "subjects": [
+      "Deglutologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "deg_fis_motilita_sensibilita_esofagea"
+  },
+  {
+    "match": "Area di Kiesselbach",
+    "label": "Area (Plesso) di Kiesselbach / Locus Valsalvae",
+    "def": "Rete anastomotica arteriosa nella porzione antero-inferiore del setto nasale cartilagineo tra rami della carotide esterna e interna: è la sede di origine del 90% delle epistassi anteriori.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_anat_vascolarizzazione_nasale"
+  },
+  {
+    "match": "Locus Valsalvae",
+    "label": "Locus Valsalvae (Area di Kiesselbach)",
+    "def": "Zona vascolare antero-inferiore del setto nasale in cui convergono i rami terminali delle arterie sfenopalatina, etmoidale anteriore, palatina maggiore e labiale superiore; sede elettiva delle epistassi anteriori.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_anat_vascolarizzazione_nasale"
+  },
+  {
+    "match": "Arteria sfenopalatina",
+    "label": "Arteria Sfenopalatina",
+    "def": "Ramo terminale dell'arteria mascellare interna (carotide esterna) che fornisce l'80–90% dell'apporto arterioso alle fosse nasali: principale vaso responsabile delle epistassi posteriori gravi.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_anat_vascolarizzazione_nasale"
+  },
+  {
+    "match": "Complesso osteomeatale",
+    "label": "Complesso Osteomeatale (COM)",
+    "def": "Crocevia anatomo-funzionale situato nel meato medio (sotto il turbinato medio) in cui drenano e ventilano il seno frontale, le cellule etmoidali anteriori e il seno mascellare: la sua ostruzione innesca le rinosinusiti.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_anat_seni_paranasali_sviluppo"
+  },
+  {
+    "match": "Lamina papiracea",
+    "label": "Lamina Papiracea dell'Etmoide",
+    "def": "Sottilissima parete ossea laterale del labirinto etmoidale che lo separa dal contenuto dell'orbita: rappresenta la principale via di diffusione per contiguità delle infezioni rinosinusitiche verso le complicanze orbitarie.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Anatomia"
+    ],
+    "kb_ref": "orl_anat_seni_paranasali_sviluppo"
+  },
+  {
+    "match": "Ciclo nasale",
+    "label": "Ciclo Nasale Fisiologico",
+    "def": "Alternanza autonomica fisiologica (ogni 1–5 ore) di congestione dei corpi cavernosi dei turbinati in una fossa nasale e decongestione nell'altra, che consente il riposo e il trofismo della mucosa respiratoria.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_fis_funzioni_naso_ciclo_nasale"
+  },
+  {
+    "match": "Angiofibroma giovanile",
+    "label": "Angiofibroma Giovanile del Rinofaringe",
+    "def": "Tumore benigno ma localmente aggressivo e ipervascolarizzato (ramo mascellare interno) esclusivo dei maschi adolescenti: si manifesta con ostruzione nasale unilaterale ed epistassi ricorrenti; non va mai bioptizzato prima di angiografia ed embolizzazione.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_epistassi_epidemiologia_eziologia"
+  },
+  {
+    "match": "Malattia di Rendu-Osler",
+    "label": "Malattia di Rendu-Osler-Weber (Teleangectasia Emorragica Ereditaria)",
+    "def": "Displasia vascolare autosomica dominante caratterizzata da fragilità endoteliale e teleangectasie muco-cutanee e viscerali, responsabile di epistassi ricorrenti gravissime e refrattarie al solo tamponamento.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_epistassi_epidemiologia_eziologia"
+  },
+  {
+    "match": "Merocel",
+    "label": "Tampone Nasale Espansibile (Merocel)",
+    "def": "Spugna compressa in polivinile idrofilo impiegata per il tamponamento nasale anteriore nell'epistassi: una volta idratata si espande comprimendo uniformemente il locus emorragico (mantenuta ~3 giorni sotto profilassi antibiotica).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_epistassi_gestione_trattamento"
+  },
+  {
+    "match": "Riflesso nasocardiaco",
+    "label": "Riflesso Naso-Cardiaco (Trigemino-Vagale)",
+    "def": "Riflesso autonomico innescato dalla distensione meccanica delle cavità nasali/rinofaringe (es. tamponamento posteriore a doppio palloncino) che tramite afferenze trigeminali ed efferenze vagali può provocare bradicardia severa, ipotensione e apnea.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_epistassi_procedure_complicanze_casi"
+  },
+  {
+    "match": "Rinolalia chiusa",
+    "label": "Rinolalia Chiusa (Iponasalità)",
+    "def": "Alterazione del timbro vocale per ridotta risonanza nasale sui fonemi /m, n, gn/, causata da ostruzione anteriore delle fosse nasali (rinite, poliposi) o posteriore del rinofaringe (ipertrofia adenoidea).",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Audiologia"
+    ],
+    "kb_ref": "orl_pat_rinosinusite_acuta_eziologia_clinica"
+  },
+  {
+    "match": "Rinolalia aperta",
+    "label": "Rinolalia Aperta (Ipernasalità)",
+    "def": "Fuga patologica di aria attraverso il naso durante l'emissione di vocali e consonanti orali per insufficienza dello sfintere velofaringeo (paralisi del IX–X n.c., palatoschisi o transitoria post-adenoidectomia).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_rinosinusite_acuta_eziologia_clinica"
+  },
+  {
+    "match": "Rinite medicamentosa",
+    "label": "Rinite Medicamentosa (Effetto Rebound)",
+    "def": "Congestione nasale cronica iatrogena con tachifilassi e danno ischemico della mucosa indotta dall'abuso di spray decongestionanti simpaticomimetici vasocostrittori oltre i 3–5 giorni consigliati.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_rinosinusite_acuta"
+  },
+  {
+    "match": "CRSwNP",
+    "label": "CRSwNP (Rinosinusite Cronica con Poliposi Nasale)",
+    "def": "Fenotipo di rinosinusite cronica (> 12 settimane) caratterizzato da infiammazione eosinofilica di Tipo 2 e polipi nasali bilaterali nel meato medio, spesso associato ad asma e intolleranza ai FANS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_rinosinusite_cronica_fisiopatologia_clinica"
+  },
+  {
+    "match": "CRSsNP",
+    "label": "CRSsNP (Rinosinusite Cronica senza Poliposi)",
+    "def": "Forma di rinosinusite cronica (> 12 settimane) caratterizzata da ostruzione osteomeatale, rinorrea mucopurulenta e dolore facciale gravativo in assenza di formazioni polipoidi endonasali.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_rinosinusite_cronica_fisiopatologia_clinica"
+  },
+  {
+    "match": "Sindrome di Kartagener",
+    "label": "Sindrome di Kartagener (Discinesia Ciliare Primaria)",
+    "def": "Ciliopatia genetica autosomica recessiva caratterizzata dalla triade di situs viscerum inversus (dextrocardia), bronchiectasie e rinosinusite cronica con poliposi nasale per paralisi della clearance mucociliare.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_poliposi_nasale_varianti"
+  },
+  {
+    "match": "Sindrome di Woakes",
+    "label": "Sindrome di Woakes (Poliposi Nasale Deformante)",
+    "def": "Forma severa e recidivante di poliposi naso-etmoidale ad esordio infantile/giovanile in cui la pressione espansiva cronica dei polipi allarga e deforma le ossa proprie della piramide nasale.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_poliposi_nasale_varianti"
+  },
+  {
+    "match": "Polipo antro-coanale",
+    "label": "Polipo Antro-Coanale di Killian",
+    "def": "Polipo benigno solitario e rigorosamente monolaterale che origina dalla mucosa del seno mascellare, emerge dall'ostio nel meato medio e si espande posteriormente attraverso la coana nel rinofaringe.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_poliposi_nasale_varianti"
+  },
+  {
+    "match": "Turbinato medio bolloso",
+    "label": "Concha Bullosa (Turbinato Medio Bolloso)",
+    "def": "Variante anatomica frequente costituita dalla pneumatizzazione (cavità aerea interna) della testa del turbinato medio, che dilatandosi può restringere il complesso osteomeatale e predisporre a rinosinusite.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_rinosinusite_endoscopia_imaging"
+  },
+  {
+    "match": "FESS",
+    "label": "FESS (Functional Endoscopic Sinus Surgery)",
+    "def": "Chirurgia endoscopica funzionale mininvasiva dei seni paranasali volta a rimuovere polipi o ostruzioni del complesso osteomeatale ripristinando la ventilazione e la clearance mucociliare fisiologica.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_rinosinusite_cronica_fess_biologici"
+  },
+  {
+    "match": "Triade di Samter",
+    "label": "Triade di Samter (Widal / AERD)",
+    "def": "Sindrome clinica caratterizzata dall'associazione di poliposi naso-sinusale eosinofilica recidivante (CRSwNP), asma bronchiale e ipersensibilità/intolleranza all'acido acetilsalicilico e ai FANS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_chirurgia_sinusale_samter_debrider_biologici"
+  },
+  {
+    "match": "Dupilumab",
+    "label": "Dupilumab (Anticorpo Monoclonale Anti-IL-4/IL-13)",
+    "def": "Farmaco biologico mirato contro la subunità recettoriale comune di IL-4 e IL-13 (infiammazione di Tipo 2), indicato nella rinosinusite cronica con poliposi nasale (CRSwNP) severa e refrattaria a chirurgia/steroidi.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_rinosinusite_cronica_fess_biologici"
+  },
+  {
+    "match": "Micetoma",
+    "label": "Micetoma Sinusale (Fungus Ball)",
+    "def": "Sinusite micotica cronica non invasiva dell'immunocompetente caratterizzata da un ammasso compatto di ife fungine (Aspergillus) confinato in un singolo seno (per lo più mascellare di origine odontogena), trattato con sola FESS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sinusiti_micotiche_non_invasive"
+  },
+  {
+    "match": "Fungus ball",
+    "label": "Fungus Ball (Micetoma Paranasale)",
+    "def": "Conglomerato extramucoso non invasivo di ife micotiche (Aspergillus) in un seno paranasale (tipicamente mascellare), curabile con la sola bonifica chirurgica endoscopica senza antimicotici sistemici.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sinusiti_micotiche_non_invasive"
+  },
+  {
+    "match": "Pott's Puffy Tumour",
+    "label": "Pott's Puffy Tumour (Osteomielite Frontale)",
+    "def": "Complicanza ossea della sinusite frontale acuta caratterizzata da osteomielite della parete anteriore del seno frontale con ascesso sottoperiosteo che produce una tumefazione fluttuante ed edematosa della fronte.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_complicanze_ossee_pott_puffy_tumour"
+  },
+  {
+    "match": "Classificazione di Chandler",
+    "label": "Classificazione di Chandler (Complicanze Orbitarie)",
+    "def": "Stadiazione in 5 gradi delle complicanze orbitarie delle rinosinusiti: I) cellulite presettale, II) cellulite orbitaria, III) ascesso subperiosteo, IV) ascesso intraorbitario (rischio di cecità) e V) tromboflebite del seno cavernoso.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_complicanze_orbitarie_chandler"
+  },
+  {
+    "match": "Tromboflebite del seno cavernoso",
+    "label": "Tromboflebite Settica del Seno Cavernoso (Grado V di Chandler)",
+    "def": "Gravissima complicanza endocranica delle rinosinusiti etmoido-sfenoidali: provoca chemosi, proptosi bilaterale, oftalmoplegia per paralisi dei nervi III, IV e VI, febbre settica ed elevato rischio di mortalità.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_complicanze_orbitarie_chandler"
+  },
+  {
+    "match": "Papilloma invertito",
+    "label": "Papilloma Invertito Schneideriano",
+    "def": "Tumore benigno epiteliale naso-sinusale monolaterale a crescita endofitica digitiforme: induce iperostosi sulla base ossea d'impianto, ha alto tasso di recidiva (12–20%) e rischio di trasformazione maligna in carcinoma squamoso.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_papilloma_invertito"
+  },
+  {
+    "match": "Membrana schneideriana",
+    "label": "Membrana (Mucosa) Schneideriana",
+    "def": "Epitelio respiratorio pseudostratificato cilindrico ciliato di origine ectodermica che riveste le fosse nasali e i seni paranasali, da cui originano i papillomi schneideriani (incluso il papilloma invertito).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_papilloma_invertito"
+  },
+  {
+    "match": "Estesioneuroblastoma",
+    "label": "Estesioneuroblastoma (Neuroblastoma Olfattorio)",
+    "def": "Raro tumore maligno neuroectodermico che origina dal neuroepitelio olfattivo nella volta della fossa nasale a ridosso della lamina cribrosa dell'etmoide.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_neoplasie_nasosinusali_inquadramento"
+  },
+  {
+    "match": "Carcinoma del rinofaringe",
+    "label": "Carcinoma del Rinofaringe (NPC)",
+    "def": "Neoplasia epiteliale maligna della volta/parete laterale rinofaringea strettamente correlata al virus di Epstein-Barr (EBV): esordisce spesso con metastasi locoregionali linfonodali cervicali (27%) e otite media effusiva monolaterale; il trattamento di prima scelta è la radio-chemioterapia.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_carcinoma_rinofaringe"
+  },
+  {
+    "match": "Forame giugulare",
+    "label": "Forame Giugulare (Foro Lacero Posteriore)",
+    "def": "Apertura della base cranica posteriore tra rocca petrosa del temporale e osso occipitale attraversata dalla vena giugulare interna e dai nervi cranici IX (glossofaringeo), X (vago) e XI (accessorio).",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Anatomia"
+    ],
+    "kb_ref": "orl_anat_nervi_cranici_posteriori"
+  },
+  {
+    "match": "Canale dell'ipoglosso",
+    "label": "Canale dell'Ipoglosso",
+    "def": "Forame osseo scavato alla base dei condili dell'osso occipitale attraverso cui emerge dalla cavità cranica il XII nervo cranico (nervo ipoglosso, motore puro per la lingua), separatamente dal forame giugulare.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Anatomia"
+    ],
+    "kb_ref": "orl_anat_nervi_cranici_posteriori"
+  },
+  {
+    "match": "Sindrome di Longhi-Avellis",
+    "label": "Sindrome Paralitica di Longhi-Avellis",
+    "def": "Sindromi paralitica posteriore da lesione vagale/branca interna dell'XI n.c. caratterizzata da emiplegia faringo-laringea e velopalatina omolaterale (disfonia e disfagia con segno della tendina).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sindromi_paralitiche_posteriori"
+  },
+  {
+    "match": "Sindrome di Schmidt",
+    "label": "Sindrome Paralitica di Schmidt",
+    "def": "Lesione associata delle branche interna ed esterna del nervo vago/accessorio (X–XI n.c.): combina la paralisi velo-faringo-laringea omolaterale (disfonia e disfagia) con la paralisi di sternocleidomastoideo e trapezio (spalla cadente).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sindromi_paralitiche_posteriori"
+  },
+  {
+    "match": "Sindrome di Vernet",
+    "label": "Sindrome di Vernet (del Foro Lacero Posteriore)",
+    "def": "Paralisi combinata omolaterale dei nervi cranici IX, X e XI al passaggio nel forame giugulare: provoca disfonia, disfagia severa con rigurgito nasale, segno della tendina, anestesia/ageusia del 1/3 posteriore linguale e paralisi di trapezio/SCM.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sindromi_paralitiche_posteriori"
+  },
+  {
+    "match": "Sindrome di Collet-Sicard",
+    "label": "Sindrome di Collet-Sicard",
+    "def": "Paralisi monolaterale combinata degli ultimi quattro nervi cranici (IX, X, XI e XII): aggiunge alla sindrome di Vernet l'emiatrofia e la deviazione della lingua protrusa verso il lato leso per coinvolgimento del nervo ipoglosso.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sindromi_paralitiche_posteriori"
+  },
+  {
+    "match": "Sindrome di Villaret",
+    "label": "Sindrome Retroparotidea di Villaret",
+    "def": "Lesione combinata nello spazio retrostiliano dei nervi cranici IX, X, XI, XII e della catena del simpatico cervicale: associa alla sindrome di Collet-Sicard la triade oculare di Bernard-Horner (miosi, ptosi palpebrale, enoftalmo).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_sindromi_paralitiche_posteriori"
+  },
+  {
+    "match": "Anello di Waldeyer",
+    "label": "Anello Linfatico Faringeo di Waldeyer",
+    "def": "Sistema immunitario mucoso (MALT) a presidio dell'incrocio aerodigestivo, costituito da tonsilla faringea (adenoidi), tonsille tubariche di Gerlach, tonsille palatine e tonsilla linguale.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Deglutologia"
+    ],
+    "kb_ref": "orl_anat_anello_waldeyer_adenoidi"
+  },
+  {
+    "match": "Facies adenoidea",
+    "label": "Facies Adenoidea",
+    "def": "Quadro dismorfico cranio-facciale da ostruzione rinofaringea e respirazione orale cronica infantile: volto allungato, bocca semiaperta con labbra ipotoniche, palato duro stretto e ogivale, malocclusione dentaria e postura linguale bassa.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_ipertrofia_adenoidea_clinica_facies"
+  },
+  {
+    "match": "Palato ogivale",
+    "label": "Palato Duro Ogivale",
+    "def": "Conformazione stretta e a volta acuta del palato osseo secondaria a respirazione orale cronica e mancata spinta modellante del dorso linguale sulla volta palatina durante lo sviluppo scheletrico (< 14 anni).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_ipertrofia_adenoidea_clinica_facies"
+  },
+  {
+    "match": "Glue ear",
+    "label": "Glue Ear (Otite Media Catarrale / Effusiva)",
+    "def": "Accumulo cronico di versamento mucoso denso e vischioso nella cassa timpanica per disfunzione della tuba di Eustachio (spesso da ipertrofia adenoidea): provoca ipoacusia trasmissiva (gap 40–50 dB) e timpanogramma piatto Tipo B.",
+    "subjects": [
+      "Otorinolaringoiatria",
+      "Audiologia"
+    ],
+    "kb_ref": "orl_pat_ipertrofia_adenoidea_clinica_facies"
+  },
+  {
+    "match": "Rinowash",
+    "label": "Doccia Nasale Micronizzata (Rinowash)",
+    "def": "Terminale nebulizzatore che produce particelle di diametro > 10–15 µm calibrate per depositarsi selettivamente nelle fosse nasali e sulla volta rinofaringea (a differenza dell'aerosol standard che raggiunge i bronchi).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_ter_ipertrofia_adenoidea"
+  },
+  {
+    "match": "Miringotomia",
+    "label": "Miringotomia con Drenaggio Transtimpanico",
+    "def": "Micro-incisione chirurgica della membrana timpanica per aspirare il versamento mucoso endotimpanico persistente (> 3 mesi) e posizionare un tubicino di ventilazione che vicaria la funzione della tuba di Eustachio.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_ter_ipertrofia_adenoidea"
+  },
+  {
+    "match": "OSAS",
+    "label": "OSAS (Obstructive Sleep Apnea Syndrome)",
+    "def": "Sindrome delle apnee ostruttive del sonno caratterizzata da episodi ripetuti di collasso parziale (ipopnea) o completo (apnea) delle alte vie aeree durante il sonno, con ipossiemia intermittente e microrisvegli.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_osas_definizioni_eventi_respiratori"
+  },
+  {
+    "match": "AHI",
+    "label": "AHI (Apnea-Hypopnea Index)",
+    "def": "Numero medio di apnee e ipopnee per ora di sonno alla polisonnografia: nell'adulto definisce l'OSAS lieve (5–15), moderata (15–30) e severa (> 30); in età pediatrica è patologico già ≥ 1 (lieve 1–5, moderata 5–10, severa > 10).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_criteri_gravita_polisonnografia"
+  },
+  {
+    "match": "RERA",
+    "label": "RERA (Respiratory Effort-Related Arousal)",
+    "def": "Evento respiratorio notturno di durata ≥ 10 secondi caratterizzato da limitazione di flusso (> 30%) e progressivo aumento dello sforzo inspiratorio che culmina in un microrisveglio corticale (arousal EEG) senza desaturazione ≥ 4%.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_osas_definizioni_eventi_respiratori"
+  },
+  {
+    "match": "Respiro di Cheyne-Stokes",
+    "label": "Respiro Periodico di Cheyne-Stokes",
+    "def": "Pattern respiratorio centrale ciclico crescendo-decrescendo intercalato da apnee centrali (≥ 3 cicli consecutivi), tipico dello scompenso cardiaco congestizio o di lesioni neurologiche centrali.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_pat_osas_definizioni_eventi_respiratori"
+  },
+  {
+    "match": "Epworth Sleepiness Scale",
+    "label": "Epworth Sleepiness Scale (ESS)",
+    "def": "Questionario clinico standardizzato che quantifica la propensione del paziente ad addormentarsi in 8 situazioni della vita quotidiana, impiegato nello screening della sonnolenza diurna nell'OSAS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_criteri_gravita_polisonnografia"
+  },
+  {
+    "match": "ODI",
+    "label": "ODI (Oxygen Desaturation Index)",
+    "def": "Indice ossimetrico notturno che misura il numero medio di cadute della saturazione ossiemoglobinica (≥ 3–4%) per ora di sonno: un valore > 10 eventi/ora è fortemente suggestivo di OSAS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_odi_classi_scheletriche_obiettivita"
+  },
+  {
+    "match": "Classificazione di Mallampati",
+    "label": "Classificazione Orodentale di Mallampati (Classi I–IV)",
+    "def": "Scala clinica che valuta l'ingombro della base linguale rispetto a ugola, pilastri e palato molle: le classi III e IV indicano ridotto spazio aereo orofaringeo e aumentato rischio di OSAS e intubazione difficile.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_odi_classi_scheletriche_obiettivita"
+  },
+  {
+    "match": "Kissing tonsils",
+    "label": "Kissing Tonsils (Ipertrofia Tonsillare Grado 4)",
+    "def": "Grado massimo (Grado 4 = 100% di ostruzione) dello score tonsillare in cui le due tonsille palatine ipertrofiche giungono a toccarsi sulla linea mediana dell'orofaringe.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_odi_classi_scheletriche_obiettivita"
+  },
+  {
+    "match": "Manovra di Müller",
+    "label": "Manovra Endoscopica di Müller",
+    "def": "Test dinamico durante rinofibrolaringoscopia da sveglio in cui il paziente compie uno sforzo inspiratorio a naso e bocca chiusi per stimare sede e grado di collassabilità faringea nell'OSAS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_manovra_muller_dise_noh"
+  },
+  {
+    "match": "DISE",
+    "label": "DISE (Drug-Induced Sleep Endoscopy)",
+    "def": "Fibroendoscopia delle alte vie aeree eseguita in sala operatoria durante sonno indotto farmacologicamente: gold standard dinamico per mappare sede (sistema NOH), grado e geometria (antero-posteriore, laterale, circonferenziale) del collasso nell'OSAS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_manovra_muller_dise_noh"
+  },
+  {
+    "match": "Classificazione NOH",
+    "label": "Classificazione Endoscopica NOH (Nose, Oropharynx, Hypopharynx)",
+    "def": "Stadiazione topografica usata durante DISE e manovra di Müller che assegna un punteggio di ostruzione da 1 (25%) a 4 (75–100%) e il pattern di collasso ai distretti Nasale, Orofaringeo e Ipofaringeo.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_manovra_muller_dise_noh"
+  },
+  {
+    "match": "Floppy epiglottis",
+    "label": "Floppy Epiglottis (Collasso Epiglottico Inspiratorio)",
+    "def": "Eccessiva lassità della cartilagine elastica dell'epiglottide che durante l'inspirazione notturna viene risucchiata a libro sull'aditus laringeo causando ostruzione ipofaringea (visibile esclusivamente alla DISE e trattabile con epiglottopessia).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_manovra_muller_dise_noh"
+  },
+  {
+    "match": "Epiglottopessia",
+    "label": "Epiglottopessia Chirurgica",
+    "def": "Procedura chirurgica per la floppy epiglottis nell'OSAS: cauterizzazione mirata della mucosa tra faccia linguale dell'epiglottide e base della lingua per stabilizzare anteriormente la cartilagine elastica.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_manovra_muller_dise_noh"
+  },
+  {
+    "match": "CPAP",
+    "label": "CPAP (Continuous Positive Airway Pressure)",
+    "def": "Ventilazione notturna non invasiva a pressione positiva continua che agisce come 'splint pneumatico' mantenendo pervie le vie aeree faringee: terapia di prima scelta nell'OSAS moderata-severa (richiede aderenza ≥ 4 ore/notte).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_osas_comportamentale_mad_cpap"
+  },
+  {
+    "match": "MAD",
+    "label": "MAD (Mandibular Advancement Device)",
+    "def": "Dispositivo intraorale su misura applicato durante il sonno per mantenere la mandibola e la base della lingua in protrusione anteriore, indicato nell'OSAS lieve-moderata (AHI 5–30) o nei pazienti intolleranti alla CPAP.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_osas_comportamentale_mad_cpap"
+  },
+  {
+    "match": "Faringoplastica laterale",
+    "label": "Faringoplastica Laterale / Espansiva",
+    "def": "Tecnica chirurgica ricostruttiva del velo e delle pareti laterali faringee indicata nei collassi trasversali o circonferenziali dell'orofaringe documentati alla DISE nei pazienti con OSAS.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_osas_chirurgia_palato_ipofaringe_tracheotomia"
+  },
+  {
+    "match": "Sospensione ioidea",
+    "label": "Sospensione Ioidea (Chirurgia Ipofaringea OSAS)",
+    "def": "Intervento chirurgico per l'ostruzione retrolinguale nell'OSAS che ancora l'osso ioide anteriormente alla cartilagine tiroidea, mettendo in tensione la base della lingua e la parete ipofaringea.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_osas_chirurgia_palato_ipofaringe_tracheotomia"
+  },
+  {
+    "match": "Avanzamento bimascellare",
+    "label": "Avanzamento Maxillo-Mandibolare (MMA)",
+    "def": "Chirurgia ortognatica maggiore che avanza simultaneamente in blocco mascellare superiore e mandibola, ampliando stabilmente l'intero spazio aereo faringeo nei casi di OSAS severa o dismorfismo scheletrico di Classe II.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_osas_chirurgia_palato_ipofaringe_tracheotomia"
+  },
+  {
+    "match": "Polisonnografia",
+    "label": "Polisonnografia Notturna (PSG)",
+    "def": "Esame gold standard per la diagnosi dei disturbi respiratori del sonno: registra simultaneamente per almeno 5 ore flusso oro-nasale, movimenti toraco-addominali, SpO₂, russamento, posizione, ECG ed tracciati neurofisiologici (EEG, EOG, EMG).",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_diag_osas_criteri_gravita_polisonnografia"
+  },
+  {
+    "match": "Radionecrosi rinofaringea",
+    "label": "Osteoradionecrosi / Radionecrosi Rinofaringea",
+    "def": "Grave complicanza tardiva ischemico-necrotica post-radioterapia del carcinoma del rinofaringe: può mimare una recidiva tumorale alla RM ed erodere la parete dell'arteria carotide interna con rischio di emorragia fatale.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_epistassi_procedure_complicanze_casi"
+  },
+  {
+    "match": "SNOT-22",
+    "label": "Questionario SNOT-22 (Sino-Nasal Outcome Test)",
+    "def": "Questionario validato a 22 item per misurare l'impatto sintomatologico e sulla qualità di vita della rinosinusite cronica con poliposi nasale e monitorare la risposta a FESS o farmaci biologici.",
+    "subjects": [
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_ter_chirurgia_sinusale_samter_debrider_biologici"
+  },
+  {
+    "match": "Area di Broca",
+    "label": "Area di Broca (Area 44–45 di Brodmann)",
+    "def": "Centro corticale motorio del linguaggio situato nel piede della circonvoluzione frontale inferiore dell'emisfero dominante (sinistro): coordina la programmazione fono-articolatoria e morfosintattica dell'eloquio.",
+    "subjects": [
+      "Fisiologia",
+      "Anatomia"
+    ],
+    "kb_ref": "fis_aree_linguaggio_afasie"
+  },
+  {
+    "match": "Area di Wernicke",
+    "label": "Area di Wernicke (Area 22 di Brodmann)",
+    "def": "Centro corticale recettivo del linguaggio situato nella porzione posteriore del giro temporale superiore dell'emisfero dominante: deputato alla decodifica fonologica e alla comprensione semantica del linguaggio parlato.",
+    "subjects": [
+      "Fisiologia",
+      "Anatomia"
+    ],
+    "kb_ref": "fis_aree_linguaggio_afasie"
+  },
+  {
+    "match": "Fascicolo arcuato",
+    "label": "Fascicolo Arcuato (Connessione Wernicke–Broca)",
+    "def": "Fascio di fibre associative di sostanza bianca che collega bidirezionalmente l'area recettiva di Wernicke all'area motoria di Broca: la sua lesione provoca l'afasia di conduzione (grave deficit di ripetizione con comprensione e fluenza conservate).",
+    "subjects": [
+      "Fisiologia"
+    ],
+    "kb_ref": "fis_aree_linguaggio_afasie"
+  },
+  {
+    "match": "Afasia di conduzione",
+    "label": "Afasia di Conduzione",
+    "def": "Sindrome afasica da lesione del fascicolo arcuato o del giro sopramarginale: eloquio fluente e comprensione uditiva conservata, ma grave compromissione della ripetizione verbale con frequenti parafasie fonemiche.",
+    "subjects": [
+      "Fisiologia"
+    ],
+    "kb_ref": "fis_aree_linguaggio_afasie"
+  },
+  {
+    "match": "Effetto Bernoulli",
+    "label": "Effetto Bernoulli nella Vibrazione Cordale",
+    "def": "Principio aerodinamico cardine del ciclo glottico: l'accelerazione del flusso d'aria attraverso la rima glottica ristretta genera una caduta di pressione intraluminale negativa che risucchia medialmente i bordi liberi delle corde vocali.",
+    "subjects": [
+      "Fisiologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+  },
+  {
+    "match": "Teoria mioelastica-aerodinamica",
+    "label": "Teoria Mioelastica-Aerodinamica della Fonazione",
+    "def": "Modello fisiologico della vibrazione cordale: il ciclo glottico nasce dall'interazione tra la tensione elastica dei muscoli laringei (che adducono le corde), la pressione aerea sottoglottica (che le apre) e l'effetto Bernoulli (che le richiude).",
+    "subjects": [
+      "Fisiologia"
+    ],
+    "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+  },
+  {
+    "match": "Pressione sottoglottica",
+    "label": "Pressione Aerea Sottoglottica",
+    "def": "Pressione espiratoria generata dal mantice toraco-polmonare al di sotto delle corde vocali addotte (soglia fonatoria minima ~2–3 cm H₂O): governa direttamente l'intensità sonora (volume in dB) della voce.",
+    "subjects": [
+      "Fisiologia"
+    ],
+    "kb_ref": "fis_respirazione_fonatoria_pressione_sottoglottica"
+  },
+  {
+    "match": "Frequenza fondamentale",
+    "label": "Frequenza Fondamentale Vocale (F0)",
+    "def": "Numero di cicli di apertura e chiusura delle corde vocali al secondo (in Hz), determinato da lunghezza, massa e tensione cordale (~100–150 Hz nell'uomo, ~200–250 Hz nella donna, ~250–400 Hz nel bambino).",
+    "subjects": [
+      "Fisiologia",
+      "Audiologia"
+    ],
+    "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+  },
+  {
+    "match": "Formanti",
+    "label": "Formanti Vocaliche del Tratto Vocale (F1, F2, F3)",
+    "def": "Picchi di risonanza acustica generati dal filtro faringo-oro-nasale sopra la sorgente glottica: F1 dipende dall'apertura mandibolare/altezza linguale, mentre F2 dipende dall'avanzamento/arretramento antero-posteriore della lingua.",
+    "subjects": [
+      "Fisiologia"
+    ],
+    "kb_ref": "fis_apparato_risonanza_articolazione_fonemi"
+  },
+  {
+    "match": "Muscolo cricoaritenoideo posteriore",
+    "label": "Muscolo Cricoaritenoideo Posteriore (CAP / Postico)",
+    "def": "Unico muscolo intrinseco abduttore delle corde vocali (innervato dal nervo laringeo ricorrente): ruotando lateralmente i processi vocali delle aritenoidi apre la rima della glottide per consentire l'inspirazione.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_resp_laringe_muscoli_corde"
+  },
+  {
+    "match": "Muscolo cricotiroideo",
+    "label": "Muscolo Cricotiroideo (Tensore Cordale)",
+    "def": "Muscolo intrinseco della laringe (unico innervato dal ramo esterno del nervo laringeo superiore): basculando la cartilagine tiroide sulla cricoide allunga e tende le corde vocali, innalzando la frequenza fondamentale (F0) verso i toni acuti.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_resp_laringe_muscoli_corde"
+  },
+  {
+    "match": "Muscolo tiroaritenoideo",
+    "label": "Muscolo Tiroaritenoideo & Muscolo Vocale",
+    "def": "Muscolo intrinseco che costituisce il corpo muscolare della corda vocale vera (innervato dal nervo ricorrente): accorcia, rilassa o modula la tensione isometrica interna della plica vocale durante la fonazione.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_resp_laringe_muscoli_corde"
+  },
+  {
+    "match": "Muscolo cricofaringeo",
+    "label": "Muscolo Cricofaringeo (Pars Fundiformis)",
+    "def": "Porzione inferiore a fibre orizzontali del muscolo costrittore inferiore della faringe che costituisce il principale componente attivo dello sfintere esofageo superiore (UES): tonicamente contratto a riposo, si inibisce per ~0,4 s durante la deglutizione.",
+    "subjects": [
+      "Deglutologia",
+      "Anatomia"
+    ],
+    "kb_ref": "deg_anat_esofago_parete_ues_diverticoli"
+  },
+  {
+    "match": "Muscolo tireofaringeo",
+    "label": "Muscolo Tireofaringeo",
+    "def": "Fascio superiore a fibre oblique del muscolo costrittore inferiore della faringe: tra le sue fibre oblique e quelle trasversali del sottostante muscolo cricofaringeo si delimita posteriormente il triangolo di debolezza di Killian.",
+    "subjects": [
+      "Deglutologia"
+    ],
+    "kb_ref": "deg_anat_esofago_parete_ues_diverticoli"
+  },
+  {
+    "match": "Muscoli sopraioidei",
+    "label": "Muscoli Sopraioidei (Miloioideo, Genioioideo, Digastrico, Stiloioideo)",
+    "def": "Gruppo muscolare del pavimento orale che durante la fase faringea della deglutizione solleva e sposta antero-superiormente il complesso io-laringeo, proteggendo le vie aeree e trazionando in apertura l'UES.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_dig_lingua_sopraioidei"
+  },
+  {
+    "match": "Muscolo genioglosso",
+    "label": "Muscolo Genioglosso (XII n.c.)",
+    "def": "Principale muscolo estrinseco protrusore della lingua (innervato dal nervo ipoglosso): spinge l'apice linguale in avanti (nella paralisi unilaterale del XII la lingua devia verso il lato leso) e impedisce il collasso retrolinguale durante il sonno.",
+    "subjects": [
+      "Anatomia",
+      "Deglutologia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "anat_dig_lingua_sopraioidei"
+  },
+  {
+    "match": "Muscolo tensore del velo palatino",
+    "label": "Muscolo Tensore del Velo Palatino (V n.c.)",
+    "def": "Muscolo del palato molle innervato dal nervo mandibolare (V₃): tende orizzontalmente il velo palatino e, contraendosi durante la deglutizione e lo sbadiglio, dilata attivamente l'ostio cartilagineo della tuba di Eustachio.",
+    "subjects": [
+      "Anatomia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "anat_dig_velo_palatino"
+  },
+  {
+    "match": "Muscolo elevatore del velo palatino",
+    "label": "Muscolo Elevatore del Velo Palatino (Plesso Faringeo IX–X)",
+    "def": "Principale muscolo responsabile del sollevamento postero-superiore del palato molle contro la parete faringea posteriore per sigillare lo sfintere velofaringeo durante la deglutizione e la fonazione dei fonemi orali.",
+    "subjects": [
+      "Anatomia"
+    ],
+    "kb_ref": "anat_dig_velo_palatino"
+  },
+  {
+    "match": "Rima della glottide",
+    "label": "Rima della Glottide",
+    "def": "Spazio sagittale delimitato dalle corde vocali vere (porzione intermembranosa anteriore fonatoria) e dai processi vocali e facce mediali delle cartilagini aritenoidi (porzione intercartilaginea posteriore respiratoria).",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_resp_laringe_muscoli_corde"
+  },
+  {
+    "match": "Cartilagini aritenoidee",
+    "label": "Cartilagini Aritenoidee",
+    "def": "Coppia di cartilagini piramidali laringee articolate sul castone cricoideo: presentano il processo vocale anteriore (inserzione del legamento vocale) e il processo muscolare postero-laterale (inserzione dei muscoli abduttori e adduttori).",
+    "subjects": [
+      "Anatomia"
+    ],
+    "kb_ref": "anat_resp_laringe_cartilagini"
+  },
+  {
+    "match": "Plesso mienterico",
+    "label": "Plesso Mienterico di Auerbach",
+    "def": "Rete neuronale del sistema nervoso enterico situata tra lo strato muscolare circolare interno e quello longitudinale esterno dell'esofago e del canale digerente: coordina la propagazione peristaltica e il rilasciamento NANC/NO del LES (degenerato nell'acalasia).",
+    "subjects": [
+      "Deglutologia",
+      "Fisiologia",
+      "Anatomia"
+    ],
+    "kb_ref": "deg_anat_esofago_parete_ues_diverticoli"
+  },
+  {
+    "match": "Plesso sottomucoso",
+    "label": "Plesso Sottomucoso di Meissner",
+    "def": "Rete gangliare del sistema nervoso enterico localizzata nella tonaca sottomucosa del tubo digerente, deputata principalmente al controllo locale delle secrezioni ghiandolari e del flusso ematico mucoso.",
+    "subjects": [
+      "Deglutologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "deg_anat_esofago_parete_ues_diverticoli"
+  },
+  {
+    "match": "Membrana tettoria",
+    "label": "Membrana Tettoria Cocleare",
+    "def": "Lamina gelatinosa acellulare della scala media che sovrasta l'organo del Corti: lo scorrimento tangenziale delle stereociglia delle cellule ciliate contro la membrana tettoria apre i canali meccanosensibili di trasduzione uditiva.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_sens_orecchio_interno_coclea"
+  },
+  {
+    "match": "Endolinfa",
+    "label": "Endolinfa (Liquido del Labirinto Membranoso)",
+    "def": "Fluido extracellulare contenuto nella scala media cocleare e nel labirinto membranoso vestibolare, unico nell'organismo per l'altissima concentrazione di potassio (K⁺ ~150 mEq/L) e bassa di sodio, essenziale per la corrente di depolarizzazione delle cellule ciliate.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_sens_orecchio_interno_coclea"
+  },
+  {
+    "match": "Perilinfa",
+    "label": "Perilinfa (Scala Vestibolare e Timpanica)",
+    "def": "Liquido a composizione ionica simile al liquido cerebrospinale (ricco di Na⁺ e povero di K⁺) che riempie le scale vestibolare e timpanica del labirinto osseo, trasmettendo l'onda pressoria dalla staffa all'elicotrema.",
+    "subjects": [
+      "Anatomia",
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_sens_orecchio_interno_coclea"
+  },
+  {
+    "match": "Corpo genicolato mediale",
+    "label": "Corpo Genicolato Mediale del Talamo",
+    "def": "Nucleo talamico di relè specifico della via uditiva centrale: riceve le fibre dal collicolo inferiore del mesencefalo e proietta la radiazione acustica alla corteccia uditiva primaria (area 41–42 di Brodmann) nel lobo temporale.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_sens_orecchio_interno_coclea"
+  },
+  {
+    "match": "Nuclei cocleari",
+    "label": "Nuclei Cocleari del Tronco Encefalico",
+    "def": "Prima stazione sinaptica centrale della via uditiva situata alla giunzione bulbo-pontina: ricevono le fibre afferenti del ganglio spirale del Corti (VIII n.c., Onda II dell'ABR) e avviano l'elaborazione binaurale.",
+    "subjects": [
+      "Anatomia",
+      "Fisiologia"
+    ],
+    "kb_ref": "anat_sens_orecchio_interno_coclea"
+  },
+  {
+    "match": "Nuclei olivari superiori",
+    "label": "Complesso Olivare Superiore (Ponte)",
+    "def": "Prima stazione troncoencefalica in cui convergono gli input uditivi provenienti da entrambe le orecchie (Onda III dell'ABR): localizza la sorgente sonora sul piano orizzontale calcolando le differenze interaurali di tempo (ITD) e intensità (ILD).",
+    "subjects": [
+      "Audiologia",
+      "Fisiologia"
+    ],
+    "kb_ref": "aud_fis_ascolto_binaurale_head_shadow"
+  },
+  {
+    "match": "Otoliti",
+    "label": "Otoliti (Otoconi di Utricolo e Sacculo)",
+    "def": "Cristalli di carbonato di calcio immersi nella membrana otolitica sopra le macule di utricolo e sacculo: per inerzia gravitaria deflettono le ciglia recettoriali rilevando le accelerazioni lineari e l'inclinazione statica del capo.",
+    "subjects": [
+      "Anatomia"
+    ],
+    "kb_ref": "anat_sens_apparato_vestibolare"
+  },
+  {
+    "match": "Canali semicircolari",
+    "label": "Canali Semicircolari (Laterale, Superiore, Posteriore)",
+    "def": "Tre condotti del labirinto vestibolare orientati nei tre piani ortogonali dello spazio: le loro creste ampollari rilevano le accelerazioni angolari (rotazionali) della testa attivando il riflesso vestibolo-oculomotore (VOR).",
+    "subjects": [
+      "Anatomia"
+    ],
+    "kb_ref": "anat_sens_apparato_vestibolare"
+  },
+  {
+    "match": "Nervo vestibolococleare",
+    "label": "Nervo Vestibolococleare (VIII Nervo Cranico)",
+    "def": "Nervo cranico puramente sensitivo formato dalla branca cocleare (udito, dal ganglio spirale del Corti) e dalla branca vestibolare (equilibrio, dal ganglio di Scarpa) che attraversa il meato acustico interno.",
+    "subjects": [
+      "Anatomia",
+      "Audiologia"
+    ],
+    "kb_ref": "anat_nerv_nervi_cranici"
+  },
+  {
+    "match": "Nervo accessorio",
+    "label": "Nervo Accessorio Spinale (XI Nervo Cranico)",
+    "def": "Undicesimo nervo cranico motore: la radice craniale (branca interna) si unisce al vago per i muscoli faringo-laringei, mentre la radice spinale (branca esterna) esce dal forame giugulare per innervare i muscoli sternocleidomastoideo e trapezio.",
+    "subjects": [
+      "Anatomia",
+      "Otorinolaringoiatria"
+    ],
+    "kb_ref": "orl_anat_nervi_cranici_posteriori"
+  },
+  {
+    "match": "Volume corrente",
+    "label": "Volume Corrente Respiratorio (VC / Tidal Volume)",
+    "def": "Volume d'aria inspirato o espirato a ogni singolo atto respiratorio tranquillo a riposo (~500 ml nell'adulto), base aerodinamica per la ventilazione alveolare e il mantice fonatorio.",
+    "subjects": [
+      "Fisiologia",
+      "Deglutologia"
+    ],
+    "kb_ref": "fis_volumi_capacita_polmonari_ventilazione"
+  },
+  {
+    "match": "Surfattante polmonare",
+    "label": "Surfattante Alveolare (Pneumociti di Tipo II)",
+    "def": "Miscela tensioattiva fosfolipoproteica (DPPC) secreta dagli pneumociti di tipo II che abbatte la tensione superficiale alveolare secondo la legge di Laplace, impedendo il collasso (atelettasia) degli alveoli a fine espirazione.",
+    "subjects": [
+      "Fisiologia",
+      "Anatomia"
+    ],
+    "kb_ref": "fis_alveoli_surfattante_membrana_respiratoria"
+  },
+  {
+    "match": "Legge di Laplace",
+    "label": "Legge Fisica di Laplace (P = 2T / r)",
+    "def": "Relazione fisica per cui la pressione di collasso o tensione parietale di una struttura curva è direttamente proporzionale alla tensione superficiale e inversamente proporzionale al raggio: applicata alla stabilità alveolare e alla geometria valvolare esofago-gastrica.",
+    "subjects": [
+      "Fisiologia",
+      "Deglutologia"
+    ],
+    "kb_ref": "fis_alveoli_surfattante_membrana_respiratoria"
+  },
+  {
+    "match": "Potenziale endocoeleare",
+    "label": "Potenziale Endococleare (+80 mV)",
+    "def": "Potenziale elettrico positivo (+80 mV) dell'endolinfa nella scala media generato dalle pompe ioniche della stria vascolare: sommandosi al potenziale intracellulare negativo delle cellule ciliate (-45/-70 mV) crea il massimo gradiente elettrico di trasduzione dell'organismo.",
+    "subjects": [
+      "Fisiologia"
+    ],
+    "kb_ref": "fis_coclea_organo_corti_trasduzione"
+  }
+]

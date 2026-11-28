@@ -1,0 +1,1645 @@
+{
+  "environment": "REAL_TEST_DATA",
+  "updatedAt": "2026-11-16T23:20:00.000Z",
+  "totalCases": 12,
+  "statistics": {
+    "completedCases": 0,
+    "averageScore": null,
+    "history": []
+  },
+  "cases": [
+    {
+      "metadata": {
+        "pmid": "33275033",
+        "subjectArea": "Audiologia",
+        "difficulty": "Intermedio",
+        "createdAt": "2026-11-16T21:12:23.136Z"
+      },
+      "patientProfile": {
+        "firstName": "T.",
+        "lastName": "A.",
+        "ageYears": 39,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Ingegnere informatico (smart-working in cuffia)",
+        "referralSource": "Reparto Malattie Infettive / Consulenza ORL-Audiologica",
+        "chiefComplaint": "Ipoacusia neurosensoriale acuta ed acufene invalidante post-infezione da SARS-CoV-2"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Durante la seconda settimana di isolamento domiciliare per infezione da COVID-19 (con febbre moderata, anosmia e tosse secca), il paziente di 39 anni ha avvertito la comparsa improvvisa di un fischio acuto e continuo nell'orecchio destro (acufene), seguito dalla sensazione di sentire i suoni ovattati e distorti dallo stesso lato.",
+          "perceivedImpactOnDailyLife": "Forte disagio durante le videochiamate di lavoro in cuffia, insonnia da acufene notturno (THI grado 4) e ansia legata all'isolamento prolungato e al timore di perdere definitivamente l'udito.",
+          "mainConcerns": [
+            "Capire se il calo uditivo insorto durante l'infezione virale all'orecchio interno è reversibile",
+            "Ridurre l'intrusività del fischio continuo (acufene) che impedisce il sonno e la concentrazione",
+            "Sapere come proteggere l'udito residuo e migliorare l'ascolto negli ambienti rumorosi"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Paziente normoacusico fino all'evento indice; assenza di pregressi traumi acustici, otiti croniche o esposizione a rumore occupazionale. Riferito stato ansioso-reattivo esacerbato dall'isolamento.",
+          "proximatePathologicalAnamnesis": "Uomo di 39 anni con tampone nasofaringeo RT-PCR positivo per SARS-CoV-2. A 10 giorni dall'esordio dei sintomi respiratori lievi-moderati, insorgenza acuta di ipoacusia destra associata ad acufene soggettivo continuo ad alta frequenza (6000 Hz) e difficoltà di ascolto in ambienti riverberanti.",
+          "comorbidities": [
+            "Infezione recente da SARS-CoV-2 (COVID-19) in risoluzione respiratoria",
+            "Insonnia secondaria ad acufene acuto (Tinnitus Handicap Inventory: 64/100)",
+            "Stress psico-emotivo da isolamento sanitario"
+          ],
+          "currentMedications": [
+            "Prednisolone per os (schema a scalare)",
+            "Complesso neurotrofico antiossidante (Acido Alfa-Lipoico + Vitamina B12)",
+            "Melatonina 2 mg serale"
+          ],
+          "clinicalExaminationSummary": "Otoscopia bilaterale: condotti uditivi esterni pervi, membrane timpaniche integre e normoconformate senza versamento endotimpanico. Prove acumetriche con diapason (512 Hz): Rinne positivo bilateralmente (CA > CO), Weber lateralizzato a sinistra (orecchio migliore). Nervi cranici V, VII, IX, X, XII indenni; assenza di nistagmo spontaneo."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Audiometria Tonale Liminare e Impedenzometria (PTA + Timpanogramma)",
+          "clinicalInterpretation": "A destra (OD): ipoacusia neurosensoriale pura in caduta sulle frequenze medio-acute (1000 Hz: 60 dB; 2000 Hz: 55 dB; 4000 Hz: 65 dB; 8000 Hz: 70 dB HL) senza gap aereo-osseo. A sinistra (OS): lieve risentimento selettivo sulle alte frequenze (4000-8000 Hz: 40-45 dB). Timpanogramma di Tipo A bilaterale (compliance 0.8 ml, -15 daPa) che esclude patologia dell'orecchio medio.",
+          "normativeReference": "Soglia normoacusica <= 20 dB HL (125-8000 Hz); Timpanogramma Tipo A (-50/+50 daPa)",
+          "graphicalData": {
+            "type": "AUDIOMETRY",
+            "rightEar": {
+              "airConduction": [
+                { "frequencyHz": 125, "thresholdDb": 20, "masked": false },
+                { "frequencyHz": 250, "thresholdDb": 25, "masked": false },
+                { "frequencyHz": 500, "thresholdDb": 35, "masked": false },
+                { "frequencyHz": 1000, "thresholdDb": 60, "masked": false },
+                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
+                { "frequencyHz": 4000, "thresholdDb": 65, "masked": true },
+                { "frequencyHz": 8000, "thresholdDb": 70, "masked": false }
+              ],
+              "boneConduction": [
+                { "frequencyHz": 500, "thresholdDb": 30, "masked": true },
+                { "frequencyHz": 1000, "thresholdDb": 55, "masked": true },
+                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
+                { "frequencyHz": 4000, "thresholdDb": 60, "masked": true }
+              ]
+            },
+            "leftEar": {
+              "airConduction": [
+                { "frequencyHz": 125, "thresholdDb": 15, "masked": false },
+                { "frequencyHz": 250, "thresholdDb": 15, "masked": false },
+                { "frequencyHz": 500, "thresholdDb": 20, "masked": false },
+                { "frequencyHz": 1000, "thresholdDb": 25, "masked": false },
+                { "frequencyHz": 2000, "thresholdDb": 30, "masked": false },
+                { "frequencyHz": 4000, "thresholdDb": 40, "masked": false },
+                { "frequencyHz": 8000, "thresholdDb": 45, "masked": false }
+              ]
+            },
+            "tympanometry": {
+              "rightType": "A",
+              "leftType": "A",
+              "complianceMl": 0.8,
+              "pressureDaPa": -15,
+              "stapedialReflexes": {
+                "rightEar": {
+                  "ipsi": {
+                    "500": 85,
+                    "1000": 85,
+                    "2000": 80,
+                    "4000": 85
+                  },
+                  "contra": {
+                    "500": 90,
+                    "1000": 90,
+                    "2000": 85
+                  }
+                },
+                "leftEar": {
+                  "ipsi": {
+                    "500": 85,
+                    "1000": 85,
+                    "2000": 85,
+                    "4000": 90
+                  },
+                  "contra": {
+                    "500": 90,
+                    "1000": 90,
+                    "2000": 90
+                  }
+                },
+                "notes": "OD: Test di Metz positivo su 1000–4000 Hz (differenziale soglia-riflesso <= 30 dB SL, indicativo di recruitment endococleare); soglia 4000 Hz controlaterale non testata."
+              }
+            }
+          }
+        },
+        {
+          "examName": "Potenziali Evocati Acustici del Tronco Encefalico (ABR Neurodiagnostico)",
+          "clinicalInterpretation": "A 80 dB nHL si registrano onde I, III e V ben replicabili bilateralmente con latenze interpicco I-V nei limiti fisiologici (OD: 4.08 ms; OS: 4.00 ms), escludendo patologia demielinizzante o compressiva retrococleare dell'VIII n.c. e confermando la sede endococleare del danno post-virale.",
+          "normativeReference": "Onda V @ 80 dB nHL < 5.8 ms; Interpicco I-V <= 4.2 ms",
+          "graphicalData": {
+            "type": "ABR",
+            "rightEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.65,
+                "waveIII_ms": 3.82,
+                "waveV_ms": 5.73,
+                "interpeakI_III_ms": 2.17,
+                "interpeakIII_V_ms": 1.91,
+                "interpeakI_V_ms": 4.08
+              }
+            ],
+            "leftEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.58,
+                "waveIII_ms": 3.72,
+                "waveV_ms": 5.58,
+                "interpeakI_III_ms": 2.14,
+                "interpeakIII_V_ms": 1.86,
+                "interpeakI_V_ms": 4.0
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Acufenometria (Pitch & Loudness Matching) e Questionario THI",
+          "clinicalInterpretation": "Acufene soggettivo destro identificato a frequenza pura di 6000 Hz (in corrispondenza della caduta audiometrica) con intensità soggettiva di +6 dB SL sopra la soglia. Inibizione residua parziale dopo stimolazione con rumore a banda stretta.",
+          "normativeReference": "THI < 16 (Lieve); Inibizione residua positiva al mascheramento",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Acufenometrico",
+            "yAxisLabel": "Valore",
+            "unit": "dB / Score",
+            "series": [
+              {
+                "label": "Profilo Acufene OD",
+                "dataPoints": [
+                  { "x": "Soglia 6kHz (dB)", "y": 65 },
+                  { "x": "Loudness (dB HL)", "y": 71 },
+                  { "x": "MML Masking (dB)", "y": 68 },
+                  { "x": "THI Score (/100)", "y": 64 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Ipoacusia neurosensoriale cocleare asimmetrica destra ed acufene soggettivo post-infettivo (SARS-CoV-2) con ridotta discriminazione verbale nel rumore.",
+        "recommendedTreatmentPlan": [
+          "Counselling audiologico-logopedico informativo per demistificare l'acufene e ridurre l'attivazione limbica",
+          "Arricchimento sonoro ambientale (Sound Therapy / Tinnitus Retraining Therapy) ed eliminazione del silenzio assoluto serale",
+          "Training percettivo uditivo di discriminazione consonantica sulle medio-alte frequenze e ascolto dichotico nel rumore"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "38189623",
+        "subjectArea": "Audiologia",
+        "difficulty": "Base",
+        "createdAt": "2026-11-16T21:12:23.600Z"
+      },
+      "patientProfile": {
+        "firstName": "L.",
+        "lastName": "C.",
+        "ageYears": 5,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Scuola dell'Infanzia (5 anni)",
+        "referralSource": "Centro di Audiologia Pediatrica e Terapia Genica Cocleare",
+        "chiefComplaint": "Recupero uditivo in bambino di 5 anni con sordità congenita DFNB9 dopo terapia genica AAV-OTOF"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "I genitori raccontano che il piccolo L.C. (5 anni) è nato con una sordità profonda bilaterale genetica (DFNB9). Un mese fa ha ricevuto nell'orecchio sinistro l'iniezione intracocleare di terapia genica AAV-OTOF: da circa due settimane ha iniziato a girarsi quando viene chiamato per nome e a ripetere i primi suoni verbali.",
+          "perceivedImpactOnDailyLife": "Entusiasmo familiare per le prime risposte sonore ad orecchio sinistro, ma il bambino deve ora imparare a decodificare ed associare un significato ai suoni verbali appena acquisiti.",
+          "mainConcerns": [
+            "Come guidare il bambino a riconoscere e comprendere le parole ora che l'orecchio sinistro percepisce i suoni conversazionali",
+            "Evitare che faccia affidamento solo sui gesti o sulla lettura labiale durante le attività alla scuola dell'infanzia",
+            "Strutturare attività ludiche quotidiane a casa per accompagnare gradualmente lo sviluppo dell'ascolto e del linguaggio"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Sordità genetica autosomica recessiva prelinguale DFNB9 diagnosticata al sequenziamento esomico per mutazione biallelica del gene OTOF.",
+          "proximatePathologicalAnamnesis": "Bambino di 5 anni sottoposto 30 giorni fa a somministrazione intracocleare sinistra di vettore virale adeno-associato ricombinante AAV-OTOF. A 1 mese dal trattamento giunge a valutazione audiologico-logopedica per il monitoraggio della soglia nell'orecchio operato (OS) e l'impostazione dell'abilitazione percettiva rispetto all'orecchio destro protesizzato.",
+          "comorbidities": [
+            "Sordità genetica prelinguale DFNB9 (mutazione biallelica OTOF)",
+            "Ritardo espressivo del linguaggio secondario a deprivazione uditiva prelinguale"
+          ],
+          "currentMedications": [
+            "Nessuna terapia farmacologica sistemica in atto (completata profilassi steroidea peri-operatoria)"
+          ],
+          "clinicalExaminationSummary": "Otoscopia: membrane timpaniche integre bilateralmente, completa guarigione dell'accesso chirurgico timpanotomico sinistro. Valutazione logopedica precoce (Test dei 6 suoni di Ling): detezione pronta di /a/, /u/, /i/, /m/, /sh/, /s/ a distanza di 2 metri attraverso l'orecchio sinistro trattato; inizio di lallazione variata e produzione di prime parole bisillabiche su modello."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Play Audiometry Condizionata (CPA) e Impedenzometria a 1 mese da AAV-OTOF",
+          "clinicalInterpretation": "Nell'orecchio sinistro trattato con terapia genica AAV-OTOF (OS, curva blu): recupero straordinario della soglia uditiva nel range lieve/normoacusico (15-30 dB HL tra 125 e 2000 Hz, 40 dB a 4000 Hz). Nell'orecchio destro (OD, curva rossa): ipoacusia neurosensoriale moderata-severa residua (45-65 dB HL). Timpanogramma Tipo A bilaterale.",
+          "normativeReference": "Soglia normoacusica pediatrica <= 20 dB HL; Timpanogramma Tipo A",
+          "graphicalData": {
+            "type": "AUDIOMETRY",
+            "rightEar": {
+              "airConduction": [
+                { "frequencyHz": 125, "thresholdDb": 20, "masked": false },
+                { "frequencyHz": 250, "thresholdDb": 25, "masked": false },
+                { "frequencyHz": 500, "thresholdDb": 35, "masked": false },
+                { "frequencyHz": 1000, "thresholdDb": 45, "masked": false },
+                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
+                { "frequencyHz": 4000, "thresholdDb": 65, "masked": true },
+                { "frequencyHz": 8000, "thresholdDb": 70, "masked": false }
+              ],
+              "boneConduction": [
+                { "frequencyHz": 500, "thresholdDb": 30, "masked": true },
+                { "frequencyHz": 1000, "thresholdDb": 45, "masked": true },
+                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
+                { "frequencyHz": 4000, "thresholdDb": 60, "masked": true }
+              ]
+            },
+            "leftEar": {
+              "airConduction": [
+                { "frequencyHz": 125, "thresholdDb": 15, "masked": false },
+                { "frequencyHz": 250, "thresholdDb": 15, "masked": false },
+                { "frequencyHz": 500, "thresholdDb": 20, "masked": false },
+                { "frequencyHz": 1000, "thresholdDb": 25, "masked": false },
+                { "frequencyHz": 2000, "thresholdDb": 30, "masked": false },
+                { "frequencyHz": 4000, "thresholdDb": 40, "masked": false },
+                { "frequencyHz": 8000, "thresholdDb": 45, "masked": false }
+              ]
+            },
+            "tympanometry": {
+              "rightType": "A",
+              "leftType": "A",
+              "complianceMl": 0.75,
+              "pressureDaPa": -10
+            }
+          }
+        },
+        {
+          "examName": "Potenziali Evocati Acustici del Tronco Encefalico (ABR Post-Terapia Genica)",
+          "clinicalInterpretation": "Ricostituzione della sincronia sinaptica delle cellule ciliate interne: nell'orecchio sinistro trattato (OS) ricomparsa di onde I, III e V fisiologiche già a 60 e 80 dB nHL (Onda V a 5.58 ms, interpicco I-V 4.00 ms), mentre al basale pre-operatorio il tracciato era assente fino a 95 dB nHL.",
+          "normativeReference": "Onda V evocabile <= 35 dB nHL con interpicco I-V <= 4.2 ms",
+          "graphicalData": {
+            "type": "ABR",
+            "rightEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.75,
+                "waveIII_ms": 4.05,
+                "waveV_ms": 6.1,
+                "interpeakI_III_ms": 2.3,
+                "interpeakIII_V_ms": 2.05,
+                "interpeakI_V_ms": 4.35
+              }
+            ],
+            "leftEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.58,
+                "waveIII_ms": 3.72,
+                "waveV_ms": 5.58,
+                "interpeakI_III_ms": 2.14,
+                "interpeakIII_V_ms": 1.86,
+                "interpeakI_V_ms": 4.0
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Profilo Percettivo Uditivo Pediatrico (Categorie di Geers & Moog / IT-MAIS)",
+          "clinicalInterpretation": "Incremento rapido dei punteggi di detezione vocale spontanea (IT-MAIS da 4/40 pre-trattamento a 28/40 a 1 mese) e riconoscimento del 90% dei 6 suoni di Ling a 2 metri.",
+          "normativeReference": "Detezione 6 suoni di Ling: 100%; IT-MAIS target > 32/40",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Tappa Percettiva",
+            "yAxisLabel": "Percentuale Raggiunta",
+            "unit": "%",
+            "series": [
+              {
+                "label": "Abilità Percettive 1 Mese Post-AAV",
+                "dataPoints": [
+                  { "x": "Detezione Ling", "y": 92 },
+                  { "x": "Discriminazione", "y": 75 },
+                  { "x": "Identificazione", "y": 58 },
+                  { "x": "Riconoscimento", "y": 42 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Ripristino dell'afferenza uditiva periferica post-terapia genica AAV-OTOF in bambino di 5 anni con sordità prelinguale DFNB9, necessitante di training percettivo-verbale intensivo.",
+        "recommendedTreatmentPlan": [
+          "Training uditivo-verbale strutturato secondo le 4 tappe di Erber (Detezione, Discriminazione, Identificazione in lista chiusa, Riconoscimento in lista aperta)",
+          "Verifica quotidiana tramite il Test dei 6 suoni di Ling a distanze crescenti",
+          "Counselling genitoriale per massimizzare l'esposizione al canale uditivo-verbale (Auditory-Verbal Therapy) riducendo la dipendenza visiva"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "39391172",
+        "subjectArea": "Audiologia",
+        "difficulty": "Avanzato",
+        "createdAt": "2026-11-16T21:12:23.902Z"
+      },
+      "patientProfile": {
+        "firstName": "E.",
+        "lastName": "R.",
+        "ageYears": 60,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Docente di lettere in liceo classico",
+        "referralSource": "Unità Operativa di Otochirurgia Endoscopica",
+        "chiefComplaint": "Otorrea cronica refrattaria e ipoacusia con ostruzione del condotto uditivo esterno"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La paziente E.R., insegnante di 60 anni, riferisce da oltre 4 mesi la fuoriuscita continua di secrezione dall'orecchio associata a una forte sensazione di orecchio chiuso ('come avere un tappo fisso'), prurito profondo e calo dell'udito che non è migliorato nonostante numerosi cicli di gocce antibiotiche.",
+          "perceivedImpactOnDailyLife": "Grave difficoltà a sentire gli studenti che parlano dai banchi più lontani in classe, disagio igienico e sociale per l'otorrea ricorrente e frustrazione per il fallimento delle terapie topiche.",
+          "mainConcerns": [
+            "Capire perché le gocce antibiotiche non hanno risolto la secrezione e l'ovattamento uditivo",
+            "Sapere se sia possibile applicare subito una protesi acustica endoauricolare per sentire meglio in classe",
+            "Comprendere quale percorso specialistico sia necessario per ripristinare l'ascolto in sicurezza"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Ripetuti episodi di otite esterna e dermatite del condotto uditivo esterno negli ultimi 3 anni, trattati empiricamente con cicli prolungati di gocce oto-topiche antibiotiche e steroidee.",
+          "proximatePathologicalAnamnesis": "Donna di 60 anni con otorrea persistente da 4 mesi refrattaria a terapia medica e ipoacusia ingravescente. L'esame otomicroscopico ed endoscopico documenta tessuto di granulazione esuberante che forma una pseudomembrana fibrosa nel terzo mediale del condotto uditivo esterno (Grado IV), obliterando il fondo del condotto a ridosso della membrana timpanica.",
+          "comorbidities": [
+            "Flogosi cronica de-epitelizzante del fondo del condotto uditivo esterno",
+            "Ipoacusia associata a ostruzione del terzo mediale del CUE"
+          ],
+          "currentMedications": [
+            "Gocce antibiotiche topiche recentemente sospese per inefficacia clinica",
+            "Medicazioni otomicroscopiche antisettiche locali"
+          ],
+          "clinicalExaminationSummary": "Otomicroscopia: condotto uditivo esterno ostruito nel fondo mediale da panno di tessuto di granulazione umido e pseudomembrana stenotica (Grado IV) che impedisce la visualizzazione della pars tensa. Diapason 512 Hz: Rinne negativo sul lato stenotico (CO > CA), Weber lateralizzato verso il lato stenotico."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Audiometria Tonale Liminare e Impedenzometria Pre-Canaloplastica",
+          "clinicalInterpretation": "Presenza di marcata componente trasmissiva/mista (soglia aerea fino a 60-85 dB HL con gap aereo-osseo di 25-30 dB) causata dall'ostruzione di Grado IV del condotto uditivo esterno e dall'ispessimento granulomatoso della membrana timpanica. Timpanogramma alterato (Tipo C/piatto) per assenza di regolare volume del CUE.",
+          "normativeReference": "Soglia normoacusica <= 20 dB HL; Gap aereo-osseo <= 10 dB",
+          "graphicalData": {
+            "type": "AUDIOMETRY",
+            "rightEar": {
+              "airConduction": [
+                { "frequencyHz": 125, "thresholdDb": 20, "masked": false },
+                { "frequencyHz": 250, "thresholdDb": 25, "masked": false },
+                { "frequencyHz": 500, "thresholdDb": 35, "masked": false },
+                { "frequencyHz": 1000, "thresholdDb": 60, "masked": false },
+                { "frequencyHz": 2000, "thresholdDb": 75, "masked": true },
+                { "frequencyHz": 4000, "thresholdDb": 85, "masked": true },
+                { "frequencyHz": 8000, "thresholdDb": 70, "masked": false }
+              ],
+              "boneConduction": [
+                { "frequencyHz": 500, "thresholdDb": 30, "masked": true },
+                { "frequencyHz": 1000, "thresholdDb": 45, "masked": true },
+                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
+                { "frequencyHz": 4000, "thresholdDb": 60, "masked": true }
+              ]
+            },
+            "leftEar": {
+              "airConduction": [
+                { "frequencyHz": 125, "thresholdDb": 15, "masked": false },
+                { "frequencyHz": 250, "thresholdDb": 15, "masked": false },
+                { "frequencyHz": 500, "thresholdDb": 20, "masked": false },
+                { "frequencyHz": 1000, "thresholdDb": 25, "masked": false },
+                { "frequencyHz": 2000, "thresholdDb": 30, "masked": false },
+                { "frequencyHz": 4000, "thresholdDb": 40, "masked": false },
+                { "frequencyHz": 8000, "thresholdDb": 45, "masked": false }
+              ]
+            },
+            "tympanometry": {
+              "rightType": "C",
+              "leftType": "A",
+              "complianceMl": 0.25,
+              "pressureDaPa": -180,
+              "stapedialReflexes": {
+                "rightEar": {
+                  "ipsi": "Assenti",
+                  "contra": "Assenti"
+                },
+                "leftEar": {
+                  "ipsi": "Presenti",
+                  "contra": "Assenti"
+                },
+                "notes": "Assenza dei riflessi ipsilaterali/controlaterali in OD e del controlaterale in OS per blocco meccano-acustico da stenosi di Grado IV del CUE destro."
+              }
+            }
+          }
+        },
+        {
+          "examName": "Confronto Soglia Uditiva Pre vs Post Canaloplastica + Miringoplastica",
+          "clinicalInterpretation": "Al basale pre-operatorio si rileva PTA di 64 dB HL con gap aereo-osseo (ABG) medio di 25 dB per l'ostruzione del terzo mediale del condotto uditivo esterno (con potenziale di recupero a PTA 32 dB HL e ABG 5 dB una volta ripristinata la pervietà del condotto).",
+          "normativeReference": "Gap Aereo-Osseo fisiologico (ABG <= 10 dB); Soglia normoacusica <= 20 dB HL",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Fase Clinica",
+            "yAxisLabel": "Soglia / Gap",
+            "unit": "dB HL",
+            "series": [
+              {
+                "label": "Recupero Post-Canaloplastica",
+                "dataPoints": [
+                  { "x": "PTA Pre-Op", "y": 64 },
+                  { "x": "ABG Pre-Op", "y": 25 },
+                  { "x": "PTA Post-Op", "y": 32 },
+                  { "x": "ABG Post-Op", "y": 5 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Potenziali Evocati Acustici (ABR per Verifica Riserva Cocleare)",
+          "clinicalInterpretation": "Latenze interpicco I-III e I-V conservate, con normale conduzione troncoencefalica: lo shift di latenza assoluta dell'onda V è interamente attribuibile all'attenuazione trasmissiva della stenosi meatale.",
+          "normativeReference": "Interpicco I-V <= 4.2 ms",
+          "graphicalData": {
+            "type": "ABR",
+            "rightEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.92,
+                "waveIII_ms": 4.10,
+                "waveV_ms": 5.98,
+                "interpeakI_III_ms": 2.18,
+                "interpeakIII_V_ms": 1.88,
+                "interpeakI_V_ms": 4.06
+              }
+            ],
+            "leftEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.58,
+                "waveIII_ms": 3.72,
+                "waveV_ms": 5.58,
+                "interpeakI_III_ms": 2.14,
+                "interpeakIII_V_ms": 1.86,
+                "interpeakI_V_ms": 4.0
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "CASO DI PRIORITÀ OTOCHIRURGICA: La presenza di miringite granulare cronica refrattaria con stenosi meatale mediale di Grado IV e otorrea attiva richiede in via prioritaria l'intervento otochirurgico di escissione del tessuto di granulazione, canaloplastica e miringoplastica (e controindica l'occlusione protesica del condotto).",
+        "logopedicDiagnosis": "Ipoacusia trasmissiva/mista da stenosi meatale mediale acquisita di Grado IV secondaria a miringite granulare cronica refrattaria (Priorità Chirurgica ORL).",
+        "recommendedTreatmentPlan": [
+          "Invio prioritario all'Otochirurgo per canaloplastica, escissione della pseudomembrana granulomatosa e miringoplastica endoscopica/retroauricolare",
+          "Divieto di applicare protesi acustiche endoauricolari occludenti su condotto stenotico con otorrea attiva",
+          "Rivalutazione audiometrica e counseling comunicativo post-guarigione chirurgica del neotimpano"
+        ],
+        "redFlags": [
+          "Otorrea cronica > 4 mesi refrattaria a terapia antibiotica topica",
+          "Stenosi acquisita di Grado IV del terzo mediale del condotto uditivo esterno con pseudomembrana"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "32383044",
+        "subjectArea": "Otorinolaringoiatria",
+        "difficulty": "Base",
+        "createdAt": "2026-11-16T21:12:24.854Z"
+      },
+      "patientProfile": {
+        "firstName": "M.",
+        "lastName": "D.S.",
+        "ageYears": 47,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Avvocato penalista (intenso uso vocale in aula)",
+        "referralSource": "Ambulatorio di Foniatria e Laringologia",
+        "chiefComplaint": "Disfonia, globo faringeo e lesione del processo vocale aritenoideo sinistro"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il paziente M.D.S., avvocato di 47 anni, riferisce da circa 6 mesi una fastidiosa sensazione di corpo estraneo in gola ('nodo alla gola'), il bisogno continuo di raschiare la voce con forza ogni pochi minuti e un abbassamento del tono della voce diventato sempre più ruvido e affaticato a fine udienza.",
+          "perceivedImpactOnDailyLife": "Fatica vocale durante le arringhe in tribunale, bruciore laringeo posteriore e frustrazione perché il continuo raschiamento di gola sembra dare sollievo per pochi secondi ma poi peggiora la raucedine.",
+          "mainConcerns": [
+            "Come interrompere il bisogno continuo di raschiare la gola durante la giornata",
+            "Riuscire a sostenere le udienze in tribunale senza perdere la voce o avvertire bruciore laringeo",
+            "Capire se basti rimuovere chirurgicamente la lesione o se sia necessario modificare il modo di produrre la voce"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Sintomatologia da reflusso laringo-faringeo (LPR) non trattata con continuità; abitudine cronica al raclage vigoroso e ad un attacco vocale duro su registro vocale forzatamente aggravato.",
+          "proximatePathologicalAnamnesis": "Uomo di 47 anni giunto all'osservazione per sensazione di globo faringeo intermittente da 6 mesi, raclage costante e progressivo aggravamento della disfonia. La rinofibrolaringoscopia flessibile documenta una neoformazione peduncolata a partenza dal processo vocale della cartilagine aritenoide sinistra, aggettante sul piano glottico posteriore con ulcerazione controlaterale da contatto.",
+          "comorbidities": [
+            "Reflusso Laringo-Faringeo (LPR) cronico posteriore",
+            "Ipercinesia fonatoria con abuso vocale professionale forense"
+          ],
+          "currentMedications": [
+            "Inibitori di Pompa Protonica (IPP) + Alginato dopo i pasti"
+          ],
+          "clinicalExaminationSummary": "Valutazione percettiva della voce (GIRBAS): G2 I1 R2 B1 A0 S2 (voce rauca, grave e pressata con attacchi duri su tutte le parole inizianti per vocale). Ipertono palpabile dei muscoli tiroioidei con elevazione della laringe e riduzione dello spazio tireo-ioideo. TMF su /a/ = 11 secondi."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Analisi Acustica Multidimensionale della Voce (MDVP / Spettrografia)",
+          "clinicalInterpretation": "Frequenza fondamentale parlata (F0) spostata verso i gravi con instabilità periodica: Jitter aumentato a 1.45% (v.n. < 1.04%), Shimmer patologico a 4.20% (v.n. < 3.81%) e Harmonics-to-Noise Ratio ridotto a 16.2 dB (v.n. > 20 dB) per turbolenza glottica posteriore.",
+          "normativeReference": "Jitter < 1.04%, Shimmer < 3.81%, HNR > 20 dB",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 165,
+            "jitterPercent": 1.45,
+            "shimmerPercent": 4.2,
+            "hnrDb": 16.2,
+            "formantsHz": {
+              "f1": 520,
+              "f2": 1480,
+              "f3": 2510
+            },
+            "pitchContour": [
+              { "timeSec": 0, "f0Hz": 162, "intensityDb": 68 },
+              { "timeSec": 0.5, "f0Hz": 158, "intensityDb": 66 },
+              { "timeSec": 1, "f0Hz": 171, "intensityDb": 70 },
+              { "timeSec": 1.5, "f0Hz": 149, "intensityDb": 63 },
+              { "timeSec": 2, "f0Hz": 165, "intensityDb": 67 }
+            ]
+          }
+        },
+        {
+          "examName": "Videolaringostroboscopia Flessibile (Glottide Cartilaginea Posteriore)",
+          "clinicalInterpretation": "Neoformazione granulomatosa bilobata sul processo vocale dell'aritenoide sinistra con impronta ulcerativa controlaterale ('contact ulcer'); iperemia interaritenoidea da reflusso. Onda mucosa della glottide membranosa anteriore conservata.",
+          "normativeReference": "Processi vocali aritenoidei liberi; assenza di impatto violento posteriore",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Indice Laringoscopico",
+            "yAxisLabel": "Score Clinico",
+            "unit": "pt",
+            "series": [
+              {
+                "label": "Valutazione Pre vs Post Laser KTP + Logopedia",
+                "dataPoints": [
+                  { "x": "RFS Reflusso (v.n.<7)", "y": 13 },
+                  { "x": "RSI Sintomi (v.n.<13)", "y": 22 },
+                  { "x": "TMF Pre (sec)", "y": 11 },
+                  { "x": "TMF Post (sec)", "y": 19 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Valutazione Endoscopica della Deglutizione (FEES di Controllo)",
+          "clinicalInterpretation": "Assenza di penetrazione o aspirazione ai liquidi e ai solidi (PAS 1); marcato edema della commessura posteriore da reflusso laringo-faringeo senza ristagno nei seni piriformi.",
+          "normativeReference": "PAS 1; Yale Residue 1/5",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_0",
+            "uesMetrics": {
+              "restingPressureMmHg": 72,
+              "residualPressureMmHg": 8.5,
+              "relaxationDurationMs": 510
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 12, "uesPressureMmHg": 72 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 142, "mesopharyngealPressureMmHg": 55, "uesPressureMmHg": 32 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 90, "mesopharyngealPressureMmHg": 128, "uesPressureMmHg": 8.5 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 22, "mesopharyngealPressureMmHg": 58, "uesPressureMmHg": 55 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 15, "uesPressureMmHg": 74 }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disfonia ipercinetica con ulcera/granuloma da contatto del processo vocale aritenoideo sinistro da fonotrauma posteriore (attacco vocale duro e raclage) e LPR.",
+        "recommendedTreatmentPlan": [
+          "Eliminazione radicale del raclage (sostituito da sorso d'acqua o deglutizione a vuoto dopo colpo di tosse afono) e norme comportamentali anti-reflusso",
+          "Impostazione dell'attacco vocale morbido/soffiato (Yawn-Sigh / attacco aspirato su /h/) per azzerare l'urto a martello tra i processi vocali aritenoidei",
+          "Esercizi a tratto vocale semi-occluso (SOVTE / Resonant Voice Therapy) per spostare il focus risonanziale anteriormente"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "33688444",
+        "subjectArea": "Otorinolaringoiatria",
+        "difficulty": "Intermedio",
+        "createdAt": "2026-11-16T21:12:25.367Z"
+      },
+      "patientProfile": {
+        "firstName": "S.",
+        "lastName": "V.",
+        "ageYears": 40,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Operatrice socio-sanitaria",
+        "referralSource": "Pronto Soccorso / Rianimazione e Chirurgia delle Vie Aeree",
+        "chiefComplaint": "Massa transglottica ostruttiva post-intubazione con dispnea e stridore"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La paziente di 40 anni, con una storia di ripetute intubazioni tracheali e diabete non ben controllato, ha sviluppato un'improvvisa e grave fame d'aria con respiro rumoroso e voce soffocata, associata a una voluminosa massa cresciuta rapidamente dentro la laringe e la trachea.",
+          "perceivedImpactOnDailyLife": "Dispnea acuta a riposo con affanno a ogni atto respiratorio e marcata riduzione della capacità di parlare senza interrompersi per prendere fiato.",
+          "mainConcerns": [
+            "Capire da cosa dipendano il rumore respiratorio continuo e la sensazione di blocco dell'aria in gola",
+            "Valutare quale sia la priorità clinica immediata davanti alla difficoltà respiratoria a riposo",
+            "Sapere quando e a quali condizioni sarà possibile affrontare il recupero della funzione vocale"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Paziente di 40 anni affetta da obesità, ipertensione arteriosa, diabete mellito di tipo II scompensato e pregressi ricoveri con intubazioni oro-tracheali multiple prolungate (> 48 ore).",
+          "proximatePathologicalAnamnesis": "Comparsa improvvisa di dispnea ingravescente e disfonia. Alla valutazione endoscopica si riscontra una voluminosa neoformazione polipoide transglottica/intratracheale a rapida crescita, delle dimensioni di 5.0 × 2.2 × 0.8 cm, aggettante nel lume respiratorio.",
+          "comorbidities": [
+            "Diabete mellito di tipo II scarsamente controllato",
+            "Obesità e ipertensione arteriosa",
+            "Esiti di intubazioni oro-tracheali multiple prolungate"
+          ],
+          "currentMedications": [
+            "Corticosteroidi sistemici",
+            "Terapia insulinica",
+            "Ossigenoterapia umidificata"
+          ],
+          "clinicalExaminationSummary": "Paziente tachipnoica con stridore bifasico (inspiratorio ed espiratorio), tirage giugulare e intercostale; SpO2 88% sotto minimo sforzo. Voce velata, strozzata e interrotta da fame d'aria."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Analisi Acustica Multidimensionale della Voce e Spettrografia del Rumore Glottico",
+          "clinicalInterpretation": "Marcata aperiodicità del segnale acustico per ostruzione transglottica: Jitter = 2.35%, Shimmer = 6.10%, HNR ridotto a 16.2 dB con turbolenza aerea respiratoria sovrapposta.",
+          "normativeReference": "Jitter < 1.04%, Shimmer < 3.81%, HNR > 20 dB",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 165,
+            "jitterPercent": 2.35,
+            "shimmerPercent": 6.1,
+            "hnrDb": 16.2,
+            "formantsHz": {
+              "f1": 520,
+              "f2": 1480,
+              "f3": 2510
+            },
+            "pitchContour": [
+              { "timeSec": 0, "f0Hz": 162, "intensityDb": 68 },
+              { "timeSec": 0.5, "f0Hz": 158, "intensityDb": 66 },
+              { "timeSec": 1, "f0Hz": 171, "intensityDb": 70 },
+              { "timeSec": 1.5, "f0Hz": 149, "intensityDb": 63 },
+              { "timeSec": 2, "f0Hz": 165, "intensityDb": 67 }
+            ]
+          }
+        },
+        {
+          "examName": "Laringotracheoscopia Diretta e Misurazione del Calibro Aereo",
+          "clinicalInterpretation": "Massa di tessuto di granulazione transglottica/intratracheale di 5.0 × 2.2 × 0.8 cm che riduce di oltre l'80% la sezione pervia del lume respiratorio subglottico-tracheale.",
+          "normativeReference": "Lume laringo-tracheale pervio (100%); assenza di masse ostruttive",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Vie Aeree",
+            "yAxisLabel": "Misura",
+            "unit": "mm / %",
+            "series": [
+              {
+                "label": "Stenosi da Granuloma 5.0x2.2cm",
+                "dataPoints": [
+                  { "x": "Lunghezza Massa (mm)", "y": 50 },
+                  { "x": "Larghezza Massa (mm)", "y": 22 },
+                  { "x": "Ostruzione Lume (%)", "y": 82 },
+                  { "x": "SpO2 Sforzo (%)", "y": 88 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Manometria / Pressioni Aerodinamiche Subglottiche",
+          "clinicalInterpretation": "Incremento patologico della resistenza aerea transglottica per ostruzione meccanica intraluminale.",
+          "normativeReference": "Pervietà glottico-tracheale fisiologica",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_0",
+            "uesMetrics": {
+              "restingPressureMmHg": 70,
+              "residualPressureMmHg": 16.5,
+              "relaxationDurationMs": 390
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 14, "mesopharyngealPressureMmHg": 12, "uesPressureMmHg": 70 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 130, "mesopharyngealPressureMmHg": 52, "uesPressureMmHg": 42 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 85, "mesopharyngealPressureMmHg": 110, "uesPressureMmHg": 16.5 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 28, "mesopharyngealPressureMmHg": 62, "uesPressureMmHg": 54 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 16, "mesopharyngealPressureMmHg": 20, "uesPressureMmHg": 72 }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "EMERGENZA MEDICO-CHIRURGICA DELLE VIE AEREE (Caso Trabocchetto): Granuloma transglottico/intratracheale gigante (5.0 × 2.2 cm) con distress respiratorio acuto. Qualsiasi esercizio logopedico respiratorio o vocale a via aerea ostruita è controindicato e pericoloso per la vita: richiede immediata disostruzione chirurgica ORL/broncoscopica.",
+        "logopedicDiagnosis": "Ostruzione critica acuta delle vie aeree superiori da granuloma intratracheale/transglottico gigante post-intubazione (Esclusiva Pertinenza Chirurgica d'Urgenza).",
+        "recommendedTreatmentPlan": [
+          "Sospensione immediata di qualsiasi manovra riabilitativa e invio d'emergenza in Sala Operatoria ORL per exeresi endoscopica e messa in sicurezza della via aerea",
+          "Ottimizzazione metabolica (controllo glicemico) e profilassi antireflusso/antinfiammatoria per prevenire la recidiva del tessuto di granulazione",
+          "Presa in carico logopedica solo a distanza dall'intervento chirurgico una volta stabilizzata la pervietà tracheale"
+        ],
+        "redFlags": [
+          "Distress respiratorio acuto con stridore bifasico",
+          "Massa transglottica/intratracheale ostruttiva di 5.0 × 2.2 × 0.8 cm"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "34112006",
+        "subjectArea": "Otorinolaringoiatria",
+        "difficulty": "Avanzato",
+        "createdAt": "2026-11-16T21:12:25.558Z"
+      },
+      "patientProfile": {
+        "firstName": "C.",
+        "lastName": "B.",
+        "ageYears": 38,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Architetto libera professionista",
+        "referralSource": "Chirurgia Cervico-Facciale / Follow-up 1 mese post-escissione endoscopica",
+        "chiefComplaint": "Disfonia persistente in esiti di escissione endoscopica di neoformazione sovraglottica"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La paziente C.B., 38 anni, ha convissuto per circa 10 anni con una voce rauca, ovattata ('come se parlasse con una patata bollente in bocca') e faticosa. Un mese fa è stata sottoposta a rimozione endoscopica di una neoformazione benigna situata nella regione sovraglottica: il sito chirurgico sta guarendo regolarmente, ma permane una voce tesa e affaticata.",
+          "perceivedImpactOnDailyLife": "Miglioramento della pervietà aerea dopo l'intervento, ma la voce continua a stancarsi durante le presentazioni lavorative per la tendenza a spingere con i muscoli del collo.",
+          "mainConcerns": [
+            "Rieducare l'emissione vocale abbandonando gli sforzi muscolari mantenuti per dieci anni",
+            "Recuperare una voce più limpida e risonante senza irritare la regione sovraglottica operata",
+            "Sapere quali controlli clinici programmare durante il percorso riabilitativo"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Storia decennale di disfonia progressiva con timbro ovattato ('hot-potato voice'), inizialmente attribuita a laringite cronica aspecifica, senza abitudine tabagica né consumo di alcol.",
+          "proximatePathologicalAnamnesis": "Donna di 38 anni inviata a valutazione vocale a 30 giorni dall'escissione chirurgica endoscopica completa di una neoformazione sottomucosa incapsulata della regione sovraglottica (plica ariepiglottica/falsa corda). Al controllo attuale il sito operatorio mostra buona riepitelizzazione e corde vocali vere integre, ma persiste disfonia da iperadduzione delle bande ventricolari.",
+          "comorbidities": [
+            "Esiti recenti (30 giorni) di exeresi endoscopica di lesione benigna sovraglottica",
+            "Iperfunzione fonatoria sovraglottica acquisita nel lungo decorso pre-operatorio"
+          ],
+          "currentMedications": [
+            "Acido ialuronico per via inalatoria a scopo trofico-riepitelizzante"
+          ],
+          "clinicalExaminationSummary": "Qualità vocale a 1 mese dall'intervento: G1 I1 R1 B1 A0 S2 (residua componente di tensione/strain sovraglottico e risonanza arretrata cul-de-sac). Corde vocali vere normomobili; cicatrice chirurgica sovraglottica regolare senza edema ostruttivo né disfagia."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Analisi Acustica Multidimensionale della Voce (MDVP)",
+          "clinicalInterpretation": "Permane alterazione degli indici di perturbazione acustica legata alla rigidità cicatriziale sovraglottica e all'ipercinesia: Jitter = 3.80%, Shimmer = 8.90%, HNR = 11.4 dB, con formanti F1-F2 parzialmente smorzate dall'atteggiamento faringo-laringeo costretto.",
+          "normativeReference": "Jitter < 1.04%, Shimmer < 3.81%, HNR > 20 dB",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 165,
+            "jitterPercent": 3.8,
+            "shimmerPercent": 8.9,
+            "hnrDb": 11.4,
+            "formantsHz": {
+              "f1": 520,
+              "f2": 1480,
+              "f3": 2510
+            },
+            "pitchContour": [
+              { "timeSec": 0, "f0Hz": 162, "intensityDb": 68 },
+              { "timeSec": 0.5, "f0Hz": 158, "intensityDb": 66 },
+              { "timeSec": 1, "f0Hz": 171, "intensityDb": 70 },
+              { "timeSec": 1.5, "f0Hz": 149, "intensityDb": 63 },
+              { "timeSec": 2, "f0Hz": 165, "intensityDb": 67 }
+            ]
+          }
+        },
+        {
+          "examName": "Videolaringostroboscopia di Controllo Post-Escissione Endoscopica",
+          "clinicalInterpretation": "Sito chirurgico sovraglottico in regolare guarigione, assenza di recidiva sottomucosa; corde vocali vere indenni con onda mucosa presente ma disturbata da persistente costrizione mediale delle false corde durante la fonazione sostenuta.",
+          "normativeReference": "Assenza di iperadduzione delle bande ventricolari in fonazione",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Funzionale",
+            "yAxisLabel": "Valore",
+            "unit": "Score / Sec",
+            "series": [
+              {
+                "label": "Evoluzione Pre vs 1 Mese Post-Op",
+                "dataPoints": [
+                  { "x": "VHI-10 Pre-Op", "y": 31 },
+                  { "x": "VHI-10 1m Post", "y": 14 },
+                  { "x": "TMF Pre-Op (s)", "y": 7 },
+                  { "x": "TMF 1m Post (s)", "y": 15 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Valutazione Endoscopica della Deglutizione (FEES Post-Operatoria)",
+          "clinicalInterpretation": "Completa integrità della sensibilità laringea superiore (ramo interno del NLS conservato): chiusura vestibolare valida e assenza di penetrazione/aspirazione con tutte le consistenze (PAS 1).",
+          "normativeReference": "PAS 1; sensibilità sovraglottica integra",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_0",
+            "uesMetrics": {
+              "restingPressureMmHg": 65,
+              "residualPressureMmHg": 7.8,
+              "relaxationDurationMs": 520
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 65 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 138, "mesopharyngealPressureMmHg": 48, "uesPressureMmHg": 30 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 82, "mesopharyngealPressureMmHg": 118, "uesPressureMmHg": 7.8 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 20, "mesopharyngealPressureMmHg": 52, "uesPressureMmHg": 48 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 14, "uesPressureMmHg": 66 }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": "La paziente ha già completato con successo l'escissione chirurgica endoscopica dello Schwannoma sovraglottico ed è ora in fase riabilitativa post-operatoria (con monitoraggio ORL periodico).",
+        "logopedicDiagnosis": "Disfonia post-chirurgica lieve con ipercinesia residua delle false corde in esiti di exeresi endoscopica di Schwannoma sovraglottico.",
+        "recommendedTreatmentPlan": [
+          "Decondizionamento dell'iperadduzione compensatoria delle bande ventricolari tramite fonazione inspiratoria, yawn-sigh e attacco soffiato",
+          "Esercizi SOVTE a bassa resistenza (Lax Vox / humming) per riequilibrare la risonanza del tratto vocale",
+          "Follow-up videolaringostroboscopico congiunto con l'ORL per monitorare la guarigione mucosale ed escludere recidive"
+        ],
+        "redFlags": [
+          "Monitoraggio endoscopico ORL per escludere recidiva locale o dispnea post-cicatriziale"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "37072905",
+        "subjectArea": "Deglutologia",
+        "difficulty": "Intermedio",
+        "createdAt": "2026-11-16T21:12:27.108Z"
+      },
+      "patientProfile": {
+        "firstName": "M.",
+        "lastName": "L.",
+        "ageYears": 93,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Pensionata (grande anziana, 93 anni)",
+        "referralSource": "Reparto di Geriatria e Gastroenterologia",
+        "chiefComplaint": "Grave calo ponderale e disfagia ingravescente per solidi e liquidi in paziente ultranovantenne"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La paziente M.L., 93 anni, è stata portata in ospedale dai familiari perché negli ultimi mesi ha perso molto peso, rifiuta i pasti e riferisce che sia i cibi solidi sia i liquidi 'si bloccano in mezzo al petto' pochi secondi dopo aver deglutito, tornando spesso su non digeriti.",
+          "perceivedImpactOnDailyLife": "Grave dimagrimento, disidratazione e timore di alimentarsi; inizialmente il disturbo era stato attribuito a un semplice 'invecchiamento della deglutizione'.",
+          "mainConcerns": [
+            "Capire perché il cibo si fermi nel torace nonostante in bocca e in gola la deglutizione sembri partire regolarmente",
+            "Valutare se siano indicati esercizi logopedici di rinforzo faringeo o un intervento specialistico mirato",
+            "Conoscere le norme posturali e alimentari più sicure per ridurre i rigurgiti e recuperare peso"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Paziente di 93 anni cognitivamente lucida, con progressiva perdita di peso involontaria negli ultimi 6 mesi inizialmente attribuita a presbifagia senile.",
+          "proximatePathologicalAnamnesis": "Donna di 93 anni valutata per severo calo ponderale e disfagia ingravescente per solidi e liquidi associata a rigurgito retrosternale di materiale indigerito non acido. Endoscopia digestiva superiore negativa per stenosi neoplastiche; sottoposta ad approfondimento con esofagogramma baritato e Manometria ad Alta Risoluzione (HRM).",
+          "comorbidities": [
+            "Malnutrizione calorico-proteica e sarcopenia senile secondaria a disfagia",
+            "Sospetta patologia motoria esofagea distale in paziente grande anziana"
+          ],
+          "currentMedications": [
+            "Supplementazione nutrizionale ipercalorica frazionata",
+            "Idratazione di supporto"
+          ],
+          "clinicalExaminationSummary": "Valutazione Bedside Orofaringea: nervi cranici V, VII, IX, X, XII nei limiti fisiologici per l'età; innesco deglutitorio orofaringeo normotempestivo, assenza di tosse immediata o voce gorgogliante al test dell'acqua, ma comparsa di sensazione di arresto retrosternale e rigurgito tardivo non acido."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Manometria Faringo-Esofagea ad Alta Risoluzione (HRM)",
+          "clinicalInterpretation": "A livello faringo-cervicale si osserva valida spinta velofaringea (135 mmHg) e mesofaringea (115 mmHg) con lieve incremento della pressione residua UES (14.2 mmHg per compenso). A livello del corpo esofageo e del LES: aperistalsi esofagea e mancato rilasciamento dello sfintere esofageo inferiore (IRP LES 31 mmHg).",
+          "normativeReference": "Pressione residua UES < 12 mmHg; LES IRP < 15 mmHg",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_3",
+            "uesMetrics": {
+              "restingPressureMmHg": 68,
+              "residualPressureMmHg": 14.2,
+              "relaxationDurationMs": 480
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 68 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 135, "mesopharyngealPressureMmHg": 45, "uesPressureMmHg": 40 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 80, "mesopharyngealPressureMmHg": 115, "uesPressureMmHg": 14.2 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 25, "mesopharyngealPressureMmHg": 60, "uesPressureMmHg": 52 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 18, "uesPressureMmHg": 72 }
+            ]
+          }
+        },
+        {
+          "examName": "Esofagogramma Baritato / Videofluoroscopia (VFS Esofagea)",
+          "clinicalInterpretation": "Transito orofaringeo conservato (PAS 1); dilatazione del lume esofageo con colonna di bario stagnante e caratteristico restringimento distale a 'becco d'uccello' (bird's beak) a livello del cardias/LES.",
+          "normativeReference": "Regolare svuotamento esofageo attraverso il LES in < 10 s",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Manometrico/Radiologico",
+            "yAxisLabel": "Valore",
+            "unit": "mmHg / Score",
+            "series": [
+              {
+                "label": "Pre vs Post Tossina Botulinica LES",
+                "dataPoints": [
+                  { "x": "LES IRP Pre (mmHg)", "y": 31 },
+                  { "x": "LES IRP Post (mmHg)", "y": 11 },
+                  { "x": "Eckardt Score Pre", "y": 9 },
+                  { "x": "Eckardt Score Post", "y": 2 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "FEES (Valutazione Endoscopica della Sicurezza Faringo-Laringea)",
+          "clinicalInterpretation": "Assenza di penetrazione o aspirazione primaria durante l'atto deglutitorio (PAS 1), ma rischio di rigurgito retrogrado esofago-faringeo in clinostatismo se l'esofago non è svuotato.",
+          "normativeReference": "PAS 1; assenza di reflusso/rigurgito retrogrado nei seni piriformi",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Scala Endoscopica",
+            "yAxisLabel": "Grado",
+            "unit": "pt",
+            "series": [
+              {
+                "label": "FEES Anziana 93 aa",
+                "dataPoints": [
+                  { "x": "PAS Liquidi", "y": 1 },
+                  { "x": "PAS Semisolidi", "y": 1 },
+                  { "x": "Yale Vallecole", "y": 1 },
+                  { "x": "Yale Piriformi", "y": 2 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "CASO DI PERTINENZA GASTROENTEROLOGICA / ENDOSCOPICA (Caso Trabocchetto): Non bisogna confondere l'acalasia nell'anziano con una presbifagia orofaringea. Il trattamento risolutivo è gastroenterologico (iniezione endoscopica di tossina botulinica nel LES).",
+        "logopedicDiagnosis": "Disfagia esofagea da Acalasia ad esordio senile (93 anni) in diagnosi differenziale con presbifagia (Pertinenza Gastroenterologica prioritaria).",
+        "recommendedTreatmentPlan": [
+          "Invio prioritario al Gastroenterologo per trattamento endoscopico del LES (iniezione di tossina botulinica, scelta d'elezione nel grande anziano fragile)",
+          "Astenersi da manovre riabilitative faringee gravose (Shaker/Masako) inefficaci sulla muscolatura liscia del LES",
+          "Counselling posturale e comportamentale: pasti piccoli e frazionati, consistenze morbide/semiliquide calde e mantenimento del busto eretto per almeno 60-90 minuti dopo il pasto"
+        ],
+        "redFlags": [
+          "Grave perdita di peso in paziente di 93 anni con disfagia per solidi e liquidi",
+          "Mancato rilasciamento del LES con aspetto radiologico a becco d'uccello"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "39082045",
+        "subjectArea": "Deglutologia",
+        "difficulty": "Base",
+        "createdAt": "2026-11-16T21:12:27.303Z"
+      },
+      "patientProfile": {
+        "firstName": "C.",
+        "lastName": "R.",
+        "ageYears": 57,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Contabile bancario",
+        "referralSource": "Unità di Neurologia e Oftalmologia",
+        "chiefComplaint": "Ptosi palpebrale bilaterale e disfagia orofaringea progressiva ai solidi"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il paziente C.R., 57 anni, racconta che negli ultimi anni le sue palpebre superiori si sono progressivamente abbassate fino a coprire parte della pupilla (tanto da dover essere operato agli occhi) e contemporaneamente ha iniziato a fare sempre più fatica a mandare giù i cibi solidi e secchi, che restano fermi in gola costringendolo a deglutire molte volte.",
+          "perceivedImpactOnDailyLife": "Tempi del pasto molto lunghi, rinuncia a mangiare carne o pane fuori casa per paura di soffocare; racconta che anche sua madre dopo i 50 anni aveva avuto le palpebre cadenti e una grave disfagia.",
+          "mainConcerns": [
+            "Capire il legame tra l'abbassamento delle palpebre (ptosi), la storia familiare materna e la debolezza dei muscoli della gola",
+            "Scoprire quali consistenze alimentari e quali accorgimenti permettano di mangiare senza che il cibo resti bloccato in faringe",
+            "Sapere quali esercizi o sforzi siano da evitare per non affaticare ulteriormente la muscolatura durante il pasto"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Familiarità materna positiva per blefaroptosi, secchezza oculare e grave malnutrizione secondaria a disfagia in età adulta-avanzata. Pregresso intervento di correzione della ptosi palpebrale mediante sospensione al muscolo frontale con benderelle in silicone.",
+          "proximatePathologicalAnamnesis": "Uomo di 57 anni inviato a valutazione deglutologica per l'associazione clinica ad esordio tardivo (post-40 anni) di blefaroptosi bilaterale simmetrica e disfagia orofaringea progressiva prevalente per i cibi solidi e fibrosi.",
+          "comorbidities": [
+            "Miopatia ereditaria ad esordio tardivo con coinvolgimento oculofaringeo",
+            "Esiti di sospensione frontale bilaterale per blefaroptosi severa e pseudofachia bilaterale"
+          ],
+          "currentMedications": [
+            "Lacrime artificiali ad alta viscosità per protezione corneale",
+            "Integratori nutrizionali proteico-calorici"
+          ],
+          "clinicalExaminationSummary": "Valutazione Logopedica Bedside: facies miopatica con esiti di correzione chirurgica della ptosi; voce lievemente ipofonica e rinolalica per ipovalidità velare; escursione io-laringea ridotta; deglutizioni frazionate multiple (3-4 per singolo bolo semisolido) con sensazione di ristagno ipofaringeo e necessità di lavaggio con liquidi."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Manometria Faringo-Esofagea ad Alta Risoluzione (HRM)",
+          "clinicalInterpretation": "Quadro miopatico faringo-cricofaringeo: riduzione della spinta propulsiva faringea associata ad incompleto rilasciamento dello sfintere esofageo superiore per fibrosi/miopatia del cricofaringeo (pressione residua UES = 14.2 mmHg, v.n. < 12 mmHg).",
+          "normativeReference": "Pressione residua UES < 12 mmHg; Picco faringeo > 100 mmHg",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_0",
+            "uesMetrics": {
+              "restingPressureMmHg": 68,
+              "residualPressureMmHg": 14.2,
+              "relaxationDurationMs": 480
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 68 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 135, "mesopharyngealPressureMmHg": 45, "uesPressureMmHg": 40 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 80, "mesopharyngealPressureMmHg": 115, "uesPressureMmHg": 14.2 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 25, "mesopharyngealPressureMmHg": 60, "uesPressureMmHg": 52 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 18, "uesPressureMmHg": 72 }
+            ]
+          }
+        },
+        {
+          "examName": "FEES (Valutazione Endoscopica con Boli IDDSI 0, 4 e 6)",
+          "clinicalInterpretation": "Con solido (IDDSI 6) si osserva ristagno moderato bilaterale nelle vallecole e nei seni piriformi (Scala Yale 3/5) per debolezza della pompa faringea e resistenza cricofaringea, con rischio di spill-over post-deglutitorio (PAS 3). Con semisolido lubrificato (IDDSI 4) e doppia deglutizione il ristagno si riduce a tracce (Yale 1, PAS 1).",
+          "normativeReference": "PAS 1; Yale Pharyngeal Residue <= 1",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Consistenza IDDSI",
+            "yAxisLabel": "Grado Ristagno / PAS",
+            "unit": "Grado",
+            "series": [
+              {
+                "label": "Ristagno e PAS in OPMD",
+                "dataPoints": [
+                  { "x": "Yale Solido IDDSI 6", "y": 3 },
+                  { "x": "PAS Solido IDDSI 6", "y": 3 },
+                  { "x": "Yale Pureed IDDSI 4", "y": 1 },
+                  { "x": "PAS Pureed IDDSI 4", "y": 1 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Videofluoroscopia della Deglutizione (VFS Laterale)",
+          "clinicalInterpretation": "Presenza di barra cricofaringea posteriore prominente che riduce l'apertura antero-posteriore dell'UES; ridotta contrazione dei costrittori faringei.",
+          "normativeReference": "Assenza di barra cricofaringea; apertura UES completa",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro VFS",
+            "yAxisLabel": "Percentuale",
+            "unit": "%",
+            "series": [
+              {
+                "label": "Dinamica Faringo-UES",
+                "dataPoints": [
+                  { "x": "Costrizione Faringea", "y": 54 },
+                  { "x": "Apertura UES", "y": 62 },
+                  { "x": "Clearance 1° Atto", "y": 58 },
+                  { "x": "Clearance con Wash", "y": 92 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disfagia orofaringea miopatica da Distrofia Muscolare Oculofaringea (OPMD) con ipocontrattilità faringea e disfunzione di apertura cricofaringea.",
+        "recommendedTreatmentPlan": [
+          "Adattamento reologico della dieta a consistenze morbide, omogenee e ben lubrificate (IDDSI 4-5) con frazionamento dei pasti per prevenire l'affaticamento miopatico",
+          "Strategie di detersione faringea: doppia deglutizione ciclica e alternanza bolo semisolido / piccolo sorso liquido di lavaggio (liquid wash)",
+          "Divieto di esercizi di rinforzo muscolare massimale estenuanti; monitoraggio per eventuale miotomia o dilatazione cricofaringea nelle fasi avanzate"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "39280734",
+        "subjectArea": "Deglutologia",
+        "difficulty": "Avanzato",
+        "createdAt": "2026-11-16T21:12:27.818Z"
+      },
+      "patientProfile": {
+        "firstName": "D.",
+        "lastName": "M.",
+        "ageYears": 22,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Studente universitario di Economia",
+        "referralSource": "Chirurgia Vascolare e Gastroenterologia",
+        "chiefComplaint": "Disfagia ai solidi e dolore toracico in paziente con protesi dell'aorta toracica"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il paziente D.M., 22 anni, già sottoposto in passato a complessi interventi chirurgici di riparazione dell'aorta toracica, si è presentato per la comparsa di dolore toracico e difficoltà a mandare giù i cibi solidi, che sembrano fermarsi a metà del petto.",
+          "perceivedImpactOnDailyLife": "Preoccupazione acuta durante i pasti con cibi solidi per la sensazione di blocco retrosternale accompagnata da dolore toracico, con ansia legata alla sua storia cardio-vascolare.",
+          "mainConcerns": [
+            "Capire da cosa dipenda l'ostacolo al passaggio dei cibi solidi e se sia collegato ai pregressi interventi all'aorta",
+            "Valutare quale sia la priorità clinica e diagnostica in presenza di dolore toracico",
+            "Sapere come adattare in sicurezza l'alimentazione una volta escluse urgenze vascolari"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Paziente di 22 anni con storia chirurgica vascolare complessa per multipli interventi di riparazione dell'aorta toracica con posizionamento di protesi vascolare (graft aortico).",
+          "proximatePathologicalAnamnesis": "Giovane uomo di 22 anni giunto all'osservazione per disfagia selettiva ai solidi associata a dolore toracico retrosternale. L'imaging toracico e l'endoscopia digestiva superiore documentano un'impronta estrinseca pulsatile sulla parete dell'esofago toracico in corrispondenza del graft aortico, a mucosa esofagea integra.",
+          "comorbidities": [
+            "Esiti di ricostruzione chirurgica dell'aorta toracica con protesi vascolare (graft aortico)",
+            "Impronta estrinseca pulsatile sull'esofago toracico medio"
+          ],
+          "currentMedications": [
+            "Terapia antiaggregante e antipertensiva cardio-vascolare",
+            "Inibitori di pompa protonica"
+          ],
+          "clinicalExaminationSummary": "Esame obiettivo dei nervi cranici (V, VII, IX, X, XII) perfettamente integro; fase orale e fase faringea della deglutizione clinicamente normali, senza segni di penetrazione/aspirazione laringea. Presenza di dolore toracico e sensazione di arresto del bolo solido in sede retrosternale."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Manometria ad Alta Risoluzione (HRM) con Banda Pressoria Vascolare",
+          "clinicalInterpretation": "Riflesso deglutitorio orofaringeo conservato, ma presenza di una banda di alta pressione localizzata ed estrinseca (pressione residua/ostruzione a 24.5 mmHg con bolo solido IDDSI 7) in corrispondenza dell'impronta pulsatile del graft aortico.",
+          "normativeReference": "Assenza di bande pressorie vascolari estrinseche; UES residua < 12 mmHg",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_7",
+            "uesMetrics": {
+              "restingPressureMmHg": 68,
+              "residualPressureMmHg": 24.5,
+              "relaxationDurationMs": 310
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 68 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 135, "mesopharyngealPressureMmHg": 45, "uesPressureMmHg": 40 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 80, "mesopharyngealPressureMmHg": 115, "uesPressureMmHg": 24.5 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 25, "mesopharyngealPressureMmHg": 60, "uesPressureMmHg": 52 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 18, "uesPressureMmHg": 72 }
+            ]
+          }
+        },
+        {
+          "examName": "Angio-TC Toracica ed Endoscopia (EGDS) per Compressione Estrinseca",
+          "clinicalInterpretation": "Riduzione del calibro luminale esofageo per compressione ab estrinseco da parte della protesi aortica; mucosa esofagea integra senza lesioni intrinseche.",
+          "normativeReference": "Assenza di impronte vascolari compressive sull'esofago",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Consistenza Bolo",
+            "yAxisLabel": "Tempo di Transito Esofageo",
+            "unit": "sec",
+            "series": [
+              {
+                "label": "Transito attraverso Compressione Aortica",
+                "dataPoints": [
+                  { "x": "Liquido IDDSI 0", "y": 5 },
+                  { "x": "Pureed IDDSI 4", "y": 8 },
+                  { "x": "Morbido IDDSI 6", "y": 16 },
+                  { "x": "Solido IDDSI 7", "y": 29 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "FEES (Esclusione di Disfagia Orofaringea Associata)",
+          "clinicalInterpretation": "Normale motilità cordale e faringea post-chirurgia toracica (esclusa lesione iatrogena del nervo laringeo ricorrente sinistro nello scavo aortico); PAS 1.",
+          "normativeReference": "PAS 1; motilità cordale simmetrica",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro FEES",
+            "yAxisLabel": "Score",
+            "unit": "pt",
+            "series": [
+              {
+                "label": "Integrità Laringo-Faringea",
+                "dataPoints": [
+                  { "x": "PAS Liquidi", "y": 1 },
+                  { "x": "PAS Solidi", "y": 1 },
+                  { "x": "Yale Vallecole", "y": 1 },
+                  { "x": "Yale Piriformi", "y": 1 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "CASO DI PERTINENZA CHIRURGICA VASCOLARE / GASTROENTEROLOGICA (Caso Trabocchetto con Red Flags): La disfagia aortica accompagnata da dolore toracico in paziente con protesi aortica richiede prioritariamente la valutazione angio-TC e chirurgica vascolare per escludere pseudoaneurismi o fistole aorto-esofagee; il supporto dietetico conservativo avviene solo su indicazione specialistica.",
+        "logopedicDiagnosis": "Disfagia meccanica esofagea ab estrinseco (Disfagia Aortica da graft aortico toracico) — Priorità Chirurgica Vascolare.",
+        "recommendedTreatmentPlan": [
+          "Inquadramento prioritario in Chirurgia Vascolare e Gastroenterologia per escludere complicanze del graft aortico",
+          "Gestione dietetica conservativa (su indicazione medica): pasti piccoli e frequenti con consistenze morbide/semisolide ben lubrificate evitando boli solidi voluminosi (IDDSI 7)",
+          "Astenersi da manovre di spinta o forzatura meccanica"
+        ],
+        "redFlags": [
+          "Dolore toracico associato a disfagia in paziente pregressamente operato all'aorta toracica",
+          "Compressione vascolare estrinseca dell'esofago"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "34522538",
+        "subjectArea": "Diagnostica",
+        "difficulty": "Avanzato",
+        "createdAt": "2026-11-16T21:12:30.570Z"
+      },
+      "patientProfile": {
+        "firstName": "R.",
+        "lastName": "S.",
+        "ageYears": 48,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Tecnico di laboratorio",
+        "referralSource": "Unità di Neurologia Sub-Intensiva",
+        "chiefComplaint": "Diplegia facciale bilaterale acuta, disartria flaccida ed atassia post-infettiva"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il paziente R.S., 48 anni, è stato ricoverato in Neurologia perché nel giro di pochi giorni non riusciva più a muovere i muscoli del viso da entrambi i lati (impossibilità di chiudere gli occhi, sorridere o trattenere l'acqua tra le labbra), con difficoltà a scandire le parole, visione doppia e instabilità nel camminare.",
+          "perceivedImpactOnDailyLife": "Viso immobile e inespressivo (diplegia facciale), fuoriuscita dei liquidi dalle labbra quando prova a bere e parole poco chiare per l'impossibilità di pronunciare le consonanti labiali (/p/, /b/, /m/).",
+          "mainConcerns": [
+            "Recuperare la chiusura delle labbra per bere senza perdere liquido e pronunciare chiaramente le parole",
+            "Proteggere gli occhi che non si chiudono completamente (lagoftalmo bilaterale) ed evitare movimenti involontari anomali durante il recupero",
+            "Capire quali esercizi facciali e articolatori siano sicuri e quali stimolazioni siano invece da evitare"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Paziente di 48 anni senza pregresse patologie neurologiche; infezione respiratoria paucisintomatica da SARS-CoV-2 nei giorni precedenti l'esordio neurologico.",
+          "proximatePathologicalAnamnesis": "Uomo di 48 anni giunto per paralisi facciale periferica bilaterale ad esordio acuto (VII n.c. bilaterale), disartria flaccida, oftalmoplegia ed atassia della marcia. TC encefalo negativa per lesioni ischemiche o emorragiche; rachicentesi diagnostica con riscontro di dissociazione albumino-citologica nel liquor cefalorachidiano. Avviata terapia con Immunoglobuline endovena (IVIG) e richiesta valutazione riabilitativa logopedica.",
+          "comorbidities": [
+            "Poliradicoloneuropatia cranica acuta post-infettiva in trattamento neurologico",
+            "Diplegia facciale periferica (paralisi bilaterale del VII n.c.) con lagoftalmo",
+            "Disartria flaccida prevalentemente bilabiale/labiodentale e deficit di continenza orale anteriore"
+          ],
+          "currentMedications": [
+            "Immunoglobuline endovena ad alte dosi (IVIG, ciclo di 5 giorni)",
+            "Pomata oftalmica lubrificante e bendaggio protettivo notturno per lagoftalmo bilaterale"
+          ],
+          "clinicalExaminationSummary": "Bilancio Nervi Cranici: paralisi periferica bilaterale del VII n.c. (House-Brackmann grado V/VI bilaterale: abolizione del corrugamento frontale, lagoftalmo con segno di Bell bilaterale, spianamento dei solchi naso-genieni e insufficienza completa dello sfintere orbicolare delle labbra). Disartria flaccida con grave distorsione/omissione dei fonemi bilabiali (/p/, /b/, /m/) e labiodentali (/f/, /v/). Incontinenza labiale anteriore (drooling) ai liquidi con fase faringea conservata."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Potenziali Evocati del Tronco Encefalico (ABR) & Conduzione Nervosa Cranica",
+          "clinicalInterpretation": "Allungamento delle latenze di conduzione per sofferenza demielinizzante radicolare/troncoencefalica (OD Onda V a 6.45 ms con interpicco I-V prolungato a 4.83 ms; OS 4.00 ms), associato a marcata riduzione d'ampiezza del potenziale motorio del nervo facciale bilaterale all'ENG.",
+          "normativeReference": "Onda V @ 80 dB nHL < 5.8 ms; Interpicco I-V <= 4.2 ms",
+          "graphicalData": {
+            "type": "ABR",
+            "rightEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.62,
+                "waveIII_ms": 3.88,
+                "waveV_ms": 6.45,
+                "interpeakI_III_ms": 2.26,
+                "interpeakIII_V_ms": 2.57,
+                "interpeakI_V_ms": 4.83
+              },
+              {
+                "intensityDbNHL": 60,
+                "waveI_ms": 1.95,
+                "waveIII_ms": 4.25,
+                "waveV_ms": 6.85,
+                "interpeakI_III_ms": 2.3,
+                "interpeakIII_V_ms": 2.6,
+                "interpeakI_V_ms": 4.9
+              }
+            ],
+            "leftEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.58,
+                "waveIII_ms": 3.72,
+                "waveV_ms": 5.58,
+                "interpeakI_III_ms": 2.14,
+                "interpeakIII_V_ms": 1.86,
+                "interpeakI_V_ms": 4.0
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Analisi Acustica dell'Eloquio e Intelligibilità Articolatoria",
+          "clinicalInterpretation": "Riduzione della pendenza delle transizioni formantiche di F2 per i fonemi bilabiali (/p, b, m/) e riduzione dell'intelligibilità verbale al 68% in fase acuta (con recupero fino al 94% al follow-up a 30 giorni).",
+          "normativeReference": "Intelligibilità verbale > 95%; regolare occlusione acustica bilabiale",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 132,
+            "jitterPercent": 1.35,
+            "shimmerPercent": 4.4,
+            "hnrDb": 17.5,
+            "formantsHz": {
+              "f1": 490,
+              "f2": 1320,
+              "f3": 2450
+            },
+            "pitchContour": [
+              { "timeSec": 0, "f0Hz": 130, "intensityDb": 64 },
+              { "timeSec": 0.5, "f0Hz": 128, "intensityDb": 62 },
+              { "timeSec": 1.0, "f0Hz": 135, "intensityDb": 65 },
+              { "timeSec": 1.5, "f0Hz": 126, "intensityDb": 61 },
+              { "timeSec": 2.0, "f0Hz": 132, "intensityDb": 64 }
+            ]
+          }
+        },
+        {
+          "examName": "Valutazione Funzionale Nervo Facciale (Sunnybrook Facial Grading System)",
+          "clinicalInterpretation": "Grave deficit simmetrico di escursione volontaria del VII n.c. al ricovero (Sunnybrook 18/100) con netto recupero a 4 settimane (Sunnybrook 78/100) senza sincinesie.",
+          "normativeReference": "Sunnybrook Facial Grading Score: 100/100 (Normale)",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Indicatore Clinico",
+            "yAxisLabel": "Punteggio %",
+            "unit": "%",
+            "series": [
+              {
+                "label": "Recupero Funzionale MFS",
+                "dataPoints": [
+                  { "x": "Sunnybrook T0", "y": 18 },
+                  { "x": "Sunnybrook T30", "y": 78 },
+                  { "x": "Intelligibilità T0", "y": 68 },
+                  { "x": "Intelligibilità T30", "y": 94 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": "Paziente già sottoposto a rachicentesi diagnostica e terapia medica con Immunoglobuline endovena (IVIG) in reparto neurologico; indicata presa in carico riabilitativa logopedica precoce per la diplegia facciale e la disartria.",
+        "logopedicDiagnosis": "Disartria flaccida e deficit del sigillo labiale anteriore da diplegia facciale periferica (VII n.c. bilaterale) in Sindrome di Miller-Fisher.",
+        "recommendedTreatmentPlan": [
+          "Rieducazione neuromotoria mimica del VII n.c. (massaggio trofico passivo, facilitazioni propriocettive simmetriche allo specchio evitando contrazioni massimali ed elettrostimolazione per prevenire sincinesie)",
+          "Training articolatorio per il ripristino dei fonemi bilabiali (/p, b, m/) e labiodentali (/f, v/) e rallentamento della velocità d'eloquio",
+          "Compensi per la continenza labiale anteriore ai liquidi (uso di bicchiere sagomato/addensamento lieve temporaneo ed esercizi di tenuta dell'orbicolare orale)"
+        ],
+        "redFlags": [
+          "Monitoraggio neurologico della capacità vitale respiratoria e del riflesso faringeo nella fase acuta di Guillain-Barré / Miller-Fisher"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "39703284",
+        "subjectArea": "Diagnostica",
+        "difficulty": "Intermedio",
+        "createdAt": "2026-11-16T21:12:31.385Z"
+      },
+      "patientProfile": {
+        "firstName": "S.",
+        "lastName": "G.",
+        "ageYears": 8,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Alunna di scuola primaria (3ª elementare, 8 anni)",
+        "referralSource": "Pediatria e Neurologia Pediatrica",
+        "chiefComplaint": "Rinolalia aperta ad esordio acuto e rigurgito nasale ai liquidi in bambina di 8 anni"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "I genitori di S.G., una bambina sana di 8 anni, raccontano che pochi giorni dopo un leggero raffreddore la piccola si è svegliata dicendo 'la mia voce ha un suono strano': la voce è diventata improvvisamente molto nasale e quando beve l'acqua o il latte una parte le esce dal naso.",
+          "perceivedImpactOnDailyLife": "Imbarazzo a parlare in classe per il timbro fortemente nasale e timore di bere a mensa per la fuoriuscita di liquido dal naso.",
+          "mainConcerns": [
+            "Capire perché metà del palato molle abbia smesso improvvisamente di sollevarsi dopo l'episodio infettivo",
+            "Evitare che i liquidi risalgano nel naso durante i pasti mentre il funzionamento del velo recupera",
+            "Impostare esercizi logopedici mirati per riattivare la chiusura velofaringea e migliorare la chiarezza dei suoni orali"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Bambina di 8 anni in pieno benessere anamnestico; assenza di schisi palatina o sottomucosa, nessun intervento di adenotonsillectomia recente. Lieve episodio infettivo delle alte vie respiratorie 1 settimana prima.",
+          "proximatePathologicalAnamnesis": "Bambina di 8 anni giunta per esordio acuto di alterazione del timbro vocale (ipernasalità improvvisa) e rigurgito nasale ai liquidi. L'esame obiettivo e la rinofaringoscopia evidenziano una paralisi monolaterale isolata del velo palatino senza altri deficit dei nervi cranici; RM encefalo e tronco encefalico negativa per lesioni espansive o demielinizzanti centrali.",
+          "comorbidities": [
+            "Deficit acuto post-infettivo dell'elevazione velare monolaterale",
+            "Fuga aerea nasale in fonazione e rigurgito nasale ai liquidi"
+          ],
+          "currentMedications": [
+            "Prednisolone orale a breve termine (7 giorni)"
+          ],
+          "clinicalExaminationSummary": "Ispezione del cavo orale e dell'orofaringe: in fonazione della vocale /a/ si osserva emivelo palatino paralizzato con stiramento dell'ugola e della parete posteriore verso il lato sano ('segno della tendina'). Prova dello specchietto di Glatzel: marcato appannamento nasale simmetrico durante l'emissione di fonemi orali occlusivi (/p, t, k/) e fricativi (/s, f/), con differenza tra frase orale ('la pipa di papà') a narici aperte vs narici chiuse (Segno di Gutzmann positivo)."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Manometria Faringo-Esofagea ad Alta Risoluzione (HRM — Studio Chiusura Velofaringea)",
+          "clinicalInterpretation": "Riduzione selettiva del picco pressorio di chiusura dello sfintere velofaringeo in deglutizione e fonazione per paresi unilaterale del muscolo elevatore del velo palatino, con normale rilassamento dello sfintere esofageo superiore (UES residua 8.2 mmHg).",
+          "normativeReference": "Pressione di chiusura velofaringea > 100 mmHg; UES residua < 10 mmHg",
+          "graphicalData": {
+            "type": "HRM",
+            "bolusConsistency": "IDDSI_0",
+            "uesMetrics": {
+              "restingPressureMmHg": 62,
+              "residualPressureMmHg": 8.2,
+              "relaxationDurationMs": 490
+            },
+            "pressureTrace": [
+              { "timeMs": 0, "velopharyngealPressureMmHg": 10, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 62 },
+              { "timeMs": 200, "velopharyngealPressureMmHg": 48, "mesopharyngealPressureMmHg": 55, "uesPressureMmHg": 28 },
+              { "timeMs": 400, "velopharyngealPressureMmHg": 42, "mesopharyngealPressureMmHg": 112, "uesPressureMmHg": 8.2 },
+              { "timeMs": 600, "velopharyngealPressureMmHg": 18, "mesopharyngealPressureMmHg": 50, "uesPressureMmHg": 48 },
+              { "timeMs": 800, "velopharyngealPressureMmHg": 10, "mesopharyngealPressureMmHg": 14, "uesPressureMmHg": 64 }
+            ]
+          }
+        },
+        {
+          "examName": "Nasometria Acustica (% Nasalance su Frasi Orali vs Nasali) e Rinofibroscopia",
+          "clinicalInterpretation": "Punteggio di Nasalance patologicamente elevato (48%, con picco del 52% sulle occlusive /p, t, k/) durante la lettura di frasi composte esclusivamente da fonemi orali per fuga d'aria nasale attraverso il gap velofaringeo unilaterale (con riduzione al 12% al controllo a 30 giorni).",
+          "normativeReference": "Nasalance su frasi orali < 15%; Chiusura velofaringea completa in rinofibroscopia",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Test Nasometrico",
+            "yAxisLabel": "Nasalance %",
+            "unit": "%",
+            "series": [
+              {
+                "label": "Nasalance Esordio vs 4 Settimane",
+                "dataPoints": [
+                  { "x": "Frasi Orali T0", "y": 48 },
+                  { "x": "Occlusive /p,t,k/ T0", "y": 52 },
+                  { "x": "Frasi Orali T30", "y": 12 },
+                  { "x": "Occlusive T30", "y": 10 }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Potenziali Evocati del Tronco Encefalico (ABR di Esclusione Troncoencefalica)",
+          "clinicalInterpretation": "Normalità assoluta delle latenze delle onde I, III e V e degli intervalli interpicco I-III e I-V bilateralmente (OD 4.13 ms, OS 4.00 ms), in accordo con la RM encefalo negativa per patologia intrinseca del tronco encefalico.",
+          "normativeReference": "Onda V @ 80 dB nHL < 5.8 ms; Interpicco I-V <= 4.2 ms",
+          "graphicalData": {
+            "type": "ABR",
+            "rightEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.62,
+                "waveIII_ms": 3.88,
+                "waveV_ms": 5.75,
+                "interpeakI_III_ms": 2.26,
+                "interpeakIII_V_ms": 1.87,
+                "interpeakI_V_ms": 4.13
+              }
+            ],
+            "leftEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.58,
+                "waveIII_ms": 3.72,
+                "waveV_ms": 5.58,
+                "interpeakI_III_ms": 2.14,
+                "interpeakIII_V_ms": 1.86,
+                "interpeakI_V_ms": 4.0
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Insufficienza velofaringea (VPI) acuta idiopatica post-virale in età pediatrica con rinolalia aperta (ipernasalità) e rigurgito nasale ai liquidi.",
+        "recommendedTreatmentPlan": [
+          "Training di riattivazione dello sfintere velofaringeo tramite impostazione di consonanti ad alta pressione intraorale (/p/, /t/, /k/, /s/) con feedback visivo (specchietto di Glatzel / scappamento aereo) e uditivo (prova di Gutzmann)",
+          "Strategie alimentari temporanee per azzerare il rigurgito nasale: postura del busto ben eretta a 90° ed assunzione di sorsi piccoli non gassati",
+          "Evitare esercizi di soffio non fonatorio eccessivo che favoriscono smorfie di compenso delle ali nasali"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "pmid": "39253659",
+        "subjectArea": "Diagnostica",
+        "difficulty": "Base",
+        "createdAt": "2026-11-16T21:12:32.205Z"
+      },
+      "patientProfile": {
+        "firstName": "M.",
+        "lastName": "F.",
+        "ageYears": 34,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Impiegato amministrativo",
+        "referralSource": "Epatologia, Neurologia e Ortopedia",
+        "chiefComplaint": "Disartria mista persistente in paziente con Morbo di Wilson"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il paziente M.F., 34 anni, affetto da Morbo di Wilson (accumulo genetico di rame nel fegato e nei gangli della base del cervello) in terapia chelante di mantenimento, è stato inviato in logopedia perché continua ad avere una pronuncia biascicata, monotona e rallentata che rende difficile farsi capire al telefono e sul lavoro.",
+          "perceivedImpactOnDailyLife": "Frustrazione comunicativa nelle relazioni sociali e lavorative: quando è stanco le sillabe si fondono tra loro, la voce perde intonazione e le frasi risultano impastate.",
+          "mainConcerns": [
+            "Scandire con chiarezza le consonanti evitando che le parole risultino biascicate e poco intelligibili",
+            "Migliorare la prosodia, il ritmo e la velocità dell'eloquio nelle conversazioni quotidiane",
+            "Monitorare anche la sicurezza della fase orale della deglutizione legata alla rigidità extrapiramidale"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Diagnosi genetica e biochimica di Morbo di Wilson (mutazione autosomica recessiva del gene ATP7B sul cromosoma 13 con accumulo di rame epatico e lenticolare/extrapiramidale); anello di Kayser-Fleischer corneale pregresso.",
+          "proximatePathologicalAnamnesis": "Uomo di 34 anni con Morbo di Wilson in terapia chelante di mantenimento (escrezione urinaria di rame nelle 24h stabilizzata nel range di norma), inviato a valutazione logopedica per persistente disartria con imprecisione articolatoria e monotonia prosodica.",
+          "comorbidities": [
+            "Degenerazione epatolenticolare (Morbo di Wilson, mutazione ATP7B)",
+            "Disartria persistente con rallentamento articolatorio e prosodico",
+            "Esiti di exeresi chirurgica di condromatosi sinoviale"
+          ],
+          "currentMedications": [
+            "D-Penicillamina e Trientine (chelanti del rame)",
+            "Zinco acetato (inibitore dell'assorbimento intestinale del rame)"
+          ],
+          "clinicalExaminationSummary": "Bilancio Logopedico della Disartria: ipomimia facciale extrapiramidale, bradicinesia e ridotta ampiezza dei movimenti alternati rapidi oro-linguali (diadococinesia articolatoria rallentata e irregolare su /pa-ta-ka/ = 3.2 sillabe/sec, v.n. > 6/sec). Eloquio caratterizzato da imprecisione consonantica, monopitch, monoloudness e ridotta escursione mandibolare."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Analisi Acustica dell'Eloquio, Prosodia e Diadococinesia (/pa-ta-ka/)",
+          "clinicalInterpretation": "Marcato appiattimento del contour di frequenza fondamentale (monopitch attorno a 122 Hz con escursione prosodica ridotta), centralizzazione del triangolo vocalico formantico (F1/F2) e rallentamento della velocità di articolazione diadococinetica.",
+          "normativeReference": "Diadococinesia /pa-ta-ka/ > 6 sill/s; regolare variabilità prosodica F0",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 122,
+            "jitterPercent": 1.48,
+            "shimmerPercent": 4.6,
+            "hnrDb": 15.8,
+            "formantsHz": {
+              "f1": 480,
+              "f2": 1390,
+              "f3": 2420
+            },
+            "pitchContour": [
+              { "timeSec": 0, "f0Hz": 121, "intensityDb": 62 },
+              { "timeSec": 0.5, "f0Hz": 123, "intensityDb": 61 },
+              { "timeSec": 1.0, "f0Hz": 122, "intensityDb": 62 },
+              { "timeSec": 1.5, "f0Hz": 120, "intensityDb": 60 },
+              { "timeSec": 2.0, "f0Hz": 122, "intensityDb": 61 }
+            ]
+          }
+        },
+        {
+          "examName": "Potenziali Evocati Acustici del Tronco Encefalico (ABR di Monitoraggio Neurologico)",
+          "clinicalInterpretation": "Conduzione del tronco encefalico conservata con onde I, III e V ben definite (interpicco I-V OD: 4.13 ms; OS: 4.00 ms) grazie all'efficace terapia chelante del rame.",
+          "normativeReference": "Onda V @ 80 dB nHL < 5.8 ms; Interpicco I-V <= 4.2 ms",
+          "graphicalData": {
+            "type": "ABR",
+            "rightEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.62,
+                "waveIII_ms": 3.88,
+                "waveV_ms": 5.75,
+                "interpeakI_III_ms": 2.26,
+                "interpeakIII_V_ms": 1.87,
+                "interpeakI_V_ms": 4.13
+              }
+            ],
+            "leftEar": [
+              {
+                "intensityDbNHL": 80,
+                "waveI_ms": 1.58,
+                "waveIII_ms": 3.72,
+                "waveV_ms": 5.58,
+                "interpeakI_III_ms": 2.14,
+                "interpeakIII_V_ms": 1.86,
+                "interpeakI_V_ms": 4.0
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Bilancio Articolatorio Robertson / Intelligibilità Verbale",
+          "clinicalInterpretation": "Riduzione della velocità diadococinetica (/pa-ta-ka/) e dell'ampiezza articolatoria per rigidità-bradicinesia lenticolare, con intelligibilità frasale al 76%.",
+          "normativeReference": "Intelligibilità > 95%; Diadococinesia >= 6 sillabe/s",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Dominio Disartrico",
+            "yAxisLabel": "Performance %",
+            "unit": "%",
+            "series": [
+              {
+                "label": "Profilo Disartria nel Morbo di Wilson",
+                "dataPoints": [
+                  { "x": "Diadococinesia", "y": 54 },
+                  { "x": "Precisione Cons.", "y": 68 },
+                  { "x": "Prosodia / F0", "y": 62 },
+                  { "x": "Intelligibilità", "y": 76 }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disartria mista (ipocinetica-atassica-spastica) persistente secondaria a degenerazione epatolenticolare (Morbo di Wilson) in fase metabolicamente stabilizzata.",
+        "recommendedTreatmentPlan": [
+          "Training di iper-articolazione (Over-articulation / Clear Speech) per ampliare l'escursione mandibolare e linguale contrastando la bradicinesia dei gangli della base",
+          "Controllo del ritmo dell'eloquio (Pacing Board / scanditura sillabica ritmica) ed esercizi di variazione prosodica e d'intensità vocale",
+          "Esercizi di coordinazione pneumo-fono-articolatoria e monitoraggio periodico della fase orale della deglutizione"
+        ],
+        "redFlags": []
+      }
+    }
+  ]
+}

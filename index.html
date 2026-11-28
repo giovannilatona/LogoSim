@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>LogoSim</title>
+  <!-- LogoSim Official Favicon -->
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <!-- Foglio di Stile Principale -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<!-- Top Header (Attivo all'interno del Simulatore e delle Statistiche) -->
+  <header class="app-header" style="display: none;">
+    <div class="brand-group" style="cursor: default;" title="LogoSim">
+      <div class="brand-logo" title="LogoSim">LS</div>
+      <div class="brand-title">
+        <h1 style="margin:0;font-size:1.02rem;font-weight:800;color:#fff;">LogoSim</h1>
+      </div>
+    </div>
+
+    <!-- Selettore Navigazione Centrale a Tendina per Mobile -->
+    <div class="mobile-nav-selector" id="mobileNavSelector">
+      <button type="button" class="mobile-nav-trigger" id="btnMobileNavDropdown" aria-haspopup="true" aria-expanded="false">
+        <span class="mobile-nav-icon" id="mobileNavActiveIcon">🩺</span>
+        <span class="mobile-nav-label" id="mobileNavActiveLabel">Simulatore</span>
+        <span class="mobile-nav-arrow">▾</span>
+      </button>
+      <div class="mobile-nav-dropdown-menu" id="mobileNavDropdownMenu">
+        <button type="button" class="mobile-nav-item active" data-view="simulator">
+          <span class="item-icon">🩺</span> <span>Simulatore</span>
+        </button>
+        <button type="button" class="mobile-nav-item" data-view="stats">
+          <span class="item-icon">📊</span> <span>Statistiche</span>
+        </button>
+        <button type="button" class="mobile-nav-item" data-view="repository">
+          <span class="item-icon">📖</span> <span>Repository</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Top Navigation Tabs (Simulatore vs Statistiche vs Repository) -->
+    <nav class="view-nav-tabs">
+      <button type="button" class="view-nav-btn active" id="navBtnSimulator">
+        🩺 Simulatore Clinico
+      </button>
+      <button type="button" class="view-nav-btn" id="navBtnStats">
+        📊 Statistiche
+      </button>
+      <button type="button" class="view-nav-btn" id="navBtnRepository">
+        📖 Repository
+      </button>
+    </nav>
+
+    <div class="header-actions">
+      <div class="header-actions-row">
+        <!-- Pulsante Configura la Sessione (riapre la schermata di setup e selezione casi) -->
+        <button class="btn btn-secondary btn-sm btn-random-case" id="btnConfigSession" title="Torna alla configurazione e scelta casi" style="display: none;">
+          <span>⚙️</span>
+          <span class="btn-config-label btn-label-long">Configura la Sessione</span>
+          <span class="btn-label-short" style="display: none;">Configura</span>
+        </button>
+
+        <button type="button" class="btn btn-secondary btn-sm" id="btnOpenReportIssueModal" title="Segnala un problema" onclick="openReportIssueModal()">
+          <span>⚠️</span>
+          <span class="btn-report-label btn-label-text">Segnala un problema</span>
+        </button>
+      </div>
+
+      <div class="header-actions-row">
+        <button type="button" class="btn btn-secondary btn-sm" id="btnToggleEnvHeader" title="Passa tra Modalità Demo (casi precaricati) e Modalità Reale (12 casi estratti da PubMed)">
+          <span id="envHeaderStatusDot" style="width:8px;height:8px;border-radius:999px;background:#34d399;display:inline-block;"></span>
+          <span id="envHeaderLabel" class="btn-label-text">Modalità: Reale (PubMed)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tendina Orizzontale Sotto Header: Torna in Cima -->
+    <button type="button" id="btnBackToTopTag" class="back-to-top-tag" title="Torna in cima alla pagina" aria-label="Torna in cima alla pagina">
+      <span>↑</span>
+      <span>Torna in cima</span>
+    </button>
+  </header>
+<div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+<!-- ========================================================================= -->
+  <!-- SEZIONE HOME & GUIDA INTRODUTTIVA LOGOSIM (PAGINA PRINCIPALE)             -->
+  <!-- ========================================================================= -->
+  <section class="home-main-view" id="homeMainView">
+    <div class="home-container">
+      <!-- Hero Header Centrato e Spazioso con Tasto Segnala un problema in Alto a Destra -->
+      <header class="home-glass-card home-hero-header">
+        <button type="button" class="btn btn-secondary btn-sm home-report-topright" id="btnOpenReportIssueModalHome" title="Segnala un problema" onclick="openReportIssueModal()">
+          ⚠️ <span class="btn-report-label">Segnala un problema</span>
+        </button>
+        <div class="home-hero-glow-1"></div>
+        <div class="home-hero-glow-2"></div>
+        <div style="position: relative; z-index: 2;">
+          <div class="home-hero-logo">LS</div>
+          <h1 class="home-hero-title">
+            <span class="home-gradient-text">LogoSim</span>
+          </h1>
+          <p class="home-hero-subtitle">Simulatore Clinico Logopedico</p>
+        </div>
+      </header>
+
+      <!-- Card Introduttiva Accogliente (Centrata) -->
+      <div class="home-glass-card home-welcome-card">
+        <h2 class="home-welcome-title">Benvenuto in LogoSim: la palestra clinica per studenti di Logopedia</h2>
+        <p class="home-welcome-desc">
+          Uno spazio pratico dove allenare il ragionamento clinico su casi reali: analizzi cartelle ed esami strumentali, rispondi ai quesiti e ricevi subito un feedback formativo e personalizzato dal Tutor.
+        </p>
+      </div>
+      <!-- Sezione: Strumenti e Funzionalità del Simulatore -->
+      <div>
+        <h3 class="home-section-heading">
+          <span>🧰</span>
+          <span>Cosa Offre il Simulatore</span>
+        </h3>
+        <div class="home-features-grid">
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">🗂️</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #38bdf8;">Database dei Casi Clinici</h4>
+              <p class="home-flow-desc">
+                Casi clinici reali filtrabili per materia, esame strumentale e 3 livelli curati (Base, Intermedio, Avanzato) con suggerimenti didattici opzionali. Scegli su cosa allenarti o estrai un caso a sorpresa.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">⚡</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #34d399;">Definizioni Lampo</h4>
+              <p class="home-flow-desc">
+                Dubbi su un acronimo, una manovra o una scala diagnostica? Passa il cursore sui termini evidenziati nella cartella per aprire la spiegazione rapida e il rimando diretto alla scheda di Teoria.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">📖</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #a5b4fc;">Repository &amp; Teoria Clinica</h4>
+              <p class="home-flow-desc">
+                Oltre alle definizioni sbloccate dai casi svolti, include la Knowledge Base di Teoria con schede cliniche strutturate (valori soglia, esami, glossario) collegate alle correzioni tramite i bottoni <em>"Ripassa in Teoria"</em>.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">📊</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #fbbf24;">Pagina Statistiche &amp; Guida allo Studio</h4>
+              <p class="home-flow-desc">
+                Monitora i tuoi progressi nel tempo: scopri subito i tuoi punti di forza, dove affinare il ragionamento e consulta i consigli su misura del Tutor per i prossimi casi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sezione: Come si Sviluppa la Valutazione di un Caso -->
+      <div>
+        <h3 class="home-section-heading">
+          <span>🧭</span>
+          <span>Come si Sviluppa la Valutazione di un Caso</span>
+        </h3>
+        <div class="home-tri-grid">
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">📋</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #38bdf8;">Consultazione della Cartella</h4>
+              <p class="home-flow-desc">
+                Parti dall'anamnesi e dai test al letto del paziente. Poi esamina i tracciati strumentali (FEES, VFS, audiometria, manometria), sia in sintesi didattica sia in referto originale.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">✍️</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #818cf8;">Inquadramento e Ragionamento</h4>
+              <p class="home-flow-desc">
+                Rispondi ai quesiti su fisiopatologia, referti e trattamento. Attenzione ai casi trabocchetto: prima di procedere, verifica sempre che non ci siano priorità mediche o chirurgiche urgenti.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-glass-card home-flow-card">
+            <span class="home-flow-icon">⚖️</span>
+            <div>
+              <h4 class="home-flow-title" style="color: #34d399;">Debriefing e Formulazione</h4>
+              <p class="home-flow-desc">
+                Ricevi subito un'analisi del tuo ragionamento e scopri la formulazione clinica ideale, per abituarti al linguaggio tecnico richiesto nei tirocini e in reparto.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sezione: Il Metodo di Valutazione del Tutor -->
+      <div>
+        <h3 class="home-section-heading">
+          <span>💡</span>
+          <span>Il Metodo di Valutazione del Tutor</span>
+        </h3>
+        <div class="home-glass-card home-method-box">
+          <p class="home-method-intro">
+            Niente quiz a crocette: il Tutor premia la logica clinica, le relazioni di causa-effetto e la capacità di ragionare sul paziente.
+          </p>
+          <div class="home-bi-grid">
+            <div class="home-criterion-card">
+              <span class="home-criterion-icon">🧠</span>
+              <div>
+                <strong class="home-criterion-title" style="color: #38bdf8;">Valutazione della Sostanza Clinica</strong>
+                <p class="home-criterion-desc">
+                  Il motore verifica i concetti clinici chiave, segnala eventuali errori specifici e suggerisce subito le schede di Teoria da ripassare sui punti mancati, mostrandoti come esprimerli nel linguaggio specialistico.
+                </p>
+              </div>
+            </div>
+
+            <div class="home-criterion-card">
+              <span class="home-criterion-icon">🔬</span>
+              <div>
+                <strong class="home-criterion-title" style="color: #818cf8;">Integrazione Anatomo-Strumentale</strong>
+                <p class="home-criterion-desc">
+                  Collega i sintomi osservati ai nervi cranici e ai dati oggettivi degli esami (score PAS, residuo Yale, curve audiometriche o pressioni manometriche).
+                </p>
+              </div>
+            </div>
+
+            <div class="home-criterion-card">
+              <span class="home-criterion-icon">🚨</span>
+              <div>
+                <strong class="home-criterion-title" style="color: #fbbf24;">Sensibilità Deontologica e Red Flags</strong>
+                <p class="home-criterion-desc">
+                  Un buon clinico sa quando fermarsi: impara a riconoscere i campanelli d'allarme che richiedono un rinvio tempestivo al medico o allo specialista chirurgico.
+                </p>
+              </div>
+            </div>
+
+            <div class="home-criterion-card">
+              <span class="home-criterion-icon">📚</span>
+              <div>
+                <strong class="home-criterion-title" style="color: #34d399;">Evoluzione Verso il Lessico Scientifico</strong>
+                <p class="home-criterion-desc">
+                  Confronta la tua risposta con la dicitura ospedaliera ufficiale: imparerai a redigere formulazioni cliniche precise, rigorose ed efficaci.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sezione Invito al Simulatore -->
+      <div class="home-glass-card home-cta-card">
+        <h3 class="home-cta-title">Pronto a iniziare la simulazione?</h3>
+        <p class="home-cta-desc">
+          Scegli un caso, esamina gli esami strumentali e confrontati subito con i riscontri del Tutor Clinico.
+        </p>
+        <div style="display: flex; justify-content: center; padding-top: 0.5rem;">
+          <button type="button" class="home-cta-btn" id="btnStartSimulationFromHome" onclick="startSimulationFromHome()">
+            <span>🩺 Accedi al Simulatore Clinico</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- Main 2-Column Container (Simulatore) -->
+  <main id="simulatorMainView" style="display:none;">
+    <!-- FASE 1: Setup & Selezione Caso (Lobby di Configurazione) -->
+    <section class="simulator-setup-view" id="simulatorSetupView" style="display:none;">
+      <div class="setup-view-container">
+        <!-- Banner Introduttivo di Configurazione con Tasto Estrazione Allineato -->
+        <div class="setup-header-banner">
+          <div>
+            <h2 class="setup-banner-title">Configura la Sessione</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.65rem;flex-wrap:wrap;">
+            <button type="button" class="cta-extract-aligned" id="btnPickRandomCase">
+              <span>🎲</span>
+              <span>Estrai Caso dal Database</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <!-- Materia di Studio -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label-centered">Materia di Studio</label>
+            <div class="subject-grid" id="subjectGrid">
+              <button type="button" class="subject-btn active" data-subject="Tutte">
+                <span class="subj-name">Tutto</span>
+              </button>
+              <button type="button" class="subject-btn" data-subject="Deglutologia">
+                <span class="color-dot" style="background:#2dd4bf;width:8px;height:8px;border-radius:9999px;display:inline-block;margin-right:6px;"></span>
+                <span class="subj-name">Deglutologia</span>
+              </button>
+              <button type="button" class="subject-btn" data-subject="Audiologia">
+                <span class="color-dot" style="background:#c084fc;width:8px;height:8px;border-radius:9999px;display:inline-block;margin-right:6px;"></span>
+                <span class="subj-name">Audiologia</span>
+              </button>
+              <button type="button" class="subject-btn" data-subject="Otorinolaringoiatria">
+                <span class="color-dot" style="background:#fb923c;width:8px;height:8px;border-radius:9999px;display:inline-block;margin-right:6px;"></span>
+                <span class="subj-name">ORL &amp; Voce</span>
+              </button>
+              <button type="button" class="subject-btn" data-subject="Diagnostica per Immagini">
+                <span class="color-dot" style="background:#f472b6;width:8px;height:8px;border-radius:9999px;display:inline-block;margin-right:6px;"></span>
+                <span class="subj-name">Diagnostica per Immagini</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="setup-section-divider"></div>
+
+          <!-- Filtra per Esame Strumentale -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label-centered">Filtra per esame strumentale</label>
+            <div class="concept-tags" id="sidebarExamTagFilter">
+              <button type="button" class="exam-filter-chip active" data-tag="ALL">Tutto</button>
+              <button type="button" class="exam-filter-chip" data-tag="Manometria-HRM">#Manometria-HRM</button>
+              <button type="button" class="exam-filter-chip" data-tag="Audiometria">#Audiometria</button>
+              <button type="button" class="exam-filter-chip" data-tag="Impedenzometria">#Impedenzometria</button>
+              <button type="button" class="exam-filter-chip" data-tag="FEES">#FEES</button>
+              <button type="button" class="exam-filter-chip" data-tag="VFS">#VFS</button>
+              <button type="button" class="exam-filter-chip" data-tag="Stroboscopia">#Stroboscopia</button>
+              <button type="button" class="exam-filter-chip" data-tag="ABR">#ABR</button>
+              <button type="button" class="exam-filter-chip" data-tag="OAE">#OAE</button>
+              <button type="button" class="exam-filter-chip" data-tag="Analisi Acustica della Voce">#Analisi Acustica della Voce</button>
+              <button type="button" class="exam-filter-chip" data-tag="EGG">#EGG</button>
+              <button type="button" class="exam-filter-chip" data-tag="pH-metria">#pH-metria</button>
+              <button type="button" class="exam-filter-chip" data-tag="Nasometria">#Nasometria</button>
+              <button type="button" class="exam-filter-chip" data-tag="sEMG">#sEMG</button>
+            </div>
+          </div>
+
+          <div class="setup-section-divider"></div>
+
+          <!-- Fascia d'Età del Paziente -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label-centered">Fascia d'Età del Paziente</label>
+            <div class="concept-tags" id="sidebarAgeGroupFilter">
+              <button type="button" class="age-filter-chip active" data-age="ALL">Tutto</button>
+              <button type="button" class="age-filter-chip" data-age="Età Evolutiva">
+                <span style="background:#7dd3fc;width:7px;height:7px;border-radius:9999px;display:inline-block;margin-right:5px;"></span>👶 Età Evolutiva (0–17)
+              </button>
+              <button type="button" class="age-filter-chip" data-age="Adulto">
+                <span style="background:#a5b4fc;width:7px;height:7px;border-radius:9999px;display:inline-block;margin-right:5px;"></span>🧑 Adulto (18–64)
+              </button>
+              <button type="button" class="age-filter-chip" data-age="Anziano">
+                <span style="background:#fcd34d;width:7px;height:7px;border-radius:9999px;display:inline-block;margin-right:5px;"></span>🧓 Anziano (≥65)
+              </button>
+            </div>
+          </div>
+
+          <div class="setup-section-divider"></div>
+
+          <!-- Ambito Funzionale & Argomento Specifico (Centrati) -->
+          <div class="setup-fields-grid">
+            <div class="form-group">
+              <label class="form-label-centered" for="therapeuticGoalSelect">
+                Ambito Funzionale
+              </label>
+              <select id="therapeuticGoalSelect" class="form-select">
+                <option value="ALL">🎯 Tutti gli Ambiti Funzionali</option>
+                <option value="Fase Oro-Faringea & Protezione Vie Aeree">🥣 Fase Oro-Faringea & Protezione Vie Aeree</option>
+                <option value="Propulsione Faringea & Dinamica Sfinteriale">🔄 Propulsione Faringea & Dinamica Sfinteriale</option>
+                <option value="Funzione Glottica, Vocale & Pneumofonica">🗣️ Funzione Glottica, Vocale & Pneumofonica</option>
+                <option value="Funzione Uditiva, Tubarica & Percettiva">🎧 Funzione Uditiva, Tubarica & Percettiva</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label-centered" for="topicInput">
+                Argomento Specifico
+              </label>
+              <input
+                type="text"
+                id="topicInput"
+                class="form-input"
+                placeholder="Es. Sindrome di Wallenberg, Laringomalacia, Otosclerosi..."
+              />
+            </div>
+          </div>
+
+          <div class="setup-section-divider"></div>
+
+          <!-- Difficoltà suggerita del caso -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label-centered">Difficoltà suggerita del caso</label>
+            <div class="difficulty-selector" id="difficultySelector">
+              <button type="button" class="diff-btn active" data-diff="Tutti">Tutto</button>
+              <button type="button" class="diff-btn" data-diff="Base">Base</button>
+              <button type="button" class="diff-btn" data-diff="Intermedio">Intermedio</button>
+              <button type="button" class="diff-btn" data-diff="Avanzato">Avanzato</button>
+            </div>
+          </div>
+        </div>
+        <!-- Archivio Casi Precaricati Filtrati -->
+        <div class="panel-card" style="margin-top: 1.25rem;">
+          <div class="panel-header">
+            <h2>📂 Casi Clinici Disponibili</h2>
+            <div style="display:flex;align-items:center;gap:0.4rem;">
+              <button type="button" id="btnResetAllFilters" class="btn btn-secondary btn-sm" style="display:none;padding:0.2rem 0.5rem;font-size:0.7rem;">
+                ↺ Reset Filtri
+              </button>
+              <span class="meta-pill" id="filteredCasesCount">16 casi</span>
+            </div>
+          </div>
+          <div class="case-list" id="caseListContainer"></div>
+        </div>
+      </div>
+    </section>
+<div class="simulator-case-view" id="simulatorCaseView" style="display:none;">
+      <section class="clinical-column" id="clinicalColumn">
+      <div class="clinical-folder">
+        <div class="folder-banner">
+          <div>
+            <div class="folder-meta" id="caseMetaPills"></div>
+            <h2 class="folder-title" id="caseTitle">Caricamento caso clinico...</h2>
+          </div>
+          <div class="patient-quickbar" id="patientQuickbar"></div>
+        </div>
+
+        <!-- Barra Scelta Modalità Cartella: Versione Semplificata vs Versione Completa -->
+          <div class="patient-view-mode-bar" id="patientViewModeBar">
+            <span style="font-size:0.79rem;font-weight:700;color:var(--text-secondary);">Modalità Cartella Clinica:</span>
+            <div class="patient-view-btn-group">
+              <button type="button" class="btn btn-secondary btn-sm patient-view-btn active" data-ptview="simplified" id="btnViewSimplified" title="Visualizzazione didattica strutturata in schede con anamnesi, esame bedside e referti">
+                🟢 Visualizzazione Semplificata
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm patient-view-btn" data-ptview="official" id="btnViewOfficial" title="Visualizzazione completa con cartella medica e referti integrali">
+                📄 Visualizzazione Completa
+              </button>
+            </div>
+          </div>
+
+        <!-- Controlli a Elenco a Discesa Mobile per Cartella Clinica -->
+        <div class="mobile-folder-selectors" id="mobileFolderSelectors">
+          <div class="mobile-folder-select-row">
+            <label for="mobileFolderViewModeSelect" class="mobile-folder-label">Visualizzazione:</label>
+            <select id="mobileFolderViewModeSelect" class="form-select mobile-select-input">
+              <option value="simplified">🟢 Semplificata</option>
+              <option value="official">📄 Completa</option>
+            </select>
+          </div>
+          <div class="mobile-folder-select-row">
+            <label for="mobileFolderPaneSelect" class="mobile-folder-label">Scheda Cartella:</label>
+            <select id="mobileFolderPaneSelect" class="form-select mobile-select-input">
+              <option value="pane-anamnesi">📋 Dati Paziente &amp; Anamnesi</option>
+              <option value="pane-bedside">🔦 Esame Clinico (Bedside)</option>
+              <option value="pane-strumentale">📈 Referti &amp; Grafici</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Schede della Cartella Clinica -->
+        <div class="folder-tabs">
+          <button type="button" class="folder-tab active" data-pane="pane-anamnesi">
+            📋 Dati Paziente & Anamnesi
+          </button>
+          <button type="button" class="folder-tab" data-pane="pane-bedside">
+            🔦 Esame Clinico (Bedside)
+          </button>
+          <button type="button" class="folder-tab" data-pane="pane-strumentale">
+            📈 Referti & Grafici Strumentali
+          </button>
+        </div>
+
+        <div class="folder-body">
+          <!-- Tab 1: Anamnesi -->
+          <div class="tab-pane active" id="pane-anamnesi">
+            <div class="clinical-grid">
+              <div class="info-block">
+                <h3>🧑‍⚕️ Inquadramento e Storia Clinica</h3>
+                <p id="ptHistoryText"></p>
+              </div>
+              <div class="info-block">
+                <h3>🗣️ Sintomatologia Riferita</h3>
+                <p id="ptSymptomsText"></p>
+              </div>
+              <div class="info-block full-width">
+                <h3>📝 Dettagli Anamnestici Rilevanti</h3>
+                <div id="anamnesiList" class="clinical-narrative-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Bedside Evaluation -->
+          <div class="tab-pane" id="pane-bedside">
+            <div class="info-block full-width">
+              <h3>🔍 Osservazione Diretta Logopedica (Bedside & Bilancio Nervi Cranici)</h3>
+              <div id="bedsideList" class="clinical-narrative-list"></div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Referti Diagnostici e Strumentali -->
+          <div class="tab-pane" id="pane-strumentale">
+            <div class="info-block full-width">
+              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:0.85rem;">
+                <h3 style="margin-bottom:0;">🖥️ Seleziona il Tracciato / Referto Strumentale del Caso:</h3>
+                <div id="caseExamTagSwitcher" style="display:flex;gap:0.5rem;flex-wrap:wrap;"></div>
+              </div>
+
+              <p id="instrumentalReportText" style="margin-bottom: 1rem;"></p>
+
+              <!-- Interactive SVG Visualizer -->
+              <div class="visualizer-container">
+                <div class="visualizer-header">
+                  <span id="visualizerExamTitle">TRACCIATO STRUMENTALE</span>
+                  <span id="visualizerExamBadge">Visualizzazione Grafica Standardizzata</span>
+                </div>
+                <div class="svg-Stage" id="svgVisualizerStage"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+    <section class="questions-column" id="questionsColumn">
+      <!-- Domande Mirate Scalabili (3, 4 o 5) -->
+      <form class="questions-section" id="clinicalAnswersForm">
+        <div class="questions-header">
+          <div style="display:flex;align-items:center;justify-content:space-between;width:100%;">
+            <h2 id="questionsSectionTitle">❓ Domande</h2>
+            <button type="button" class="btn btn-secondary btn-sm" id="btnResetAnswers" title="Pulisci tutte le risposte inserite">
+              Pulisci
+            </button>
+          </div>
+          <!-- Impostazioni delle Domande posizionate sotto il titolo "❓ Domande" -->
+          <div class="questions-settings-bar" style="display:flex;flex-direction:column;align-items:flex-start;gap:0.55rem;padding:0.75rem 0.95rem;background:rgba(255,255,255,0.025);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);width:100%;box-sizing:border-box;">
+            <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+              <label for="questionCountSelect" style="font-size:0.8rem;color:var(--text-secondary);font-weight:600;">Difficoltà quesiti:</label>
+              <select id="questionCountSelect" class="form-select" style="width:auto;padding:0.35rem 0.65rem;font-size:0.8rem;">
+                <option value="base">Base (3 quesiti)</option>
+                <option value="intermedio">Intermedio (4 quesiti)</option>
+                <option value="avanzato">Avanzato (5 quesiti)</option>
+              </select>
+            </div>
+            <!-- Scelta Suggerimenti alle Domande -->
+            <div style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;">
+              <span style="font-size:0.77rem;font-weight:600;color:var(--text-secondary);">💡 Suggerimenti del Tutor:</span>
+              <button type="button" class="btn btn-secondary btn-sm scaffolding-mode-btn active" data-readmode="guided" title="Mostra gli indizi e spunti di ragionamento">
+                🟢 Con suggerimenti
+              </button>
+              <button type="button" class="btn btn-secondary btn-sm scaffolding-mode-btn" data-readmode="standard" title="Nascondi i suggerimenti per metterti alla prova">
+                🔴 Senza aiuti
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Switch preliminare Limiti di Competenza -->
+        <div class="question-card" style="border-left: 3px solid var(--accent-primary);">
+          <div class="q-badge-row">
+            <span class="q-number">Competenza Professionale • Triage</span>
+          </div>
+          <div class="q-prompt">
+            Prima di rispondere, indica se questo caso è adatto a un percorso logopedico o se richiede prima un medico:
+          </div>
+          <div class="competence-choice-grid" id="competenceChoiceGroup" style="margin-bottom:0;">
+            <label class="comp-radio-card active" id="labelChoiceSpeech">
+              <input type="radio" name="competenceChoice" value="speech_therapy" checked />
+              <div>
+                <span class="comp-radio-title">✅ Pertinenza Logopedica (Presa in carico / Co-gestione)</span>
+                <span class="comp-radio-desc">Il quadro rientra nelle competenze valutative/riabilitative logopediche.</span>
+              </div>
+            </label>
+
+            <label class="comp-radio-card" id="labelChoiceMedical">
+              <input type="radio" name="competenceChoice" value="medical_only" />
+              <div>
+                <span class="comp-radio-title">🚨 CASO TRABOCCHETTO: Esclusiva Pertinenza Medica / Chirurgica</span>
+                <span class="comp-radio-desc">Intervento logopedico diretto controindicato o non prioritario: invio urgente al medico.</span>
+              </div>
+            </label>
+          </div>
+        </div>
+        <!-- Contenitore Dinamico per le 3, 4 o 5 Domande -->
+        <div id="dynamicQuestionsContainer"></div>
+
+        <div style="display:flex;justify-content:flex-end;gap:0.75rem;flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary" id="btnSubmitEvaluation" style="padding:0.75rem 1.5rem;font-size:0.95rem;">
+            ⚖️ Sottoponi Risposte al Giudizio del Tutor
+          </button>
+        </div>
+      </form>
+    </section>
+    <section class="corrections-column" id="correctionsSection" style="display:none;">
+      <div class="corrections-top-bar">
+        <div>
+          <h2 style="font-size:1.35rem;font-weight:800;margin-top:0.15rem;color:var(--text-primary);">
+            ⚖️ Giudizio e Correzioni Dettagliate del Tutor
+          </h2>
+        </div>
+        <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn btn-secondary btn-sm" id="btnReturnToNeutralFromFeedback" title="Apri o chiudi la cartella clinica del paziente">
+            📋 Rivedi Cartella Clinica del Paziente
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnNextCaseFromFeedback" title="Estrai un altro caso dal database">
+            🎲 Svolgi un Altro Caso
+          </button>
+        </div>
+      <div class="feedback-section visible" id="feedbackSection" style="display:block;">
+      <div id="correctionsAttemptsTabsWrap" class="corrections-attempts-tabs" style="display:none;"></div>
+        <div class="feedback-verdict-banner" id="verdictBanner">
+          <div>
+            <span class="q-number" id="verdictEvalModeTag">Valutazione del Tutor Clinico</span>
+            <h3 style="font-size:1.25rem;margin-top:0.35rem;" id="verdictTitleText">Verdetto</h3>
+            <p style="font-size:0.88rem;margin-top:0.3rem;color:var(--text-secondary);" id="verdictTrapSummary"></p>
+          </div>
+          <div class="verdict-score-circle" id="verdictScoreValue">0/100</div>
+        </div>
+
+        <!-- Scheda Valutazione Inquadramento Deontologico & Limiti di Competenza (Pertinenza Logopedica vs Trabocchetto) -->
+        <div id="competenceFeedbackCard" style="margin-top:1rem;margin-bottom:1.25rem;"></div>
+
+        <div class="feedback-grid" id="dynamicFeedbackGrid"></div>
+
+        <!-- Box Nuove Definizioni & Manovre Incontrate (Spiegate dal Tutor e aggiunte alla Repository) -->
+        <div id="newDefinitionsUnlockBox" style="margin-top:1.15rem;"></div>
+
+        <!-- Follow-up Chat col Tutor Clinico -->
+        <div class="tutor-chat-box">
+          <h4 style="font-size:0.95rem;margin-bottom:0.65rem;">
+            💬 Approfondimento col Tutor Clinico
+          </h4>
+          <div class="chat-messages" id="tutorChatMessages"></div>
+          <div class="chat-input-row">
+            <input
+              type="text"
+              id="tutorChatInput"
+              class="form-input"
+              placeholder="Scrivi qui se ci sono argomenti non chiari o se vuoi rivedere una delle tue risposte..."
+            />
+            <button type="button" class="btn btn-primary" id="btnSendChat">Invia al Tutor</button>
+          </div>
+        </div>
+
+        <!-- Barra Inferiore per Prossimo Caso o Cartella Clinica -->
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border-subtle);flex-wrap:wrap;gap:0.75rem;">
+          <button type="button" class="btn btn-secondary btn-sm" id="btnBottomReturnToNeutral" title="Torna alla cartella clinica per riesaminare anamnesi, esami e domande">
+            ← Rivedi Cartella Clinica del Paziente
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnBottomNextCase">
+            🎲 Prossimo Caso Clinico →
+          </button>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+<section class="stats-fullscreen-view" id="statsFullscreenView">
+    <div class="stats-top-bar">
+      <div>
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.25rem;">
+          <span class="badge-academic">STATISTICHE & PROGRESSI</span>
+          <span class="meta-pill" id="statsSourceBadge">Dati Simulazione</span>
+        </div>
+        <h2 style="font-size:1.35rem;font-weight:800;">📊 Andamento Clinico e Aree di Miglioramento</h2>
+        <p style="font-size:0.86rem;color:var(--text-muted);">
+          Monitora i risultati nelle singole materie, la gestione dei Casi Trabocchetto e le indicazioni del Tutor.
+        </p>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+        <button type="button" class="btn btn-danger-outline btn-sm" id="btnResetStats">
+          🗑️ Azzera Storico Reale
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnBackToSimulator">
+          ← Torna al Simulatore
+        </button>
+      </div>
+    </div>
+
+    <div class="stats-row-main-chart">
+      <div class="chart-card chart-card-large" style="display:flex;flex-direction:column;">
+        <div class="chart-card-header" style="height:auto;max-height:none;min-height:50px;flex-wrap:wrap;gap:0.5rem;">
+          <div>
+            <h3 id="trendChartTitle">📈 Curva di Miglioramento (Tutte le Materie)</h3>
+            <span id="trendChartSubtitle" style="font-size:0.78rem;color:var(--text-muted);">
+              Clicca col mouse su un pallino del grafico per evidenziare il caso
+            </span>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;">
+            <div class="chart-zoom-controls" id="chartZoomControls" title="Zoom orizzontale sul grafico">
+              <button type="button" class="chart-zoom-btn" id="btnChartZoomOut" title="Riduci zoom grafico">−</button>
+              <span class="chart-zoom-label" id="chartZoomLabel">100%</span>
+              <button type="button" class="chart-zoom-btn" id="btnChartZoomIn" title="Ingrandisci zoom grafico">+</button>
+            </div>
+            <span class="meta-pill" id="trendImprovementPill">+0% trend</span>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:0.4rem 0.2rem 0.45rem 0.2rem;flex-wrap:wrap;gap:0.5rem;border-bottom:1px solid rgba(255,255,255,0.05);margin-bottom:0.4rem;">
+          <div class="stats-diff-filter-group" id="statsDiffFilterGroup">
+            <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;margin-right:0.25rem;">Difficoltà:</span>
+            <button type="button" class="stats-filter-btn stats-diff-btn active" data-diff="Tutto" style="justify-content:center;text-align:center;"><span style="width:7px;height:7px;border-radius:999px;background:#38bdf8;display:inline-block;flex-shrink:0;margin-right:5px;"></span>Tutto</button>
+            <button type="button" class="stats-filter-btn stats-diff-btn" data-diff="Base"><span style="width:7px;height:7px;border-radius:999px;background:#cd7f32;display:inline-block;flex-shrink:0;margin-right:5px;"></span>Base</button>
+            <button type="button" class="stats-filter-btn stats-diff-btn" data-diff="Intermedio"><span style="width:7px;height:7px;border-radius:999px;background:#cbd5e1;display:inline-block;flex-shrink:0;margin-right:5px;"></span>Intermedio</button>
+            <button type="button" class="stats-filter-btn stats-diff-btn" data-diff="Avanzato"><span style="width:7px;height:7px;border-radius:999px;background:#fbbf24;display:inline-block;flex-shrink:0;margin-right:5px;"></span>Avanzato</button>
+          </div>
+        </div>
+        <div id="generalTrendChartContainer" class="trend-chart-scroll-wrap" style="position:relative;"></div>
+        <div id="chartNodeTooltip" class="chart-node-tooltip" style="display:none;"></div>
+        <!-- Barra interattiva del caso cliccato sul grafico -->
+        <div class="chart-selected-case-bar" id="selectedChartCaseBar"></div>
+      </div>
+
+      <div class="kpi-card" id="statsCasesCounterCard" style="justify-content:space-between;"></div>
+    </div>
+
+    <!-- Riga 3: Casi Trabocchetto & Competenze Trasversali (Sinistra) + Elenco Scorrevole Casi Trabocchetto Incontrati (Destra) -->
+    <div class="stats-row-traps-split">
+      <div class="chart-card chart-card-compact" style="display:flex;flex-direction:column;">
+        <div class="chart-card-header" style="margin-bottom:0.65rem;">
+          <div>
+            <h3>🚨 Casi Trabocchetto & Competenze Trasversali</h3>
+          </div>
+        </div>
+        <div id="trapsDonutChartContainer" style="width:100%;flex:1;display:flex;flex-direction:column;gap:0.75rem;"></div>
+      </div>
+
+      <div class="chart-card chart-card-compact" style="display:flex;flex-direction:column;">
+        <div class="chart-card-header" style="margin-bottom:0.65rem;">
+          <div>
+            <h3>📋 Elenco Casi Trabocchetto Incontrati</h3>
+          </div>
+          <span class="meta-pill" id="trapsListCountPill">0 casi</span>
+        </div>
+        <div id="trapsSubjectFilterGroup" class="kpi-subject-pills" style="margin-top:0;margin-bottom:0.55rem;">
+          <button type="button" class="kpi-subj-btn active" data-trapsubj="Tutti">
+            <span style="width:7px;height:7px;border-radius:999px;background:#8b5cf6;display:inline-block;flex-shrink:0;"></span>
+            <span>Tutti</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-trapsubj="Deglutologia">
+            <span style="width:7px;height:7px;border-radius:999px;background:#2dd4bf;display:inline-block;flex-shrink:0;"></span>
+            <span>Deglutologia</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-trapsubj="Audiologia">
+            <span style="width:7px;height:7px;border-radius:999px;background:#c084fc;display:inline-block;flex-shrink:0;"></span>
+            <span>Audiologia</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-trapsubj="Otorinolaringoiatria">
+            <span style="width:7px;height:7px;border-radius:999px;background:#fb923c;display:inline-block;flex-shrink:0;"></span>
+            <span>ORL &amp; Voce</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-trapsubj="Diagnostica per Immagini">
+            <span style="width:7px;height:7px;border-radius:999px;background:#f472b6;display:inline-block;flex-shrink:0;"></span>
+            <span>Diagnostica Immagini</span>
+          </button>
+        </div>
+        <input type="text" id="trapsSearchInput" class="form-input" placeholder="&#x1F50D; Cerca per codice, materia o titolo..." style="margin-bottom:0.65rem;padding:0.45rem 0.75rem;font-size:0.8rem;" />
+        <div id="trapsEncounteredList" class="traps-encountered-scroll"></div>
+      </div>
+    </div>
+
+    <!-- Performance & Grafici per Singola Materia -->
+    <div class="panel-card">
+      <div class="panel-header">
+        <div>
+          <h2>📚 Analisi Dettagliata per Singola Materia</h2>
+          <span style="font-size:0.8rem;color:var(--text-muted);">
+            Confronto tra Fisiopatologia/Nervi, Lettura Strumentale, Piano Riabilitativo e Padronanza del Lessico Ufficiale
+          </span>
+        </div>
+      </div>
+      <div class="subjects-stats-grid" id="subjectsStatsGrid"></div>
+    </div>
+
+    <!-- Consigli Personalizzati del Tutor su Come e Cosa Migliorare -->
+    <div class="panel-card">
+      <div class="panel-header">
+        <div>
+          <h2>🎯 Consigli del Tutor Clinico</h2>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="btnGoToSolvedHistoryFromAdvice">
+          📚 Rivedi i casi svolti →
+        </button>
+      </div>
+      <div class="advice-grid" id="tutorAdviceGrid"></div>
+    </div>
+
+    <!-- Report Clinico-Didattico del Tutor -->
+    <div class="panel-card">
+      <div class="panel-header">
+        <div>
+          <h2>📄 Report Clinico-Didattico del Tutor</h2>
+        </div>
+      </div>
+      <div id="tutorNarrativeReportContainer" class="tutor-report-box"></div>
+    </div>
+  </section>
+<!-- Full-Screen Progressive Repository View -->
+  <section class="stats-fullscreen-view" id="repositoryFullscreenView">
+    <!-- Barra Navigazione Sotto-Sezioni Repository: Centrata su Desktop + Menu a Tendina su Mobile (<= 1100px) -->
+    <div class="repo-main-subtabs-bar" id="repoMainSubtabsBar">
+      <!-- Selettore Desktop Centrato (identico allineamento alla navbar superiore) -->
+      <div class="repo-subtabs-group" role="tablist" aria-label="Sezioni della Repository">
+        <button type="button" class="repo-subtab-btn active" data-repotab="quaderno" id="btnRepoTabQuaderno" role="tab" aria-selected="true">
+          <span>⚡</span>
+          <span>Storico</span>
+        </button>
+        <button type="button" class="repo-subtab-btn" data-repotab="kb" id="btnRepoTabKB" role="tab" aria-selected="false">
+          <span>📚</span>
+          <span>Teoria</span>
+        </button>
+        <button type="button" class="repo-subtab-btn" data-repotab="flashcards" id="btnRepoTabFlashcards" role="tab" aria-selected="false">
+          <span>🗂️</span>
+          <span>Flashcards</span>
+        </button>
+      </div>
+
+      <!-- Selettore Mobile a Tendina Centrato (attivo su <= 1100px, stile identico a mobileNavSelector) -->
+      <div class="repo-mobile-subtab-selector" id="repoMobileSubtabSelector">
+        <button type="button" class="mobile-nav-trigger" id="btnRepoMobileSubtabDropdown" aria-haspopup="true" aria-expanded="false">
+          <span class="mobile-nav-icon" id="repoMobileSubtabActiveIcon">⚡</span>
+          <span class="mobile-nav-label" id="repoMobileSubtabActiveLabel">Storico</span>
+          <span class="mobile-nav-arrow">▾</span>
+        </button>
+        <div class="mobile-nav-dropdown-menu" id="repoMobileSubtabDropdownMenu">
+          <button type="button" class="mobile-nav-item active" data-repotab="quaderno">
+            <span class="item-icon">⚡</span> <span>Storico</span>
+          </button>
+          <button type="button" class="mobile-nav-item" data-repotab="kb">
+            <span class="item-icon">📚</span> <span>Teoria</span>
+          </button>
+          <button type="button" class="mobile-nav-item" data-repotab="flashcards">
+            <span class="item-icon">🗂️</span> <span>Flashcards</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOTTO-SEZIONE 1: Definizioni Sbloccate + Storico Casi Svolti -->
+    <div id="repoTabPaneQuaderno" class="repo-subtab-pane active">
+      <div class="panel-card">
+        <div class="panel-header" style="margin-bottom:0.9rem;padding-bottom:0.85rem;border-bottom:1px solid var(--border-subtle);">
+          <div>
+            <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.25rem;flex-wrap:wrap;">
+              <span class="meta-pill" id="repoSourceBadge">Dati Simulazione</span>
+            </div>
+            <h2 style="font-size:1.35rem;font-weight:800;">📖 Definizioni Sbloccate</h2>
+            <span style="font-size:0.84rem;color:var(--text-muted);">
+              Le definizioni sbloccate progressivamente: si aggiornano in automatico ogni volta che completi un caso con nuove manovre, scale o segni strumentali
+            </span>
+          </div>
+        </div>
+
+        <div id="repoCategoryFilterGroup" class="stats-filter-group" style="margin-bottom:0.75rem;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <button type="button" class="kpi-subj-btn active" data-repocat="ALL">
+            <span style="width:7px;height:7px;border-radius:999px;background:#94a3b8;display:inline-block;flex-shrink:0;"></span>
+            <span>Tutte le Categorie</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-repocat="Manovre & Posture">
+            <span style="width:7px;height:7px;border-radius:999px;background:#06b6d4;display:inline-block;flex-shrink:0;"></span>
+            <span>Manovre &amp; Posture</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-repocat="Segni Strumentali & Scale">
+            <span style="width:7px;height:7px;border-radius:999px;background:#38bdf8;display:inline-block;flex-shrink:0;"></span>
+            <span>Segni Strumentali &amp; Scale</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-repocat="Fisiopatologia & Red Flags">
+            <span style="width:7px;height:7px;border-radius:999px;background:#e11d48;display:inline-block;flex-shrink:0;"></span>
+            <span>Fisiopatologia &amp; Red Flags</span>
+          </button>
+        </div>
+        <div style="margin-bottom:0.75rem;">
+          <input type="text" id="repoSearchInput" class="form-input" placeholder="&#x1F50D; Cerca termine, manovra o segno nella Repository..." style="max-width:380px;" />
+        </div>
+        <div class="unlocked-repo-grid" id="unlockedRepositoryGrid"></div>
+      </div>
+
+      <!-- Storico Casi Svolti & Obiettivi Terapeutici Sbloccati -->
+      <div class="panel-card" id="repositorySolvedHistoryCard" style="margin-top:1.25rem;">
+        <div class="panel-header">
+          <div>
+            <h2>📚 Storico Casi Svolti & Obiettivi Terapeutici Sbloccati</h2>
+          </div>
+        </div>
+        <div id="historySubjectFilterGroup" class="kpi-subject-pills" style="margin-top:0;margin-bottom:0.65rem;">
+          <button type="button" class="kpi-subj-btn active" data-histsubj="Tutte">
+            <span style="width:7px;height:7px;border-radius:999px;background:#38bdf8;display:inline-block;flex-shrink:0;"></span>
+            <span>Tutte</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-histsubj="Deglutologia">
+            <span style="width:7px;height:7px;border-radius:999px;background:#2dd4bf;display:inline-block;flex-shrink:0;"></span>
+            <span>Deglutologia</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-histsubj="Audiologia">
+            <span style="width:7px;height:7px;border-radius:999px;background:#c084fc;display:inline-block;flex-shrink:0;"></span>
+            <span>Audiologia</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-histsubj="Otorinolaringoiatria">
+            <span style="width:7px;height:7px;border-radius:999px;background:#fb923c;display:inline-block;flex-shrink:0;"></span>
+            <span>ORL &amp; Voce</span>
+          </button>
+          <button type="button" class="kpi-subj-btn" data-histsubj="Diagnostica per Immagini">
+            <span style="width:7px;height:7px;border-radius:999px;background:#f472b6;display:inline-block;flex-shrink:0;"></span>
+            <span>Diagnostica Immagini</span>
+          </button>
+        </div>
+        <div id="historyDiffFilterGroup" class="kpi-subject-pills" style="margin-top:0;margin-bottom:0.75rem;">
+          <button type="button" class="kpi-subj-btn history-diff-btn active" data-histdiff="Tutti">
+            <span style="width:7px;height:7px;border-radius:999px;background:#38bdf8;display:inline-block;flex-shrink:0;"></span>
+            <span>Tutti</span>
+          </button>
+          <button type="button" class="kpi-subj-btn history-diff-btn" data-histdiff="Base">
+            <span style="width:7px;height:7px;border-radius:999px;background:#cd7f32;display:inline-block;flex-shrink:0;"></span>
+            <span>Base</span>
+          </button>
+          <button type="button" class="kpi-subj-btn history-diff-btn" data-histdiff="Intermedio">
+            <span style="width:7px;height:7px;border-radius:999px;background:#cbd5e1;display:inline-block;flex-shrink:0;"></span>
+            <span>Intermedio</span>
+          </button>
+          <button type="button" class="kpi-subj-btn history-diff-btn" data-histdiff="Avanzato">
+            <span style="width:7px;height:7px;border-radius:999px;background:#fbbf24;display:inline-block;flex-shrink:0;"></span>
+            <span>Avanzato</span>
+          </button>
+        </div>
+        <div style="margin-bottom:0.85rem;">
+          <input type="text" id="historySearchInput" class="form-input" placeholder="&#x1F50D; Cerca nello storico per codice, materia, titolo o obiettivo..." style="max-width:440px;padding:0.45rem 0.75rem;font-size:0.82rem;" />
+        </div>
+        <div class="solved-history-grid" id="completedCasesHistoryGrid"></div>
+      </div>
+    </div>
+
+    <!-- SOTTO-SEZIONE 2: Teoria (Master-Detail Orientato allo Studio Progressivo) -->
+    <div id="repoTabPaneKB" class="repo-subtab-pane" style="display:none;">
+      <div class="panel-card">
+        <!-- Intestazione Pulita e Compatta + Selettore Materia + Ricerca Globale -->
+        <div class="kb-top-header">
+          <div class="kb-top-title-group">
+            <h2 class="kb-top-title">📚 Teoria &amp; Concetti Chiave</h2>
+            <p class="kb-top-subtitle">
+              Esplora gli argomenti per capitolo, approfondisci i concetti chiave e naviga tra i collegamenti interdisciplinari
+            </p>
+          </div>
+          <div class="kb-top-controls">
+            <div id="kbSubjectFilterGroup" class="kpi-subject-pills kb-subject-pills"></div>
+            <div class="kb-search-box-wrap">
+              <div class="kb-search-input-inner">
+                <input
+                  type="text"
+                  id="kbSearchInput"
+                  class="form-input kb-search-input"
+                  placeholder="&#x1F50D; Cerca argomento o termine in tutte le materie..."
+                />
+                <button type="button" id="btnClearKbSearch" class="kb-search-clear-btn" title="Svuota ricerca" aria-label="Svuota ricerca" style="display:none;">×</button>
+              </div>
+              <span id="kbSearchActiveCount" class="kb-search-active-count" style="display:none;"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Layout Master-Detail a 2 Colonne (Indice ad Albero a sinistra + Pannello di Lettura a destra) -->
+        <div class="kb-master-detail-layout" id="kbMasterDetailLayout">
+          <!-- Colonna Sinistra: Indice ad Albero per Capitoli (Macro-area) -->
+          <aside class="kb-tree-sidebar" id="kbTreeSidebar" aria-label="Indice capitoli e argomenti">
+            <div class="kb-tree-scroll" id="kbTreeContainer"></div>
+          </aside>
+
+          <!-- Colonna Destra: Pannello di Lettura Dedicato -->
+          <article class="kb-detail-reader" id="kbDetailReader" aria-label="Lettura scheda teorica">
+            <div class="kb-reader-topbar" id="kbReaderTopbar">
+              <div class="kb-reader-nav-actions">
+                <button type="button" id="btnKbMobileBackToTree" class="btn btn-secondary btn-sm kb-mobile-tree-btn">
+                  ← Indice
+                </button>
+                <button type="button" id="btnKbNavBack" class="btn btn-secondary btn-sm kb-nav-back-btn" style="display:none;">
+                  ← Indietro
+                </button>
+              </div>
+              <div class="kb-reader-breadcrumb" id="kbReaderBreadcrumb"></div>
+            </div>
+            <div class="kb-reader-scroll" id="kbDetailContent"></div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOTTO-SEZIONE 3: Allenamento Interattivo Flashcards -->
+    <div id="repoTabPaneFlashcards" class="repo-subtab-pane" style="display:none;">
+      <div class="panel-card flashcards-panel-card">
+        <div class="flashcards-top-header">
+          <div class="flashcards-title-group">
+            <h2 class="kb-top-title">🗂️ Allenamento Flashcards</h2>
+            <p class="kb-top-subtitle">
+              Mettiti alla prova su definizioni cliniche, scale, manovre e segni strumentali con autovalutazione rapida
+            </p>
+          </div>
+          <div class="flashcards-header-stats-row">
+            <div class="flashcards-counters-wrap" id="flashcardsCountersWrap">
+              <span class="meta-pill flashcard-counter-pill" id="fcDeckPositionPill">Carta 0 di 0</span>
+              <span class="meta-pill flashcard-mastered-pill" id="fcMasteredCountPill">✅ Padroneggiate: 0</span>
+              <span class="meta-pill flashcard-review-pill" id="fcReviewCountPill">❌ Da ripassare: 0</span>
+            </div>
+            <button type="button" class="btn btn-danger-outline btn-sm" id="btnResetFlashcardsProgress" title="Azzera tutti i progressi delle Flashcards">
+              ↺ Reset progressi
+            </button>
+          </div>
+        </div>
+
+        <div class="flashcards-filters-bar">
+          <div class="flashcards-filter-block">
+            <span class="flashcards-filter-label">Materia:</span>
+            <div id="fcSubjectFilterGroup" class="kpi-subject-pills kb-subject-pills flashcards-subject-pills"></div>
+          </div>
+          <div class="flashcards-filter-block">
+            <span class="flashcards-filter-label">Mazzo:</span>
+            <div id="fcDeckModeFilterGroup" class="kpi-subject-pills flashcards-deck-pills">
+              <button type="button" class="kpi-subj-btn active" data-fcdeck="all">
+                <span>Tutte</span>
+              </button>
+              <button type="button" class="kpi-subj-btn" data-fcdeck="review">
+                <span>❌ Da ripassare</span>
+              </button>
+              <button type="button" class="kpi-subj-btn" data-fcdeck="unseen">
+                <span>🆕 Non ancora viste</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcards-stage-wrap" id="flashcardsStageWrap"></div>
+
+        <div class="flashcards-shortcuts-hint" id="flashcardsShortcutsHint">
+          <span>Scorciatoie tastiera:</span>
+          <span><kbd>Spazio</kbd> Gira carta</span>
+          <span><kbd>←</kbd> Da ripassare</span>
+          <span><kbd>→</kbd> La so</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Modal Segnalazione Problema / Inesattezza (Richiesto dall'Utente) -->
+  <div class="modal-backdrop" id="reportIssueModal">
+    <div class="modal-card" style="max-width: 580px;">
+      <div class="modal-header">
+        <h3 style="font-size: 1.15rem; font-weight: 700; color: #38bdf8; display: flex; align-items: center; gap: 0.5rem; margin: 0;">
+          ⚠️ Segnala Problema
+        </h3>
+        <button type="button" class="btn btn-secondary btn-sm" id="btnCloseReportIssueModal" onclick="closeReportIssueModal()" style="padding: 0.25rem 0.6rem;">✕</button>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.1rem; line-height: 1.5;">
+        Hai notato un errore clinico, una discrepanza nei referti o un comportamento anomalo del simulatore? Compila il modulo per registrare la segnalazione:
+      </p>
+      <form id="reportIssueForm" onsubmit="handleReportIssueSubmit(event)" style="display: flex; flex-direction: column; gap: 1rem;">
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label" for="issueTitleInput">Titolo *</label>
+          <input type="text" id="issueTitleInput" class="form-input" placeholder="Es. Breve sintesi dell'anomalia o del problema riscontrato..." required />
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label" for="issueTopicInput">Argomento *</label>
+          <input type="text" id="issueTopicInput" class="form-input" placeholder="Es. Materia, ambito clinico, interfaccia o funzionalità..." required />
+        </div>
+        <div class="form-group" style="margin-bottom: 0;">
+          <label class="form-label" for="issueDescriptionInput">Descrizione del Problema *</label>
+          <textarea id="issueDescriptionInput" class="form-textarea" rows="4" placeholder="Descrivi chiaramente cosa non torna, il referto coinvolto o la discrepanza rilevata..." required></textarea>
+        </div>
+        <div id="reportIssueFeedback" style="display:none; font-size:0.84rem; padding: 0.65rem 0.9rem; border-radius: 6px;"></div>
+        <p style="font-size: 0.78rem; color: var(--text-muted); margin: 0.1rem 0 0 0; line-height: 1.45;">
+          Cliccando sul pulsante si aprirà il modulo Google precompilato in una nuova scheda: potrai rivedere o modificare i dati prima dell'invio definitivo.
+        </p>
+        <div style="display: flex; justify-content: flex-end; gap: 0.75rem; margin-top: 0.4rem;">
+          <button type="button" class="btn btn-secondary" id="btnCancelReportIssue" onclick="closeReportIssueModal()">Annulla</button>
+          <button type="submit" class="btn btn-primary" id="btnSaveReportIssue">📩 Invia Segnalazione</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="app-version-watermark" id="appVersionWatermark" aria-hidden="true">LogoSim • Versione 0.9.0</footer>
+
+  <!-- Moduli JavaScript Esterni -->
+  <script src="js/visualizers.js"></script>
+  <script src="js/ai-tutor.js"></script>
+  <script src="js/cases-db.js"></script>
+  <script src="js/evaluator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

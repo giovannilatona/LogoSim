@@ -1,0 +1,1153 @@
+[
+  {
+    "id": "aud_fis_suono_onde_diffrazione",
+    "materia": "Audiologia",
+    "macro_area": "Fisica del suono",
+    "titolo": "Fisica del suono, onde sonore, diffrazione e localizzazione",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Il suono è un'energia meccanica di natura vibratoria che si propaga nello spazio sotto forma di onde attraverso un mezzo materiale (es. aria); nel vuoto non esiste e non si propaga.",
+      "Un'onda sonora è una perturbazione che veicola energia meccanica vibratoria senza trasferire materia in modo netto; l'energia sonora non scompare, ma passa da un materiale all'altro trasformandosi in altre forme di energia.",
+      "Il tono corrisponde a una singola onda sonora (rappresentata graficamente con base, cresta, ampiezza e ciclo); in natura esistono oltre 28.000 toni diversi detti frequenze.",
+      "La frequenza è il numero di onde che si formano nell'unità di tempo: si distinguono frequenze gravi (basse, poche oscillazioni nell'unità di tempo), medie e acute (alte). Nel medesimo mezzo la velocità di propagazione del suono è costante e indipendente dalla frequenza (variano invece lunghezza d'onda, diffrazione e attenuazione).",
+      "L'ampiezza dell'onda determina l'intensità percepita: ampiezza grande corrisponde a suono forte, ampiezza piccola a suono debole.",
+      "Diffrazione: le onde a bassa frequenza (lunga lunghezza d'onda) diffrangono di più e aggirano facilmente gli ostacoli; le onde ad alta frequenza (es. 2000, 3000, 8000 Hz) diffrangono meno, generano zone d'ombra marcate e vengono assorbite o riflesse dall'ostacolo (che acquisisce energia cinetica e vibra).",
+      "Applicazione in ecografia: si usano frequenze elevate per generare il cono d'ombra utile a rilevare neoformazioni sottocutanee.",
+      "Localizzazione ambientale: un tono grave che arriva da un lato supera la testa e raggiunge anche l'orecchio controlaterale; un tono acuto viene attenuato dalla testa e percepito controlateralmente ridotto e trasformato per assorbimento e ri-emissione da parte delle superfici circostanti (es. pareti)."
+    ],
+    "terminologia": [
+      "Onda sonora",
+      "Frequenza",
+      "Ampiezza",
+      "Diffrazione",
+      "Cono d'ombra",
+      "Attenuazione"
+    ],
+    "correlati": [
+      "aud_fis_voce_frequenze_fondamentali",
+      "aud_fis_ascolto_binaurale_head_shadow"
+    ]
+  },
+  {
+    "id": "aud_fis_voce_frequenze_fondamentali",
+    "materia": "Audiologia",
+    "macro_area": "Fisica del suono",
+    "titolo": "Anatomia funzionale della voce e frequenze fondamentali",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "La voce umana è prodotta dalla vibrazione delle corde vocali (costituite da tessuto muscolare, connettivale, epiteliale e mucosa): la vera e propria sorgente vibratoria è la mucosa.",
+      "La vibrazione della mucosa cordale genera una frequenza fondamentale e una serie di armoniche multiple della fondamentale.",
+      "Nello studio spettrale della voce si distinguono i formanti (F1, F2, ecc., ossia i picchi di risonanza del tratto vocale che caratterizzano in particolare le vocali) dall'energia spettrale delle consonanti (es. le fricative sorde /f/, /s/, /ʃ/ presentano energia consonantica concentrata sulle alte frequenze, mentre le consonanti nasali /m/ e /n/ hanno energia prevalente sulle basse frequenze).",
+      "Valori di frequenza fondamentale (tutte frequenze gravi): sesso maschile 125 Hz, sesso femminile 160 Hz, bambino tra 200 Hz e 220 Hz.",
+      "Ruolo percettivo: conservando le frequenze gravi, nel totale silenzio si comprende il 100% delle parole; preservare le alte frequenze permette invece la discriminazione fine dei suoni linguistici e di cogliere l'inizio della frase."
+    ],
+    "terminologia": [
+      "Frequenza fondamentale",
+      "Armoniche",
+      "Mucosa cordale",
+      "Studio spettrale",
+      "Discriminazione uditiva"
+    ],
+    "correlati": [
+      "aud_fis_suono_onde_diffrazione"
+    ]
+  },
+  {
+    "id": "aud_fis_orecchio_esterno",
+    "materia": "Audiologia",
+    "macro_area": "Anatomo-fisiologia dell'apparato uditivo",
+    "titolo": "Orecchio esterno: padiglione, condotto uditivo e membrana timpanica",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'orecchio esterno comprende il padiglione auricolare, il meato acustico esterno (condotto uditivo esterno) e la membrana timpanica.",
+      "Il padiglione auricolare capta, convoglia e amplifica il suono, fungendo da filtro direzionale che compensa parzialmente l'attenuazione del suono nell'aria (es. da 100 dB emessi a 80 dB ricevuti).",
+      "Il condotto uditivo esterno ha decorso a clessidra: la porzione esterna è fibro-cartilaginea rivestita da cute; la porzione interna è ossea, rivestita da cute molto sottile direttamente aderente all'osso.",
+      "Risonanza del condotto uditivo: nell'adulto il condotto è lungo ~2,5 cm (diametro ~7 mm) e amplifica di circa 8–10 dB le frequenze tra 2000 e 4000 Hz; in questa banda medio-acuta ricade l'energia spettrale delle consonanti fricative sorde (/f/, /s/, /ʃ/), da distinguere dai formanti (risonanze del tratto vocale tipiche delle vocali) e dalle consonanti nasali (/m/, /n/) che presentano energia prevalente sulle basse frequenze.",
+      "La pervietà del condotto (assenza di tappi di cerume, desquamazioni da psoriasi o esostosi ossee) è necessaria per mantenere questa amplificazione naturale di circa 8 dB.",
+      "La membrana timpanica è una membrana elastica pluristratificata che vibra all'arrivo dell'onda sonora, assorbendo una quota di energia e trasmettendo il resto all'orecchio medio."
+    ],
+    "terminologia": [
+      "Padiglione auricolare",
+      "Meato acustico esterno",
+      "Membrana timpanica",
+      "Risonanza del condotto uditivo",
+      "Filtro direzionale",
+      "Esostosi"
+    ],
+    "correlati": [
+      "aud_fis_suono_onde_diffrazione",
+      "aud_fis_voce_frequenze_fondamentali"
+    ]
+  },
+  {
+    "id": "aud_fis_orecchio_medio",
+    "materia": "Audiologia",
+    "macro_area": "Anatomo-fisiologia dell'apparato uditivo",
+    "titolo": "Orecchio medio, catena ossiculare e tuba di Eustachio",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'orecchio medio è una cavità aerata dell'osso temporale (congiunzione tra orecchio esterno e interno) contenente la catena ossiculare formata da martello, incudine e staffa.",
+      "La tuba di Eustachio (struttura muco-osteo-cartilaginea) collega l'orecchio medio al rinofaringe, garantendo ventilazione, equilibrio pressorio e drenaggio; si apre con deglutizione e sbadiglio.",
+      "La catena ossiculare trasmette le vibrazioni meccaniche dalla membrana timpanica alla finestra ovale, amplificando l'intensità sonora (in dB) senza modificare la frequenza del segnale.",
+      "La staffa presenta una sovrastruttura a C con due bracci e una base detta platina, appoggiata stabilmente sulla finestra ovale (confine con l'orecchio interno).",
+      "Correlato clinico-fisiologico: l'edema mucoso da raffreddore (rinite virale/coriza) riduce l'aerazione e altera l'elasticità del sistema timpano-ossiculare; la produzione di muco denso nell'orecchio medio porta a otite catarrale.",
+      "L'eventuale sovrainfezione batterica trasforma il muco in pus (peso specifico maggiore, febbre, dolore): la pressione può perforare la membrana timpanica causando otorrea con immediata scomparsa del dolore; la membrana si ripara spontaneamente nel 99,9% dei casi lasciando una cicatrice (otiti ripetute possono causare distorsione percettiva)."
+    ],
+    "terminologia": [
+      "Catena ossiculare",
+      "Tuba di Eustachio",
+      "Platina della staffa",
+      "Finestra ovale",
+      "Otite catarrale",
+      "Otorrea"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_esterno"
+    ]
+  },
+  {
+    "id": "aud_fis_orecchio_interno_coclea",
+    "materia": "Audiologia",
+    "macro_area": "Anatomo-fisiologia dell'apparato uditivo",
+    "titolo": "Orecchio interno: labirinto, meccanica cocleare, cellule ciliate e tonotopia",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'orecchio interno è scavato nel cranio ed è formato dal labirinto osseo (pareti rigide contenenti perilinfa) al cui interno è sospeso il labirinto membranoso; si compone anteriormente di chiocciola (coclea), centralmente di vestibolo (con finestra ovale e finestra rotonda chiusa dalla membrana rotonda) e posteriormente dei tre canali semicircolari disposti sui piani x, y, z.",
+      "Il movimento della staffa sulla finestra ovale genera un'onda di pressione nella perilinfa inestensibile, compensata da movimenti uguali e contrari della membrana della finestra rotonda.",
+      "Il labirinto membranoso divide la chiocciola in tre tunnel: scala vestibolare (superiore, in continuità basale con la finestra ovale), condotto cocleare (centrale, ospita l'organo del Corti) e scala timpanica (inferiore, termina alla finestra rotonda); scala vestibolare e timpanica comunicano all'apice tramite l'elicotrema.",
+      "Organizzazione tonotopica: le frequenze acute (es. 6000, 8000, 10000, 12000 Hz) sono rappresentate alla base della coclea vicino alla finestra ovale; le frequenze gravi (es. da 125 Hz) verso l'apice vicino all'elicotrema.",
+      "Nell'organo del Corti sono presenti cellule ciliate esterne (3 file, stereociglia inserite nella membrana tectoria) e cellule ciliate interne (1 sola fila, stereociglia non inserite nella membrana tectoria).",
+      "Cellule ciliate esterne: funzione meccano-motoria (elettromotilità somatica mediata dalla proteina prestina); contraendosi abbassano e spostano medialmente la membrana tectoria verso le cellule ciliate interne, amplificando la vibrazione cocleare di circa 40 dB. Sono le prime a degenerare nelle ipoacusie congenite e nell'invecchiamento (declino uditivo citato a partire dai 20 anni).",
+      "Cellule ciliate interne: veri recettori afferenti primari; depolarizzandosi rilasciano glutammato alla base, attivando i dendriti del neurone afferente (corpo nel ganglio spirale, VIII nervo cranico vestibolococleare) che sinapta nel nucleo cocleare (via uditiva centrale/retrococleare)."
+    ],
+    "terminologia": [
+      "Labirinto osseo",
+      "Labirinto membranoso",
+      "Perilinfa",
+      "Elicotrema",
+      "Organo del Corti",
+      "Organizzazione tonotopica",
+      "Cellule ciliate esterne",
+      "Cellule ciliate interne",
+      "Prestina",
+      "Ganglio spirale"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio"
+    ]
+  },
+  {
+    "id": "aud_fis_vie_aerea_ossea",
+    "materia": "Audiologia",
+    "macro_area": "Anatomo-fisiologia dell'apparato uditivo",
+    "titolo": "Vie aerea e ossea di trasmissione del suono",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Via aerea: trasmissione acustica fisiologica attraverso l'aria lungo padiglione, condotto uditivo esterno, membrana timpanica e catena ossiculare fino all'orecchio interno, con amplificazione naturale delle frequenze del parlato anche a bassa intensità.",
+      "Via ossea: trasmissione meccanica diretta determinata dalla vibrazione della teca cranica (quando investita da un suono molto intenso o da un trasduttore osseo), che mette in movimento i liquidi cranici e la perilinfa attivando direttamente l'organo del Corti (cellule ciliate esterne e interne), bypassando orecchio esterno e medio.",
+      "Un segnale sonoro sufficientemente intenso può percorrere contemporaneamente sia la via aerea sia la via ossea.",
+      "Implicazione clinica: in caso di ostacolo dell'orecchio esterno/medio (es. tappo di cerume), il suono per via aerea è bloccato ma la conduzione ossea resta integra; in caso di danno cocleare (orecchio interno), la percezione è ridotta sia per via aerea sia per via ossea."
+    ],
+    "terminologia": [
+      "Via aerea",
+      "Via ossea",
+      "Conduzione ossea",
+      "Teca cranica"
+    ],
+    "correlati": [
+      "aud_fis_suono_onde_diffrazione",
+      "aud_fis_orecchio_esterno",
+      "aud_fis_orecchio_interno_coclea"
+    ]
+  },
+  {
+    "id": "aud_pat_ipoacusie_orecchio_esterno_medio",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Classificazione di base delle ipoacusie e patologie dell'orecchio esterno e medio",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Ipoacusia è il termine clinico corretto per la perdita uditiva: si distingue in trasmissiva (patologia dell'orecchio esterno e/o medio, dove il suono viaggia per via aerea) e neurosensoriale (patologia dell'orecchio interno: coclea e/o nervo vestibolococleare VIII, sede cocleare o retrococleare).",
+      "Patologie acquisite dell'orecchio esterno causanti ipoacusia trasmissiva: tappo di cerume e otite esterna (infezione favorita da dermatite atopica o piscina/acqua clorata che secca e fessura la cute del condotto, provocandone il rigonfiamento).",
+      "Malformazioni congenite trasmissive: anotia (assenza del padiglione), microtia (padiglione piccolo), atresia auris congenita (condotto acustico chiuso, candidabile a chirurgia o protesizzazione).",
+      "Patologie sindromiche e metaboliche con malformazioni craniofacciali (es. sindrome di Down, Turner, Goldenhar, Franceschetti): determinano angolazioni anomale dell'orecchio medio e alterata mobilità della catena ossiculare.",
+      "Otite media catarrale pediatrica: molto frequente nei bambini perché le tube di Eustachio sono più aperte, più piccole e più orizzontali rispetto all'adulto, facilitando la risalita del muco (sintomi spesso notturni, attenuati in posizione verticale).",
+      "Gestione igienico-terapeutica delle vie aeree superiori: lavaggi nasali con soluzione fisiologica o soluzioni ipertoniche (al di sotto o al di sopra del 3%; maggiore concentrazione richiama più acqua con azione decongestionante ma brucia di più su mucosa irritata), aspiratore a bocca, aerosol e fluidificanti a base di zolfo (fluidificante, anche in acque termali) o bicarbonato (antinfiammatorio); evitare di far soffiare forte il naso ai bambini."
+    ],
+    "terminologia": [
+      "Ipoacusia trasmissiva",
+      "Ipoacusia neurosensoriale",
+      "Otite esterna",
+      "Anotia",
+      "Microtia",
+      "Atresia auris congenita",
+      "Soluzione ipertonica"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_esterno",
+      "aud_fis_orecchio_medio",
+      "aud_fis_vie_aerea_ossea"
+    ]
+  },
+  {
+    "id": "aud_pat_ipoacusie_classificazione_sede",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Classificazione topografica delle ipoacusie: trasmissiva, neurosensoriale e mista",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Classificazione topografica (per sede) dell'ipoacusia: trasmissiva (orecchio esterno e/o medio), neurosensoriale (organo del Corti/coclea o sede retrococleare) e mista (coesistenza nello stesso soggetto e nello stesso momento di componente trasmissiva e neurosensoriale).",
+      "Esempi di ipoacusia trasmissiva: tappo di cerume, anotia (congenita, trattabile con ricostruzione auricolare o protesi estetiche), atresia auris congenita, otite catarrale, perforazione timpanica, otosclerosi (anchilosi della catena ossiculare).",
+      "Ipoacusia neurosensoriale: caratterizzata da compromissione sovrapponibile sia per via aerea sia per via ossea; esempio tipico è la presbiacusia (age-related hearing loss), la cui progressione è modulata da fattori intrinseci ed estrinseci (alcol, fumo, diabete, alimentazione, malattie cardiovascolari).",
+      "Prevalenza cocleare vs retrococleare: in età pediatrica la stragrande maggioranza (citato dal docente '99,9%', dogma dell'audiologia infantile) è cocleare; nell'adulto è più eterogenea (citato '85%' cocleare) perché l'invecchiamento colpisce anche membrana timpanica (miringosclerosi), catena ossiculare, coclea e stazioni retrococleari.",
+      "Ipoacusia mista: si verifica quando un soggetto con deficit neurosensoriale (es. presbiacusia) sviluppa anche una componente trasmissiva (es. tappo di cerume o otite catarrale nel bambino); la via ossea risulta peggiore della norma ma migliore rispetto alla via aerea (gap aereo-osseo su frequenze già compromesse in ossea).",
+      "Sviluppo del linguaggio: in condizioni silenti basta un solo orecchio normoacusico per uno sviluppo linguistico-relazionale nella norma, ma in ambiente rumoroso emergono difficoltà di discriminazione del segnale primario."
+    ],
+    "terminologia": [
+      "Ipoacusia mista",
+      "Presbiacusia",
+      "Otosclerosi",
+      "Miringosclerosi",
+      "Gap aereo-osseo",
+      "Normoacusia"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_interno_coclea",
+      "aud_fis_vie_aerea_ossea",
+      "aud_pat_ipoacusie_orecchio_esterno_medio"
+    ]
+  },
+  {
+    "id": "aud_fis_ascolto_binaurale_head_shadow",
+    "materia": "Audiologia",
+    "macro_area": "Fisiologia dell'udito",
+    "titolo": "Ascolto binaurale, head shadow effect e integrazione troncoencefalica",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "I due orecchi lavorano sinergicamente per attenuare il rumore di fondo ed enfatizzare il segnale primario (effetto cocktail party), capacità assente con un solo orecchio funzionante.",
+      "Implicazioni pratiche scolastiche e logopediche: un bambino con un solo orecchio funzionante deve sedere al primo banco con l'orecchio buono rivolto alla cattedra; in riabilitazione, il logopedista (se non frontale) deve posizionarsi sul lato dell'orecchio migliore.",
+      "Head shadow effect (effetto ombra della testa): la testa scherma selettivamente le alte frequenze (che diffrangono meno e subiscono maggiore attenuazione, es. 20 dB), mentre le basse frequenze (ampia curvatura) aggirano la testa perdendo poca potenza (es. 2 dB).",
+      "Indizi binaurali (binaural cues) elaborati nel tronco encefalico (nuclei olivari superiori, collicolo inferiore): differenza di tempo interaurale (ITD, prevalente per basse frequenze < 1500 Hz) e differenza di livello interaurale (ILD, prevalente per alte frequenze > 1500 Hz).",
+      "Integrazione troncoencefalica: circuiti riflessi modulano/inibiscono relativamente l'orecchio esposto al rumore (prevalentemente ad alte frequenze) valorizzando l'orecchio controlaterale nella ricezione del parlato.",
+      "In caso di ipoacusia sugli acuti (es. soglie a 70 dB HL), il rumore ambientale (tipicamente 10–15 dB più forte della voce) attiva meno efficacemente i binaural cues, causando forti difficoltà in ambienti rumorosi o riverberanti (utilità di pannelli fonoassorbenti in aula)."
+    ],
+    "terminologia": [
+      "Head shadow effect",
+      "Effetto cocktail party",
+      "Binaural cues",
+      "ITD (differenza di tempo interaurale)",
+      "ILD (differenza di livello interaurale)",
+      "Nuclei olivari superiori"
+    ],
+    "correlati": [
+      "aud_fis_suono_onde_diffrazione",
+      "aud_fis_voce_frequenze_fondamentali"
+    ]
+  },
+  {
+    "id": "aud_prot_ipoacusia_monolaterale",
+    "materia": "Audiologia",
+    "macro_area": "Protesizzazione e riabilitazione",
+    "titolo": "Ipoacusia monolaterale e indicazioni operative alla protesizzazione",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Nell'ipoacusia monolaterale l'orecchio sano tende naturalmente a dominare e a compensare parzialmente il deficit dell'orecchio compromesso, ma vengono meno i vantaggi dell'ascolto binaurale nel rumore e nella localizzazione spaziale.",
+      "La perdita uditiva si esprime sempre in dB HL (e non tramite improprie somme o soglie fisse in percentuale): l'indicazione alla protesizzazione acustica tradizionale o a sistemi CROS/BiCROS dipende dalla soglia audiometrica in dB HL, dalla capacità di discriminazione vocale residua dell'orecchio ipoacusico e dal fabbisogno comunicativo del paziente.",
+      "Nelle ipoacusie monolaterali lievi o moderate con buona discriminazione vocale residua, la protesizzazione tradizionale ripristina l'input binaurale; nelle perdite monolaterali gravi o profonde con scarsa intelligibilità (o Single Sided Deafness), un'amplificazione acustica elevata rischia di trasmettersi per via transcranica (cross-hearing) senza beneficio discriminativo, rendendo indicati sistemi CROS o conduzione ossea."
+    ],
+    "terminologia": [
+      "Ipoacusia monolaterale",
+      "Protesi acustica",
+      "Sistema CROS",
+      "Dominanza auricolare"
+    ],
+    "correlati": [
+      "aud_fis_vie_aerea_ossea",
+      "aud_fis_ascolto_binaurale_head_shadow"
+    ]
+  },
+  {
+    "id": "aud_diag_audiogramma_procedura_simbologia",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Audiogramma tonale: assi, frequenze di test, procedura e simbologia",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'audiogramma riporta sull'asse delle ascisse (asse X) le frequenze (Hz) e sull'asse delle ordinate (asse Y) l'intensità (dB HL, da -10/0 dB HL in alto fino a 120 dB HL in basso).",
+      "Frequenze internazionali principali (ottave, multiple e sottomultiple di 1000 Hz): 125, 250, 500, 1000, 2000, 4000, 8000 Hz.",
+      "Interottave: 750 Hz (utile per aumentare la precisione nei bambini ipoacusici), 1500 Hz, 3000 Hz e 6000 Hz (queste ultime due richieste nei concorsi pubblici per Polizia, Guardia di Finanza ed Esercito).",
+      "Un esame audiometrico completo prevede 4 tracciati: via aerea destra e sinistra (cuffie classiche) e via ossea destra e sinistra (vibratore osseo applicato sulla regione mastoidea).",
+      "Convenzione cromatica internazionale: rosso per l'orecchio destro, blu per l'orecchio sinistro (usata anche per identificare le protesi nei bambini).",
+      "Simbologia standard: via aerea destra = cerchio rosso (O), via aerea sinistra = croce blu (X), uniti da linea continua; via ossea non mascherata = < e > (rosso per destra, blu per sinistra; simboli [ e ] per via ossea mascherata). Per la via ossea si testano generalmente 250, 500, 1000, 2000 e 4000 Hz.",
+      "Procedura esecutiva: si inizia dalla frequenza fondamentale 1000 Hz (partendo dall'orecchio migliore riferito) a 50 dB HL (intensità della voce di conversazione), scendendo progressivamente fino alla soglia minima udibile; si passa subito alla 1000 Hz controlaterale per verificare la simmetria, poi in sequenza 2000, 4000, 8000, 500, 250 e 125 Hz."
+    ],
+    "terminologia": [
+      "Audiogramma",
+      "dB HL",
+      "Ottave",
+      "Interottave",
+      "Vibratore osseo",
+      "Regione mastoidea",
+      "Soglia uditiva"
+    ],
+    "correlati": [
+      "aud_fis_vie_aerea_ossea"
+    ]
+  },
+  {
+    "id": "aud_diag_classificazione_gradi_pta",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Classificazione audiometrica per gradi (dB HL) e media PTA",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Classificazione per gradi su scala dB HL: normoacusia 0–20 dB HL; ipoacusia lieve 20–40 dB HL; ipoacusia media 40–70 dB HL; ipoacusia grave 70–90 dB HL; ipoacusia profonda 90–120 dB HL (oltre 120 dB HL: cofosi, come da grafico).",
+      "PTA (Pure Tone Average): media aritmetica delle soglie per sola via aerea alle 4 frequenze fondamentali 500, 1000, 2000 e 4000 Hz; definisce ufficialmente il grado di ipoacusia.",
+      "Ricadute funzionali rispetto alla voce di conversazione (~50 dB HL): con ipoacusia lieve si comprende nel silenzio ma emergono difficoltà nel rumore; con ipoacusia media compaiono difficoltà anche nel silenzio se l'interlocutore non è frontale; con perdita grave o profonda vi è rischio di isolamento sensoriale.",
+      "Limite della PTA: una PTA nella norma (es. 500 Hz = 40, 1000 Hz = 15, 2000 Hz = 5, 4000 Hz = 0 -> 60/4 = 15 dB HL) può mascherare perdite selettive sulle gravi o sulle acute che causano comunque difficoltà percettive e di discriminazione nel rumore.",
+      "Inquadramento pediatrico: una perdita neurosensoriale lieve può aggravarsi a media nei mesi invernali per sovrapposizione di otite catarrale (riverbero/distorsione, nervosismo scolastico); valutare sempre segni delle vie aeree superiori (rinorrea, respirazione orale)."
+    ],
+    "terminologia": [
+      "PTA (Pure Tone Average)",
+      "Ipoacusia lieve",
+      "Ipoacusia media",
+      "Ipoacusia grave",
+      "Ipoacusia profonda",
+      "Cofosi"
+    ],
+    "correlati": [
+      "aud_diag_audiogramma_procedura_simbologia"
+    ]
+  },
+  {
+    "id": "aud_diag_lettura_audiogramma_profili",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Lettura e interpretazione clinica dei profili audiometrici",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Step di lettura di un audiogramma: verificare se è mono o bilaterale, se comprende via aerea e via ossea, valutare la simmetria tra i due orecchi e confrontare via aerea e via ossea per localizzare la sede.",
+      "Profilo trasmissivo: via aerea peggiorata (es. caduta sulle frequenze gravi a 40–45 dB HL) e via ossea nella norma (gap aereo-osseo) -> coclea integra, problema a carico di orecchio esterno/medio (es. raffreddamento/adenoidi nel bambino, otosclerosi, perforazione timpanica, tappi di cerume).",
+      "Profilo neurosensoriale (es. pendenza sugli acuti): via aerea e via ossea sovrapponibili/congruenti (es. 55 dB HL sia in aerea sia in ossea a 2000 Hz, assenza di gap) -> sede cocleare o retrococleare (es. presbiacusia).",
+      "Profilo misto: coesistenza sullo stesso audiogramma (o sulla stessa frequenza, es. 2000 Hz con via ossea a 25 dB HL e via aerea a 40 dB HL -> gap di 15 dB) di compromissione sia della via ossea sia della via aerea con divario aereo-osseo.",
+      "Correlato comportamentale pediatrico: un bambino con deficit sulle basse frequenze tende ad avvicinarsi molto alla TV (es. 30 cm) e richiede valutazione sia audiologica sia oculistica; per testare la discriminazione in un profilo con caduta sugli acuti si usano parole a spettro acustico simile a bocca schermata (es. gonna–nonna)."
+    ],
+    "terminologia": [
+      "Profilo audiometrico",
+      "Simmetria audiometrica",
+      "Pendenza sugli acuti",
+      "Sede lesionale",
+      "Residuo cocleare"
+    ],
+    "correlati": [
+      "aud_pat_ipoacusie_classificazione_sede",
+      "aud_diag_audiogramma_procedura_simbologia",
+      "aud_diag_classificazione_gradi_pta",
+      "aud_fis_ascolto_binaurale_head_shadow"
+    ]
+  },
+  {
+    "id": "aud_diag_audiometria_campo_libero",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Audiometria in campo libero: indicazioni, limiti e modalità di ascolto",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'audiometria in campo libero utilizza casse acustiche senza cuffie, valutando reazioni comportamentali o risposta al pulsante; è l'esame di scelta in ambito infantile e in adulti poco collaborativi (ritardo globale, trisomia 21, esiti di ictus).",
+      "Limite principale: non permette di distinguere separatamente la funzionalità dei due orecchi; tuttavia, risposte nella norma confermano che almeno un orecchio è adeguato per impostare il percorso logopedico abilitativo/riabilitativo (prevalenza sordità infantile citata ~1/2000).",
+      "Calibrazione e condotto uditivo esterno: nell'adulto il condotto uditivo esterno ha una lunghezza di ~2,5 cm (~7 mm è il diametro, non la lunghezza). In campo libero non si applica una sottrazione fissa rispetto alla cuffia: gli altoparlanti vengono calibrati strumentalmente (con fonometro) direttamente nel punto di ascolto occupato dalla testa del paziente.",
+      "Configurazioni di presentazione: cassa frontale (0° azimut) -> ascolto diotico in campo libero (lo stesso segnale raggiunge entrambi gli orecchi con caratteristiche simmetriche); cassa laterale (destra o sinistra) -> ascolto binaurale asimmetrico, che genera differenze interaurali di tempo (ITD) e di intensità (ILD) per effetto ombra della testa (da distinguere dall'ascolto dicotico propriamente detto, che prevede invece l'invio simultaneo di due stimoli sonori diversi ai due orecchi)."
+    ],
+    "terminologia": [
+      "Audiometria in campo libero",
+      "Ascolto diotico",
+      "Ascolto binaurale asimmetrico",
+      "Ascolto dicotico",
+      "Orecchio ipsilaterale",
+      "Orecchio controlaterale"
+    ],
+    "correlati": [
+      "aud_diag_audiogramma_procedura_simbologia",
+      "aud_fis_ascolto_binaurale_head_shadow"
+    ]
+  },
+  {
+    "id": "aud_pat_eziopatogenesi_presbiacusia",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Classificazione eziopatogenetica delle ipoacusie e presbiacusia (sottotipi clinici)",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "La classificazione eziopatogenetica distingue le cause di ipoacusia anche in base alla fascia d'età: nei neonati prevalgono cause genetiche o acquisite prenatali/perinatali; negli anziani (soprattutto dopo i 60 anni) prevale la presbiacusia (oggi spesso definita socioacusia o age-related hearing loss per sottolinearne la natura multifattoriale).",
+      "L'invecchiamento coinvolge tutti i livelli dell'apparato uditivo: condotto uditivo esterno (perdita di elasticità, formazione di esostosi ossee patologiche del condotto — da non confondere con ossa sesamoidi fisiologiche come la rotula — che restringono il calibro e facilitano l'occlusione da cerume), membrana timpanica (composta da pars tensa inferiore e pars flaccida superiore; va incontro a miringosclerosi) e sistema timpano-ossiculare (ridotta mobilità di ossicini e legamenti).",
+      "Fattori di rischio acceleranti: esposizione al rumore, patologie sistemiche (diabete, insufficienza renale), farmaci ototossici, fumo, consumo cronico di alcol.",
+      "Presbiacusia sensoriale: degenerazione progressiva delle cellule ciliate (prima esterne, poi interne) per fatica uditiva o microtraumi meccanici cumulativi; colpisce inizialmente il giro basale (frequenze acute, dove l'energia cinetica trasmessa dalla staffa è massima) con caduta simmetrica sugli acuti che poi si estende alle medio-basse. Esempio pediatrico di danno da rumore continuo: neonati in UTIN (incubatrici, ventilatori, aspiratori).",
+      "Presbiacusia neurale: riduzione delle fibre nervose (organizzate tonotopicamente) con compromissione della sincronizzazione e scarsa discriminazione verbale anche a fronte di una perdita uditiva lieve.",
+      "Presbiacusia striale (o metabolica): deterioramento della stria vascolare (deputata al nutrimento con ossigeno e ioni del dotto cocleare).",
+      "Presbiacusia conduttiva cocleare (o meccanica): progressiva perdita di elasticità e irrigidimento della membrana basilare con alterazione del meccanismo ondulatorio e dispercezione.",
+      "Presbiacusia indeterminata / di tipo misto: coesistenza frequente di meccanismi sensoriali, neurali, metabolici e meccanici nello stesso paziente anziano."
+    ],
+    "terminologia": [
+      "Presbiacusia sensoriale",
+      "Presbiacusia neurale",
+      "Presbiacusia striale",
+      "Presbiacusia meccanica",
+      "Pars tensa",
+      "Pars flaccida",
+      "Stria vascolare",
+      "Membrana basilare"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_esterno",
+      "aud_fis_orecchio_interno_coclea",
+      "aud_pat_ipoacusie_classificazione_sede"
+    ]
+  },
+  {
+    "id": "aud_pat_sordita_infettive",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Sordità di origine infettiva: orecchio esterno, medio e interno",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Agenti eziologici: virus (parassiti endocellulari obbligati con capside e DNA/RNA, incubazione più lunga), batteri (cellule procariotiche autonome, patogenicità rapida anche in poche ore), batteri endocellulari obbligati (es. Mycoplasma pneumoniae, responsabile del 90% delle polmoniti pediatriche e ~80% delle polmoniti interstiziali nell'adulto) e miceti/protozoi.",
+      "Orecchio esterno (batteri): la cute è colonizzata da saprofiti protettivi, principalmente Staphylococcus aureus, che può patogenizzarsi causando nel 90% dei casi il foruncolo del condotto uditivo (favorito da dermatite atopica/seborroica, cute grassa, piscina); più raramente Streptococcus da microlesioni da grattamento.",
+      "Orecchio esterno (miceti): es. Aspergillus; costituiti da spore (forma resistente non patogena, vita media ~20 giorni / 3 settimane) e ife (forma filamentosa infettante). Gli antimicotici agiscono solo sulle ife, quindi la terapia deve durare almeno 4 settimane per evitare recidive; quadro tipico con pappa biancastra da desquamazione, bruciore e prurito intenso.",
+      "Orecchio esterno (virus): virus neurotropi come Varicella-Zoster (latente nei gangli, si diffonde lungo i nodi di Ranvier causando vescicole a grappolo nel condotto e sul timpano, nevralgie e, se coinvolge il nervo acustico, ipoacusia neurosensoriale irreversibile).",
+      "Orecchio medio: infezioni virali o batteriche risalgono dal rinofaringe tramite la tuba di Eustachio (raffreddore, rinosinusite); in caso di perforazione timpanica è possibile anche l'ingresso di miceti dal condotto uditivo esterno.",
+      "Orecchio interno (labirintite): prevalentemente virale, oppure batterica per contiguità da otite media cronica attraverso finestra ovale o rotonda. Si distingue in labirintite anteriore (coclea -> ipoacusia e acufeni) e labirintite posteriore (vestibolo e canali semicircolari -> vertigine improvvisa)."
+    ],
+    "terminologia": [
+      "Batteri saprofiti",
+      "Staphylococcus aureus",
+      "Aspergillus",
+      "Varicella-Zoster",
+      "Labirintite anteriore",
+      "Labirintite posteriore",
+      "Acufeni"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio",
+      "aud_fis_orecchio_interno_coclea",
+      "aud_pat_ipoacusie_orecchio_esterno_medio"
+    ]
+  },
+  {
+    "id": "aud_pat_ipoacusie_tossiche_malformative_autoimmuni",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Ipoacusie tossiche, malformative e autoimmuni",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Ipoacusie tossiche (danno neurosensoriale permanente): si distinguono in tossicità esogena (alcol, fumo, farmaci ototossici) e tossicità endogena (patologie degli organi emuntori/detossificanti: fegato e rene).",
+      "Ipoacusie malformative: orecchio esterno (assenza di padiglione o condotto); orecchio medio (malformazioni della catena ossiculare o anomalie cranio-facciali, es. sindrome di Franceschetti / disostosi mandibolo-facciale con ipoacusia trasmissiva importante); orecchio interno (aplasia cocleare totale, aplasia del nervo acustico o displasie cocleari con ipoacusie neurosensoriali severe spesso bilaterali).",
+      "Ipoacusie autoimmuni: causate da autoanticorpi diretti contro proteine dell'orecchio interno per meccanismi di mimetismo molecolare (analogamente a quanto avviene nelle sequele post-infezione da Streptococco β-emolitico di gruppo A, responsabile della febbre reumatica / malattia reumatica e non dell'artrite reumatoide), determinano un'ipoacusia monolaterale o bilaterale rapidamente progressiva; citati anche report clinici di ipoacusia improvvisa/rapidamente progressiva entro 24–48 ore dopo vaccinazione COVID-19."
+    ],
+    "terminologia": [
+      "Ototossicità",
+      "Sindrome di Franceschetti",
+      "Aplasia cocleare",
+      "Displasia cocleare",
+      "Mimetismo molecolare",
+      "Ipoacusia autoimmune"
+    ],
+    "correlati": [
+      "aud_pat_ipoacusie_orecchio_esterno_medio",
+      "aud_pat_ipoacusie_classificazione_sede"
+    ]
+  },
+  {
+    "id": "aud_pat_ipoacusie_vascolari_meniere_traumatiche",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Ipoacusie vascolari, malattia di Ménière e ipoacusie da trauma",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Ipoacusie vascolari (sempre neurosensoriali): l'irrorazione auricolare dipende da carotidi, arterie vertebrali e arterie succlavie; i meccanismi patologici sono rottura del vaso (emorragia), ostruzione da coagulo (trombosi) o da placca lipidica (embolia), con conseguente infarto labirintico (trattato con eparina o cardioaspirina per fluidificare il sangue e migliorare la perfusione).",
+      "Malattia di Ménière (forma vascolare-dismetabolica): caratterizzata da idrope endolinfatica (eccessivo accumulo di liquido nell'orecchio interno) con dilatazione del dotto cocleare e compressione delle strutture cocleari; provoca ipoacusia neurosensoriale prevalente sulle frequenze gravi (porzione apicale della coclea).",
+      "Trauma acustico acuto: esposizione breve e intensa a elevata pressione sonora (es. esplosione, discoteca); colpisce di solito un solo orecchio per la natura direzionale dello stimolo.",
+      "Trauma acustico cronico: esposizione continuativa nel tempo (es. lavoratori industria pesante, militari); coinvolge entrambi gli orecchi, anche se con possibile asimmetria.",
+      "Trauma cranico: distinzione tra contusione (esterna alla teca cranica) e commozione cerebrale/labirintica (interna al cranio, per impatto inerziale delle strutture molli contro le pareti ossee). I traumi con direzione antero-posteriore, postero-anteriore o latero-laterale possono causare fratture del basicranio con rottura di capillari nella stria vascolare e fuoriuscita di perilinfa/liquor (deliquorazione) e ipoacusia neurosensoriale."
+    ],
+    "terminologia": [
+      "Infarto labirintico",
+      "Malattia di Ménière",
+      "Idrope endolinfatica",
+      "Trauma acustico acuto",
+      "Trauma acustico cronico",
+      "Commozione labirintica",
+      "Deliquorazione"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_interno_coclea",
+      "aud_pat_ipoacusie_classificazione_sede"
+    ]
+  },
+  {
+    "id": "aud_diag_mascheramento_trasmissione_crociata",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Mascheramento audiometrico e trasmissione crociata",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Trasmissione crociata: inviando un suono intenso in cuffia a un orecchio, l'energia vibrazionale attraversa il cranio per via ossea raggiungendo l'orecchio controlaterale (con perdita di potenza) e generando confusione di lateralità se vi è una differenza significativa tra le due soglie.",
+      "Mascheramento per via aerea: si applica un rumore continuo nell'orecchio migliore (es. 40 dB sopra la soglia, secondo il docente) per neutralizzarlo e isolare la risposta reale dell'orecchio peggiore.",
+      "Simbologia del mascheramento per via aerea: piramide/triangolo rosso (al posto del cerchio O) per l'orecchio destro; quadrato blu (al posto della X) per l'orecchio sinistro.",
+      "Mascheramento per via ossea: poiché il vibratore osseo è a diretto contatto col cranio, il suono perde solo 5 dB nel passaggio da un lato all'altro; pertanto anche una differenza di 5 dB tra le soglie ossee dei due orecchi richiede il mascheramento."
+    ],
+    "terminologia": [
+      "Mascheramento",
+      "Trasmissione crociata",
+      "Simbologia mascherata"
+    ],
+    "correlati": [
+      "aud_fis_vie_aerea_ossea",
+      "aud_diag_audiogramma_procedura_simbologia",
+      "aud_diag_lettura_audiogramma_profili"
+    ]
+  },
+  {
+    "id": "aud_pat_ipoacusie_genetiche",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Ipoacusie genetiche: autosomiche recessive, dominanti, X-linked e mitocondriali",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Le patologie genetiche derivano da anomalie geniche che producono proteine alterate o insufficienti; si classificano in base al DNA coinvolto: cromosomi somatici (22 coppie autosomiche), cromosomi sessuali (X-linked) e DNA mitocondriale.",
+      "Ipoacusie autosomiche recessive: richiedono mutazione di entrambi gli alleli (entrambi i genitori portatori sani o affetti); si manifestano come ipoacusie congenite, bilaterali, di grado grave o profondo.",
+      "Ipoacusie autosomiche dominanti: è sufficiente un solo allele mutato (alta probabilità che un genitore sia affetto); possono essere congenite, perilinguali o postlinguali, tipicamente lievi o moderate, progressive e in caduta sulle frequenze acute.",
+      "Diagnosi tardiva nelle forme autosomiche dominanti: nei primi mesi il rinforzo visivo, gestuale e mimico dei genitori maschera la perdita lieve o progressiva, che emerge spesso solo con ritardi fonologici o lessicali durante lo sviluppo del linguaggio.",
+      "Forme X-linked: mutazione sul cromosoma X; i maschi (XY) manifestano inevitabilmente la patologia non avendo una seconda copia X, mentre le femmine (XX) possono compensare con l'allele sano.",
+      "Sordità mitocondriali: trasmesse esclusivamente per via materna (i mitocondri dello spermatozoo restano nella coda eliminata alla fecondazione); congenite o tardive, spesso associate a patologie multisistemiche neuromuscolari o metaboliche."
+    ],
+    "terminologia": [
+      "Trasmissione autosomica recessiva",
+      "Trasmissione autosomica dominante",
+      "Trasmissione X-linked",
+      "Sordità mitocondriale",
+      "Ipoacusia perilinguale",
+      "Ipoacusia postlinguale"
+    ],
+    "correlati": [
+      "aud_pat_eziopatogenesi_presbiacusia"
+    ]
+  },
+  {
+    "id": "aud_diag_impedenzometria_timpanometria_jerger",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Impedenzometria, timpanogramma e Classificazione di Jerger",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'impedenzometria è un esame obiettivo di primo livello (non richiede collaborazione, eseguibile da 0 a 99 anni, utile in neonati, pazienti neuropsichiatrici o simulatori); misura l'impedenza acustica, ossia la resistenza opposta dalle strutture dell'orecchio medio al passaggio dell'energia meccanica vibratoria. Si compone di timpanogramma e studio dei riflessi stapediali.",
+      "Nella pratica clinica si prescrive in associazione all'audiometria: 'esame audiometrico + impedenzometria' nell'adulto; 'esame audiometrico comportamentale + impedenzometria' nel bambino.",
+      "Strumentazione: l'impedenzometro usa una sonda (probe) con gommino che sigilla ermeticamente il C.U.E. creando una camera stagna; contiene 3 tubicini: 1) generatore di tono sonda continuo a 226 Hz nell'adulto (1000 Hz nei neonati/lattanti) per mobilizzare il sistema timpano-ossiculare; 2) pompa che immette/aspira aria (+200 daPa fino a -200/-400 daPa) spostando la membrana medialmente e lateralmente; 3) microfono che registra la pressione sonora riflessa.",
+      "Conditio sine qua non: otoscopia preliminare per verificare condotto uditivo libero e membrana timpanica integra e non infiltrata (in caso di tappo di cerume, infezione acuta o perforazione l'esame è inutile). La registrazione avviene nella fase in cui l'aria viene sottratta partendo da +200 daPa verso 0 e -200 daPa.",
+      "Classificazione di Jerger: Tipo A (normale, curva a piramide simmetrica con picco di compliance centrato intorno a 0 daPa / intervallo -100..+50 daPa); Tipo B (curva piatta priva di picco di compliance per tutto l'escursione pressoria, indice di aumentata rigidità del sistema timpano-ossiculare tipica di versamento endotimpanico denso/OME); Tipo C (curva con picco di compliance conservato ma spostato verso pressioni negative < -100 daPa, tipico di disfunzione/ipoventilazione tubarica o fase iniziale/risolutiva di versamento catarrale).",
+      "Correlato pediatrico e fisiologia del muco: nei bambini 0–6 anni si verificano 4–8 episodi di otite catarrale per stagione scolastica (timpanogramma B o C, ipoacusia trasmissiva transitoria che altera la resa logopedica). Ogni giorno produciamo ~1,5 L di muco (~15.000 L nella vita), trasportato in ~15 minuti dal naso alla gola dalle ciglia con movimento metacronico; in caso di infiammazione si riduce la fase acquosa (sol) e aumenta la fase gelatinosa (gel), rallentando la clearance e favorendo rinosinusiti, tonsilliti e rinolalia chiusa."
+    ],
+    "terminologia": [
+      "Impedenzometria",
+      "Impedenza acustica",
+      "Timpanogramma",
+      "Compliance timpanica",
+      "Classificazione di Jerger",
+      "Timpanogramma tipo A",
+      "Timpanogramma tipo B",
+      "Timpanogramma tipo C",
+      "Rinolalia chiusa"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio",
+      "aud_pat_ipoacusie_orecchio_esterno_medio",
+      "aud_diag_audiogramma_procedura_simbologia"
+    ]
+  },
+  {
+    "id": "aud_diag_test_funzionalita_tubarica",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Test di funzionalità tubarica e applicazioni cliniche",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Il test di funzionalità tubarica sfrutta la timpanometria per valutare la capacità di apertura e compensazione pressoria della tuba di Eustachio.",
+      "Procedura in 3 fasi: 1) timpanogramma basale a riposo (atteso tipo A); 2) immissione di aria (pressione positiva) con richiesta di deglutire per aprire la tuba, seguita da nuovo timpanogramma; 3) estrazione di aria (pressione negativa) con nuova deglutizione e terza registrazione.",
+      "Interpretazione: tre timpanogrammi di tipo A indicano sia buona compliance timpanica sia ottimale funzionalità tubarica, condizione prognostica favorevole per viaggi in aereo, immersioni subacquee e terapia in camera iperbarica.",
+      "Camera iperbarica (digressione clinica): struttura chiusa ad aumentata pressione parziale di ossigeno (non oltre 2 atmosfere per evitare rischi strutturali, sedute da pochi minuti a 16–18 ore), indicata in ulcere diabetiche croniche, ischemie/infarti d'organo ed embolia gassosa."
+    ],
+    "terminologia": [
+      "Test di funzionalità tubarica",
+      "Compensazione pressoria",
+      "Camera iperbarica"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio",
+      "aud_diag_impedenzometria_timpanometria_jerger"
+    ]
+  },
+  {
+    "id": "aud_diag_riflessi_stapediali",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Riflessologia: studio dei riflessi stapediali (riflesso acustico-facciale)",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "I riflessi stapediali (esame obiettivo, seconda componente dell'impedenzometria) valutano la contrazione riflessa del muscolo stapedio evocata da toni puri intensi (500, 1000, 2000, 4000 Hz), meccanismo di difesa che blocca la staffa proteggendo l'orecchio interno.",
+      "Arco riflesso acustico-facciale: lo stimolo percorre la via centripeta fino al tronco encefalico, attiva la sinapsi col motoneurone (via centrifuga) e determina la contrazione bilaterale (riflesso consensuale) dello stapedio, registrata come deflessione verso il basso della compliance.",
+      "Modalità di registrazione: si usa una cuffia di stimolazione e una sonda/cuffia di registrazione; la modalità controlaterale è preferibile perché la stimolazione ipsilaterale presenta elevato rischio di artefatti.",
+      "Utilità pediatrica: in un bambino poco collaborante con timpanogramma tipo A (es. nei mesi estivi), la presenza dei riflessi stapediali dimostra integrità anatomica e suggerisce udito normale o al massimo perdita lieve.",
+      "Diagnosi differenziale cocleare vs retrococleare: l'assenza del riflesso a fronte di trasmissione meccanica conservata orienta verso una lesione retrococleare (nervo acustico o vie centrali), come nei tumori benigni delle guaine nervose da neurofibromatosi (caratterizzata da >5 macchie caffè-latte da addensamento fibroso, da non confondere con angiomi vascolari).",
+      "Rilevazione di simulazione (malingering): in un adulto che dichiara una perdita grave (70–90 dB) all'audiometria soggettiva, la presenza di riflessi stapediali attivi smaschera la simulazione poiché il riflesso non è inibibile volontariamente."
+    ],
+    "terminologia": [
+      "Riflesso stapediale",
+      "Riflesso acustico-facciale",
+      "Riflesso consensuale",
+      "Muscolo stapedio",
+      "Neurofibromatosi",
+      "Simulazione (malingering)"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio",
+      "aud_diag_impedenzometria_timpanometria_jerger",
+      "aud_pat_ipoacusie_classificazione_sede"
+    ]
+  },
+  {
+    "id": "aud_diag_audiometria_vocale",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Audiometria vocale: struttura, liste, curve di intellezione e rollover",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'audiometria vocale è un esame soggettivo (eseguibile per via aerea, via ossea o in campo libero, in quiete o con rumore di fondo) che valuta la capacità di detezione, discriminazione, comprensione e ripetizione di parole o frasi (nei bambini piccoli mediante risposte comportamentali non verbali).",
+      "Livelli percettivi: detezione (sentire un suono e reagire senza capirlo; nel bambino es. canzoni a basso volume a 40 cm dietro l'orecchio); discriminazione (distinguere suoni/parole uguali o diversi; inizia intorno ai 9 mesi con i tratti soprasegmentali intonazione/ritmo/accento appresi tra 7 e 9 mesi); comprensione (interloquire integrando vie uditive, aree associative corticali e aree motorie, compromesse invece nell'afasia motoria).",
+      "Tipologie di liste: close set (liste chiuse, il paziente conosce le opzioni, es. giorni della settimana o colori con rinforzo visivo) vs open set (liste aperte, vocabolario non preannunciato, più complesso).",
+      "Difficoltà verbale: le parole più facili da sentire sono le quadrisillabiche (più lunghe e ricche di informazioni spettrali, es. orologio, coccodrillo); le più facili da articolare sono le bisillabiche (es. cane, palla, dopo le onomatopee).",
+      "Grafico (valido da 0 a 99 anni): in ascissa l'intensità in dB (0–100 dB), in ordinata la percentuale di parole correttamente ripetute (0–100%), da cui si traccia la curva di intellezione (o intellegibilità). Esempio nel normoacusico: 3/10 parole a 20 dB (30%), 5/10 a 25 dB (50%), 10/10 a 35 dB (100% di discriminazione massima).",
+      "Soglie principali: soglia di detezione (SDT, minima intensità a cui si avverte la presenza della voce, 0% di parole comprese), soglia di percezione (SRT, 50% di parole ripetute correttamente), soglia di intellezione (100% di parole ripetute correttamente, regolarmente raggiunta nei normoacusici e nelle ipoacusie trasmissive pure; un plateau massimo ridotto al 70–80% è invece tipico delle ipoacusie neurosensoriali cocleari). Una compromissione timpano-ossiculare sposta ('shifta') la curva verso destra senza impedirne il raggiungimento del 100%.",
+      "Fenomeno del rollover: peggioramento della percentuale di discriminazione all'aumentare dell'intensità del segnale oltre il picco massimo (per distorsione o fastidio), tipico delle patologie retrococleari o cocleari severe."
+    ],
+    "terminologia": [
+      "Audiometria vocale",
+      "Curva di intellezione",
+      "Soglia di detezione",
+      "Soglia di percezione",
+      "Soglia di intellezione",
+      "Close set",
+      "Open set",
+      "Tratti soprasegmentali",
+      "Rollover"
+    ],
+    "correlati": [
+      "aud_diag_audiogramma_procedura_simbologia",
+      "aud_diag_audiometria_campo_libero",
+      "aud_fis_ascolto_binaurale_head_shadow"
+    ]
+  },
+  {
+    "id": "aud_diag_riflesso_stapediale_soglie_cocleare",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Riflesso stapediale: soglie, stimolazione controlaterale, ipoacusie cocleari e limiti pediatrici",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Lo studio del riflesso stapediale si esegue dopo un timpanogramma di tipo A inviando stimoli ad alta intensità (70–100 dB) in modalità omolaterale o controlaterale sulle frequenze chiave 500, 1000, 2000 e 4000 Hz; la risposta appare sul tracciato come una 'scaletta'.",
+      "Integrità dell'arco riflesso: la presenza del riflesso conferma integrità anatomica di orecchio medio, nervo acustico (VIII), nuclei del corpo trapezoide nel tronco encefalico, nervo facciale (VII) e muscolo stapedio (che blocca la staffa contro la finestra ovale).",
+      "Soglie nel normoudente: il riflesso omolaterale si instaura a 60–65 dB sopra la soglia uditiva (es. soglia 10 dB HL -> riflesso a 70–75 dB HL); in stimolazione controlaterale servono 80–85 dB sopra la soglia dell'orecchio stimolato (es. soglia 20 dB -> almeno 110 dB).",
+      "Comportamento nelle ipoacusie cocleari (~90% delle sordità): il riflesso compare a intensità inferiori rispetto alla norma (<60 dB sopra soglia, es. 20, 25, 30 o 50 dB sopra soglia) come meccanismo compensatorio di protezione. Es.: con soglia 50 dB HL, un riflesso a 80, 90 o 100 dB HL conferma la natura cocleare.",
+      "Valore diagnostico e riabilitativo: la presenza dei riflessi esclude lesioni retrococleari (es. neurinoma dell'acustico) evitando TAC o RMN; in riabilitazione guida la taratura protesica ed evita di parlare a voce troppo alta (che innescherebbe il riflesso bloccando momentaneamente la percezione).",
+      "Correlazione tra grado di ipoacusia e intensità di evocazione del riflesso: ipoacusia lieve (20–40 dB HL) -> riflesso a 70–80 dB HL; ipoacusia media (40–70 dB HL) -> riflesso a 90–100 dB HL; ipoacusia grave/severa (>70 dB HL) -> riflesso spesso non evocabile.",
+      "Limiti dell'impedenzometria nei primi mesi di vita: sotto i 9 mesi (e soprattutto nei primi 6 mesi) il condotto uditivo esterno del lattante è molto stretto e ricco di tessuto cutaneo/cartilagineo cedevole che può collabire od occludere il lume al passaggio del probe (nei primi mesi di vita / lattante la circonferenza cranica è di 38–42 cm, partendo da ~33–35 cm alla nascita fino a ~45–46 cm a 1 anno, mentre nell'età adulta raggiunge 54–58 cm). In audiologia infantile si usa pertanto un approccio multimodale (fino a 5 test complementari, 30–60 minuti)."
+    ],
+    "terminologia": [
+      "Nuclei del corpo trapezoide",
+      "Nervo facciale (VII)",
+      "Neurinoma dell'acustico",
+      "Stimolazione controlaterale",
+      "Approccio multimodale"
+    ],
+    "correlati": [
+      "aud_diag_impedenzometria_timpanometria_jerger",
+      "aud_diag_riflessi_stapediali",
+      "aud_diag_classificazione_gradi_pta"
+    ]
+  },
+  {
+    "id": "aud_diag_ipoacusia_asimmetrica_pantonale_ssd",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Ipoacusia asimmetrica, pantonale, single-sided deafness (SSD) e mascheramento",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Ipoacusia asimmetrica: si definisce tale quando esiste una differenza di almeno 30 dB HL tra i due orecchi su tre frequenze contigue (le ipoacusie simmetriche presentano curve pressoché sovrapponibili).",
+      "Ipoacusia pantonale: perdita uditiva che coinvolge tutte le frequenze dello spettro tonale (da pan- tutte e tonos suoni).",
+      "Caso clinico di ipoacusia pantonale asimmetrica (SX PTA 72,6 dB HL severa; DX PTA 98–99 dB HL profonda): i riflessi omolaterali SX possono essere evocabili (105–110 dB HL, 30–40 dB sopra soglia 75 dB); i riflessi controlaterali DX->SX e omolaterali DX non sono evocabili perché richiederebbero ~130 dB HL (oltre il limite strumentale di 120 dB HL); i controlaterali SX->DX (115–120 dB HL) sono al limite tecnico.",
+      "Cross hearing e mascheramento: quando il gap interaurale supera i 40 dB HL è obbligatorio mascherare l'orecchio migliore (rumore a 40 dB HL sopra la sua soglia) per evitare che il tono inviato all'orecchio peggiore venga percepito controlateralmente per via ossea (simbolo: triangolo rosso per via aerea destra mascherata).",
+      "Single Sided Deafness (SSD / single side): distinta dalla semplice ipoacusia monolaterale quando l'orecchio peggiore presenta una perdita superiore ai 70 dB HL; l'orecchio è funzionalmente 'morto' e non riabilitabile in termini discriminativi con protesi acustica tradizionale, per cui si ottimizza l'orecchio migliore e le strategie di ascolto ambientale (voce di conversazione indicata ~45 dB HL)."
+    ],
+    "terminologia": [
+      "Ipoacusia asimmetrica",
+      "Ipoacusia pantonale",
+      "Cross hearing",
+      "Gap interaurale",
+      "Single Sided Deafness (SSD)"
+    ],
+    "correlati": [
+      "aud_diag_mascheramento_trasmissione_crociata",
+      "aud_diag_riflesso_stapediale_soglie_cocleare",
+      "aud_prot_ipoacusia_monolaterale"
+    ]
+  },
+  {
+    "id": "aud_diag_audiometria_comportamentale_infantile",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Audiometria comportamentale infantile: campo libero, reattometria, COR e Play Audiometry",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'audiometria infantile è un esame soggettivo la cui scelta dipende da età cronologica, età mentale, maturazione uditiva, sviluppo neuromotorio e stato neurologico (presso il centro di Palermo gli ambulatori sono divisi in 0–2 anni, 2–5 anni e 6–16 anni). Nei prematuri, ipotonia e incompleta mielinizzazione del nervo acustico impediscono risposte sincrone e attendibili.",
+      "Campo libero nei primi 2–3 anni: pur non distinguendo la lateralità (rappresentato graficamente con tratti rosso/blu sovrapposti o linea ondulata), è sufficiente per avviare una riabilitazione precoce (logopedia, musicoterapia, psicomotricità, gruppo gioco, stimolazione pedagogica) tarata sul livello comunicativo.",
+      "Posizione e calibrazione in campo libero: cassa frontale (0°) = ascolto diotico; cassa a 45° destra/sinistra = ascolto binaurale asimmetrico (che sfrutta l'effetto ombra della testa e le differenze interaurali ITD/ILD, da non confondere con l'ascolto dicotico che invia due stimoli diversi ai due orecchi). In campo libero l'intensità è calibrata strumentalmente direttamente al punto di ascolto del bambino.",
+      "Classificazione dell'audiometria comportamentale infantile in 3 categorie: 1) Reazioni spontanee (reattometria); 2) Riflessi di orientamento (semplice e condizionato COR); 3) Riflessi condizionati strumentali (Play Audiometry).",
+      "Reattometria: indicata teoricamente 0–6 mesi, praticata dopo i 3 mesi (quando il lattante ha sufficiente forza muscolare, crescita 400–600 g/mese); si parte da stimoli bassi dietro l'orecchio osservando risveglio, interruzione della suzione, pianto o ipertono.",
+      "Riflessi di orientamento: semplice (Boel Test con pupazzetto e campanellini/diapason tarati; Ambo Test con 18 giocattoli sonori tarati per frequenza, intensità e distanza) e condizionato (COR - Conditioned Orientation Reflex: condizionamento a 80–90 dB HL associati a luce/giocattolo, poi test a 50 dB HL su 500, 1000, 2000, 4000 Hz; eseguibile anche per via ossea, che ha maggior potere reattogeno e supera eventuali otiti catarrali).",
+      "Play Audiometry (riflessi condizionati strumentali): il bambino compie un'azione motoria (es. premere un pulsante) in risposta al suono con rinforzo visivo/ludico; eseguibile in campo libero, via aerea o via ossea ('chi fa l'esame è un tecnico, ma chi legge il bambino è chi gioca con lui').",
+      "Audiometria vocale infantile: valuta la soglia di detezione con stimoli familiari (canzoncina a basso volume) o l'integrazione audio-verbale (orientamento/presa di costruzioni colorate al nome del colore, prova di comprensione anche senza produzione verbale)."
+    ],
+    "terminologia": [
+      "Audiometria comportamentale infantile",
+      "Reattometria",
+      "Boel Test",
+      "Ambo Test",
+      "COR (Conditioned Orientation Reflex)",
+      "Play Audiometry",
+      "Soglia di detezione"
+    ],
+    "correlati": [
+      "aud_diag_audiometria_campo_libero",
+      "aud_diag_audiometria_vocale",
+      "aud_fis_vie_aerea_ossea"
+    ]
+  },
+  {
+    "id": "aud_pat_eziologia_infantile_ischemia_cocleare",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Eziologia delle ipoacusie infantili (prenatali, perinatali, postnatali), prematurità e ischemie cocleari",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Adenoidi e tuba di Eustachio nel bambino: l'ipertrofia del tessuto linfatico adenoideo (parete posteriore del rinofaringe oltre le coane) causa rinolalia chiusa posteriore (vs anteriore se l'ostruzione è nasale). Nel bambino la tuba di Eustachio è più beante e inclinata a ~30° (vs ~45° nell'adulto), favorendo otiti catarrali con dolore, ovattamento e autofonia.",
+      "Ischemia cocleare: l'occlusione di rami terminali dell'arteria uditiva interna (es. da trombo) colpisce elettivamente la porzione apicale della coclea (frequenze gravi), la più distale e irrorata da vasi più piccoli e terminali, rendendo più difficile la perfusione farmacologica e peggiore la prognosi.",
+      "Prevalenza: nel 90% dei casi le perdite uditive (sia infantili sia adulte) sono di tipo cocleare.",
+      "Cause prenatali (durante la gravidanza): fumo, droghe, farmaci, diabete materno e infezioni TORCH (toxoplasmosi, rosolia, citomegalovirus, herpes).",
+      "Cause perinatali (momento del parto): ipossia, iperbilirubinemia, infezioni nel canale del parto e prematurità (nascita prima della 36ª settimana vs termine fisiologico 39ª–41ª settimana; distinta in lieve, moderata, estrema).",
+      "Età cronologica vs gestazionale nel prematuro: le disparità neurofisiologiche possono non apparire nei primi 6 mesi, ma emergono dopo 1 anno (ritardo dell'esplosione del linguaggio) e soprattutto a 6 anni (scolarizzazione, alto rischio di disturbi cognitivi e dell'apprendimento).",
+      "Cause postnatali: analoghe all'adulto (infezioni, traumi cranici, farmaci ototossici), ma con diversa incidenza statistica (es. traumi cranici più frequenti nei bambini per maggiore motilità e cadute)."
+    ],
+    "terminologia": [
+      "Adenoidi",
+      "Autofonia",
+      "Arteria uditiva interna",
+      "Infezioni TORCH",
+      "Iperbilirubinemia",
+      "Prematurità",
+      "Età gestazionale"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio",
+      "aud_pat_ipoacusie_vascolari_meniere_traumatiche",
+      "aud_pat_eziopatogenesi_presbiacusia",
+      "aud_diag_impedenzometria_timpanometria_jerger"
+    ]
+  },
+  {
+    "id": "aud_diag_otoemissioni_acustiche_teoae",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Otoemissioni acustiche (TEOAE): screening neonatale e connessina 26 (GJB2)",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Le otoemissioni acustiche (TEOAE) sono un test obiettivo di primo livello che registra tramite sondino l'eco acustica prodotta dall'attività elettromotile delle cellule ciliate esterne in risposta a uno stimolo sonoro (click tipicamente inviato intorno a 75–80 dB SPL; i valori espressi in dB SPL sono numericamente maggiori o uguali rispetto ai corrispondenti valori in dB HL).",
+      "Ruolo clinico: test di riferimento per lo screening audiologico neonatale in tutti i punti nascita (in modalità di ascolto diotico o monaurale sequenziale) e nei primi mesi di vita, quando l'impedenzometria standard con tono sonda a 226 Hz (usata nell'adulto) è poco affidabile per la cedevolezza delle pareti del condotto e nei neonati/lattanti richiede un tono sonda a 1000 Hz.",
+      "Interpretazione: un esito 'PASS' dimostra la funzionalità delle cellule ciliate esterne e della coclea per lo stimolo inviato, escludendo ipoacusie medie, severe o profonde (l'orecchio è normofunzionante o presenta al massimo una perdita lieve tra 20 e 35–40 dB HL).",
+      "Limiti: condotto uditivo stretto o ostruito da cerume, detriti amniotici/vernice caseosa o muco endotimpanico impediscono il passaggio di andata e ritorno del suono, generando falsi positivi allo screening (ossia esito REFER in un orecchio interno normoudente).",
+      "Correlato genetico: la sordità genetica più frequente nell'area del Mediterraneo è una forma autosomica recessiva da mutazione del gene GJB2 (codificante per la proteina connessina 26, essenziale per il ricircolo del potassio tra le cellule cocleari), che causa sordità congenita severa-profonda. Un esito PASS alle OAE in un neonato figlio di genitori sordi esclude una sordità severa congenita da connessina 26."
+    ],
+    "terminologia": [
+      "Otoemissioni acustiche (TEOAE)",
+      "Screening audiologico neonatale",
+      "Ascolto diotico",
+      "Esito PASS",
+      "Falsi positivi (esito REFER)",
+      "Gene GJB2",
+      "Connessina 26"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_interno_coclea",
+      "aud_pat_ipoacusie_genetiche",
+      "aud_diag_impedenzometria_timpanometria_jerger"
+    ]
+  },
+  {
+    "id": "aud_diag_potenziali_evocati_abr",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Potenziali evocati uditivi del tronco encefalico (ABR): principio, limiti e casi clinici",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "L'ABR (Auditory Brainstem Response) è un esame obiettivo di secondo livello (su prescrizione specialistica) che registra tramite elettrodi cranici l'attivazione sincrona del nervo acustico e delle vie troncoencefaliche in risposta a stimoli sonori.",
+      "Condizioni di esecuzione: il bambino deve dormire; l'adulto deve restare rilassato a occhi chiusi senza masticare né deglutire per evitare artefatti. Si valutano ampiezza dell'onda, ripetibilità su più stimolazioni (es. 3 tracciati sovrapponibili a 70 dB, poi 50, 30 dB) e chiarezza del tracciato.",
+      "Limite principale: lo stimolo 'click' attiva prevalentemente la regione cocleare intorno ai 2000 Hz, quindi non fornisce informazioni sull'intero spettro dell'audiogramma ma solo sulle frequenze medio-alte.",
+      "Indicazioni e criticità pediatriche: indicato dopo OAE negative e conferma al Boel test (previa esclusione clinica di muco, cerume o ipotonia). Sopra i 9 mesi è più difficile da eseguire (minor sonno, più raffreddori). L'ABR per via ossea (es. risposta a 50 dB) consente di escludere patologie cocleari confermando un'eventuale natura trasmissiva.",
+      "Interpretazione combinata e latenza: l'integrazione di OAE PASS + ABR presente fino a soglie fisiologiche (~20 dB nHL) conferma udito normale. È fisiologico osservare un progressivo allungamento della latenza dell'onda V (misurato in millisecondi, ms) al diminuire dell'intensità dello stimolo."
+    ],
+    "terminologia": [
+      "ABR (Auditory Brainstem Response)",
+      "Stimolo click",
+      "Latenza dell'onda",
+      "Artefatti elettrofisiologici"
+    ],
+    "correlati": [
+      "aud_diag_otoemissioni_acustiche_teoae",
+      "aud_diag_audiometria_comportamentale_infantile",
+      "aud_fis_vie_aerea_ossea"
+    ]
+  },
+  {
+    "id": "aud_fis_tappe_sviluppo_uditivo_linguistico",
+    "materia": "Audiologia",
+    "macro_area": "Sviluppo uditivo e linguistico",
+    "titolo": "Tappe dello sviluppo uditivo e linguistico (Guidelines Pediatrics 2003), gesti e onomatopee",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "0–3 mesi: sobbalza a suoni forti, si sveglia ai rumori, ammicca o spalanca gli occhi in risposta ai suoni (riflesso).",
+      "3–4 mesi: si calma alla voce della mamma, smette di giocare sentendo nuovi suoni, cerca con lo sguardo la fonte di nuovi suoni fuori dal campo visivo.",
+      "6–9 mesi: si diverte con giochi musicali, emette suoni con inflessione/intonazione variabile (inizio prosodia), dice 'mama'.",
+      "12–15 mesi: risponde al proprio nome, riconosce il 'no', esegue ordini semplici, usa un vocabolario espressivo di 3–5 parole, imita alcuni suoni.",
+      "18–24 mesi: indica le parti del corpo, usa frasi espressive di 2 parole (vocabolario di 20–50 parole), il 50% del linguaggio è comprensibile da un estraneo.",
+      "36 mesi (3 anni): usa frasi espressive di 4–5 parole (vocabolario attivo di circa 500 parole), l'80% del linguaggio è comprensibile da un estraneo, comprende il significato di alcuni verbi.",
+      "Gesti comunicativi precoci: gesti deittici (compaiono intorno ai 9 mesi; indicare un oggetto per condividere l'attenzione, indice di sviluppo cognitivo e intenzionalità comunicativa) vs gesti rappresentativi/referenziali (più tardivi; simulano azioni/oggetti, legati alla simbolizzazione).",
+      "Tratti del linguaggio e onomatopee: tratti segmentali (vocali e consonanti) vs tratti soprasegmentali/prosodici (durata, intensità, altezza tonale: intonazione, ritmo, accento). Le parole onomatopeiche ('bau', 'muu', 'vroom') hanno anche valore diagnostico: una reazione emotiva al loro ascolto indica percezione uditiva integra."
+    ],
+    "terminologia": [
+      "Gesti deittici",
+      "Gesti rappresentativi",
+      "Tratti segmentali",
+      "Tratti soprasegmentali",
+      "Parole onomatopeiche",
+      "Esplosione del linguaggio"
+    ],
+    "correlati": [
+      "aud_diag_audiometria_vocale",
+      "aud_diag_audiometria_comportamentale_infantile"
+    ]
+  },
+  {
+    "id": "aud_diag_screening_audiologico_neonatale",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Screening audiologico neonatale: epidemiologia e protocolli Well-infant e NICU-infant",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Prevalenza dell'ipoacusia congenita nei Paesi industrializzati: circa 1/1000 nati (stima più precisa attualmente accettata: 3/2000, ossia 1,5/1000); nei neonati ricoverati in UTIN (NICU) sale a 1/100.",
+      "Principali cause di ricovero in UTIN: malformazioni cardiache congenite, patologie genetiche/ecografiche, prematurità, distress respiratorio, anemia neonatale, infezioni connatali (es. rosolia congenita).",
+      "Razionale delle OAE nello screening: circa il 95% delle ipoacusie congenite è cocleare; il test ha valore predittivo negativo vicino al 99% ed esclude perdite medie, gravi o profonde (confermando normoacusia o al massimo perdita lieve <=40 dB, compensata nel 1° anno dalla comunicazione multimodale facilitata rispetto alla voce di conversazione ~50 dB).",
+      "Organizzazione su 3 livelli: 1° livello (Punti nascita), 2° livello (Servizio di Audio-Foniatria), 3° livello (Centro di riferimento regionale).",
+      "Percorso Well-infant (dimessi entro 2–3 giorni): 1° livello TEOAE prima della dimissione -> se PASS, out of screening (poi Boel Test dal pediatra a 7–8 mesi); se REFER, ripetizione TEOAE entro la 20ª giornata (o 1° mese) -> se ancora REFER, invio al 2° livello.",
+      "2° livello (2°–3° mese): visita ORL (eventuale consulenza genetica), timpanometria a 1000 Hz, TEOAE e AABR (a 45 dB, esito PASS/REFER; soggetto a falsi positivi/negativi e non sistematico in Sicilia). Se PASS: out of screening + counseling e monitoraggio semestrale; se REFER: 3° livello.",
+      "3° livello (3°–4° mese): visita audiologica, impedenzometria, TEOAE/DPOAE e ABR per ricerca di soglia, per definire eziopatogenesi, sede lesionale, carattere transitorio/permanente, grado di sordità e disabilità comunicative.",
+      "Percorso NICU-infant (UTIN): screening entro il 2°–3° mese con TEOAE + AABR obbligatorio; se PASS -> follow-up per fattori di rischio audiologico; se REFER -> 3° livello. L'ABR nei NICU-infant è specificamente indicato in caso di infezione da CMV o streptococco (danno al nervo acustico), mentre nel distress respiratorio isolato può configurarsi come overtreatment poiché il danno ipossico è cocleare."
+    ],
+    "terminologia": [
+      "Well-infant",
+      "NICU-infant",
+      "AABR (Automatic Auditory Brainstem Response)",
+      "DPOAE",
+      "Esito REFER",
+      "Valore predittivo negativo",
+      "Overtreatment"
+    ],
+    "correlati": [
+      "aud_diag_otoemissioni_acustiche_teoae",
+      "aud_diag_potenziali_evocati_abr",
+      "aud_diag_audiometria_comportamentale_infantile"
+    ]
+  },
+  {
+    "id": "aud_pat_fattori_rischio_ipoacusia_infantile",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Fattori di rischio prenatali, perinatali e postnatali per l'ipoacusia infantile",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Fattori prenatali: familiarità per sordità e patologie genetiche ereditarie, infezioni intrauterine del gruppo TORCH (toxoplasma, rosolia, citomegalovirus, herpes), esposizione a farmaci ototossici, consanguineità.",
+      "Fattori perinatali: dimorfismi cranio-facciali, peso alla nascita inferiore a 1,5 kg, ricovero in UTIN superiore alle 48 ore, necessità di ventilazione assistita per più di 5 giorni.",
+      "Fattori postnatali (tra il 29° giorno e i 2 anni di vita): familiarità per ritardi del linguaggio o per ipoacusie gravi ad insorgenza adolescenziale, stigmate sindromiche, infezioni postnatali, sindromi genetiche a rischio di ipoacusia progressiva (sindrome di Usher, malattie metaboliche da accumulo epato-renale, neurofibromatosi con >5 macchie caffelatte), otite media effusiva (OME) persistente per più di 3 mesi."
+    ],
+    "terminologia": [
+      "Fattori di rischio audiologico",
+      "Consanguineità",
+      "Sindrome di Usher",
+      "Otite media effusiva (OME)",
+      "Ventilazione assistita"
+    ],
+    "correlati": [
+      "aud_pat_eziologia_infantile_ischemia_cocleare",
+      "aud_pat_ipoacusie_genetiche",
+      "aud_diag_riflessi_stapediali",
+      "aud_diag_screening_audiologico_neonatale"
+    ]
+  },
+  {
+    "id": "aud_diag_prove_percettive_verbali_infantili",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Prove percettive verbali infantili: stadi di Nottingham, livelli percettivi e strumenti di valutazione",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Classificazione funzionale di Nottingham (stadi dello sviluppo linguistico): Stadio preverbale (scarsi/assenti prerequisiti comunicativi verbali); Stadio transizionale (uso significativo di suoni verbali fino a parole isolate); Stadio del linguaggio funzionale (stringhe verbali organizzate con rapporti morfosintattici dominanti).",
+      "Livelli gerarchici della percezione uditiva e soglie vocali: 1) Detezione (presenza/assenza del suono: in audiometria vocale la soglia di detezione SDT è la minima intensità a cui il soggetto avverte la presenza della voce senza ripetere alcuna parola, 0% di intelligibilità, mentre il livello a cui ripete correttamente il 50% delle parole è la soglia di percezione SRT); 2) Discriminazione (uguale/diverso, aspetti segmentali e soprasegmentali); 3) Identificazione (lista chiusa); 4) Riconoscimento (lista aperta, sola via acustica); 5) Comprensione (interazione verbale autentica). Livelli produttivi: Imitazione (con modello) e Produzione (autonoma senza modello).",
+      "Strumenti per le abilità uditive: IT-MAIS (<2 anni, questionario genitori a 5 livelli: mai/raramente/occasionalmente/frequentemente/sempre); Ling Six Sound Test (tutte le età, voce di conversazione a bocca schermata: /ah/, /oo/, /ee/, /sh/, /s/, /m/ su basse, medie e alte frequenze); LIP (Profilo di sviluppo delle prime abilità uditive, 18 item dalla detezione ambientale all'identificazione del proprio nome).",
+      "PCAP (Prime Categorie Percettive, Moog & Geers 1990, 70 dB, audiovisiva/uditiva): versione semplificata (3 giocattoli: bisillabico, trisillabico, quadrisillabico) e versione standard (5–6 anni, 12 immagini quotidiane).",
+      "Matrici di confusione fonemica (da 1 anno e mezzo, 70 dB): vocaliche (5 vocali ripetute 5 volte = 25 presentazioni) e consonantiche (16 logotomi per bambini più grandi e adulti).",
+      "T.A.P. (Test delle Abilità Percettive, dai 4 anni, modalità uditiva): 3 sezioni (detezione del fonema, identificazione di parole tra 12 immagini, comprensione di frasi open set).",
+      "T.I.P.I. (Test di Identificazione di Parole Infantili, Arslan et al. 1997, dai 3 anni, 70 dB): 4 liste da 50 parole bisillabiche; TIPI 1 (4 immagini: parola stimolo, coppia minima, 2 distrattori) e TIPI 2 (6 immagini: stimolo, coppia minima, 2 distrattori fonetici, 2 distrattori generici).",
+      "Strumenti per le abilità verbali: Questionario MacArthur P.V.B. (Caselli e Casadio 1995; scheda rossa 'Gesti e parole' 8–17 mesi, scheda verde 'Parole e frasi' per più grandi, riferimento percentile 95); Prove RUSTIONI (3 anni e mezzo – 8 anni, 78 tavole con 4 disegni, 6 protocolli a scorrimento per comprensione morfosintattica/semantica); Test del Primo Linguaggio; valutazione della produzione verbale spontanea."
+    ],
+    "terminologia": [
+      "Classificazione di Nottingham",
+      "IT-MAIS",
+      "Ling Six Sound Test",
+      "LIP",
+      "PCAP",
+      "Matrici di confusione fonemica",
+      "T.A.P.",
+      "T.I.P.I.",
+      "MacArthur P.V.B.",
+      "Prove RUSTIONI"
+    ],
+    "correlati": [
+      "aud_diag_audiometria_vocale",
+      "aud_fis_tappe_sviluppo_uditivo_linguistico"
+    ]
+  },
+  {
+    "id": "aud_pat_otite_media_effusiva_tuba",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "Otite media effusiva (OME), anatomia e disfunzione della tuba di Eustachio",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Otiti medie a timpano chiuso (membrana integra): otite media effusiva (OME, versamento endotimpanico sieroso/mucoso senza segni di flogosi acuta secondo NICE 2008; acuta risoluzione in 3 settimane, cronica >=12 settimane; 20% evolve in OMA infettiva o ne è il seguito), otite media adesiva (membrana adesa al promontorio), forme rare (granulomatosa, colesteatomatosa, barotraumatica).",
+      "Epidemiologia e clinica OME: incidenza annuale fino al 61% tra 2 e 6 anni e ~50% nel 1° anno di vita. Segni otoscopici: livelli idro-aerei e membrana timpanica retratta con manico del martello evidente. Risoluzione in 15–20 giorni (aerosol fino a 20 giorni in aggiunta a 6–10 giorni di antibiotico se post-OMA); almeno 40 giorni se cronica (terapia di attacco e mantenimento).",
+      "Prevenzione infezioni respiratorie neonatali: richiami vaccinali ai familiari (pertosse, varicella, influenza) e immunoglobuline passive anti-RSV al 1° giorno di vita (emivita ~6 mesi, scomparsa intorno ai 9 mesi).",
+      "Anatomia tuba di Eustachio: nell'adulto è fisiologicamente chiusa, 2/3 anteriori cartilaginea e 1/3 posteriore ossea, pendenza 45°, istmo 1–2 mm, orifizio tubarico 8–9 mm; nel bambino è più corta, pervia/orizzontale (pendenza 10°), porzione ossea proporzionalmente più lunga, istmo più ampio, orifizio 4–5 mm.",
+      "Meccanismi e muscoli di apertura: deglutizione (~1/min in veglia, 1 ogni 5 min nel sonno), sbadiglio, eruttazione, tosse, starnuto, fonazione, singhiozzo, vomito (evitare manovra di Valsalva/soffio nasale forte durante il raffreddore). Muscoli coinvolti: tensore del velo palatino (peristafilino esterno, apre 2/3 superiori), elevatore del velo palatino (peristafilino interno, apre 1/3 inferiore) e muscoli accessori del velo pendulo.",
+      "Eziopatogenesi della disfunzione tubarica: insufficienza dei muscoli peristafilini (età pediatrica, senescenza, labiopalatoschisi, sindrome di Down), lassità fibrocartilaginea, brevità/beanza/decorso orizzontale, carenza di STLS (Surface Tension Lowering Substance), deficit della clearance mucociliare, patologia adenotonsillare, deviazione del setto, rinopatia allergica, rinosinusiti, poliposi, neoplasie del rinofaringe, anomalie craniofacciali, respirazione orale, reflusso gastroesofageo (regione aritenoidea bozzoluta, prurito auricolare notturno) e malattie genetiche caratterizzate da secrezioni mucose dense come la fibrosi cistica (mucoviscidosi, associata a rinosinusite cronica e bronchiectasie)."
+    ],
+    "terminologia": [
+      "Otite media effusiva (OME)",
+      "Otite media adesiva",
+      "Livelli idro-aerei",
+      "Tensore del velo palatino",
+      "Elevatore del velo palatino",
+      "Disfunzione tubarica",
+      "Manovra di Valsalva",
+      "Fibrosi cistica (mucoviscidosi)",
+      "Immunizzazione passiva anti-RSV"
+    ],
+    "correlati": [
+      "aud_fis_orecchio_medio",
+      "aud_pat_ipoacusie_orecchio_esterno_medio",
+      "aud_pat_eziologia_infantile_ischemia_cocleare"
+    ]
+  },
+  {
+    "id": "aud_pat_ome_quadro_clinico_fonologico",
+    "materia": "Audiologia",
+    "macro_area": "Patologia dell'apparato uditivo",
+    "titolo": "OME pediatrica: quadro audiometrico, effetto massa, ricadute fonologiche e soggetti a rischio",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Sintomi OME bilaterale: sensazione di pienezza auricolare, ovattamento ricorrente, autofonia, ronzii/acufeni, ridotta soglia del fastidio ai rumori (causa di nervosismo e disattenzione scolastica), formicolio/sensazione urente, ipoacusia trasmissiva fino a 50 dB prevalentemente sulle gravi (solo 15% >25 dB e 6% >35 dB; più marcata nei bambini allergici).",
+      "Quadro audiometrico e impedenzometrico: ipoacusia trasmissiva lieve-media bilaterale simmetrica (soglie coincidenti su almeno 3 frequenze contigue), pantonale o in risalita sugli acuti; timpanogrammi tipo B (riflessi stapediali non eseguibili).",
+      "Effetto massa vs danno cocleare cronico: la presenza di muco nell'orecchio medio può causare un'apparente caduta della via ossea sugli acuti per 'effetto massa' meccanico (reversibile con la risoluzione del versamento); tuttavia, nell'OME cronica (specie tra 1 e 3 anni), il passaggio di mediatori infiammatori e tossine (interleuchine, prostaglandine) attraverso la membrana della finestra rotonda verso il giro basale cocleare può provocare una lesione neurosensoriale cocleare irreversibile sulle alte frequenze (ipoacusia mista).",
+      "Ricadute fonologiche e scolastiche: fonemi omessi /l/, /t/, /d/; fonemi non percepiti /s/, /ts/, /r/; ridotta percezione di consonanti sorde (/f/, /t/, /p/) e fricative (/f/, /s/, /z/); errori su /l/, /r/, /d/, /z/; voce alta, sostituzioni ('rana'->'tana'), elisioni ('uovo'->'ovo'), assimilazioni ('andare'->'annare'); deficit di ascolto binaurale; tra 4,5 e 8 anni difficoltà in lettura, scrittura, matematica, coordinazione motoria, iperattività e disattenzione.",
+      "Soggetti a rischio prioritari per valutazione specialistica: ritardo del linguaggio o dello sviluppo, disturbo dello spettro autistico, sindrome di Down, disordini cranio-facciali, palatoschisi (isolata o sindromica), cecità o gravi difetti visivi.",
+      "Segnali clinici di sospetto: scarsa capacità di ascolto, dizione indistinta, ritardo linguistico, disattenzione/disturbi comportamentali, fluttuazione dell'udito, infezioni respiratorie/otiti ricorrenti, problemi di equilibrio/goffaggine, scarsi progressi scolastici."
+    ],
+    "terminologia": [
+      "Effetto massa",
+      "Simmetria audiometrica",
+      "Mediatori infiammatori",
+      "Elisione fonemica",
+      "Assimilazione fonemica"
+    ],
+    "correlati": [
+      "aud_pat_otite_media_effusiva_tuba",
+      "aud_diag_impedenzometria_timpanometria_jerger",
+      "aud_diag_lettura_audiogramma_profili",
+      "aud_fis_ascolto_binaurale_head_shadow"
+    ]
+  },
+  {
+    "id": "aud_diag_casi_clinici_ski_slope_abr",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Casi clinici pediatrici: ipoacusia ski-slope, limiti dell'ABR e discordanze diagnostiche",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Caso clinico 1 (bambino 3 anni e 5 mesi, disturbo della condotta e disturbo misto del linguaggio): otoscopia con Mt retratte, timpanogrammi C–B, TEOAE/DPOAE refer, campo libero a 80 dB e ABR a 80 dB (perdita non spiegabile dalla sola OME di ~20 dB -> ipoacusia mista); successivo ABR peggiorato (90 dB DX, assenza SX) e confermato assente su 2000–3000 Hz anche dopo risoluzione dell'OME (timpanogramma A).",
+      "Evoluzione post-protesizzazione (caso 1, a 4 anni): l'audiometria tonale in cuffia rivela una configurazione 'ski-slope' (curva a 'pista da sci': soglie relativamente conservate sulle basse frequenze e caduta ripida sulle frequenze acute fino a perdita profonda o assenza di risposta / fuori scala a 100–120 dB HL, e non 'soglia zero' intesa come 0 dB HL).",
+      "Limiti dell'accuratezza diagnostica dell'ABR: poiché l'ABR a click esplora prevalentemente le frequenze medio-alte (2000–4000 Hz) per via aerea, a parità di soglia ABR elevata o assente (es. 90 dB nHL) il profilo audiometrico reale può essere pantonale, in discesa graduale o ski-slope con residuo grave ben conservato; affidarsi al solo ABR/OAE assenti rischia di porre erroneamente diagnosi di sordità profonda pantonale con indicazione impropria a impianto cocleare tradizionale.",
+      "Caso clinico 2 (bambina con screening OAE assente alla nascita e familiarità per connessina 26): a 7 mesi l'osservazione clinica, il campo libero (risposta a 45 dB) e la presenza di TEOAE e DPOAE escludono una sordità cocleare da Cx26 (timpanogramma non eseguito a 226 Hz perché inattendibile nei primi mesi).",
+      "Discordanze ABR (caso 2): precedenti ABR esterni avevano indicato 50 dB DX / assenza SX (a 2 mesi) e 60 dB DX / 90 dB SX (a 4 mesi, con diagnosi errata di ipoacusia neurosensoriale asimmetrica grave), smentiti poi da un ABR perfettamente normale; dimostra la necessità di integrare sempre esami strumentali, OAE, osservazione clinica e test comportamentali."
+    ],
+    "terminologia": [
+      "Ipoacusia ski-slope",
+      "Impianto cocleare",
+      "Discordanza diagnostica",
+      "Allenamento acustico"
+    ],
+    "correlati": [
+      "aud_diag_potenziali_evocati_abr",
+      "aud_diag_otoemissioni_acustiche_teoae",
+      "aud_diag_audiometria_comportamentale_infantile",
+      "aud_pat_ome_quadro_clinico_fonologico"
+    ]
+  },
+  {
+    "id": "aud_prot_principi_campo_dinamico_componenti",
+    "materia": "Audiologia",
+    "macro_area": "Protesizzazione e riabilitazione",
+    "titolo": "Principi della riabilitazione protesica, campo dinamico, recruitment e componenti della protesi",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Finalità della riabilitazione protesica (protesi tradizionali o impiantabili): ripristinare la funzione uditiva sfruttando il residuo uditivo, amplificando i suoni deboli fino a un'intensità confortevole senza amplificare eccessivamente i suoni intensi (per prevenire l'attivazione del riflesso stapediale e proteggere l'udito residuo da traumi acustici).",
+      "Campo dinamico (finestra dinamica): intervallo tra la soglia uditiva minima (limite inferiore) e la soglia del fastidio/riflesso stapediale (limite superiore). Nel normoudente è di ~60 dB (da 20 a 80 dB); nell'ipoacusia cocleare con recruitment (es. soglia a 50 dB, riflesso invariato a 80 dB) si restringe a ~30 dB.",
+      "Compressione dinamica: la protesi comprime l'ampia gamma sonora esterna (60 dB) nella finestra dinamica residua (30 dB), portando suoni di 15–20 dB a 50 dB (amplificazione ~30 dB) e limitando/attenuando i suoni >80 dB.",
+      "Componenti fondamentali della protesi acustica: 1) Microfono (trasduttore d'ingresso, converte suoni in segnali elettrici; modelli avanzati hanno fino a 5 microfoni direzionali per ridurre l'effetto cocktail party); 2) Amplificatore (potenzia i segnali elettrici); 3) Trasduttore d'uscita o ricevitore (riconverte in vibrazioni sonore verso il timpano).",
+      "Funzioni accessorie e di comfort: controllo digitale del volume, bobina telefonica, limitazione del livello di uscita (compressione) e sistema antilarsen (previene i fischi da rientro acustico, es. durante masticazione o parlato)."
+    ],
+    "terminologia": [
+      "Residuo uditivo",
+      "Campo dinamico",
+      "Recruitment",
+      "Compressione dinamica",
+      "Sistema antilarsen",
+      "Trasduttore d'ingresso",
+      "Trasduttore d'uscita"
+    ],
+    "correlati": [
+      "aud_diag_riflesso_stapediale_soglie_cocleare",
+      "aud_fis_ascolto_binaurale_head_shadow",
+      "aud_prot_ipoacusia_monolaterale"
+    ]
+  },
+  {
+    "id": "aud_prot_classificazione_linee_guida",
+    "materia": "Audiologia",
+    "macro_area": "Protesizzazione e riabilitazione",
+    "titolo": "Classificazione delle protesi acustiche e linee guida per la protesizzazione",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Protesi a conduzione ossea (indicate nelle ipoacusie trasmissive, bypassano orecchio esterno e medio): protesi ad occhiale (vibratore sulla stanghetta) e protesi impiantate all'osso (avvitate chirurgicamente al cranio quando la pressione dell'occhiale non basta). Verifica pratica dell'integrità cocleare: protesi accesa collegata a un bastoncino di ferro tenuto tra i denti.",
+      "Protesi a conduzione aerea (~95% dei dispositivi): Retroauricolari (BTE - Behind The Ear: tradizionale, con ricevitore nel canale RIC/RITE, slim-tube OPEN); Intraconca; Endoaurali/intrameatali (ITC - In The Canal, CIC - Completely In the Canal, IIC - Invisible In the Canal, più discrete ma con limiti di potenza e batteria).",
+      "Linee guida in 4 fasi: 1) Valutazione (caratteristiche quantitative: lieve non sempre protesi, medio-grave protesi, profonda valutazione per impianto cocleare; qualitative: trasmissiva, cocleare, retrococleare); 2) Pianificazione (bisogni comunicativi ed età); 3) Selezione (caratteristiche elettroacustiche, campo dinamico); 4) Verifica e validazione.",
+      "Verifica e validazione: valuta la soglia uditiva amplificata (esame in campo libero con protesi indossate, audiometria vocale e test verbali). Il campo dinamico si valuta prevalentemente con audiometria vocale negli adulti e audiometria tonale liminare nei bambini. Nei bambini piccoli funge anche da fase di rettifica per possibili fenomeni di maturazione uditiva."
+    ],
+    "terminologia": [
+      "Protesi a conduzione ossea",
+      "Protesi retroauricolare (BTE)",
+      "RIC/RITE",
+      "ITC/CIC/IIC",
+      "Soglia uditiva amplificata",
+      "Maturazione uditiva"
+    ],
+    "correlati": [
+      "aud_prot_principi_campo_dinamico_componenti",
+      "aud_diag_audiometria_campo_libero",
+      "aud_diag_audiometria_vocale"
+    ]
+  },
+  {
+    "id": "aud_diag_test_weber_casi_audiometrici",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Test di Weber e interpretazione clinica di tracciati audiometrici",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Test di Weber: eseguito applicando il vibratore osseo sulla linea mediana del cranio (fronte) sulle frequenze 250, 500, 1000 e 2000 Hz; nell'ipoacusia trasmissiva il suono lateralizza verso l'orecchio affetto, nell'ipoacusia neurosensoriale (e nelle miste a prevalente componente cocleare) lateralizza verso l'orecchio sano/migliore.",
+      "Caso clinico 2 (ipoacusia monolaterale DX con SX normoacusico 0–10 dB HL e VA DX 40–60 dB HL di grado medio): il Weber lateralizzato a SX orienta verso una natura neurosensoriale, ma sul piano tecnico senza la rilevazione della via ossea (VO) destra non è possibile escludere con certezza un air-bone gap (una componente mista), salvo specificare che la VO sia stata testata e risultata sovrapponibile alla VA oppure non evocabile/fuori scala.",
+      "Caso clinico 4 (ipoacusia monolaterale DX trasmissiva): SX normoacusico, DX con via ossea normale (0–10 dB HL) e via aerea a 30–40 dB HL (air-bone gap di 20–30 dB) e Weber lateralizzato a DX; per i valori di soglia (30–40 dB HL) l'ipoacusia si classifica di grado lieve (sia secondo BIAP 21–40 dB HL sia secondo OMS 26–40 dB HL, e non di grado medio).",
+      "Ipoacusia neurosensoriale bilaterale simmetrica in caduta graduale sugli acuti (>=2000 Hz, non ski-slope poiché 500–1000 Hz sono conservate): nel bambino fa sospettare una forma genetica autosomica dominante, nell'adulto/anziano è suggestiva di presbiacusia (candidabile a protesi se >40 dB HL sulle frequenze conversazionali).",
+      "Mascheramento in ipoacusia monolaterale DX severa: necessario per via aerea quando la differenza interaurale supera i 40 dB HL (attenuazione interaurale media delle cuffie standard); applicato a 50 dB HL su tutte le frequenze eccetto 1000 Hz (dove il gap <=40 dB non lo richiedeva, simbolo cerchio rosso O vs triangoli rossi).",
+      "Ipoacusia mista (es. monolaterale SX media con via aerea 40–60 dB HL, via ossea >20 dB HL, air-bone gap >15 dB e Weber a DX; oppure bilaterale asimmetrica con neurosensoriale lieve a DX e mista media a SX con mascheramento sia in VA sia in VO)."
+    ],
+    "terminologia": [
+      "Test di Weber",
+      "Lateralizzazione",
+      "Attenuazione interaurale",
+      "Air-bone gap"
+    ],
+    "correlati": [
+      "aud_diag_lettura_audiogramma_profili",
+      "aud_diag_mascheramento_trasmissione_crociata",
+      "aud_diag_casi_clinici_ski_slope_abr",
+      "aud_pat_ipoacusie_genetiche"
+    ]
+  },
+  {
+    "id": "aud_diag_sintesi_percorso_diagnostico_infantile",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Sintesi operativa del percorso diagnostico audiologico nell'adulto e nel bambino",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Ipoacusia monolaterale: si distingue in 'unilateral' (perdita intorno ai 50 dB, ancora protesizzabile per ripristinare parziale binauralità) e 'single-sided deafness' (>70 dB, un solo orecchio funzionale).",
+      "Test di Weber prima della via ossea: in caso di asimmetrie marcate o confusione del paziente, si esegue a 1000 Hz partendo da 50 dB, poi 30 e 20 dB, per scegliere da quale lato iniziare la via ossea. Il mascheramento per via ossea richiede l'uso simultaneo dell'archetto osseo e della cuffia da via aerea.",
+      "Audiometria comportamentale: la reattometria parte da intensità basse (40–50 dB, poiché 90 dB evocano reazioni anche in sordità profonde); nel COR per via ossea si parte da 50–60 dB scendendo a 25 dB (risposta positiva a 25 dB a 19 mesi è dato clinico molto favorevole).",
+      "Chiarimento sull'impedenzometria: i timpanogrammi tipo B e C non indicano lesione/perforazione timpanica (che impedirebbe l'esame all'otoscopia preliminare), ma muco/disfunzione dell'orecchio medio; i riflessi stapediali si eseguono solo con timpanogramma tipo A.",
+      "Livelli diagnostici in età pediatrica: nei primi mesi i test di 1° livello sono OAE + impedenzometria (dopo i 3 mesi se OAE refer per escludere muco/tipo B); l'ABR è un test di 2° livello (valuta solo i 2000 Hz, insufficiente da solo per stimare l'udito funzionale al linguaggio). Verso i 9 mesi si integra con audiometria comportamentale in campo libero.",
+      "Prove percettive verbali: lista chiusa con rinforzo visivo nei più piccoli, lista aperta (100 parole a gruppi di 10 senza supporto visivo) nei più collaboranti, e canzoncina familiare a basso volume nei bambini irrequieti."
+    ],
+    "terminologia": [
+      "Unilateral hearing loss",
+      "Archetto osseo",
+      "Test di primo livello",
+      "Test di secondo livello"
+    ],
+    "correlati": [
+      "aud_diag_ipoacusia_asimmetrica_pantonale_ssd",
+      "aud_diag_test_weber_casi_audiometrici",
+      "aud_diag_audiometria_comportamentale_infantile",
+      "aud_diag_impedenzometria_timpanometria_jerger",
+      "aud_diag_screening_audiologico_neonatale"
+    ]
+  },
+  {
+    "id": "aud_diag_gestione_setting_pediatrico_medico_legale",
+    "materia": "Audiologia",
+    "macro_area": "Diagnostica audiologica",
+    "titolo": "Gestione clinico-relazionale del setting pediatrico, aspetti medico-legali e integrazione dei dati",
+    "fonte": "Appunti di studio — Audiologia",
+    "concetti_chiave": [
+      "Gestione della mancata collaborazione e tutela medico-legale: se un bambino è irrequieto (es. preme il pulsante a caso falsando l'esame), il clinico può rinviare l'esame proponendo ABR in sonno indotto con anestesista in centro di riferimento, oppure redigere una relazione clinica che attesti la mancata collaborazione ma segnali risposte in campo libero compatibili con la norma, demandando al pediatra il monitoraggio linguistico.",
+      "Adattamento flessibile del setting e gestione dei genitori: il professionista deve mantenere il controllo del setting spiegando chiaramente le procedure ai genitori; con bambini oppositivi si può rimuovere il pulsante, farli uscire e rientrare, o eseguire valutazioni fuori cabina (es. nei corridoi durante il gioco) presentando stimoli a 50 dB.",
+      "Caso clinico complesso (bambino 'nato pass' con torcicollo congenito, EEG anomalo e sospetto neuropsichiatrico): ABR esterni alterati (25 dB da un lato, 85 dB dall'altro), ma valutazione integrata con campo libero nella norma, via ossea ~20 dB e via aerea adeguata tramite gioco, nonostante OAE assenti e timpanogrammi tipo B bilaterali.",
+      "Principio clinico conclusivo: anomalie come il torcicollo congenito possono interferire con la registrazione ABR senza compromettere la percezione reale; è indispensabile integrare sempre dati comportamentali, strumentali e clinici con rivalutazione longitudinale (es. a 9 mesi), senza mai basarsi su un singolo test."
+    ],
+    "terminologia": [
+      "Sonno indotto",
+      "Setting pediatrico",
+      "Torcicollo congenito",
+      "Valutazione longitudinale"
+    ],
+    "correlati": [
+      "aud_diag_sintesi_percorso_diagnostico_infantile",
+      "aud_diag_casi_clinici_ski_slope_abr",
+      "aud_diag_potenziali_evocati_abr"
+    ]
+  }
+]

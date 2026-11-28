@@ -1,0 +1,3197 @@
+[
+  {
+    "id": "anat_gen_classificazione_approcci",
+    "materia": "Anatomia",
+    "macro_area": "Introduzione all'Anatomia",
+    "titolo": "Definizione, classificazione, approcci di studio e principio forma-funzione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "L'anatomia studia il corpo umano e gli organi che lo compongono; il termine deriva dal greco 'anatomé' ('attraverso il taglio'), riferito alla pratica della dissezione dei cadaveri sin dai tempi di Aristotele.",
+      "Classificazione dimensionale: anatomia macroscopica (strutture visibili a occhio nudo, es. cute, muscolo scheletrico, organi) e anatomia microscopica (strutture osservabili tramite strumenti a risoluzione superiore all'occhio umano).",
+      "L'anatomia microscopica si suddivide in citologia (studio della singola cellula) e istologia (studio di insiemi di cellule che formano un tessuto).",
+      "Approcci macroscopici: approccio sistematico (per sistemi/apparati) e approccio regionale (dissezione stratigrafica di una singola regione, es. testa: cute, annessi cutanei, strutture muscolari e scheletriche).",
+      "Rapporto forma-funzione: esiste una stretta corrispondenza tra la morfologia di un organo e la funzione che svolge, tale da garantirne l'efficienza."
+    ],
+    "terminologia": [
+      "anatomia",
+      "dissezione",
+      "anatomia macroscopica",
+      "anatomia microscopica",
+      "approccio sistematico",
+      "approccio regionale",
+      "citologia",
+      "istologia"
+    ],
+    "correlati": [
+      "anat_gen_strumenti_indagine",
+      "anat_gen_livelli_organizzazione",
+      "anat_gen_apparati_sistemi_distinzione",
+      "anat_gen_descrizione_organi",
+      "anat_ist_tessuti_panoramica"
+    ]
+  },
+  {
+    "id": "anat_gen_strumenti_indagine",
+    "materia": "Anatomia",
+    "macro_area": "Introduzione all'Anatomia",
+    "titolo": "Strumenti di indagine anatomica e ultrastruttura cellulare",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Bisturi: strumento impiegato per la dissezione e l'analisi macroscopica superficiale.",
+      "Microscopio ottico: consente l'osservazione citologica e istologica superando il limite di risoluzione dell'occhio umano.",
+      "Microscopio elettronico: permette di visualizzare l'ultrastruttura cellulare (nucleo, citosol, citoscheletro, filamenti e singole macromolecole), anche avvalendosi di coloranti specifici.",
+      "Esempi ultrastrutturali citati a lezione: sarcomero (unità funzionale del citoscheletro della cellula muscolare responsabile delle striature citoplasmatiche) e ciglia (specializzazioni superficiali dell'epitelio respiratorio)."
+    ],
+    "terminologia": [
+      "microscopio ottico",
+      "microscopio elettronico",
+      "nucleo",
+      "citosol",
+      "citoscheletro"
+    ],
+    "correlati": [
+      "anat_gen_classificazione_approcci",
+      "anat_ist_epitelio_rivestimento",
+      "anat_ist_tessuto_muscolare"
+    ]
+  },
+  {
+    "id": "anat_gen_livelli_organizzazione",
+    "materia": "Anatomia",
+    "macro_area": "Organizzazione del Corpo Umano",
+    "titolo": "Livelli di organizzazione: dagli atomi alla cellula",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organizzazione gerarchica: atomi (protoni, neutroni, elettroni) -> complessi di macromolecole -> organuli/organelli -> cellula -> tessuti -> organi -> apparati e sistemi -> organismo.",
+      "Cellula: unità fondamentale della vita, suddivisa in organuli con funzioni specifiche.",
+      "Nucleo: contenimento e trascrizione dell'informazione genetica; ribosomi: sintesi proteica.",
+      "Quattro classi principali di macromolecole: proteine, carboidrati, acidi nucleici e lipidi.",
+      "Macromolecole coniugate: glicoproteine, glicolipidi e lipoproteine (proteine esterificate/associate con lipidi)."
+    ],
+    "terminologia": [
+      "cellula",
+      "organuli",
+      "nucleo",
+      "ribosomi",
+      "macromolecole",
+      "glicoproteine",
+      "glicolipidi",
+      "lipoproteine"
+    ],
+    "correlati": [
+      "anat_gen_classificazione_approcci",
+      "anat_gen_apparati_sistemi_distinzione",
+      "anat_ist_tessuti_panoramica"
+    ]
+  },
+  {
+    "id": "anat_gen_apparati_sistemi_distinzione",
+    "materia": "Anatomia",
+    "macro_area": "Organizzazione del Corpo Umano",
+    "titolo": "Differenziazione tra apparati e sistemi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Apparato e sistema sono spesso usati come sinonimi ma indicano organizzazioni topografiche distinte.",
+      "Apparato: insieme di organi situati a distanza limitata l'uno dall'altro (es. apparato urinario, digerente, respiratorio).",
+      "Sistema: insieme di organi dislocati in tutte le regioni del corpo umano (es. sistema endocrino con ghiandole sparse nell'organismo, sistema linfatico, sistema nervoso)."
+    ],
+    "terminologia": [
+      "apparato",
+      "sistema"
+    ],
+    "correlati": [
+      "anat_gen_classificazione_approcci",
+      "anat_gen_livelli_organizzazione",
+      "anat_gen_apparati_rivestimento_locomozione",
+      "anat_gen_apparati_viscerali",
+      "anat_gen_sistemi_controllo_difesa"
+    ]
+  },
+  {
+    "id": "anat_gen_apparati_rivestimento_locomozione",
+    "materia": "Anatomia",
+    "macro_area": "Organizzazione del Corpo Umano",
+    "titolo": "Apparati tegumentario, scheletrico e muscolare",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Apparato tegumentario: il più esteso; formato da cute e annessi cutanei (peli e unghie). Funzioni: difesa da agenti chimici e biologici, termoregolazione (evaporazione del liquido prodotto dalle ghiandole sudoripare) e funzione neurosensoriale (sensazioni tattili, termiche e dolorifiche).",
+      "Sistema/apparato scheletrico: segmenti scheletrici posti in rapporto tra loro tramite giunzioni o articolazioni. Funzioni: sostegno strutturale (evita il collasso), mantenimento della postura eretta e locomozione (ancoraggio per i muscoli scheletrici).",
+      "Apparato muscolare: muscoli scheletrici inseriti sui segmenti scheletrici mediante tendini (tessuto connettivo). Funzioni: mantenimento della postura, movimento e regolazione termica.",
+      "Termoregolazione muscolare: i muscoli superficiali (definiti 'muscoli pellicciai') producono calore tramite contrazione involontaria (tremore da freddo), innalzando la temperatura superficiale."
+    ],
+    "terminologia": [
+      "apparato tegumentario",
+      "cute",
+      "annessi cutanei",
+      "sistema scheletrico",
+      "articolazioni",
+      "apparato muscolare",
+      "tendini",
+      "muscoli pellicciai"
+    ],
+    "correlati": [
+      "anat_gen_apparati_sistemi_distinzione",
+      "anat_ist_epitelio_rivestimento",
+      "anat_ist_tessuto_connettivo",
+      "anat_ist_tessuto_muscolare"
+    ]
+  },
+  {
+    "id": "anat_gen_apparati_viscerali",
+    "materia": "Anatomia",
+    "macro_area": "Organizzazione del Corpo Umano",
+    "titolo": "Apparati cardiovascolare, respiratorio, digerente, urinario e genitale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Apparato cardiovascolare: organi cavi (cuore e vasi sanguigni della grande e piccola circolazione) e sangue (tessuto connettivo). Il cuore agisce da pompa generando differenze di pressione che spingono il flusso ematico nei vasi.",
+      "Apparato respiratorio: costituito da organi cavi (tutte le vie aeree) e organi pieni (polmoni).",
+      "Apparato digerente: organi cavi del canale alimentare (dalla cavità orale al pavimento pelvico) e organi pieni (fegato, pancreas, ghiandole salivari). Funzioni: assorbimento dei nutrienti ed escrezione degli scarti tramite le feci.",
+      "Apparato urinario: organi pieni (reni) e organi cavi (ureteri, vescica, uretra). Funzioni: produzione di urina, regolazione del pH e dell'equilibrio elettrolitico del sangue.",
+      "Apparato genitale (maschile e femminile): funzione riproduttiva (produzione di gameti e sviluppo embrionale) e produzione di ormoni."
+    ],
+    "terminologia": [
+      "apparato cardiovascolare",
+      "grande circolazione",
+      "piccola circolazione",
+      "apparato respiratorio",
+      "apparato digerente",
+      "canale alimentare",
+      "apparato urinario",
+      "apparato genitale"
+    ],
+    "correlati": [
+      "anat_gen_apparati_sistemi_distinzione",
+      "anat_gen_descrizione_organi",
+      "anat_topo_cavita_ventrali"
+    ]
+  },
+  {
+    "id": "anat_gen_sistemi_controllo_difesa",
+    "materia": "Anatomia",
+    "macro_area": "Organizzazione del Corpo Umano",
+    "titolo": "Sistemi linfatico, nervoso ed endocrino",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Sistema linfatico: vasi linfatici (organi cavi) e linfonodi. Funzioni: drenaggio della linfa (fluido filtrato dai tessuti nell'interstizio) e risposta immunitaria.",
+      "Sistema nervoso: mette in relazione con l'ambiente esterno, coordina risposte immediate agli stimoli e regola le funzioni corporee.",
+      "Suddivisione nervosa: Sistema Nervoso Centrale (encefalo/cervello e midollo spinale, stazione di controllo) e Sistema Nervoso Periferico (nervi periferici, binari di conduzione delle informazioni).",
+      "Direzioni descrittive: direzione cranio-caudale (dalla testa verso la coda, dall'alto verso il basso) e direzione caudo-craniale (dal basso verso l'alto).",
+      "Sistema endocrino: ghiandole endocrine dislocate (es. ipofisi in cavità cranica che regola la tiroide) deputate alla produzione di ormoni per regolazioni a lungo termine."
+    ],
+    "terminologia": [
+      "sistema linfatico",
+      "linfa",
+      "interstizio",
+      "sistema nervoso centrale",
+      "sistema nervoso periferico",
+      "direzione cranio-caudale",
+      "direzione caudo-craniale",
+      "sistema endocrino"
+    ],
+    "correlati": [
+      "anat_gen_apparati_sistemi_distinzione",
+      "anat_topo_cavita_dorsali",
+      "anat_ist_ghiandole",
+      "anat_ist_tessuto_nervoso"
+    ]
+  },
+  {
+    "id": "anat_topo_regioni_corpo",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Suddivisione regionale del corpo e punti di repere",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Il corpo umano si divide in busto (testa, collo e tronco, situato caudalmente rispetto a testa e collo) e arti.",
+      "Arto superiore (prossimo-distale): radice dell'arto (spalla), braccio, avambraccio e mano.",
+      "Arto inferiore (prossimo-distale): radice dell'arto (cingolo pelvico), coscia, gamba e piede.",
+      "Prossimale indica la porzione più vicina al busto/tronco; distale indica la porzione più lontana dal tronco.",
+      "Punti di repere: riferimenti anatomici di superficie fissi (protuberanze, solchi, rilievi, cavità) impiegati per localizzare organi e muscoli, descrivere rapporti e interpretare esami clinici e diagnostici."
+    ],
+    "terminologia": [
+      "busto",
+      "tronco",
+      "radice dell'arto",
+      "cingolo pelvico",
+      "prossimale",
+      "distale",
+      "anatomia di superficie",
+      "punti di repere"
+    ],
+    "correlati": [
+      "anat_topo_posizione_piani",
+      "anat_topo_cavita_ventrali",
+      "anat_topo_cavita_dorsali"
+    ]
+  },
+  {
+    "id": "anat_topo_cavita_ventrali",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Cavità corporee ventrali (splancniche)",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Le cavità corporee sono spazi interni del busto che proteggono e sostengono gli organi consentendone movimento e funzionalità.",
+      "Cavità ventrali (anteriori o splancniche): comprendono cavità toracica, addominale e pelvica.",
+      "Cavità toracica: protetta dalla gabbia toracica; contiene organi respiratori e cardiaci.",
+      "Cavità addominale: spazio per digestione e assorbimento dei nutrienti; separata dalla cavità toracica dal diaframma (muscolo respiratorio); priva di struttura ossea protettiva anteriore, rivestita dalla membrana sierosa del peritoneo.",
+      "Cavità pelvica: contiene e protegge gli organi pelvici; separata superiormente dalla cavità addominale solo da piani connettivali/fasciali (assenza di un setto osseo superiore, che consente l'espansione dell'utero in gravidanza)."
+    ],
+    "terminologia": [
+      "cavità ventrali",
+      "cavità splancniche",
+      "cavità toracica",
+      "cavità addominale",
+      "cavità pelvica",
+      "diaframma",
+      "peritoneo",
+      "membrana sierosa"
+    ],
+    "correlati": [
+      "anat_topo_cavita_dorsali",
+      "anat_topo_regioni_corpo",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_topo_cavita_dorsali",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Cavità corporee dorsali (neurali)",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Cavità dorsali (neurali o posteriori): deputate alla protezione del sistema nervoso centrale.",
+      "Cavità cranica: ospita e protegge l'encefalo.",
+      "Cavità vertebrale: ospita e protegge il midollo spinale.",
+      "L'insieme delle cavità che accolgono encefalo e midollo spinale è indicato anche come cavità del nevrasse."
+    ],
+    "terminologia": [
+      "cavità dorsali",
+      "cavità neurali",
+      "cavità cranica",
+      "cavità vertebrale",
+      "cavità del nevrasse",
+      "nevrasse"
+    ],
+    "correlati": [
+      "anat_topo_cavita_ventrali",
+      "anat_gen_sistemi_controllo_difesa"
+    ]
+  },
+  {
+    "id": "anat_topo_posizione_piani",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Posizione anatomica, parallelepipedo di Van Loon e piani anatomici",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Posizione anatomica di riferimento: statura eretta, sguardo rivolto in avanti senza rotazioni, arti inferiori leggermente divaricati con punte dei piedi rivolte lateralmente, arti superiori distesi con palmi delle mani rivolti in avanti.",
+      "Parallelepipedo di Van Loon: schema geometrico per visualizzare dimensioni e facce del corpo (base inferiore ai piedi, apice superiore alla testa, lati anteriore, posteriore e laterali).",
+      "Piano trasversale (o orizzontale): divide il corpo in parte superiore/craniale e inferiore/caudale.",
+      "Piano frontale (o coronale): divide il corpo in parte anteriore/ventrale e posteriore/dorsale.",
+      "Piano sagittale: divide il corpo in metà destra e sinistra; si distingue in piano mediano sagittale (divide in due metà simmetriche/antimeri speculari) e piani parasagittali (paralleli al mediano, dividono in parti non speculari).",
+      "Termini di posizione: mediale/laterale, craniale/caudale, anteriore/ventrale e posteriore/dorsale (es. stomaco anteriore ai reni; palmo anteriore e dorso della mano posteriore)."
+    ],
+    "terminologia": [
+      "posizione anatomica di riferimento",
+      "parallelepipedo di Van Loon",
+      "piano trasversale",
+      "piano frontale",
+      "piano sagittale",
+      "piano mediano sagittale",
+      "piano parasagittale",
+      "mediale",
+      "laterale",
+      "craniale",
+      "caudale",
+      "ventrale",
+      "dorsale"
+    ],
+    "correlati": [
+      "anat_topo_assi_movimenti",
+      "anat_topo_regioni_corpo",
+      "anat_gen_descrizione_organi"
+    ]
+  },
+  {
+    "id": "anat_topo_assi_movimenti",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Assi anatomici di riferimento e classificazione dei movimenti",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Gli assi di riferimento sono linee perpendicolari ai piani anatomici attorno alle quali si svolgono i movimenti.",
+      "Asse trasversale/orizzontale (latero-laterale, perpendicolare al piano sagittale): governa flessione ed estensione.",
+      "Asse sagittale (antero-posteriore, perpendicolare al piano frontale): governa abduzione e adduzione.",
+      "Asse verticale/longitudinale (dall'alto verso il basso, perpendicolare al piano trasversale): governa i movimenti di rotazione.",
+      "Movimenti di scivolamento: elevazione e depressione nel piano frontale; protrazione e retrazione nel piano trasversale.",
+      "Movimenti angolari: flessione ed estensione nel piano sagittale; adduzione e abduzione nel piano frontale; circonduzione nei piani sagittale e frontale.",
+      "Movimenti in asse: rotazione (destra/sinistra) nel piano orizzontale attorno all'asse longitudinale."
+    ],
+    "terminologia": [
+      "asse sagittale",
+      "asse trasversale",
+      "asse longitudinale",
+      "elevazione",
+      "depressione",
+      "protrazione",
+      "retrazione",
+      "flessione",
+      "estensione",
+      "adduzione",
+      "abduzione",
+      "circonduzione",
+      "rotazione"
+    ],
+    "correlati": [
+      "anat_topo_posizione_piani",
+      "anat_gen_apparati_rivestimento_locomozione"
+    ]
+  },
+  {
+    "id": "anat_gen_descrizione_organi",
+    "materia": "Anatomia",
+    "macro_area": "Organologia Generale",
+    "titolo": "Criteri descrittivi e classificazione degli organi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Quattro parametri di descrizione di un organo: 1) sede (posizione precisa), 2) forma (margini, facce, apice, base), 3) rapporti (relazioni con altri organi), 4) struttura.",
+      "Struttura: organo cavo (presenta una cavità interna per passaggio di sostanze o raccolta di fluidi) vs organo pieno o parenchimatoso (costituito principalmente da parenchima funzionale, senza cavità interne significative).",
+      "Simmetria: organi pari (in coppia simmetrica su ciascun lato, es. polmoni, reni, orecchie) vs organi impari (singoli, centrali o asimmetrici, es. cuore, fegato, stomaco).",
+      "Esempi — Cuore: porzione mediale gabbia toracica, forma a piramide tronca, rapporto indiretto con parte mediale dei polmoni, organo cavo.",
+      "Esempi — Stomaco: cavità addominale, forma a sacco, rapporti anteriormente con fegato, inferiormente (lungo la grande curvatura) con il colon trasverso e posteriormente con borsa omentale, pancreas, milza, rene/surrene sinistri e mesocolon trasverso; organo cavo.",
+      "Esempi — Fegato: cavità addominale, forma a cuneo, rapporti anteriormente con diaframma e posteriormente con stomaco, organo parenchimatoso."
+    ],
+    "terminologia": [
+      "organo cavo",
+      "organo parenchimatoso",
+      "parenchima",
+      "organi pari",
+      "organi impari"
+    ],
+    "correlati": [
+      "anat_gen_classificazione_approcci",
+      "anat_topo_posizione_piani",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_ist_tessuti_panoramica",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Definizione di tessuto e i quattro tessuti fondamentali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Tessuto: insieme di cellule con morfologia simile e, di conseguenza, uguale funzione.",
+      "Quattro tipi fondamentali di tessuti: tessuto epiteliale, tessuto connettivo, tessuto muscolare e tessuto nervoso."
+    ],
+    "terminologia": [
+      "tessuto",
+      "tessuto epiteliale",
+      "tessuto connettivo",
+      "tessuto muscolare",
+      "tessuto nervoso"
+    ],
+    "correlati": [
+      "anat_gen_classificazione_approcci",
+      "anat_gen_livelli_organizzazione",
+      "anat_ist_epitelio_rivestimento",
+      "anat_ist_tessuto_connettivo",
+      "anat_ist_tessuto_muscolare",
+      "anat_ist_tessuto_nervoso"
+    ]
+  },
+  {
+    "id": "anat_ist_epitelio_rivestimento",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tessuto epiteliale di rivestimento e classificazione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Riveste superfici e cavità; poggia su una lamina/membrana basale al di sopra del tessuto connettivo.",
+      "Classificato per numero di strati cellulari e forma delle cellule (pavimentose/squamose, cubiche, cilindriche/batiprismatiche/colonnari).",
+      "Epiteli monostratificati (funzione di trasporto): pavimentoso semplice (cellule piatte con nucleo sporgente, es. capillari sanguigni), cubico semplice (cellule cubiche, nucleo tondo centrale), cilindrico semplice (cellule molto alte, nucleo ovale vicino alla membrana basale) e pseudostratificato (dotato di ciglia).",
+      "Epiteli pluristratificati (funzione di protezione dagli agenti esterni): pavimentoso pluristratificato (es. epidermide in 4-5 strati, rigenerata da cellule staminali basali che migrano verso gli strati apicali fino a morire), cubico stratificato ed epitelio pluristratificato di transizione (vie urinarie)."
+    ],
+    "terminologia": [
+      "lamina basale",
+      "epitelio monostratificato",
+      "epitelio pavimentoso semplice",
+      "epitelio cubico semplice",
+      "epitelio cilindrico semplice",
+      "epitelio pseudostratificato",
+      "epitelio pluristratificato",
+      "epitelio pavimentoso pluristratificato",
+      "epitelio di transizione",
+      "cellule staminali"
+    ],
+    "correlati": [
+      "anat_ist_tessuti_panoramica",
+      "anat_ist_ghiandole",
+      "anat_gen_strumenti_indagine",
+      "anat_gen_apparati_rivestimento_locomozione"
+    ]
+  },
+  {
+    "id": "anat_ist_ghiandole",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Ghiandole endocrine ed esocrine",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Costituite da cellule epiteliali organizzate in strutture specializzate nella produzione e secrezione di sostanze (ormoni, enzimi, muco).",
+      "Classificate per forma, tipo di secrezione e modalità di funzionamento.",
+      "Ghiandole endocrine: secernono ormoni direttamente nel sangue (es. tiroide, ghiandole surrenali).",
+      "Ghiandole esocrine: secernono sostanze attraverso dotti verso superfici epiteliali (es. ghiandole salivari, sudoripare, pancreas esocrino)."
+    ],
+    "terminologia": [
+      "ghiandole endocrine",
+      "ghiandole esocrine",
+      "ormoni",
+      "enzimi",
+      "muco"
+    ],
+    "correlati": [
+      "anat_ist_epitelio_rivestimento",
+      "anat_gen_sistemi_controllo_difesa"
+    ]
+  },
+  {
+    "id": "anat_ist_tessuto_connettivo",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tessuto connettivo",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Ha la funzione di supportare e unire altre strutture anatomiche.",
+      "Comprende strutture fibrose di ancoraggio (tendini), piani di sostegno sotto la lamina basale e tra cavità addominale e pelvica, oltre al sangue (particolare tessuto connettivo)."
+    ],
+    "terminologia": [
+      "tessuto connettivo",
+      "tendini",
+      "sangue"
+    ],
+    "correlati": [
+      "anat_ist_tessuti_panoramica",
+      "anat_gen_apparati_rivestimento_locomozione",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_ist_tessuto_muscolare",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tessuto muscolare e meccanismo contrattile",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Permette il movimento tramite la contrazione.",
+      "Si suddivide in: tessuto muscolare striato volontario, muscolare liscio involontario e cardiaco involontario.",
+      "Nel tessuto cardiaco involontario i miocardiociti possiedono organelli e un citoscheletro organizzato in filamenti per l'accorciamento e l'allungamento delle fibre, sostenendo la funzione di pompa del cuore.",
+      "Le macromolecole principali responsabili della contrazione sono actina e miosina."
+    ],
+    "terminologia": [
+      "tessuto muscolare striato volontario",
+      "tessuto muscolare liscio involontario",
+      "tessuto muscolare cardiaco involontario",
+      "miocardiociti",
+      "actina",
+      "miosina"
+    ],
+    "correlati": [
+      "anat_ist_tessuti_panoramica",
+      "anat_gen_strumenti_indagine",
+      "anat_gen_apparati_rivestimento_locomozione",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_ist_tessuto_nervoso",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tessuto nervoso",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Trasmette segnali elettrici attraverso l'organismo.",
+      "La trasmissione avviene grazie a onde di depolarizzazione."
+    ],
+    "terminologia": [
+      "tessuto nervoso",
+      "onde di depolarizzazione"
+    ],
+    "correlati": [
+      "anat_ist_tessuti_panoramica",
+      "anat_gen_sistemi_controllo_difesa"
+    ]
+  },
+  {
+    "id": "anat_topo_movimenti_speciali",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Approfondimento sui movimenti nei piani di simmetria e prono-supinazione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Piano frontale (asse sagittale): oltre ad abduzione e adduzione dei capi articolari, a livello della colonna vertebrale si parla di flessione laterale o inclinazione laterale; l'elevazione e la depressione della scapola sono movimenti di scivolamento della faccia anteriore scapolare sulla porzione posteriore della gabbia toracica.",
+      "Piano sagittale (asse trasversale): sede dei movimenti di flessione ed estensione degli arti (riferiti sempre alla posizione anatomica) e della colonna vertebrale.",
+      "Piano trasversale o orizzontale (asse longitudinale): sede di intrarotazione, extrarotazione e prono-supinazione.",
+      "Prono-supinazione: movimento prevalentemente a carico della mano e dell'avambraccio; nella pronazione il palmo della mano ruota da anteriore a posteriore, mentre nella supinazione compie il movimento opposto tornando anteriore."
+    ],
+    "terminologia": [
+      "inclinazione laterale",
+      "intrarotazione",
+      "extrarotazione",
+      "pronazione",
+      "supinazione",
+      "prono-supinazione"
+    ],
+    "correlati": [
+      "anat_topo_posizione_piani",
+      "anat_topo_assi_movimenti",
+      "anat_loc_diartrosi_tipi"
+    ]
+  },
+  {
+    "id": "anat_ist_epiteli_specializzati",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Epitelio pseudostratificato, urotelio e membrana basale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Epitelio pseudostratificato: costituito da cellule colonnari che poggiano tutte sulla lamina basale ma presentano nuclei ad altezze differenti, simulando una pluristratificazione; tipico della mucosa respiratoria.",
+      "Epitelio di transizione (urotelio): epitelio pluristratificato delle vie urinarie (es. vescica) caratterizzato nello strato apicale da cellule a ombrello o claviformi; al riempimento dell'organo gli strati basali restano invariati mentre quelli superiori si distendono appiattendosi.",
+      "Polarità epiteliale: la superficie apicale può presentare specializzazioni come microvilli o ciglia; le superfici basolaterali presentano molecole di adesione (CAM) e poggiano sulla membrana basale.",
+      "Membrana basale: interposta tra epitelio e tessuto connettivo sottostante, composta da lamina lucida e lamina densa con proteoglicani."
+    ],
+    "terminologia": [
+      "epitelio pseudostratificato",
+      "epitelio di transizione",
+      "urotelio",
+      "cellule a ombrello",
+      "microvilli",
+      "ciglia",
+      "lamina lucida",
+      "lamina densa"
+    ],
+    "correlati": [
+      "anat_ist_epitelio_rivestimento",
+      "anat_ist_connettivi_classificazione",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_ist_connettivi_classificazione",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Classificazione dei tessuti connettivi: propriamente detti, di sostegno e liquidi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "I tessuti connettivi svolgono funzione trofo-meccanica (sostegno meccanico e nutrizione dei tessuti circostanti) e sono composti da cellule immerse in una matrice extracellulare (fibre + sostanza fondamentale amorfa).",
+      "Connettivi propriamente detti: si distinguono in densi (fibre compattate nella matrice, es. tendini, legamenti, fascia profonda) e lassi (meno fibre extracellulari, es. tessuto areolare, sottomucosa degli organi cavi, fascia superficiale/ipoderma, fascia sottosierosa, tessuto adiposo).",
+      "Tessuto adiposo: svolge sia funzione trofica (riserva energetica di lipidi/acidi grassi) sia funzione di supporto meccanico (es. cuscinetto intorno al bulbo oculare nella cavità orbitaria per evitare impatti col periostio).",
+      "Legamenti e tendini: i legamenti stabilizzano i capi articolari; i tendini derivano dal connettivo muscolare e ancorano i muscoli ai segmenti scheletrici o cartilaginei (es. piccoli tendini dei muscoli laringei per fonazione e deglutizione).",
+      "Connettivi di sostegno: tessuto cartilagineo (matrice più elastica) e tessuto osseo (matrice rigida mineralizzata).",
+      "Connettivi liquidi: sangue e linfa, in cui le cellule (incluse quelle della linea linfoide) sono sospese in una matrice extracellulare liquida (plasma) ricca di acqua e metaboliti."
+    ],
+    "terminologia": [
+      "funzione trofo-meccanica",
+      "matrice extracellulare",
+      "tessuto connettivo denso",
+      "tessuto connettivo lasso",
+      "tessuto adiposo",
+      "legamenti",
+      "fascia profonda",
+      "plasma"
+    ],
+    "correlati": [
+      "anat_ist_tessuto_connettivo",
+      "anat_ist_tessuto_cartilagineo",
+      "anat_ist_tessuto_osseo_cellule",
+      "anat_ist_muscolare_tipi_proprieta"
+    ]
+  },
+  {
+    "id": "anat_ist_tessuto_cartilagineo",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tessuto cartilagineo: cartilagine ialina, fibrosa ed elastica",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La cartilagine funge da impalcatura elastica e di sostegno: mantiene pervie le vie aeree (laringe, trachea, bronchi) resistendo alle differenze di pressione, a differenza dell'esofago che collassa a riposo e si muove per peristalsi.",
+      "Cartilagine ialina: la più abbondante nell'adulto; matrice ricca di condrociti (in lacune) e acido ialuronico (molto polare e ricco d'acqua). Agisce da cuscinetto antiattrito nelle articolazioni mobili (sinoviali), tra coste e sterno, nel setto nasale e nelle vie aeree.",
+      "Cartilagine fibrosa: meno ricca di acido ialuronico e ricca di fibre collagene; resiste alla compressione nelle articolazioni ipomobili (dischi intervertebrali, sinfisi pubica) e nei menischi del ginocchio.",
+      "Cartilagine elastica: di colore giallastro, ricca di fibre di elastina; sopporta deformazioni tornando alla forma originaria. Presente nel padiglione auricolare, condotto uditivo ed epiglottide (cartilagine laringea che impedisce il passaggio del bolo nelle vie aeree durante la deglutizione)."
+    ],
+    "terminologia": [
+      "tessuto cartilagineo",
+      "condrociti",
+      "cartilagine ialina",
+      "acido ialuronico",
+      "cartilagine fibrosa",
+      "cartilagine elastica",
+      "elastina",
+      "epiglottide"
+    ],
+    "correlati": [
+      "anat_ist_connettivi_classificazione",
+      "anat_ist_tessuto_osseo_cellule",
+      "anat_loc_articolazioni_classificazione"
+    ]
+  },
+  {
+    "id": "anat_ist_tessuto_osseo_cellule",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tessuto osseo: matrice mineralizzata, citotipi e rimodellamento",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Tessuto connettivo di sostegno con matrice extracellulare rigida grazie alla componente inorganica (sali di idrossiapatite, a base di calcio e fosfato) che resiste alla compressione lungo l'asse maggiore.",
+      "Le fibre collagene (proteina a tripla elica) inglobate nella matrice conferiscono flessibilità all'osso contro le forze di flessione tangenziali.",
+      "Cellule osteoprogenitrici: situate prevalentemente sul versante interno (endostio), con caratteristiche staminali, danno origine agli osteoblasti.",
+      "Osteoblasti: depongono matrice extracellulare (osteoide) e fibre collagene; restando inglobati nella matrice mineralizzata diventano osteociti.",
+      "Osteociti: cellule quiescenti in stato vigile ospitate in lacune e connesse tra loro tramite canalicoli, pronte a riattivarsi per il rimodellamento.",
+      "Osteoclasti: derivano dai macrofagi e degradano la matrice ossea tramite enzimi litici; la cooperazione tra osteoblasti e osteoclasti garantisce accrescimento, rimodellamento e morfologia dell'osso."
+    ],
+    "terminologia": [
+      "tessuto osseo",
+      "idrossiapatite",
+      "cellule osteoprogenitrici",
+      "osteoblasti",
+      "osteociti",
+      "osteoclasti",
+      "endostio",
+      "periostio"
+    ],
+    "correlati": [
+      "anat_ist_connettivi_classificazione",
+      "anat_ist_osso_compatto_spugnoso",
+      "anat_loc_classificazione_ossa"
+    ]
+  },
+  {
+    "id": "anat_ist_osso_compatto_spugnoso",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Organizzazione dell'osso compatto e dell'osso spugnoso",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Osteone: unità morfo-funzionale del tessuto osseo compatto, formata da un canale centrale vascolarizzato circondato da lamelle concentriche di matrice e osteociti.",
+      "Tessuto osseo compatto: costituito da osteoni cilindrici strettamente impaccati e avvolti esternamente da lamelle circonferenziali; privo di ampi spazi, resiste prevalentemente a forze di compressione e predomina nella diafisi delle ossa lunghe e nei tavolati esterno/interno delle ossa piatte.",
+      "Tessuto osseo spugnoso (trabecolare): organizzato in trabecole con orientamenti multipli che delimitano spazi; alleggerisce il peso dell'osso e conferisce resistenza a forze provenienti da più direzioni.",
+      "Nelle ossa lunghe il tessuto spugnoso predomina nelle epifisi (soggette a carichi articolari multiassiali); nelle ossa piatte forma lo strato intermedio (diploë)."
+    ],
+    "terminologia": [
+      "osteone",
+      "lamelle concentriche",
+      "lamelle circonferenziali",
+      "tessuto osseo compatto",
+      "tessuto osseo spugnoso",
+      "trabecole",
+      "diploë"
+    ],
+    "correlati": [
+      "anat_ist_tessuto_osseo_cellule",
+      "anat_loc_classificazione_ossa"
+    ]
+  },
+  {
+    "id": "anat_ist_muscolare_tipi_proprieta",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Tipi di tessuto muscolare, proprietà fisiologiche e involucri connettivali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Tessuto muscolare striato scheletrico: fibre lunghe, cilindriche, striate e multinucleate; attivato volontariamente dal sistema nervoso somatico (motricità, fonazione, articolazione del linguaggio, respirazione controllata).",
+      "Tessuto muscolare striato cardiaco: cellule corte, ramificate, striate, solitamente mononucleate e interconnesse da dischi intercalari; involontario grazie alle cellule pacemaker che autogenerano il potenziale d'azione (il sistema nervoso ne modula frequenza e intensità).",
+      "Tessuto muscolare liscio: cellule corte, affusolate, mononucleate e prive di striature evidenti; controllato dal sistema nervoso autonomo nelle pareti di vasi e organi cavi (es. peristalsi del canale alimentare).",
+      "Proprietà fondamentali: eccitabilità (risposta a impulsi elettrici tramite canali del sodio/potassio con generazione del potenziale d'azione) ed elasticità (ritorno alla lunghezza iniziale al termine del ciclo).",
+      "Involucri connettivali del muscolo scheletrico: endomisio (connettivo lasso attorno alla singola fibra), perimisio (attorno al fascio muscolare) ed epimisio (connettivo più denso attorno all'intero muscolo)."
+    ],
+    "terminologia": [
+      "sistema nervoso somatico",
+      "sistema nervoso autonomo",
+      "cellule pacemaker",
+      "dischi intercalari",
+      "eccitabilità",
+      "endomisio",
+      "perimisio",
+      "epimisio"
+    ],
+    "correlati": [
+      "anat_ist_tessuto_muscolare",
+      "anat_ist_sarcomero_contrazione",
+      "anat_ist_connettivi_classificazione",
+      "anat_loc_classificazione_muscoli"
+    ]
+  },
+  {
+    "id": "anat_ist_sarcomero_contrazione",
+    "materia": "Anatomia",
+    "macro_area": "Istologia Generale",
+    "titolo": "Sarcomero e meccanismo molecolare della contrazione muscolare",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Sarcomero: unità morfo-funzionale contrattile della fibra muscolare, delimitata da due linee Z e composta da filamenti sottili di actina e filamenti spessi di miosina.",
+      "Actina: proteina globulare che si organizza in doppia elica (actina filamentosa), associata a tropomiosina (proteina strutturale a nastro) e troponina (complesso regolatore con siti leganti il calcio).",
+      "Miosina: proteina formata da due catene pesanti avvolte e due catene leggere; le code si dispongono al centro del sarcomero mentre le teste si legano all'actina tirandola verso il centro e avvicinando le linee Z.",
+      "Innesco della contrazione: il motoneurone rilascia acetilcolina sulla fibra muscolare -> potenziale d'azione -> rilascio di ioni calcio dalle cisterne del reticolo sarcoplasmatico -> legame del calcio alla troponina -> scivolamento actina-miosina alimentato da ATP."
+    ],
+    "terminologia": [
+      "sarcomero",
+      "linea Z",
+      "tropomiosina",
+      "troponina",
+      "reticolo sarcoplasmatico",
+      "motoneurone",
+      "acetilcolina",
+      "ATP"
+    ],
+    "correlati": [
+      "anat_ist_muscolare_tipi_proprieta",
+      "anat_ist_tessuto_muscolare",
+      "anat_gen_strumenti_indagine"
+    ]
+  },
+  {
+    "id": "anat_loc_classificazione_muscoli",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Classificazione morfologica e funzionale dei muscoli",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Classificazione per disposizione delle fibre: muscoli a fasci paralleli, muscoli convergenti (fibre che convergono verso un unico apice tendineo, es. pettorale) e muscoli circolari (fibre disposte a circonferenza per modificare il diametro di orifizi, es. orbicolare dell'occhio e della bocca).",
+      "Muscoli agonisti: responsabili principali dell'esecuzione di un determinato movimento (es. bicipite brachiale nella flessione del gomito).",
+      "Muscoli antagonisti: situati sul lato opposto rispetto all'agonista; vengono stirati durante il movimento mantenendo una tensione che controlla velocità, fluidità e stabilità (es. tricipite brachiale nella flessione del gomito).",
+      "Muscoli sinergici: coadiuvano l'agonista incrementando la forza, affinando il movimento e avviandolo quando l'agonista è stirato (es. brachioradiale)."
+    ],
+    "terminologia": [
+      "muscolo parallelo",
+      "muscolo convergente",
+      "muscolo circolare",
+      "muscoli agonisti",
+      "muscoli antagonisti",
+      "muscoli sinergici"
+    ],
+    "correlati": [
+      "anat_ist_muscolare_tipi_proprieta",
+      "anat_gen_apparati_rivestimento_locomozione",
+      "anat_topo_assi_movimenti"
+    ]
+  },
+  {
+    "id": "anat_loc_classificazione_ossa",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Scheletro assile, appendicolare e classificazione morfologica delle ossa",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Lo scheletro comprende circa 206 segmenti ossei (con variabilità individuale per vertebre sacro-coccigee, ossa suturali o sesamoidi) divisi in scheletro assile (busto: testa, collo, tronco) e scheletro appendicolare (arto superiore e inferiore).",
+      "Ossa lunghe: la lunghezza prevale su larghezza e spessore; presentano un corpo (diafisi, ricca di osso compatto) e due estremità (epifisi prossimale e distale, ricche di osso spugnoso), es. omero.",
+      "Ossa piatte: la superficie/larghezza prevale sullo spessore; costituite da due tavolati di osso compatto con sottile strato spugnoso interposto (es. ossa craniche, osso dell'anca).",
+      "Ossa brevi (o corte): tre diametri equivalenti, con osso compatto esterno e spugnoso centrale (es. ossa del carpo e del tarso).",
+      "Ossa irregolari: forma complessa non riconducibile alle categorie precedenti (es. vertebre).",
+      "Categorie speciali: ossa sesamoidi (sviluppate nei tendini per ridurre lo stress meccanico, es. patella/rotula), ossa suturali (lungo le suture craniche) e ossa pneumatiche (contenenti cellette aeree vascolarizzate per alleggerire il peso e riscaldare l'aria inalata, es. frontale, etmoide, processo mastoideo del temporale)."
+    ],
+    "terminologia": [
+      "scheletro assile",
+      "scheletro appendicolare",
+      "diafisi",
+      "epifisi",
+      "ossa piatte",
+      "ossa brevi",
+      "ossa sesamoidi",
+      "ossa suturali",
+      "ossa pneumatiche"
+    ],
+    "correlati": [
+      "anat_ist_tessuto_osseo_cellule",
+      "anat_ist_osso_compatto_spugnoso",
+      "anat_gen_apparati_rivestimento_locomozione",
+      "anat_loc_articolazioni_classificazione"
+    ]
+  },
+  {
+    "id": "anat_loc_articolazioni_classificazione",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Articolazioni: classificazione funzionale e struttura delle diartrosi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Classificazione funzionale: sinartrosi (immobili), anfiartrosi (ipomobili) e diartrosi (mobili); la caratterizzazione morfologica dipende dal tessuto connettivo interposto (fibroso, cartilagineo, osseo o cavità sinoviale).",
+      "Sinartrosi: consentono micro-oscillazioni protettive per evitare fratture da vibrazione (es. suture craniche; articolazione tra dente e osso alveolare mascellare/mandibolare mediata dal legamento periodontale).",
+      "Anfiartrosi: consentono movimenti accennati tramite tessuto connettivo o cartilagineo (es. sinfisi pubica, articolazione intersomatica tra corpi vertebrali).",
+      "Diartrosi (articolazioni sinoviali): i capi ossei rivestiti di cartilagine articolare non si toccano direttamente ma scorrono nel liquido sinoviale racchiuso in una capsula fibrosa.",
+      "Liquido sinoviale: prodotto dai sinoviociti della membrana sinoviale, ricco di acido ialuronico; nutre la cartilagine e svolge funzione immunologica. Le diartrosi si distinguono in semplici, composte e complesse (in presenza di dischi/menischi)."
+    ],
+    "terminologia": [
+      "sinartrosi",
+      "anfiartrosi",
+      "diartrosi",
+      "legamento periodontale",
+      "capsula articolare",
+      "membrana sinoviale",
+      "sinoviociti",
+      "liquido sinoviale"
+    ],
+    "correlati": [
+      "anat_loc_classificazione_ossa",
+      "anat_loc_diartrosi_tipi",
+      "anat_ist_tessuto_cartilagineo",
+      "anat_gen_apparati_rivestimento_locomozione"
+    ]
+  },
+  {
+    "id": "anat_loc_diartrosi_tipi",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Classificazione delle diartrosi per gradi di libertà e superfici articolari",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Le diartrosi si classificano in base alla geometria delle superfici articolari e al numero di assi di movimento (gradi di libertà).",
+      "Articolazioni a 1 asse (1 grado di libertà) — Ginglimi: consentono un solo tipo di movimento, come flessione/estensione al gomito oppure rotazione nei ginglimi assiali/laterali (trocoide, es. prono-supinazione radio-ulnare e rotazione della testa).",
+      "Articolazioni a 2 assi (2 gradi di libertà) — Condilartrosi (o ellissartrosi): superfici di forma ellissoidale (una convessa e una concava) che consentono movimenti su due piani, es. articolazione del polso e articolazione temporo-mandibolare (depressione/elevazione sul piano sagittale e spostamenti laterali sul piano trasversale).",
+      "Articolazioni a 3 assi (3 gradi di libertà) — Enartrosi (sferoidali): superfici a segmento di sfera che garantiscono la massima mobilità su tutti i piani e attorno a tutti gli assi.",
+      "Artrodie: diartrosi a superfici articolari piane che consentono movimenti di scivolamento (es. articolazioni tra le ossa del carpo)."
+    ],
+    "terminologia": [
+      "gradi di libertà",
+      "ginglimo",
+      "trocoide",
+      "condilartrosi",
+      "ellissartrosi",
+      "articolazione temporo-mandibolare",
+      "articolazioni sferoidali",
+      "artrodie"
+    ],
+    "correlati": [
+      "anat_loc_articolazioni_classificazione",
+      "anat_topo_assi_movimenti",
+      "anat_topo_movimenti_speciali"
+    ]
+  },
+  {
+    "id": "anat_loc_cranio_suddivisione",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Organizzazione generale dello scheletro, suddivisione del cranio e linee craniometriche",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Lo scheletro comprende circa 206 segmenti (variabilità per fusione sacro-coccigea): scheletro assile (80 ossa: 29 nel cranio comprese ossa associate, 26 nella colonna vertebrale, 12 paia di coste, 1 sterno) e scheletro appendicolare (126 ossa: 64 arto superiore, 62 arto inferiore).",
+      "Cranio suddiviso in neurocranio (8 ossa a contatto con l'encefalo, dorsale e craniale, che formano la scatola cranica) e splancnocranio (14 ossa della faccia, ventrale e caudale, più ossa associate: ossicini dell'udito — martello, incudine, staffa — e osso ioide).",
+      "Volta cranica e base cranica sono separate da una linea immaginaria passante per punti craniometrici: anteriormente dalla glabella (alla base dell'osso frontale) fino alla protuberanza occipitale esterna (sull'osso occipitale).",
+      "Suddivisione topografica della base cranica in regione anteriore, media e posteriore (in senso antero-posteriore) tramite due linee immaginarie: linea bizigomatica (passa per i processi zigomatici, limite posteriore della regione anteriore e anteriore della media) e linea bimastoidea (passa per i processi mastoidei del temporale, limite posteriore della regione media e anteriore della posteriore)."
+    ],
+    "terminologia": [
+      "neurocranio",
+      "splancnocranio",
+      "volta cranica",
+      "base cranica",
+      "punti craniometrici",
+      "glabella",
+      "protuberanza occipitale esterna",
+      "linea bizigomatica",
+      "linea bimastoidea"
+    ],
+    "correlati": [
+      "anat_loc_classificazione_ossa",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+      "anat_loc_neurocranio_occipitale_parietale_temporale",
+      "anat_loc_cranio_suture_articolazioni"
+    ]
+  },
+  {
+    "id": "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Ossa impari mediane del neurocranio: frontale, etmoide e sfenoide",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Osso frontale: impari, pneumatico (seni frontali che alleggeriscono il cranio e producono muco); presenta la squama del frontale, il margine sopraorbitario, la parte orbitale (tetto della cavità orbitaria con fosse lacrimali per le ghiandole lacrimali) e l'incisura etmoidale.",
+      "Osso etmoide: impari, mediano, pneumatico; formato da lamina cribrosa (perforata per i rami dei nervi olfattivi, divisa dalla crista galli su cui si inserisce la falce del cervello), labirinti etmoidali (cellette aeree e cornetti nasali superiore e medio che creano vortici per riscaldare, umidificare e filtrare l'aria) e lamina perpendicolare (parte superiore del setto nasale).",
+      "Osso sfenoide: impari, pneumatico, a forma di pipistrello; comprende il corpo (con fossa ipofisaria nella sella turcica per l'ipofisi, tubercolo della sella e solco ottico), piccole ali (pavimento cranico, delimitano i canali ottici), grandi ali (parete posteriore dell'orbita) e processi pterigoidei (lamina mediale e laterale)."
+    ],
+    "terminologia": [
+      "osso frontale",
+      "seni frontali",
+      "osso etmoide",
+      "lamina cribrosa",
+      "crista galli",
+      "cornetti nasali",
+      "osso sfenoide",
+      "sella turcica",
+      "processi pterigoidei"
+    ],
+    "correlati": [
+      "anat_loc_cranio_suddivisione",
+      "anat_loc_neurocranio_occipitale_parietale_temporale",
+      "anat_loc_splancnocranio_massiccio",
+      "anat_loc_classificazione_ossa"
+    ]
+  },
+  {
+    "id": "anat_loc_neurocranio_occipitale_parietale_temporale",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Ossa del neurocranio: occipitale, parietali e temporali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Osso occipitale: impari, piatto, mediano, postero-inferiore; attraversato dal forame magno (mette in continuità cavità endocranica e canale vertebrale). Lateralmente al forame magno presenta i condili occipitali (articolazione con l'atlante) e superiormente / antero-superiormente a essi (attraverso la base dei condili) il canale dell'ipoglosso (nervo ipoglosso, motore della lingua); esternamente presenta cresta occipitale esterna e linee nucali superiore e inferiore.",
+      "Ossa parietali: ossa piatte, pari; presentano l'eminenza parietale e le linee temporali superiore e inferiore per l'inserzione del muscolo temporale (chiusura della bocca).",
+      "Ossa temporali: ossa pari articolate con i parietali, articolazione temporo-mandibolare e processo zigomatico; comprendono 5 porzioni: squamosa, petrosa (piramide ispessita che protegge gli ossicini dell'udito e l'orecchio interno), timpanica (attorno al meato acustico esterno), stiloidea (inserzione di legamenti e muscoli per l'osso ioide implicati nella fonazione) e mastoidea (inserzione muscolare)."
+    ],
+    "terminologia": [
+      "osso occipitale",
+      "forame magno",
+      "condili occipitali",
+      "canale dell'ipoglosso",
+      "osso parietale",
+      "osso temporale",
+      "porzione petrosa",
+      "processo stiloideo",
+      "processo mastoideo"
+    ],
+    "correlati": [
+      "anat_loc_cranio_suddivisione",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+      "anat_loc_splancnocranio_mandibola_ioide",
+      "anat_loc_cranio_suture_articolazioni"
+    ]
+  },
+  {
+    "id": "anat_loc_splancnocranio_massiccio",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Ossa del massiccio facciale: mascellari, zigomatiche, nasali, lacrimali, palatine e vomere",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Ossa mascellari (pari, pneumatiche con seno mascellare): corpo centrale e processi frontale, zigomatico, palatino (forma i due terzi anteriori del palato duro) e alveolare (arcata dentaria superiore tramite gonfosi).",
+      "Ossa zigomatiche o malari (pari): formano la prominenza della guancia e si articolano con frontale, sfenoide, mascellare e temporale tramite processi omonimi.",
+      "Ossa nasali (pari, brevi): due lamine simmetriche articolate tra loro medialmente, superiormente con il frontale e lateralmente/posteriormente con i mascellari.",
+      "Ossa lacrimali (pari): le più piccole del cranio, situate nella parete mediale dell'orbita, accolgono il solco lacrimale per il sacco/dotto lacrimale.",
+      "Ossa palatine (pari, a forma di L): lamina verticale (perpendicolare) e lamina orizzontale (completa posteriormente il palato duro articolandosi con i processi palatini mascellari lungo la cresta nasale).",
+      "Vomere (impari, mediano): posto inferiormente alla lamina perpendicolare dell'etmoide e superiormente al mascellare/palatino, completa postero-inferiormente il setto nasale insieme alla cartilagine del setto."
+    ],
+    "terminologia": [
+      "osso mascellare",
+      "seno mascellare",
+      "processo palatino",
+      "palato duro",
+      "processo alveolare",
+      "osso zigomatico",
+      "osso palatino",
+      "vomere",
+      "setto nasale"
+    ],
+    "correlati": [
+      "anat_loc_cranio_suddivisione",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+      "anat_loc_splancnocranio_mandibola_ioide",
+      "anat_loc_cranio_suture_articolazioni"
+    ]
+  },
+  {
+    "id": "anat_loc_splancnocranio_mandibola_ioide",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Mandibola e osso ioide",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Mandibola (mascella inferiore): osso impari, piatto, mediano nella porzione antero-inferiore dello splancnocranio; formata da un corpo (con processi alveolari inferiori, protuberanza mentoniera e foro mentoniero per passaggio vascolo-nervoso) e due rami ascendenti delimitati dagli angoli mandibolari.",
+      "Processi del ramo mandibolare: processo coronoideo anteriormente (inserzione di muscoli masticatori) e processo condiloideo posteriormente (testa del condilo articolata con l'osso temporale nell'articolazione temporo-mandibolare).",
+      "Osso ioide: osso impari, mediano, posto inferiormente alla mandibola e superiormente alla cartilagine tiroidea della laringe; non si articola direttamente con altre ossa ma è sospeso tramite muscoli e legamenti.",
+      "Struttura e funzioni dello ioide: corpo centrale, grandi corna e piccole corna; dà inserzione a muscoli e legamenti (es. muscolo stiloioideo, digastrico, legamento stiloioideo) essenziali per fonazione e deglutizione, delimitando la regione sopraioidea e sottoioidea."
+    ],
+    "terminologia": [
+      "mandibola",
+      "processo coronoideo",
+      "processo condiloideo",
+      "foro mentoniero",
+      "osso ioide",
+      "grandi corna",
+      "piccole corna",
+      "regione sopraioidea",
+      "regione sottoioidea"
+    ],
+    "correlati": [
+      "anat_loc_cranio_suddivisione",
+      "anat_loc_neurocranio_occipitale_parietale_temporale",
+      "anat_loc_splancnocranio_massiccio",
+      "anat_loc_diartrosi_tipi"
+    ]
+  },
+  {
+    "id": "anat_loc_cranio_suture_articolazioni",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Suture craniche, fontanelle, gonfosi e articolazione atlo-occipitale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Nel neonato le ossa della volta cranica sono separate da lacune membranose (fontanelle) e dalla sutura metopica (tra le due metà del frontale) per consentire la deformabilità al passaggio nel canale del parto e la crescita encefalica; le fontanelle si chiudono entro i 18–24 mesi (la sutura metopica di norma entro i 2 anni), mentre la sinostosi completa delle suture della volta cranica avviene in età adulta (dai 20–30 anni in poi).",
+      "Principali suture topografiche: sutura sagittale (tra i parietali), coronale (frontale-parietali), lambdoidea (occipitale-parietali), squamosa (temporale-parietale) e fronto-nasale.",
+      "Classificazione morfologica delle sinartrosi craniche: sutura dentata (margini seghettati complementari, es. interparietale), sutura squamosa (margini tagliati obliquamente, es. temporo-parietale), sutura armonica (margini rettilinei, es. naso-mascellare) e schindilesi (incastro a doccia tra vomere ed etmoide/sfenoide).",
+      "Gonfosi: sinartrosi fibrosa (immobile) tra la radice del dente e l'alveolo dentario mediata dal legamento periodontale (assorbe le sollecitazioni masticatorie).",
+      "Articolazione atlo-occipitale: diartrosi (condiloartrosi) tra i condili occipitali e la prima vertebra cervicale (atlante), che consente flesso-estensione e lieve inclinazione laterale del capo (mentre la rotazione del capo avviene a carico dell'articolazione atlanto-epistrofea C1–C2)."
+    ],
+    "terminologia": [
+      "suture craniche",
+      "fontanelle",
+      "sutura sagittale",
+      "sutura coronale",
+      "sutura lambdoidea",
+      "sutura squamosa",
+      "schindilesi",
+      "gonfosi",
+      "articolazione atlo-occipitale"
+    ],
+    "correlati": [
+      "anat_loc_cranio_suddivisione",
+      "anat_loc_articolazioni_classificazione",
+      "anat_loc_splancnocranio_massiccio",
+      "anat_loc_neurocranio_occipitale_parietale_temporale"
+    ]
+  },
+  {
+    "id": "anat_loc_cingolo_scapolare_omero",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Cingolo scapolare (clavicola e scapola) e omero",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Il cingolo scapolare connette l'arto superiore allo scheletro assile ed è formato da clavicola e scapola (radice dell'arto).",
+      "Clavicola: osso pari alla base del collo, unico segmento dell'arto superiore articolato direttamente con lo scheletro assile tramite l'estremità sternale (al manubrio dello sterno); lateralmente l'estremità acromiale si articola con l'acromion scapolare (tubercolo conoide per inserzione legamentosa/muscolare).",
+      "Scapola: osso piatto triangolare postero-laterale sulla gabbia toracica; presenta faccia ventrale (fossa sottoscapolare), faccia dorsale divisa dalla spina della scapola in fossa sopraspinata e sottospinata, margini (mediale/vertebrale, laterale, superiore) e tre angoli.",
+      "Regione glenoidea della scapola: cavità glenoidea (articolazione gleno-omerale con la testa dell'omero), acromion (continuazione della spina) e processo coracoideo (inserzione muscolare).",
+      "Omero: osso lungo del braccio; epifisi prossimale con testa, collo anatomico, collo chirurgico, grande e piccola tuberosità separate dal solco bicipitale; diafisi con tuberosità deltoidea e solco del nervo radiale; epifisi distale con troclea, condilo, epitroclea, epicondilo e fossa olecranica."
+    ],
+    "terminologia": [
+      "cingolo scapolare",
+      "clavicola",
+      "scapola",
+      "acromion",
+      "processo coracoideo",
+      "cavità glenoidea",
+      "omero",
+      "collo chirurgico",
+      "troclea"
+    ],
+    "correlati": [
+      "anat_loc_classificazione_ossa",
+      "anat_loc_avambraccio_mano",
+      "anat_topo_regioni_corpo"
+    ]
+  },
+  {
+    "id": "anat_loc_avambraccio_mano",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Ossa dell'avambraccio (radio e ulna) e della mano",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Nell'avambraccio in posizione anatomica l'ulna è mediale e il radio è laterale; entrambe sono ossa lunghe unite lungo le diafisi dalla membrana interossea antebrachiale.",
+      "Articolazione del gomito: l'epifisi prossimale dell'ulna (olecrano e processo coronoideo con incisura trocleare) si articola con la troclea dell'omero, mentre la testa del radio si articola con il condilo omerale e con l'incisura radiale dell'ulna.",
+      "Estremità distale: la testa dell'ulna si articola con l'incisura ulnare del radio (prono-supinazione); solo l'epifisi distale del radio si articola direttamente con le ossa del carpo (scafoide e semilunare).",
+      "Ossa della mano: 8 ossa carpali su due file (prossimale: scafoide, semilunare, piramidale/triquetro, pisiforme; distale: trapezio, trapezoide, capitato, uncinato), 5 ossa metacarpali e falangi (prossimale, intermedia e distale dal II al V dito; prossimale e distale nel pollice)."
+    ],
+    "terminologia": [
+      "ulna",
+      "radio",
+      "olecrano",
+      "membrana interossea antebrachiale",
+      "carpo",
+      "scafoide",
+      "semilunare",
+      "metacarpo",
+      "falangi"
+    ],
+    "correlati": [
+      "anat_loc_cingolo_scapolare_omero",
+      "anat_topo_movimenti_speciali",
+      "anat_loc_diartrosi_tipi"
+    ]
+  },
+  {
+    "id": "anat_loc_cingolo_pelvico",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Cingolo pelvico, osso dell'anca e dimorfismo sessuale della pelvi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La pelvi (bacino) costituisce la radice dell'arto inferiore e accoglie organi digerenti, urinari e genitali; è formata dalle due ossa dell'anca (coxa) unite anteriormente nella sinfisi pubica (anfiartrosi con disco fibrocartilagineo) e posteriormente all'osso sacro nelle articolazioni sacro-iliache.",
+      "Osso dell'anca: deriva dalla fusione di tre segmenti — ileo, ischio e pube — che convergono a livello dell'acetabolo (fossa acetabolare e faccia semilunare per la testa del femore) e delimitano il foro otturatorio.",
+      "Repere dell'anca: ileo (cresta iliaca, spine iliache, linee glutee anteriore, posteriore e inferiore per i muscoli glutei), ischio (spina ischiatica, incisura ischiatica, tuberosità e ramo ischiatico) e pube (ramo superiore e inferiore, tubercolo pubico).",
+      "Dimorfismo sessuale pelvico: nella donna la pelvi è più ampia e meno profonda per consentire il parto, con angolo sottopubico di 100° o più (rispetto a 90° o meno nella pelvi androide maschile)."
+    ],
+    "terminologia": [
+      "cingolo pelvico",
+      "osso dell'anca",
+      "ileo",
+      "ischio",
+      "pube",
+      "acetabolo",
+      "sinfisi pubica",
+      "articolazione sacro-iliaca",
+      "foro otturatorio"
+    ],
+    "correlati": [
+      "anat_loc_arto_inferiore_libero",
+      "anat_topo_cavita_ventrali",
+      "anat_loc_articolazioni_classificazione"
+    ]
+  },
+  {
+    "id": "anat_loc_arto_inferiore_libero",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Scheletro dell'arto inferiore libero: femore, rotula, tibia, fibula e piede",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Femore (osso lungo della coscia): epifisi prossimale con testa (inserita nell'acetabolo e stabilizzata dal legamento della fovea capitis), collo, grande e piccolo trocantere; diafisi con linea aspra posteriore; epifisi distale con condilo mediale e laterale separati dalla fossa intercondiloidea.",
+      "Articolazione del ginocchio e rotula (patella): unisce l'epifisi distale del femore all'epifisi prossimale della tibia (con menischi e legamenti crociati/collaterali); la rotula è un osso sesamoide triangolare (faccia anteriore rugosa, posteriore liscia) incluso nel tendine del quadricipite.",
+      "Tibia e fibula (perone): ossa parallele della gamba unite da membrana interossea; la tibia (mediale) si articola prossimalmente con il femore e distalmente con l'astragalo formando il malleolo mediale; la fibula (laterale) si articola prossimalmente col condilo laterale tibiale e distalmente forma il malleolo laterale stabilizzando la caviglia.",
+      "Ossa del piede: 7 ossa del tarso (astragalo, calcagno, navicolare/scafoide, cuboide e 3 cuneiformi), 5 ossa metatarsali e falangi (prossimale, intermedia e distale dal II al V dito; due falangi nell'alluce)."
+    ],
+    "terminologia": [
+      "femore",
+      "trocantere",
+      "linea aspra",
+      "patella",
+      "tibia",
+      "fibula",
+      "malleolo",
+      "tarso",
+      "metatarso"
+    ],
+    "correlati": [
+      "anat_loc_cingolo_pelvico",
+      "anat_loc_classificazione_ossa",
+      "anat_topo_regioni_corpo"
+    ]
+  },
+  {
+    "id": "anat_loc_colonna_curvature",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Colonna vertebrale: curvature fisiologiche, sviluppo e alterazioni patologiche",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La colonna vertebrale costituisce il supporto centrale dello scheletro assile lungo il piano sagittale mediano; appare rettilinea in proiezione anteriore, mentre sul piano sagittale presenta curvature fisiologiche adattate al bipedismo per resistere alla gravità e alle forze dal basso.",
+      "Cifosi: curvature congenite (presenti già a 2 mesi di vita intrauterina nella posizione fetale a 'C') con concavità anteriore e convessità posteriore (cifosi toracica e cifosi sacrale).",
+      "Lordosi: curvature acquisite dopo la nascita con convessità anteriore e concavità posteriore; la lordosi cervicale si sviluppa quando il lattante solleva il capo (completa intorno ai 6 mesi) e la lordosi lombare quando impara a sedersi e camminare (completa intorno ai 3 anni).",
+      "Curvature patologiche: accentuazioni o deviazioni dell'asse quali ipercifosi, iperlordosi e scoliosi (deviazione laterale sul piano frontale)."
+    ],
+    "terminologia": [
+      "colonna vertebrale",
+      "cifosi",
+      "lordosi",
+      "lordosi cervicale",
+      "cifosi toracica",
+      "lordosi lombare",
+      "cifosi sacrale",
+      "scoliosi"
+    ],
+    "correlati": [
+      "anat_loc_classificazione_ossa",
+      "anat_loc_vertebra_tipo",
+      "anat_topo_cavita_dorsali"
+    ]
+  },
+  {
+    "id": "anat_loc_vertebra_tipo",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Morfologia della vertebra tipo e suddivisione dei tratti vertebrali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Le vertebre sono ossa irregolari suddivise in 24 vertebre mobili — 7 cervicali, 12 toraciche, 5 lombari — più il complesso sacro-coccigeo.",
+      "Corpo vertebrale (porzione anteriore): cilindro schiacciato in senso antero-posteriore con diametro trasversale maggiore, faccia superiore e inferiore, anteriore convessa e posteriore leggermente concava.",
+      "Arco vertebrale (porzione posteriore): origina dai peduncoli (con incisura superiore e inferiore) che si continuano nelle lamine unite dorsalmente, delimitando il foro vertebrale.",
+      "Processi vertebrali: 4 processi articolari (2 superiori e 2 inferiori alla giunzione peduncolo-lamina), 2 processi trasversi (diretti lateralmente) e 1 processo spinoso impari dorsale."
+    ],
+    "terminologia": [
+      "vertebra tipo",
+      "corpo vertebrale",
+      "arco vertebrale",
+      "peduncoli",
+      "lamine vertebrali",
+      "foro vertebrale",
+      "processi articolari",
+      "processo trasverso",
+      "processo spinoso"
+    ],
+    "correlati": [
+      "anat_loc_colonna_curvature",
+      "anat_loc_vertebre_cervicali",
+      "anat_loc_vertebre_toraciche_lombari",
+      "anat_loc_articolazioni_vertebrali_disco"
+    ]
+  },
+  {
+    "id": "anat_loc_vertebre_cervicali",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Vertebre cervicali: caratteri generali, atlante (C1), epistrofeo (C2) e C7",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Vertebre cervicali tipiche (C3–C6): corpo vertebrale piccolo (sostiene minor peso) con diametro trasversale prevalente, foro vertebrale ampio (midollo cervicale più voluminoso) e processi trasversi dotati di foro trasversario per il passaggio delle arterie vertebrali.",
+      "Atlante (C1): privo di corpo vertebrale, ha forma ad anello con arco anteriore, arco posteriore e due masse laterali dotate superiormente di faccette reniformi articolate con i condili occipitali (articolazione atlo-occipitale).",
+      "Epistrofeo (C2): presenta il dente o processo odontoideo che sporge dal corpo vertebrale e si articola con l'arco anteriore dell'atlante (articolazione atlanto-epistrofea, responsabile della rotazione assiale del capo).",
+      "Vertebra prominente (C7): vertebra di transizione con processo spinoso particolarmente pronunciato e palpabile alla base posteriore del collo, che segna il limite inferiore del tratto cervicale."
+    ],
+    "terminologia": [
+      "vertebre cervicali",
+      "foro trasversario",
+      "atlante",
+      "epistrofeo",
+      "processo odontoideo",
+      "articolazione atlanto-epistrofea",
+      "vertebra prominente"
+    ],
+    "correlati": [
+      "anat_loc_vertebra_tipo",
+      "anat_loc_cranio_suture_articolazioni",
+      "anat_loc_neurocranio_occipitale_parietale_temporale",
+      "anat_loc_diartrosi_tipi"
+    ]
+  },
+  {
+    "id": "anat_loc_vertebre_toraciche_lombari",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Vertebre toraciche e vertebre lombari",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Vertebre toraciche (12): corpo di dimensioni crescenti in senso cranio-caudale con diametri antero-posteriore e trasversale equivalenti (morfologia a cuore in T9–T12, con impronta a sinistra per l'aorta toracica discendente) e processo spinoso pronunciato inclinato in basso.",
+      "Specializzazioni costali toraciche: faccette/emifaccette articolari sui corpi per le teste delle coste e faccette sui processi trasversi per i tubercoli costali (assenti sui processi trasversi di T11 e T12).",
+      "Vertebre lombari (5): corpo vertebrale molto voluminoso per sostenere il massimo carico corporeo, foro vertebrale più ridotto e processi trasversi pronunciati detti processi costiformi (residui embrionali di coste involute)."
+    ],
+    "terminologia": [
+      "vertebre toraciche",
+      "faccette costali",
+      "vertebre lombari",
+      "processi costiformi"
+    ],
+    "correlati": [
+      "anat_loc_vertebra_tipo",
+      "anat_loc_coste_struttura_classificazione",
+      "anat_loc_sacro_coccige"
+    ]
+  },
+  {
+    "id": "anat_loc_sacro_coccige",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Osso sacro e coccige",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Il tratto sacro-coccigeo deriva dalla fusione di 4–5 vertebre sacrali e 3–5 vertebre coccigee, con variabilità individuale.",
+      "Osso sacro: faccia anteriore concava e liscia (con promontorio e 4 paia di fori sacrali anteriori); faccia posteriore convessa con 4 paia di fori sacrali posteriori (passaggio dei nervi sacrali) e creste derivanti dalla fusione dei processi (cresta sacrale mediana dai processi spinosi, intermedia dagli articolari, laterale dai trasversi).",
+      "Articolazioni del sacro: superiormente la base si articola con L5; lateralmente le superfici auricolari si articolano con le ossa iliache (articolazioni sacro-iliache).",
+      "Coccige: segmento distale formato da vertebre rudimentali fuse, retaggio evolutivo della coda."
+    ],
+    "terminologia": [
+      "osso sacro",
+      "promontorio",
+      "fori sacrali",
+      "cresta sacrale mediana",
+      "superficie auricolare",
+      "coccige"
+    ],
+    "correlati": [
+      "anat_loc_colonna_curvature",
+      "anat_loc_vertebre_toraciche_lombari",
+      "anat_loc_cingolo_pelvico"
+    ]
+  },
+  {
+    "id": "anat_loc_articolazioni_vertebrali_disco",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Articolazioni intervertebrali e struttura del disco intervertebrale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Articolazioni intersomatiche: sinfisi (anfiartrosi) tra i corpi vertebrali contigui mediante l'interposizione dei dischi intervertebrali fibrocartilaginei.",
+      "Articolazioni zigoapofisarie: artrodie (diartrosi piane) tra i processi articolari superiori di una vertebra e quelli inferiori della vertebra sovrastante, che consentono movimenti di scivolamento.",
+      "Disco intervertebrale: formato perifericamente dall'anello fibroso (strati concentrici fibrocollagenosi) e centralmente dal nucleo polposo (ricco di glicosamminoglicani).",
+      "Biomeccanica discale: durante la flesso-estensione il nucleo polposo si sposta in direzione opposta al carico mentre l'anello fibroso lo contiene, distribuendo le forze e mantenendo la distanza dinamica tra i corpi."
+    ],
+    "terminologia": [
+      "articolazioni intersomatiche",
+      "sinfisi",
+      "articolazioni zigoapofisarie",
+      "disco intervertebrale",
+      "anello fibroso",
+      "nucleo polposo"
+    ],
+    "correlati": [
+      "anat_loc_vertebra_tipo",
+      "anat_loc_articolazioni_classificazione",
+      "anat_loc_diartrosi_tipi",
+      "anat_ist_tessuto_cartilagineo"
+    ]
+  },
+  {
+    "id": "anat_loc_gabbia_toracica_generale",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Gabbia toracica: struttura generale, aperture e meccanica respiratoria",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La gabbia toracica fa parte dello scheletro assile ed è formata da 12 vertebre toraciche (impari), 12 paia di coste (pari) e dallo sterno (impari anteriore).",
+      "Ha morfologia a botte schiacciata in senso antero-posteriore, con un'apertura superiore più stretta (senza setti fisici verso il collo, attraversata da trachea, esofago e grossi vasi) e un'apertura inferiore più ampia.",
+      "L'apertura inferiore è chiusa fisicamente dal diaframma, muscolo inspiratore principale che separa cavità toracica e addominale.",
+      "Meccanica costale: l'elevazione delle coste aumenta i diametri trasverso e antero-posteriore del torace (inspirazione), mentre la depressione li riduce (espirazione)."
+    ],
+    "terminologia": [
+      "gabbia toracica",
+      "apertura superiore del torace",
+      "apertura inferiore del torace",
+      "diaframma"
+    ],
+    "correlati": [
+      "anat_topo_cavita_ventrali",
+      "anat_loc_coste_struttura_classificazione",
+      "anat_loc_sterno_articolazioni",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_loc_coste_struttura_classificazione",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Coste: classificazione, morfologia della costa tipo e articolazioni costo-vertebrali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Suddivisione delle 12 paia di coste: coste vere (1ª–7ª, articolate direttamente allo sterno tramite cartilagine costale), coste false (8ª–10ª, unite indirettamente tramite la cartilagine sovrastante) e coste fluttuanti (11ª–12ª, libere anteriormente, più corte e orizzontali).",
+      "Andamento: la lunghezza aumenta dalla 1ª alla 7ª costa per poi ridursi; l'inclinazione aumenta fino alla 10ª; la 1ª costa è breve e orizzontale con faccia superiore e inferiore.",
+      "Costa tipo (osso piatto allungato): estremità vertebrale con testa, collo e tubercolo costale (assente in 11ª e 12ª); corpo curvato all'angolo costale con faccia esotoracica convessa, endotoracica concava e solco costale inferiore (per vasi e nervi intercostali).",
+      "Articolazioni posteriori (artrodie): articolazioni costo-vertebrali (testa della costa con i corpi vertebrali; dalla 2ª alla 10ª su due emifaccette adiacenti, mentre 1ª, 11ª e 12ª su una sola vertebra) e articolazioni costo-trasversarie (tubercolo costale con il processo trasverso, assenti in T11–T12)."
+    ],
+    "terminologia": [
+      "coste vere",
+      "coste false",
+      "coste fluttuanti",
+      "cartilagine costale",
+      "tubercolo costale",
+      "angolo costale",
+      "solco costale",
+      "articolazioni costo-vertebrali",
+      "articolazioni costo-trasversarie"
+    ],
+    "correlati": [
+      "anat_loc_gabbia_toracica_generale",
+      "anat_loc_vertebre_toraciche_lombari",
+      "anat_loc_sterno_articolazioni",
+      "anat_loc_diartrosi_tipi"
+    ]
+  },
+  {
+    "id": "anat_loc_sterno_articolazioni",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Sterno e articolazioni sterno-costali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Lo sterno è un osso piatto impari anteriore composto da tre porzioni: manubrio (superiore, a scudo, con incisura giugulare superiore e incisure clavicolari laterali), corpo (centrale, articolato con le cartilagini costali) e processo xifoideo (inferiore, che nel tempo evolve in sinostosi con il corpo).",
+      "Sinfisi manubrio-sternale: articolazione cartilaginea tra manubrio e corpo che forma l'angolo sternale (angolo di Louis), punto di repere clinico per la localizzazione del cuore e dotato di lieve mobilità respiratoria.",
+      "Articolazioni sterno-costali (o sternocondrali): la 1ª costa si articola col manubrio mediante sincondrosi (meno mobile); dalla 2ª alla 7ª costa le cartilagini costali si articolano con lo sterno tramite artrodie (diartrosi sinoviali di scivolamento); le coste 8ª–10ª formano articolazioni indirette tramite le cartilagini sovrastanti."
+    ],
+    "terminologia": [
+      "sterno",
+      "manubrio dello sterno",
+      "incisura giugulare",
+      "angolo di Louis",
+      "processo xifoideo",
+      "sinostosi",
+      "sincondrosi",
+      "articolazioni sterno-costali"
+    ],
+    "correlati": [
+      "anat_loc_gabbia_toracica_generale",
+      "anat_loc_coste_struttura_classificazione",
+      "anat_loc_cingolo_scapolare_omero",
+      "anat_loc_articolazioni_classificazione"
+    ]
+  },
+  {
+    "id": "anat_loc_muscoli_torace_meccanica",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Muscoli della gabbia toracica e meccanica pressoria della respirazione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Muscoli intercostali (organizzati in tre strati negli spazi intercostali tra margine inferiore della costa sovrastante e margine superiore della sottostante): esterni, interni e intimi.",
+      "Intercostali esterni (inspiratori): situati postero-lateralmente, fibre oblique dall'alto in basso e da dietro in avanti; la loro contrazione eleva le coste ('a manico di secchio') sfruttando lo scivolamento delle artrodie costo-vertebrali.",
+      "Intercostali interni e intimi (espiratori): situati antero-lateralmente con orientamento obliquo opposto (dall'alto in basso e dal davanti all'indietro); riducono lo spazio intercostale deprimendo le coste.",
+      "Altri muscoli espiratori endotoracici: muscoli sottocostali (posteriori presso l'angolo costale, saltano una o due coste) e muscolo trasverso del torace (sul versante anteriore interno).",
+      "Meccanica respiratoria: a riposo l'inspirazione dipende dalla contrazione dei muscoli inspiratori (aumento dei diametri -> calo della pressione intratoracica -> ingresso di aria per gradiente pressorio) e l'espirazione dal loro ritorno elastico; i muscoli espiratori intervengono nella respirazione forzata riducendo i diametri e aumentando la pressione interna."
+    ],
+    "terminologia": [
+      "spazi intercostali",
+      "muscoli intercostali esterni",
+      "muscoli intercostali interni",
+      "muscoli intercostali intimi",
+      "muscoli sottocostali",
+      "muscolo trasverso del torace",
+      "respirazione forzata"
+    ],
+    "correlati": [
+      "anat_loc_gabbia_toracica_generale",
+      "anat_loc_coste_struttura_classificazione",
+      "anat_loc_diaframma",
+      "anat_resp_pleura"
+    ]
+  },
+  {
+    "id": "anat_resp_pleura",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Pleura, cavità pleurica e accoppiamento toraco-polmonare",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La pleura è la membrana sierosa che mantiene il parenchima polmonare strettamente adeso alla fascia endotoracica (effetto 'a ventosa'), consentendo al polmone di seguire l'espansione e la riduzione della gabbia toracica.",
+      "È formata da due foglietti in continuità tra loro: il foglietto parietale (in rapporto con la parete toracica) e il foglietto viscerale (aderente al parenchima polmonare).",
+      "Tra i due foglietti si interpone la cavità pleurica contenente il liquido pleurico, che svolge una funzione di adesione e scorrimento senza attrito."
+    ],
+    "terminologia": [
+      "pleura",
+      "foglietto parietale",
+      "foglietto viscerale",
+      "cavità pleurica",
+      "liquido pleurico",
+      "fascia endotoracica"
+    ],
+    "correlati": [
+      "anat_loc_muscoli_torace_meccanica",
+      "anat_topo_cavita_ventrali",
+      "anat_cardio_pericardio_parete"
+    ]
+  },
+  {
+    "id": "anat_loc_diaframma",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Muscolo diaframma: struttura, inserzioni, orifizi e biomeccanica",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Principale e più potente muscolo inspiratore (centrale per voce e riabilitazione logopedica); costituisce il limite fisico tra cavità toracica e addominale, con forma a doppia cupola ('paracadute') che accoglie superiormente parte degli organi addominali sotto le ultime coste.",
+      "Struttura e inserzioni: centro tendineo (connettivale) al centro, circondato da fibre muscolari inserite sul processo xifoideo, sulle cartilagini costali (7ª–10ª), sulle ultime coste e sui corpi delle vertebre lombari tramite i pilastri del diaframma (pilastro destro più lungo/basso fino a L3–L4, pilastro sinistro più corto/alto fino a L2).",
+      "Tre aperture principali: iato aortico (arcata tendinea mediana tra i pilastri davanti ai corpi vertebrali, non costrittiva, per l'aorta discendente), iato esofageo (formato da tessuto muscolare; sue disfunzioni possono causare ernie iatali con risalita gastrica) e orifizio della vena cava inferiore (nel centro tendineo, a calibro costante).",
+      "Biomeccanica a riposo in due fasi: 1) punto fisso sulle coste e abbassamento del centro tendineo (aumento diametro verticale e spinta sui visceri addominali); 2) punto fisso sul centro tendineo e sollevamento/proiezione anteriore delle coste inferiori (aumento del diametro antero-posteriore)."
+    ],
+    "terminologia": [
+      "diaframma",
+      "centro tendineo",
+      "pilastri del diaframma",
+      "iato aortico",
+      "iato esofageo",
+      "ernia iatale",
+      "vena cava inferiore"
+    ],
+    "correlati": [
+      "anat_loc_gabbia_toracica_generale",
+      "anat_loc_muscoli_torace_meccanica",
+      "anat_topo_cavita_ventrali",
+      "anat_cardio_cuore_morfologia_cavita"
+    ]
+  },
+  {
+    "id": "anat_cardio_circolazione_mediastino",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Grande e piccola circolazione e suddivisione del mediastino",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Circolazione sistemica (grande circolazione): trasporta sangue ossigenato dal cuore sinistro a tutti i distretti corporei e riporta al cuore destro sangue deossigenato carico di scarti metabolici.",
+      "Circolazione polmonare (piccola circolazione): invia il sangue deossigenato dal cuore destro ai polmoni per ri-ossigenarlo ed espellere anidride carbonica, riportandolo al cuore sinistro.",
+      "Mediastino: compartimento mediano della cavità toracica interposto tra le due logge pleuro-polmonari; classificato come cavità virtuale delimitata dagli organi che contiene, esteso dal collo al diaframma.",
+      "Suddivisione tramite il piano passante anteriormente per l'angolo sternale (di Louis) e posteriormente tra T4 e T5: mediastino superiore e mediastino inferiore.",
+      "Mediastino inferiore diviso in: anteriore (tra sterno e pericardio, contiene la porzione caudale del timo nell'adulto), medio (occupato da cuore, pericardio e origine dei grossi vasi) e posteriore (aorta toracica discendente ed esofago)."
+    ],
+    "terminologia": [
+      "circolazione sistemica",
+      "circolazione polmonare",
+      "mediastino",
+      "logge pleuro-polmonari",
+      "mediastino superiore",
+      "mediastino inferiore",
+      "mediastino medio",
+      "mediastino posteriore"
+    ],
+    "correlati": [
+      "anat_gen_apparati_viscerali",
+      "anat_loc_sterno_articolazioni",
+      "anat_cardio_pericardio_parete",
+      "anat_cardio_cuore_morfologia_cavita"
+    ]
+  },
+  {
+    "id": "anat_cardio_pericardio_parete",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Pericardio e stratigrafia della parete cardiaca",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Pericardio: sacco a doppio involucro situato nel mediastino medio che accoglie il cuore, lo ancora alle strutture vicine (es. diaframma) e ne asseconda i movimenti.",
+      "Pericardio fibroso: strato esterno biancastro di tessuto connettivo denso con funzione di ancoraggio e contenimento.",
+      "Pericardio sieroso: membrana sierosa interna formata da due foglietti (parietale esterno e viscerale interno) che delimitano la cavità pericardica, contenente un volume costante di liquido pericardico secreto dalla sierosa.",
+      "Stratigrafia della parete cardiaca (dall'interno verso l'esterno): endocardio (rivestimento endoteliale interno), miocardio (spesso strato muscolare cardiaco) ed epicardio (strato connettivale/sieroso esterno coincidente col foglietto viscerale del pericardio sieroso)."
+    ],
+    "terminologia": [
+      "pericardio",
+      "pericardio fibroso",
+      "pericardio sieroso",
+      "cavità pericardica",
+      "liquido pericardico",
+      "endocardio",
+      "miocardio",
+      "epicardio"
+    ],
+    "correlati": [
+      "anat_cardio_circolazione_mediastino",
+      "anat_cardio_cuore_morfologia_cavita",
+      "anat_resp_pleura",
+      "anat_ist_tessuto_muscolare"
+    ]
+  },
+  {
+    "id": "anat_cardio_cuore_morfologia_cavita",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Morfologia esterna del cuore, orientamento e camere cardiache",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Morfologia e orientamento: forma a cono/piramide tronca con base rivolta in alto e apice in basso; l'asse maggiore cardiaco è diretto dall'alto in basso, da destra a sinistra e da dietro in avanti.",
+      "Facce del cuore: faccia anteriore (sternale), due facce laterali (polmonari destra e sinistra), faccia inferiore (diaframmatica, poggiata sul centro tendineo del diaframma) e base (faccia mediastinica posteriore); nei solchi superficiali circondati da tessuto adiposo decorrono le arterie coronarie.",
+      "Quattro cavità cardiache: cuore destro (atrio destro e ventricolo destro, collegati da orifizio atrio-ventricolare; riceve sangue sistemico e lo invia ai polmoni) e cuore sinistro (atrio sinistro e ventricolo sinistro; riceve sangue polmonare e lo invia alla circolazione sistemica).",
+      "Nell'adulto cuore destro e sinistro non comunicano (nel feto gli atri comunicano; nella circolazione fetale il fegato ha ruolo centrale).",
+      "Differenze strutturali: gli atri sono camere di afflusso di forma cubica (sei facce); i ventricoli sono camere di efflusso di forma conica, con notevole differenza di spessore miocardico (maggiore nel ventricolo sinistro)."
+    ],
+    "terminologia": [
+      "asse cardiaco",
+      "faccia sternale",
+      "faccia diaframmatica",
+      "arterie coronarie",
+      "atrio destro",
+      "ventricolo destro",
+      "atrio sinistro",
+      "ventricolo sinistro"
+    ],
+    "correlati": [
+      "anat_cardio_circolazione_mediastino",
+      "anat_cardio_pericardio_parete",
+      "anat_cardio_valvole_ciclo_miocardio",
+      "anat_gen_descrizione_organi",
+      "anat_loc_diaframma"
+    ]
+  },
+  {
+    "id": "anat_cardio_valvole_ciclo_miocardio",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Valvole cardiache, scheletro fibroso, ciclo cardiaco e tipi di miocardio",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Valvole atrio-ventricolari: valvola tricuspide (tre lembi, tra atrio e ventricolo destro) e valvola bicuspide o mitrale (due lembi, tra atrio e ventricolo sinistro); dotate di corde tendinee ancorate ai muscoli papillari (estroflessioni miocardiche) che impediscono il ribaltamento dei lembi in sistole ventricolare (meccanismo 'a paracadute').",
+      "Valvole semilunari (a nido di rondine): valvola del tronco polmonare e valvola aortica; impediscono il reflusso ematico dalle arterie nei ventricoli.",
+      "Scheletro fibroso del cuore: le quattro valvole connettivali giacciono sullo stesso piano formando un'impalcatura fibrosa che isola elettricamente atri e ventricoli, ritardando la conduzione per consentire la contrazione sequenziale.",
+      "Ciclo cardiaco: il potenziale d'azione origina nell'atrio destro -> sistole atriale (con diastole ventricolare e valvole AV aperte) -> diastole atriale e sistole ventricolare (chiusura valvole AV, apertura valvole semilunari ed eiezione verso aorta e tronco polmonare).",
+      "Distinzione del miocardio: miocardio specifico (capacità autocontrattile/generazione impulso) e miocardio comune (miocardiociti contrattili e cellule mioendocrine che, stirandosi, secernono fattori endocrini regolanti il riassorbimento renale di acqua)."
+    ],
+    "terminologia": [
+      "valvola tricuspide",
+      "valvola bicuspide",
+      "valvole semilunari",
+      "scheletro fibroso",
+      "corde tendinee",
+      "muscoli papillari",
+      "sistole",
+      "diastole",
+      "miocardio specifico"
+    ],
+    "correlati": [
+      "anat_cardio_cuore_morfologia_cavita",
+      "anat_cardio_pericardio_parete",
+      "anat_ist_muscolare_tipi_proprieta",
+      "anat_ist_tessuto_muscolare"
+    ]
+  },
+  {
+    "id": "anat_cardio_sistema_conduzione",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Miocardio comune, miocardio specifico e sistema di conduzione cardiaco",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Miocardio comune: tessuto muscolare striato cardiaco suddiviso in miocardio di lavoro (contrattile) e cellule mioendocrine (secernenti).",
+      "Miocardio specifico: interfaccia funzionale tra miocardiociti e neuroni, costituito da cellule nodali (capacità autocontrattile di generare il potenziale d'azione) e cellule di conduzione (trasmissione rapida dell'impulso).",
+      "Percorso dell'impulso: nodo senoatriale (cellule pacemaker nell'atrio destro) -> tre fasci internodali atriali (contrazione simultanea degli atri, sistole atriale) -> nodo atrioventricolare -> fascio di His lungo il setto interventricolare -> cellule di Purkinje nelle pareti ventricolari (sistole ventricolare dall'apice verso la base)."
+    ],
+    "terminologia": [
+      "miocardio comune",
+      "miocardio specifico",
+      "cellule nodali",
+      "nodo senoatriale",
+      "nodo atrioventricolare",
+      "fascio di His",
+      "cellule di Purkinje"
+    ],
+    "correlati": [
+      "anat_cardio_valvole_ciclo_miocardio",
+      "anat_cardio_pericardio_parete",
+      "anat_ist_muscolare_tipi_proprieta"
+    ]
+  },
+  {
+    "id": "anat_cardio_grandi_vasi_coronarie",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Grandi vasi cardiaci, rami dell'aorta e circolazione coronarica",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Ritorno venoso sistemico all'atrio destro: vena cava superiore (regioni sopradiaframmatiche), vena cava inferiore (regioni sottodiaframmatiche) e seno coronarico.",
+      "Piccola circolazione: dal ventricolo destro il sangue deossigenato passa nel tronco polmonare -> arterie polmonari destra e sinistra -> capillari polmonari -> quattro vene polmonari ossigenate all'atrio sinistro.",
+      "Grande circolazione e aorta: dal ventricolo sinistro origina l'aorta ascendente (da cui nascono le arterie coronarie destra e sinistra), seguita dall'arco dell'aorta (da cui emergono tronco brachiocefalico — diviso in carotide comune destra e succlavia destra —, arteria carotide comune sinistra e arteria succlavia sinistra) e dall'aorta discendente (toracica, poi addominale dopo lo iato aortico diaframmatico).",
+      "Circolazione coronarica (appartenente al circolo sistemico): le arterie coronarie destra e sinistra decorrono nel solco coronario/atrioventricolare, ramificandosi in arteriole e capillari miocardici, per poi drenare tramite venule nel seno coronarico che sbocca nell'atrio destro."
+    ],
+    "terminologia": [
+      "vena cava superiore",
+      "tronco polmonare",
+      "vene polmonari",
+      "aorta ascendente",
+      "arco dell'aorta",
+      "tronco brachiocefalico",
+      "aorta discendente",
+      "seno coronarico"
+    ],
+    "correlati": [
+      "anat_cardio_circolazione_mediastino",
+      "anat_cardio_cuore_morfologia_cavita",
+      "anat_cardio_vasi_arterie_vene",
+      "anat_loc_diaframma"
+    ]
+  },
+  {
+    "id": "anat_cardio_vasi_arterie_vene",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Stratigrafia dei vasi ematici e differenze strutturali e funzionali tra arterie e vene",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Parete vascolare (dal lume all'esterno): tonaca intima (endotelio pavimentoso semplice), tonaca media (cellule muscolari lisce concentriche controllate dal sistema nervoso autonomo e fibre elastiche) e tonaca avventizia (tessuto connettivo lasso esterno).",
+      "Vasa vasorum: piccoli capillari presenti nella tonaca avventizia dei grossi vasi che nutrono tonaca avventizia e media (l'intima si nutre direttamente dal sangue del lume).",
+      "Arterie: trasportano il sangue in uscita dal cuore (ricco di O2 nel circolo sistemico, povero di O2 nel polmonare); hanno tonaca media spessa e lumi beanti. Si distinguono in arterie elastiche o di conduzione (vicine al cuore, ritornano al calibro iniziale grazie alle fibre elastiche) e arterie muscolari o di distribuzione, fino alle arteriole.",
+      "Vene: riportano il sangue al cuore (povero di O2 nel circolo sistemico, ricco di O2 nel polmonare); hanno tonaca media sottile povera di fibre muscolari ed elastiche (ricca di collagene) e lume collassabile modificabile passivamente in base al riempimento."
+    ],
+    "terminologia": [
+      "tonaca intima",
+      "endotelio",
+      "tonaca media",
+      "tonaca avventizia",
+      "vasa vasorum",
+      "arterie elastiche",
+      "arterie muscolari",
+      "arteriole",
+      "venule"
+    ],
+    "correlati": [
+      "anat_cardio_grandi_vasi_coronarie",
+      "anat_cardio_capillari",
+      "anat_ist_epitelio_rivestimento",
+      "anat_ist_muscolare_tipi_proprieta"
+    ]
+  },
+  {
+    "id": "anat_cardio_capillari",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Cardiovascolare",
+    "titolo": "Capillari ematici: struttura e classificazione (continui, fenestrati, sinusoidi)",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "I capillari sono vasi di calibro microscopico privi di tonaca media muscolare (composti solo da tonaca intima endoteliale e sottile avventizia/lamina basale) per consentire gli scambi gassosi e metabolici tra sangue e tessuti.",
+      "Capillari continui: endotelio privo di interruzioni, permette lo scambio di gas, acqua e piccole molecole (presenti nell'interstizio di muscoli, ossa e vari organi).",
+      "Capillari fenestrati: presentano pori/fenestrazioni nelle cellule endoteliali e giunzioni intercellulari meno serrate, agevolando il passaggio di molecole più grandi e la filtrazione (es. nel rene).",
+      "Capillari sinusoidi: endotelio e lamina basale ampiamente discontinui con vasti spazi intercellulari; presenti nel fegato per mettere gli epatociti a diretto contatto col sangue refluo addominale (detossificazione ed emocateresi degli eritrociti invecchiati)."
+    ],
+    "terminologia": [
+      "capillari continui",
+      "capillari fenestrati",
+      "capillari sinusoidi",
+      "fenestrazioni",
+      "epatociti",
+      "emocateresi"
+    ],
+    "correlati": [
+      "anat_cardio_vasi_arterie_vene",
+      "anat_ist_epitelio_rivestimento",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_resp_organizzazione_funzioni",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Funzioni e classificazione morfo-funzionale dell'apparato respiratorio",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Funzioni generali: fornire un'ampia superficie di scambio gassoso aria-sangue, condurre l'aria, proteggere le superfici da disidratazione e sbalzi termici, difendere dai patogeni, produrre i suoni per la fonazione (linguaggio e canto), contribuire alla regolazione di pressione/volume ematico e pH, e consentire la percezione olfattiva.",
+      "Classificazione funzionale: porzione di conduzione (dalle cavità nasali ai bronchioli terminali: trasporta, filtra, riscalda e umidifica l'aria) e porzione di respirazione (alveoli polmonari: sede degli scambi gassosi).",
+      "Classificazione morfologica (topografica): tratto superiore delle vie aeree (strutture sopra la trachea: naso, cavità nasali, seni paranasali, faringe, laringe) e tratto inferiore delle vie aeree (caudalmente alla laringe: trachea, bronchi, bronchioli e alveoli polmonari)."
+    ],
+    "terminologia": [
+      "porzione di conduzione",
+      "porzione di respirazione",
+      "vie aeree superiori",
+      "vie aeree inferiori",
+      "fonazione",
+      "alveoli polmonari"
+    ],
+    "correlati": [
+      "anat_gen_apparati_viscerali",
+      "anat_resp_pleura",
+      "anat_resp_naso_cavita_nasali",
+      "anat_resp_mucose_olfattiva"
+    ]
+  },
+  {
+    "id": "anat_resp_naso_cavita_nasali",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Naso esterno, vestibolo, cavità nasali propriamente dette e seni paranasali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Naso esterno: piramide rivestita da cute con scheletro osseo superiore e cartilagineo inferiore (cartilagine del setto, cartilagini laterali, alari maggiori e minori); internamente alle narici il vestibolo nasale ospita le vibrisse con funzione di filtro meccanico.",
+      "Cavità nasali propriamente dette: delimitate anteriormente dall'apertura piriforme e posteriormente dalle coane (comunicazione con la rinofaringe); divise medialmente dal setto nasale (lamina perpendicolare dell'etmoide, vomere e cartilagine del setto).",
+      "Pareti delle cavità nasali: tetto (ossa nasali, frontale, lamina cribrosa dell'etmoide, sfenoide), pavimento/palato duro (processi palatini dei mascellari e lamine orizzontali dei palatini) e pareti laterali (mascellari, etmoide e cornetti nasali superiore, medio e inferiore che delimitano i meati nasali).",
+      "Funzione dei cornetti nasali e drenaggi: i cornetti rendono turbolento il flusso aereo per filtrare, riscaldare e umidificare l'aria; nel meato inferiore sbocca il condotto naso-lacrimale, mentre nei meati drenano i seni paranasali (frontali, etmoidali, sfenoidali e mascellari, con funzione di alleggerimento cranico, riscaldamento dell'aria e cassa di risonanza vocale)."
+    ],
+    "terminologia": [
+      "vestibolo nasale",
+      "vibrisse",
+      "apertura piriforme",
+      "coane",
+      "setto nasale",
+      "cornetti nasali",
+      "meati nasali",
+      "seni paranasali",
+      "tuba uditiva"
+    ],
+    "correlati": [
+      "anat_resp_organizzazione_funzioni",
+      "anat_resp_mucose_olfattiva",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+      "anat_loc_splancnocranio_massiccio"
+    ]
+  },
+  {
+    "id": "anat_resp_mucose_olfattiva",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Mucosa respiratoria e mucosa olfattiva",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Mucosa respiratoria: riveste le cavità nasali tramite epitelio cilindrico pseudostratificato ciliato composto da cellule batiprismatiche ciliate (che spostano il muco verso la faringe) e cellule caliciformi mucipare (che producono muco per intrappolare particolato e patogeni).",
+      "Mucosa olfattiva: specializzazione situata sul tetto delle cavità nasali, costituita da epitelio pseudostratificato con cellule olfattive (neuroni bipolari con recettori per le molecole odorose), cellule di sostegno, cellule basali (staminali rigenerative) e ghiandole/cellule secernenti muco.",
+      "Via olfattiva: il legame delle molecole odorose genera un'onda di depolarizzazione lungo gli assoni delle cellule olfattive che attraversano i fori della lamina cribrosa dell'etmoide per fare sinapsi nei bulbi olfattivi."
+    ],
+    "terminologia": [
+      "mucosa respiratoria",
+      "cellule caliciformi",
+      "mucosa olfattiva",
+      "cellule olfattive",
+      "cellule di sostegno",
+      "cellule basali",
+      "bulbi olfattivi"
+    ],
+    "correlati": [
+      "anat_resp_naso_cavita_nasali",
+      "anat_resp_organizzazione_funzioni",
+      "anat_ist_epiteli_specializzati",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide"
+    ]
+  },
+  {
+    "id": "anat_endo_principi_ormoni_feedback",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Endocrino",
+    "titolo": "Principi del sistema endocrino, classificazione degli ormoni e meccanismi a feedback",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Le ghiandole endocrine sono organi epiteliali ghiandolari che rilasciano messaggeri chimici (ormoni) nel torrente circolatorio verso organi bersaglio (target) dotati di recettori specifici, garantendo l'omeostasi.",
+      "Classificazione strutturale delle ghiandole endocrine: follicolari (tiroide), cordonali (adenoipofisi, paratiroidi, epifisi), insulari (isole di Langerhans pancreatiche), cellule endocrine diffuse (mucose digerente/respiratoria) e interstiziali (gonadi).",
+      "Classificazione chimica degli ormoni: derivati da amminoacidi (catecolamine e ormoni tiroidei dalla tirosina; melatonina dal triptofano), ormoni peptidici (es. tropine adenoipofisarie), ormoni steroidei (natura lipidica dal colesterolo, es. ormoni sessuali e corticali) ed eicosanoidi (dall'acido arachidonico).",
+      "Regolazione a feedback: feedback negativo (più comune, inibisce la secrezione al ripristino dell'equilibrio, es. insulina-glicemia) e feedback positivo (amplifica la produzione per un esito rapido, es. ossitocina durante il parto o coagulazione)."
+    ],
+    "terminologia": [
+      "omeostasi",
+      "ormoni peptidici",
+      "ormoni steroidei",
+      "catecolamine",
+      "eicosanoidi",
+      "feedback negativo",
+      "feedback positivo"
+    ],
+    "correlati": [
+      "anat_ist_ghiandole",
+      "anat_gen_sistemi_controllo_difesa",
+      "anat_endo_ipofisi",
+      "anat_endo_tiroide_paratiroidi"
+    ]
+  },
+  {
+    "id": "anat_endo_ipofisi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Endocrino",
+    "titolo": "Ipofisi (adenoipofisi e neuroipofisi) e asse ipotalamo-ipofisario",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Ghiandola pituitaria in sede intracranica nella sella turcica dello sfenoide, connessa all'ipotalamo (diencefalo) tramite il peduncolo ipofisario; funge da interfaccia tra SNC e sistema endocrino periferico.",
+      "Adenoipofisi (lobo anteriore, endocrino): divisa in pars distalis, pars intermedia e pars tuberalis; contiene cellule cromofobe (inattive) e cromofile attive — acidofile (GH/somatotropina, la cui alterazione causa nanismo ipofisario, gigantismo o acromegalia; prolattina/PRL) e basofile (TSH, ACTH, gonadotropine FSH e LH).",
+      "Neuroipofisi (lobo posteriore, nervoso): composta da lobo nervoso, infundibolo ed eminenza mediana; rilascia nel sangue due neuro-ormoni prodotti dall'ipotalamo: ADH/vasopressina (riduce la diuresi e aumenta la pressione) e ossitocina (contrazioni uterine nel parto, eiezione del latte, svuotamento prostatico).",
+      "Vascolarizzazione: arteria ipofisaria superiore -> plesso capillare primario nel peduncolo (fattori di rilascio/inibizione ipotalamici) -> vene portali ipofisarie -> plesso capillare secondario nell'adenoipofisi; arteria ipofisaria inferiore -> plesso capillare della neuroipofisi."
+    ],
+    "terminologia": [
+      "ipofisi",
+      "ipotalamo",
+      "peduncolo ipofisario",
+      "adenoipofisi",
+      "neuroipofisi",
+      "tropine",
+      "vasopressina",
+      "ossitocina",
+      "sistema portale ipofisario"
+    ],
+    "correlati": [
+      "anat_endo_principi_ormoni_feedback",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+      "anat_endo_tiroide_paratiroidi",
+      "anat_endo_surreni_pancreas"
+    ]
+  },
+  {
+    "id": "anat_endo_epifisi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Endocrino",
+    "titolo": "Epifisi (ghiandola pineale) e regolazione dei ritmi circadiani",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Piccola ghiandola endocrina cordonale di forma conoide ('a pigna') in sede intracranica, agganciata alla porzione postero-superiore del diencefalo (epitalamo).",
+      "Costituita da pinealociti e cellule neurogliali interstiziali.",
+      "I pinealociti sintetizzano melatonina (a partire dalla serotonina derivata dal triptofano), ormone che regola i ritmi circadiani (sonno-veglia) aumentando al buio e riducendosi con la luce."
+    ],
+    "terminologia": [
+      "epifisi",
+      "ghiandola pineale",
+      "epitalamo",
+      "pinealociti",
+      "melatonina",
+      "ritmi circadiani"
+    ],
+    "correlati": [
+      "anat_endo_principi_ormoni_feedback",
+      "anat_endo_ipofisi"
+    ]
+  },
+  {
+    "id": "anat_endo_tiroide_paratiroidi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Endocrino",
+    "titolo": "Tiroide e ghiandole paratiroidi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Tiroide: ghiandola a farfalla (due lobi laterali conici uniti dall'istmo) nella regione antero-inferiore del collo (C5–T1), davanti alla trachea e sotto la cartilagine tiroidea; irrorata da arterie e vene tiroidee superiori e inferiori.",
+      "Struttura follicolare tiroidea: follicoli delimitati da tireociti monostratificati contenenti colloide con tireoglobulina iodinata (precursore di T3 e T4, regolatori del metabolismo e della termoregolazione sotto stimolo del TSH).",
+      "Cellule C (parafollicolari): poste tra i follicoli, producono calcitonina, ormone ipocalcemizzante che riduce il calcio ematico favorendone il deposito osseo.",
+      "Paratiroidi: 4 piccole ghiandole cordonali sulla faccia posteriore dei lobi tiroidei; contengono cellule ossifile (inattive) e cellule principali che secernono paratormone (PTH), ormone ipercalcemizzante (antagonista della calcitonina) che mobilita il calcio dalla matrice ossea."
+    ],
+    "terminologia": [
+      "tiroide",
+      "follicolo tiroideo",
+      "tireociti",
+      "colloide",
+      "tireoglobulina",
+      "cellule C",
+      "calcitonina",
+      "paratiroidi",
+      "paratormone"
+    ],
+    "correlati": [
+      "anat_endo_principi_ormoni_feedback",
+      "anat_endo_ipofisi",
+      "anat_resp_laringe_cartilagini",
+      "anat_ist_tessuto_osseo_cellule"
+    ]
+  },
+  {
+    "id": "anat_endo_surreni_pancreas",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Endocrino",
+    "titolo": "Ghiandole surrenali e pancreas endocrino",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Ghiandole surrenali: organi pari retroperitoneali posti sul polo superiore dei reni (sinistra semilunare, destra a berretto frigio), rivestiti da capsula fibrosa e divisi in corticale e midollare.",
+      "Corticale surrenale (3 strati): zona glomerulare (mineralcorticoidi, es. aldosterone per riassorbimento renale di sodio/acqua e pressione), zona fascicolata (78%, glucocorticoidi come il cortisolo sotto controllo dell'ACTH per glicemia e stress) e zona reticolare (piccole quote di ormoni sessuali).",
+      "Midollare surrenale: controllata dal sistema nervoso simpatico, produce catecolamine (adrenalina e noradrenalina) per la risposta 'fight or flight'.",
+      "Pancreas: ghiandola anficrina a forma di martello (testa nel duodeno, corpo trasversale, coda verso la milza) situata tra mesogastrio e ipocondrio sinistro; la parte esocrina produce succo pancreatico.",
+      "Pancreas endocrino (isole di Langerhans): cellule alfa (glucagone, iperglicemizzante), cellule beta (insulina, ipoglicemizzante), cellule delta (somatostatina, inibitoria) e cellule D1 (VIP)."
+    ],
+    "terminologia": [
+      "ghiandole surrenali",
+      "aldosterone",
+      "cortisolo",
+      "adrenalina",
+      "ghiandola anficrina",
+      "isole di Langerhans",
+      "glucagone",
+      "insulina",
+      "somatostatina"
+    ],
+    "correlati": [
+      "anat_endo_principi_ormoni_feedback",
+      "anat_endo_ipofisi",
+      "anat_gen_apparati_viscerali"
+    ]
+  },
+  {
+    "id": "anat_linf_vasi_circolazione",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Linfatico",
+    "titolo": "Funzioni del sistema linfatico, capillari, vasi di conduzione e dotti linfatici",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Sistema circolatorio unidirezionale privo di pompa centrale; drena il 10% del liquido interstiziale non riassorbito dai capillari sanguigni (prevenendo il linfedema), trasporta nutrienti/ormoni/scarti e distribuisce i linfociti per la difesa immunitaria.",
+      "Propulsione della linfa: garantita da contrazione dei muscoli scheletrici, pulsazione arteriosa, movimenti respiratori, variazioni pressorie interstiziali, muscolatura dei collettori e valvole semilunari a coppie che impediscono il reflusso.",
+      "Capillari linfatici (a fondo cieco): diametro maggiore e parete più sottile dei capillari sanguigni (endotelio e lamina basale discontinua); ancorati al connettivo da filamenti di ancoraggio che ne aprono il lume facilitando l'ingresso del fluido interstiziale.",
+      "Vasi di conduzione: precollettori -> collettori pre- e post-linfonodali -> tronchi linfatici -> due dotti principali che sboccano nel circolo venoso (dotto toracico con cisterna del chilo verso giugulare interna e succlavia sinistra; dotto linfatico destro verso giugulare interna e succlavia destra)."
+    ],
+    "terminologia": [
+      "liquido interstiziale",
+      "linfedema",
+      "capillari linfatici",
+      "filamenti di ancoraggio",
+      "collettori linfatici",
+      "dotto toracico",
+      "cisterna del chilo",
+      "dotto linfatico destro"
+    ],
+    "correlati": [
+      "anat_gen_sistemi_controllo_difesa",
+      "anat_cardio_capillari",
+      "anat_linf_organi_primari",
+      "anat_linf_organi_secondari"
+    ]
+  },
+  {
+    "id": "anat_linf_organi_primari",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Linfatico",
+    "titolo": "Organi linfoidi primari: midollo osseo e timo",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Gli organi linfoidi primari (centrali) sono sede di produzione e maturazione dei linfociti: midollo osseo rosso e timo.",
+      "Midollo osseo rosso (attivo): ospitato nelle ossa piatte e nelle epifisi delle ossa lunghe; principale organo emopoietico dell'adulto (linea mieloide e linfoide) e sede di maturazione di linfociti B (immunità umorale) e cellule NK, mentre i precursori dei linfociti T migrano al timo. Il midollo giallo (diafisi) è adiposo e inattivo ma riattivabile.",
+      "Timo: organo parenchimatoso impari mediano piramidale nel mediastino antero-superiore, molto sviluppato fino alla pubertà (30–40 g) poi soggetto a involuzione adiposa; sede di maturazione dei linfociti T (immunità cellulo-mediata).",
+      "Struttura del timo: capsula fibrosa con setti che delimitano lobuli timici, ciascuno con zona corticale (linfociti T immaturi), zona midollare (linfociti T maturi e corpuscoli di Hassall) e zona di confine (macrofagi e cellule dendritiche)."
+    ],
+    "terminologia": [
+      "midollo osseo rosso",
+      "midollo osseo giallo",
+      "ematopoiesi",
+      "linfociti B",
+      "linfociti T",
+      "timo",
+      "lobuli timici",
+      "corpuscoli di Hassall"
+    ],
+    "correlati": [
+      "anat_linf_vasi_circolazione",
+      "anat_linf_organi_secondari",
+      "anat_cardio_circolazione_mediastino",
+      "anat_loc_classificazione_ossa"
+    ]
+  },
+  {
+    "id": "anat_linf_organi_secondari",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Linfatico",
+    "titolo": "Organi linfoidi secondari: linfonodi, milza e MALT",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Gli organi linfoidi secondari (periferici) sono le sedi in cui i linfociti incontrano gli antigeni estranei avviando la risposta immunitaria.",
+      "Linfonodi: organi ovoidali capsulati disposti in stazioni (collo, ascelle, inguine) lungo i collettori; filtrano la linfa in ingresso da più vasi afferenti verso un vaso efferente all'ilo. Parenchima: seno sottocapsulare, zona corticale (follicoli di linfociti B), zona paracorticale (linfociti T) e zona midollare (cordoni midollari con linfociti B, plasmacellule e macrofagi).",
+      "Milza: organo parenchimatoso ovoidale nella loggia lienale (ipocondrio sinistro, 9ª–11ª costa) con faccia diaframmatica liscia e viscerale (impronte gastrica e renale). Filtra il sangue svolgendo emocateresi (polpa rossa con sinusoidi splenici) e difesa immunitaria (polpa bianca con PALS per linfociti T e follicoli per linfociti B).",
+      "MALT (tessuto linfoide associato alle mucose): risponde a stimoli antigenici locali in vie respiratorie (BALT), gastrointestinali (GALT, appendice), urinarie, tonsille e adenoidi."
+    ],
+    "terminologia": [
+      "linfonodi",
+      "ilo",
+      "milza",
+      "polpa rossa",
+      "polpa bianca",
+      "MALT",
+      "GALT",
+      "BALT"
+    ],
+    "correlati": [
+      "anat_linf_vasi_circolazione",
+      "anat_linf_organi_primari",
+      "anat_cardio_capillari",
+      "anat_resp_faringe_anatomia_tonsille"
+    ]
+  },
+  {
+    "id": "anat_resp_faringe_anatomia_tonsille",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Faringe: suddivisione topografica, tonache, tonsille e rapporti con la tuba uditiva",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organo cavo muscolo-membranoso con parete posteriore completa e tre aperture anteriori: coane (rinofaringe), istmo delle fauci (orofaringe) e aditus laringeo (laringofaringe); orofaringe e laringofaringe sono crocevia tra via respiratoria (anteriore) e digerente (posteriore, verso l'esofago).",
+      "Rinofaringe (nasofaringe): dalle coane al palato molle, con tetto formato dalla base cranica (parte basilare dell'occipitale e sfenoide); ospita la tonsilla faringea impari (adenoide) e, sulle pareti laterali presso il torus tubarius, gli orifizi faringei delle tube uditive di Eustachio con le due tonsille tubariche.",
+      "Tuba uditiva: condotto osseo (nel temporale) e cartilagineo che collega cavità timpanica e rinofaringe per drenare muco ed equilibrare la pressione timpanica (possibile via di risalita infettiva per otiti).",
+      "Orofaringe e laringofaringe: l'orofaringe (dietro l'istmo delle fauci, con ugola e tonsille palatine pari) continua nella laringofaringe/ipofaringe (recessi piriformi, aditus laringeo anteriormente e sfintere esofageo superiore posteriormente).",
+      "Stratigrafia faringea: tonaca mucosa (epitelio respiratorio pseudostratificato ciliato nella rinofaringe; pavimentoso pluristratificato non cheratinizzato in orofaringe e laringofaringe), tonaca fibroelastica/sottomucosa, tonaca muscolare striata volontaria e tonaca avventizia."
+    ],
+    "terminologia": [
+      "rinofaringe",
+      "orofaringe",
+      "laringofaringe",
+      "istmo delle fauci",
+      "aditus laringeo",
+      "tonsilla faringea",
+      "tonsilla tubarica",
+      "tonsille palatine",
+      "sfintere esofageo superiore"
+    ],
+    "correlati": [
+      "anat_resp_naso_cavita_nasali",
+      "anat_resp_faringe_muscoli_deglutizione",
+      "anat_resp_laringe_cartilagini",
+      "anat_linf_organi_secondari"
+    ]
+  },
+  {
+    "id": "anat_resp_faringe_muscoli_deglutizione",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Muscoli della faringe e meccanica della deglutizione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La muscolatura striata volontaria della faringe si inserisce posteriormente sul rafe faringeo (ispessimento connettivale mediano ancorato al tubercolo faringeo della base cranica) e si divide in costrittori ed elevatori.",
+      "Muscoli costrittori (fibre orizzontali): superiori (inserzione mandibolare, restringono ed elevano la porzione superiore), medi (osso ioide, restringono l'orofaringe) e inferiori (cartilagini laringee tiroidea/cricoidea, restringono la laringofaringe ed elevano la laringe).",
+      "Muscoli elevatori (fibre verticali): salpingofaringeo (dalla porzione cartilaginea della tuba uditiva), palatofaringeo (dal palato molle alla cartilagine tiroidea) e stilofaringeo (dal processo stiloideo del temporale).",
+      "Fasi della deglutizione: fase orale (la lingua spinge il bolo nell'orofaringe), fase faringea (costrittori ed elevatori spingono il bolo caudalmente mentre la laringe si eleva e l'epiglottide si abbassa chiudendo l'aditus; eventuale riflesso protettivo della tosse) e fase esofagea (peristalsi muscolare liscia).",
+      "Deglutizione nel neonato: meccanismo alternato suzione-deglutizione-respirazione a piccoli fiotti; la deglutizione di solidi richiede la maturazione neuromuscolare associata allo sviluppo della lordosi cervicale e della postura seduta."
+    ],
+    "terminologia": [
+      "rafe faringeo",
+      "muscoli costrittori della faringe",
+      "muscoli elevatori della faringe",
+      "muscolo stilofaringeo",
+      "muscolo palatofaringeo",
+      "muscolo salpingofaringeo",
+      "deglutizione",
+      "peristalsi"
+    ],
+    "correlati": [
+      "anat_resp_faringe_anatomia_tonsille",
+      "anat_resp_laringe_cartilagini",
+      "anat_loc_colonna_curvature",
+      "anat_loc_splancnocranio_mandibola_ioide"
+    ]
+  },
+  {
+    "id": "anat_resp_laringe_cartilagini",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Laringe: sede, funzioni e cartilagini laringee impari e pari",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organo cavo a piramide tronca (base maggiore superiore) nel collo anteriore tra C4 e C6; deputato a conduzione aerea, protezione delle vie aeree in deglutizione e fonazione; sottomucosa modificata da uno scheletro cartilagineo che mantiene il lume pervio.",
+      "Cartilagine tiroidea (impari, ialina, a scudo): due lamine unite anteriormente nella prominenza laringea (pomo d'Adamo, angolo più acuto e laringe più ampia nell'uomo dopo la pubertà -> corde vocali più lunghe e voce più grave), con incisura tiroidea superiore, corni superiori (inserzione membrana/legamento tiroioideo) e corni inferiori (articolazione con la cricoidea).",
+      "Cartilagine cricoidea (impari, ialina): unica cartilagine ad anello completo ('anello con castone' con lamina posteriore più alta), in continuità con la trachea; presenta faccette articolari per i corni inferiori tiroidei e per le aritenoidee.",
+      "Epiglottide (impari, cartilagine elastica a forma di foglia): ancorata caudalmente alla faccia posteriore della cartilagine tiroidea (legamento tiro-epiglottico); si piega chiudendo l'aditus laringeo durante l'elevazione laringea deglutitoria.",
+      "Cartilagini pari: aritenoidee (piramidali sulla lamina cricoidea, con processo vocale per i legamenti vocali e processo muscolare), corniculate e cuneiformi (sull'apice aritenoideo/pieghe ariepiglottiche) e triticee (punti di inserzione legamentosa)."
+    ],
+    "terminologia": [
+      "laringe",
+      "cartilagine tiroidea",
+      "prominenza laringea",
+      "cartilagine cricoidea",
+      "epiglottide",
+      "cartilagini aritenoidee",
+      "cartilagini corniculate",
+      "cartilagini cuneiformi"
+    ],
+    "correlati": [
+      "anat_resp_laringe_muscoli_corde",
+      "anat_resp_faringe_muscoli_deglutizione",
+      "anat_ist_tessuto_cartilagineo",
+      "anat_endo_tiroide_paratiroidi"
+    ]
+  },
+  {
+    "id": "anat_resp_laringe_muscoli_corde",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Articolazioni, legamenti, muscoli laringei, corde vocali e vascolarizzazione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Articolazioni sinoviali laringee: cricotiroidee, crico-aritenoidee (essenziali per i movimenti delle corde vocali) e aricornicolate; stabilizzate da legamenti intrinseci (es. cricotiroideo, vocali, vestibolari) ed estrinseci (es. membrana/legamento tiroioideo, legamento cricotracheale).",
+      "Muscoli estrinseci (es. tiroioideo, sternotiroideo, costrittore inferiore faringeo, stilofaringeo, palatofaringeo): stabilizzano la laringe e ne governano i movimenti verticali in fonazione e deglutizione.",
+      "Muscoli intrinseci della rima glottidea: muscolo cricoaritenoideo posteriore (unico abduttore delle corde vocali, apre la glottide); muscoli cricoaritenoidei laterali, aritenoideo trasverso (impari) e aritenoidei obliqui (pari) (adduttori, avvicinano le corde vocali).",
+      "Muscoli tensori/modulatori: cricotiroideo (allunga e tende le corde vocali), tiroaritenoideo e vocale (accorciano e modulano la tensione fine delle pieghe vocali).",
+      "Corde vocali e vascolarizzazione: le corde vocali vere (tra cartilagine tiroidea e aritenoidee) sono rivestite da epitelio pavimentoso pluristratificato (resiste all'attrito vibratorio), mentre le corde vocali false (legamenti vestibolari, più craniali e protettive) e il resto della laringe hanno epitelio respiratorio pseudostratificato ciliato. Vascolarizzazione arteriosa tramite arteria laringea superiore (da arteria tiroidea superiore, ramo della carotide esterna) e arteria laringea inferiore (da arteria tiroidea inferiore, ramo del tronco tireo-cervicale della succlavia); drenaggio venoso tramite vene laringee superiori nel sistema giugulare interno (via vena tiroidea superiore) e vene laringee inferiori nelle vene brachiocefaliche (via vene tiroidee inferiori)."
+    ],
+    "terminologia": [
+      "articolazione crico-aritenoidea",
+      "legamento tiroioideo",
+      "corde vocali vere",
+      "corde vocali false",
+      "muscolo cricoaritenoideo posteriore",
+      "muscolo cricoaritenoideo laterale",
+      "muscolo cricotiroideo",
+      "muscolo vocale",
+      "rima della glottide"
+    ],
+    "correlati": [
+      "anat_resp_laringe_cartilagini",
+      "anat_resp_trachea_bronchi_polmoni",
+      "anat_ist_epitelio_rivestimento",
+      "anat_resp_organizzazione_funzioni"
+    ]
+  },
+  {
+    "id": "anat_resp_trachea_bronchi_polmoni",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Trachea, albero bronchiale e anatomia macroscopica dei polmoni",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Trachea: condotto cilindrico da C6 a T5 nel mediastino, rivestito da mucosa respiratoria (clearance mucociliare verso faringe ed esofago) e sostenuto da circa 20 anelli cartilaginei a 'C' incompleti posteriormente (muscolo tracheale) per consentire l'espansione dell'esofago al passaggio del bolo.",
+      "Biforcazione tracheale (carena a livello di T5): origina i due bronchi principali; il bronco destro è più corto e si divide in 3 bronchi lobari, il sinistro è più lungo e si divide in 2 bronchi lobari.",
+      "Polmoni: organi parenchimatosi pari asimmetrici di forma conica (apice fino alle clavicole, base concava sul diaframma) avvolti dalla pleura; presentano faccia costale e faccia mediastinica (con l'ilo polmonare per passaggio di bronchi e vasi).",
+      "Lobatura polmonare: polmone destro diviso in 3 lobi (superiore, medio, inferiore); polmone sinistro diviso in 2 lobi (superiore e inferiore) per la presenza del cuore orientato a sinistra, pur mantenendo capacità funzionale equivalente."
+    ],
+    "terminologia": [
+      "trachea",
+      "anelli tracheali",
+      "carena",
+      "bronchi principali",
+      "bronchi lobari",
+      "polmoni",
+      "ilo polmonare",
+      "faccia mediastinica"
+    ],
+    "correlati": [
+      "anat_resp_laringe_muscoli_corde",
+      "anat_resp_alveoli_ematosi_controllo",
+      "anat_resp_pleura",
+      "anat_cardio_circolazione_mediastino"
+    ]
+  },
+  {
+    "id": "anat_resp_alveoli_ematosi_controllo",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Respiratorio",
+    "titolo": "Alveoli polmonari, pneumociti, surfattante, ematosi e controllo nervoso della respirazione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Transizione epiteliale distale: dai bronchi ai bronchioli scompare la cartilagine e l'epitelio si assottiglia progressivamente (da pseudostratificato ciliato a cubico semplice, fino a pavimentoso semplice negli alveoli).",
+      "Barriera emato-aerea ed ematosi: l'epitelio alveolare e l'endotelio dei capillari condividono un'unica lamina basale per minimizzare lo spessore e ottimizzare la diffusione di O2 e CO2 per gradiente di pressione parziale.",
+      "Citotipi alveolari: pneumociti di tipo I (strutturali, formano la parete alveolare), pneumociti di tipo II (ricchi di lipidi, secernono costantemente il surfattante polmonare che riduce la tensione superficiale prevenendo il collasso alveolare in espirazione) e macrofagi alveolari.",
+      "Controllo della respirazione: i muscoli respiratori sono scheletrici (controllabili volontariamente), ma la frequenza respiratoria è regolata involontariamente dai centri respiratori del tronco encefalico in risposta ai chemocettori arteriosi (pressione parziale dei gas), impedendo l'apnea volontaria prolungata."
+    ],
+    "terminologia": [
+      "bronchioli terminali",
+      "ematosi",
+      "pneumociti di tipo I",
+      "pneumociti di tipo II",
+      "surfattante polmonare",
+      "centri respiratori",
+      "tronco encefalico"
+    ],
+    "correlati": [
+      "anat_resp_trachea_bronchi_polmoni",
+      "anat_resp_pleura",
+      "anat_loc_muscoli_torace_meccanica",
+      "anat_ist_epitelio_rivestimento"
+    ]
+  },
+  {
+    "id": "anat_loc_muscoli_mimici",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Muscoli mimici (pellicciai) dello splancnocranio",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Muscoli superficiali (pellicciai) inseriti su ossa e cute del massiccio facciale con tendini sottili; nell'uomo governano mimica facciale, articolazione della parola, fonazione e coadiuvano la masticazione.",
+      "Gruppo epicranico: muscolo occipito-frontale (ventre frontale e occipitale uniti dalla galea capitis/aponeurotica) e muscolo temporoparietale.",
+      "Gruppo periorbitario e palpebrale: orbicolare dell'occhio (chiusura della rima palpebrale) e corrugatore del sopracciglio (pieghe verticali alla glabella).",
+      "Gruppo nasale: muscolo procero (pieghe orizzontali alla radice del naso) e muscolo nasale (movimenti delle narici).",
+      "Gruppo buccolabiale: orbicolare della bocca (sfintere orale: chiude, comprime e protrae le labbra), elevatori del labbro superiore, risorio (retrae/stira lateralmente la commessura labiale) e buccinatore ('muscolo del trombettiere', spinge il cibo tra le arcate e impedisce di mordere la guancia)."
+    ],
+    "terminologia": [
+      "muscoli pellicciai",
+      "galea capitis",
+      "muscolo occipito-frontale",
+      "muscolo orbicolare dell'occhio",
+      "muscolo corrugatore del sopracciglio",
+      "muscolo procero",
+      "muscolo orbicolare della bocca",
+      "muscolo risorio",
+      "muscolo buccinatore"
+    ],
+    "correlati": [
+      "anat_loc_classificazione_muscoli",
+      "anat_loc_muscoli_masticatori",
+      "anat_loc_splancnocranio_massiccio",
+      "anat_loc_collo_limiti_muscoli"
+    ]
+  },
+  {
+    "id": "anat_loc_muscoli_masticatori",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Muscoli masticatori e biomeccanica della mandibola",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "La mandibola è l'unico osso mobile della faccia e compie movimenti su due assi (2 gradi di libertà) tramite l'articolazione temporo-mandibolare: elevazione, depressione, protrusione, retrazione/retrusione (o retropulsione) e lateralità.",
+      "Muscolo temporale (pari): dalla squama temporale al processo coronoideo mandibolare; eleva la mandibola chiudendo la bocca.",
+      "Muscolo massetere (pari): dall'arcata zigomatica al ramo mandibolare; eleva e retrae la mandibola.",
+      "Muscolo pterigoideo interno (mediale): da palatino/mascellare/processo pterigoideo alla faccia mediale del ramo mandibolare; eleva la mandibola e partecipa ai movimenti di lateralità.",
+      "Muscolo pterigoideo esterno (laterale): dal processo pterigoideo dello sfenoide al processo condiloideo mandibolare; determina protrusione, apertura/depressione (con i sopraioidei) e lateralità."
+    ],
+    "terminologia": [
+      "muscoli masticatori",
+      "muscolo temporale",
+      "muscolo massetere",
+      "muscolo pterigoideo mediale",
+      "muscolo pterigoideo laterale",
+      "protrusione",
+      "retrazione"
+    ],
+    "correlati": [
+      "anat_loc_splancnocranio_mandibola_ioide",
+      "anat_loc_diartrosi_tipi",
+      "anat_loc_muscoli_mimici",
+      "anat_dig_lingua_sopraioidei"
+    ]
+  },
+  {
+    "id": "anat_dig_organizzazione_tonache",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Organizzazione dell'apparato digerente, stratigrafia del canale alimentare e peristalsi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Composto dal canale alimentare (cavità buccale, faringe, esofago, stomaco, intestino tenue e crasso) e da ghiandole esocrine extramurarie annesse (ghiandole salivari maggiori, fegato, pancreas).",
+      "Stratigrafia tipica (dal lume verso l'esterno): tonaca mucosa (epitelio, lamina propria e muscularis mucosae), tonaca sottomucosa (connettivo lasso con vasi e plessi nervosi), tonaca muscolare (strato circolare interno e longitudinale esterno; nello stomaco si aggiunge uno strato obliquo interno) e tonaca avventizia (sopradiaframmatica) o sierosa/peritoneo (addominale).",
+      "Variazioni epiteliali funzionali: pluristratificato non cheratinizzato in bocca ed esofago (resistenza meccanica); monostratificato cilindrico in stomaco, intestino tenue e crasso (secrezione/assorbimento); nuovamente pluristratificato nel retto distale/ano.",
+      "Peristalsi: onda contrattile involontaria unidirezionale (chiusura dello strato circolare seguita dalla contrazione del longitudinale) regolata da meccanismi neuroendocrini e dal plesso mioenterico."
+    ],
+    "terminologia": [
+      "canale alimentare",
+      "tonaca mucosa",
+      "muscularis mucosae",
+      "tonaca sottomucosa",
+      "tonaca muscolare",
+      "tonaca sierosa",
+      "plesso mioenterico",
+      "peristalsi"
+    ],
+    "correlati": [
+      "anat_gen_apparati_viscerali",
+      "anat_ist_epitelio_rivestimento",
+      "anat_dig_esofago",
+      "anat_dig_stomaco"
+    ]
+  },
+  {
+    "id": "anat_dig_cavita_buccale_denti_salivari",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Cavità buccale, denti, gengiva e ghiandole salivari maggiori",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Cavità buccale: delimitata anteriormente dalle labbra, posteriormente dall'istmo delle fauci, superiormente da palato duro e molle, inferiormente dal pavimento muscolare/lingua e lateralmente da guance e arcate alveolari; divisa in vestibolo orale (a ferro di cavallo) e cavità buccale propriamente detta.",
+      "Denti (articolati negli alveoli tramite gonfosi): composti da corona (ricoperta da smalto), colletto (circondato dalla gengiva fissa e mobile, mucosa masticatoria) e radice (rivestita da cemento). Internamente lo smalto e il cemento racchiudono la dentina (tessuto mineralizzato avascolare), che delimita la cavità pulpare contenente la polpa dentaria (riccamente vascolarizzata e innervata). Dentizione decidua: 20 denti (4 incisivi, 2 canini, 4 molari per arcata); permanente: 32 denti (4 incisivi, 2 canini, 4 premolari, 6 molari per arcata).",
+      "Ghiandole salivari maggiori (morfologia tubulo-acinosa composta): parotidi (sierose, situate davanti all'orecchio esterno; sboccano nel vestibolo presso il 2° molare superiore tramite il dotto di Stenone), sottomandibolari e sottolinguali (secrezione mista siero-mucosa, sbocco sul pavimento orale)."
+    ],
+    "terminologia": [
+      "vestibolo orale",
+      "dentina",
+      "smalto",
+      "dentizione decidua",
+      "dentizione permanente",
+      "gengiva",
+      "ghiandola parotide",
+      "dotto di Stenone",
+      "ghiandole salivari"
+    ],
+    "correlati": [
+      "anat_dig_organizzazione_tonache",
+      "anat_dig_velo_palatino",
+      "anat_dig_lingua_sopraioidei",
+      "anat_loc_cranio_suture_articolazioni"
+    ]
+  },
+  {
+    "id": "anat_dig_velo_palatino",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Velo palatino, istmo delle fauci e muscoli palatini",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "L'istmo delle fauci segna il passaggio tra cavità buccale e orofaringe ed è delimitato da due archi muscolari — arco glossopalatino (anteriore) e arco faringopalatino (posteriore) — tra i quali sono accolte le tonsille palatine, uniti medialmente nell'ugola.",
+      "Aponeurosi palatina e rafe palatino: la mucosa masticatoria del palato duro prosegue posteriormente nell'aponeurosi che avvolge i muscoli del velo palatino fino all'ugola.",
+      "Muscoli del velo palatino: elevatore del velo palatino (dalla porzione petrosa del temporale al rafe palatino), tensore del velo palatino (dalla grande ala dello sfenoide/uncino pterigoideo) e muscolo dell'ugola.",
+      "Funzione combinata: in deglutizione sollevano il palato molle chiudendo la rinofaringe contro il reflusso nasale; contraendosi dilatano la tuba di Eustachio equilibrando la pressione timpanica."
+    ],
+    "terminologia": [
+      "velo palatino",
+      "arco glossopalatino",
+      "arco faringopalatino",
+      "ugola",
+      "rafe palatino",
+      "muscolo elevatore del velo palatino",
+      "muscolo tensore del velo palatino"
+    ],
+    "correlati": [
+      "anat_resp_faringe_anatomia_tonsille",
+      "anat_resp_faringe_muscoli_deglutizione",
+      "anat_dig_cavita_buccale_denti_salivari"
+    ]
+  },
+  {
+    "id": "anat_dig_lingua_sopraioidei",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Lingua (muscoli intrinseci ed estrinseci) e muscoli sopraioidei del pavimento orale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Lingua: organo muscolare mobile (apice, corpo, radice) essenziale per masticazione, deglutizione, fonazione e gusto; dorso ricoperto da epitelio spesso con papille e calici gustativi, ventre con epitelio più sottile.",
+      "Muscoli intrinseci della lingua (modificano la forma): longitudinale superiore, longitudinale inferiore e trasverso.",
+      "Muscoli estrinseci della lingua (spostano la lingua nello spazio): genioglosso (dal mento al corpo linguale), ioglosso (dal grande corno dello ioide), stiloglosso (dal processo stiloideo del temporale) e palatoglosso (dall'aponeurosi palatina).",
+      "Innervazione linguale: la motricità di tutti i muscoli intrinseci ed estrinseci della lingua è controllata dal nervo ipoglosso (XII) a eccezione del muscolo palatoglosso, innervato dal nervo vago (X) tramite il plesso faringeo; la sensibilità gustativa è trasmessa da altri nervi cranici (VII, IX, X) alla corteccia gustativa.",
+      "Muscoli sopraioidei (formano il pavimento della cavità buccale e partecipano a masticazione, deglutizione e fonazione): miloioideo, genioioideo, digastrico (ventre anteriore e posteriore) e stiloioideo."
+    ],
+    "terminologia": [
+      "calici gustativi",
+      "muscolo genioglosso",
+      "muscolo ioglosso",
+      "muscolo stiloglosso",
+      "muscolo palatoglosso",
+      "muscoli sopraioidei",
+      "muscolo miloioideo",
+      "muscolo genioioideo",
+      "muscolo digastrico"
+    ],
+    "correlati": [
+      "anat_loc_splancnocranio_mandibola_ioide",
+      "anat_loc_muscoli_masticatori",
+      "anat_loc_collo_limiti_muscoli",
+      "anat_resp_faringe_muscoli_deglutizione"
+    ]
+  },
+  {
+    "id": "anat_loc_collo_limiti_muscoli",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Locomotore",
+    "titolo": "Regione del collo: limiti superficiali, muscoli superficiali e muscoli sottoioidei",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Limiti superficiali del collo: superiormente la linea cefalo-cervicale (o cervico-cefalica: dalla protuberanza mentoniera lungo il margine mandibolare, sotto il meato acustico esterno e il processo mastoideo fino alla protuberanza occipitale esterna); inferiormente la linea cervico-toracica (dall'incisura giugulare lungo la clavicola e l'acromion fino a C7).",
+      "Dimorfismo sessuale: il collo femminile è più cilindrico, quello maschile si slarga inferiormente per il maggior sviluppo di sternocleidomastoideo e trapezio.",
+      "Muscoli superficiali: platisma (muscolo pellicciaio sottilissimo termoregolatore e mimico, dalla mandibola alla regione clavicolare), sternocleidomastoideo (dal processo mastoideo a sterno e clavicola) e fasci discendenti (superiori) del trapezio (da protuberanza occipitale/C7 a clavicola e spina scapolare).",
+      "Muscoli sottoioidei: sternoioideo, omoioideo, sternotiroideo e tiroioideo; ancorano e fissano inferiormente l'osso ioide fungendo da punto fisso per i muscoli sopraioidei durante masticazione e deglutizione."
+    ],
+    "terminologia": [
+      "linea cefalo-cervicale",
+      "linea cervico-toracica",
+      "platisma",
+      "muscolo sternocleidomastoideo",
+      "muscolo trapezio",
+      "muscoli sottoioidei",
+      "muscolo sternoioideo",
+      "muscolo omoioideo",
+      "muscolo sternotiroideo"
+    ],
+    "correlati": [
+      "anat_dig_lingua_sopraioidei",
+      "anat_resp_laringe_muscoli_corde",
+      "anat_loc_muscoli_mimici",
+      "anat_dig_esofago"
+    ]
+  },
+  {
+    "id": "anat_dig_esofago",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Esofago: porzioni, rapporti anatomici, giunzione gastro-esofagea ed ernia iatale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organo tubulare muscolare a lume virtuale lungo 25–30 cm, delimitato dallo sfintere esofageo superiore (impedisce reflusso d'aria) e dallo sfintere esofageo inferiore/cardias (impedisce reflusso acido gastrico).",
+      "Quattro porzioni: cervicale (dalla cricoide all'ingresso toracico, dietro la trachea e davanti alla colonna), toracica/mediastinica (da T1 a T10 nel mediastino superiore poi posteriore, con leggere curvature dovute ai rapporti con arco aortico e aorta discendente), diaframmatica (breve passaggio nello iato esofageo a livello di T10, in rapporto con i nervi vaghi [X] / tronchi vagali anteriore e posteriore) e addominale (2–3 cm).",
+      "Stabilità e patologia: il tratto addominale è circondato da un anello adiposo e stabilizzato dal legamento freno-esofageo; aumenti di pressione addominale (es. obesità) possono causare ernia iatale (risalita di esofago addominale/stomaco in torace).",
+      "Giunzione gastro-esofagea (linea Z): brusca transizione a zig-zag dall'epitelio pavimentoso pluristratificato non cheratinizzato esofageo (protettivo contro lo sfregamento del bolo) all'epitelio semplice secernente dello stomaco."
+    ],
+    "terminologia": [
+      "esofago",
+      "cardias",
+      "sfintere esofageo inferiore",
+      "legamento freno-esofageo",
+      "giunzione gastro-esofagea",
+      "linea Z"
+    ],
+    "correlati": [
+      "anat_dig_organizzazione_tonache",
+      "anat_loc_diaframma",
+      "anat_resp_trachea_bronchi_polmoni",
+      "anat_dig_stomaco"
+    ]
+  },
+  {
+    "id": "anat_topo_addome_pelvi_peritoneo",
+    "materia": "Anatomia",
+    "macro_area": "Terminologia Anatomica e Topografia",
+    "titolo": "Cavità addomino-pelvica, muscoli addominali, pavimento pelvico e peritoneo",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Cavità addomino-pelvica: priva di setto fisico tra addome e pelvi; delimitata superiormente dal diaframma (convessità craniale), inferiormente dal pavimento pelvico (es. elevatore dell'ano, convessità caudale), posteriormente dal tratto lombosacrale e antero-lateralmente dai muscoli addominali.",
+      "Falsa pelvi vs vera pelvi: separate dalla linea terminale/arcuata (promontorio sacrale -> sinfisi pubica); la vera pelvi accoglie vescica, retto e organi riproduttori.",
+      "Muscoli della parete addominale: retto dell'addome (poligastrico con iscrizioni tendinee, inserito sulla linea alba dal processo xifoideo al pube), obliquo esterno e obliquo interno; regolano la pressione intra-addominale coadiuvando l'espirazione forzata.",
+      "Peritoneo: tonaca sierosa (mesotelio) che protegge e nutre i visceri addominali tramite foglietto parietale e viscerale; forma introflessioni di sostegno (mesi) e lamine specializzate (piccolo omento dalla piccola curvatura gastrica, grande omento dalla grande curvatura), distinguendo organi intraperitoneali e retroperitoneali (duodeno, pancreas, reni, aorta, vena cava inferiore)."
+    ],
+    "terminologia": [
+      "cavità addomino-pelvica",
+      "pavimento pelvico",
+      "vera pelvi",
+      "retto dell'addome",
+      "linea alba",
+      "peritoneo",
+      "meso",
+      "piccolo omento",
+      "grande omento"
+    ],
+    "correlati": [
+      "anat_topo_cavita_ventrali",
+      "anat_loc_cingolo_pelvico",
+      "anat_loc_diaframma",
+      "anat_dig_stomaco"
+    ]
+  },
+  {
+    "id": "anat_dig_stomaco",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Stomaco: sede, suddivisione anatomica e peculiarità della parete",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organo cavo intraperitoneale a forma sacciforme situato in regione epigastrica e ipocondrio sinistro.",
+      "Suddivisione: cardias (giunzione con l'esofago), fondo (cupola a fondo cieco sotto l'emidiaframma sinistro), corpo (porzione più voluminosa) e antro pilorico terminante nel piloro (sfintere che regola il passaggio frazionato del chimo acidificato nel duodeno).",
+      "Peculiarità istologiche: mucosa con epitelio semplice secernente che si approfondisce nella lamina propria formando le ghiandole gastriche; tonaca muscolare arricchita da un terzo strato obliquo interno per il rimescolamento meccanico del bolo in chimo."
+    ],
+    "terminologia": [
+      "stomaco",
+      "fondo gastrico",
+      "antro pilorico",
+      "piloro",
+      "chimo",
+      "ghiandole gastriche"
+    ],
+    "correlati": [
+      "anat_dig_esofago",
+      "anat_dig_organizzazione_tonache",
+      "anat_topo_addome_pelvi_peritoneo",
+      "anat_dig_intestino_tenue"
+    ]
+  },
+  {
+    "id": "anat_dig_fegato_vie_biliari",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Fegato, lobulo epatico, cistifellea e vie biliari",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organo parenchimatoso intraperitoneale rosso vivo a forma di cuneo/incudine nella porzione antero-superiore dell'addome; svolge detossificazione ematica, metabolismo dei farmaci, difesa immunitaria e produzione continua di bile.",
+      "Morfologia: faccia diaframmatica liscia divisa dal legamento falciforme in lobo destro e sinistro; faccia viscerale con impronte (renale/surrenalica, colica destra, gastrica, esofagea), ilo epatico, lobo caudato (presso vena cava inferiore) e lobo quadrato (presso la fossa cistica).",
+      "Doppia vascolarizzazione e lobulo epatico: afferenze all'ilo tramite arteria epatica (ossigeno) e vena porta (sangue refluo intestinale); nei lobuli epatici esagonali il sangue scorre in direzione centripeta dalla triade portale verso la vena centrolobulare (poi vene epatiche -> vena cava inferiore), mentre la bile scorre in direzione centrifuga (separata dal sangue tramite giunzioni strette).",
+      "Vie biliari e cistifellea: dotti epatici destro e sinistro -> dotto epatico comune -> dotto coledoco (sbocca nella papilla duodenale maggiore con il dotto pancreatico principale). La cistifellea accumula la bile lontano dai pasti e si contrae sotto stimolo della colecistochinina duodenale."
+    ],
+    "terminologia": [
+      "fegato",
+      "legamento falciforme",
+      "vena porta",
+      "lobulo epatico",
+      "triade portale",
+      "vena centrolobulare",
+      "cistifellea",
+      "dotto coledoco",
+      "colecistochinina"
+    ],
+    "correlati": [
+      "anat_cardio_capillari",
+      "anat_dig_pancreas_esocrino",
+      "anat_dig_intestino_tenue",
+      "anat_gen_descrizione_organi"
+    ]
+  },
+  {
+    "id": "anat_dig_pancreas_esocrino",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Pancreas esocrino, sistema duttale e richiamo endocrino",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organo retroperitoneale allungato tra epigastrio e ipocondrio sinistro (prime vertebre lombari), suddiviso in testa (accolta nella C duodenale), corpo e coda.",
+      "Componente esocrina (prevalente): ghiandola acinosa ramificata i cui acini pancreatici secernono enzimi digestivi (succo pancreatico) convogliati nel dotto pancreatico principale fino alla papilla duodenale maggiore (in comune con il coledoco).",
+      "Variante anatomica: possibile presenza di un dotto pancreatico accessorio che sbocca separatamente nella papilla duodenale minore.",
+      "Componente endocrina (isole di Langerhans): cellule alfa (glucagone), beta (insulina), delta (somatostatina) e cellule F (polipeptide pancreatico, che riduce la peristalsi)."
+    ],
+    "terminologia": [
+      "acini pancreatici",
+      "succo pancreatico",
+      "dotto pancreatico principale",
+      "papilla duodenale maggiore",
+      "dotto pancreatico accessorio",
+      "polipeptide pancreatico"
+    ],
+    "correlati": [
+      "anat_endo_surreni_pancreas",
+      "anat_dig_fegato_vie_biliari",
+      "anat_dig_intestino_tenue"
+    ]
+  },
+  {
+    "id": "anat_dig_intestino_tenue",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Intestino tenue: tratti e specializzazioni della superficie assorbente",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Suddiviso in duodeno (con ghiandole sottomucose di Brunner), digiuno e ileo (con placche di Peyer linfoidi); completa la digestione e l'assorbimento delle macromolecole moltiplicando fino a 600 volte la superficie assorbente.",
+      "Pliche circolari (valvole conniventi): ripiegamenti permanenti di mucosa e sottomucosa che rallentano il chimo aumentando l'area di contatto.",
+      "Villi intestinali: estroflessioni digitiformi della mucosa rivestite da epitelio cilindrico semplice (enterociti assorbenti e cellule caliciformi); contengono capillari sanguigni (assorbono zuccheri e amminoacidi) e un vaso chilifero linfatico centrale (trasporta lipidi come chilomicroni).",
+      "Microvilli (orletto a spazzola): sottili estroflessioni apicali degli enterociti ricche di enzimi digestivi.",
+      "Cripte di Lieberkühn: invaginazioni tra i villi contenenti cellule di Paneth (enzimi antimicrobici), cellule staminali rigenerative e cellule enteroendocrine (secretina, colecistochinina)."
+    ],
+    "terminologia": [
+      "duodeno",
+      "digiuno",
+      "ileo",
+      "pliche circolari",
+      "villi intestinali",
+      "enterociti",
+      "vaso chilifero",
+      "cripte di Lieberkühn",
+      "orletto a spazzola"
+    ],
+    "correlati": [
+      "anat_dig_stomaco",
+      "anat_dig_fegato_vie_biliari",
+      "anat_dig_pancreas_esocrino",
+      "anat_dig_intestino_crasso"
+    ]
+  },
+  {
+    "id": "anat_dig_intestino_crasso",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Digerente",
+    "titolo": "Intestino crasso: suddivisione, caratteristiche macroscopiche e microscopiche",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Porzione terminale deputata al riassorbimento di acqua ed elettroliti, compattazione ed espulsione delle feci; suddiviso in cieco (con valvola ileocecale e appendice vermiforme), colon (ascendente, flessura epatica, trasverso, flessura splenica, discendente, sigmoideo), retto e canale anale.",
+      "Caratteristiche macroscopiche del colon: haustra coli (gibbosità sacciformi), tenie del colon (tre fasce longitudinali di muscolatura liscia la cui contrazione genera le haustra) e appendici epiploiche (piccoli accumuli adiposi peritoneali).",
+      "Caratteristiche microscopiche: mucosa priva di villi, rivestita da epitelio cilindrico semplice ricco di enterociti (riassorbimento idroelettrolitico) e abbondanti cellule caliciformi mucipare (lubrificazione), con cripte prive di cellule di Paneth.",
+      "Retto e canale anale: canale rettilineo privo di haustra in cui l'epitelio transita gradualmente a pavimentoso pluristratificato a livello dell'ano per resistere all'abrasione meccanica."
+    ],
+    "terminologia": [
+      "intestino crasso",
+      "cieco",
+      "appendice vermiforme",
+      "colon sigmoideo",
+      "haustra coli",
+      "tenie del colon",
+      "appendici epiploiche",
+      "retto"
+    ],
+    "correlati": [
+      "anat_dig_intestino_tenue",
+      "anat_dig_organizzazione_tonache",
+      "anat_topo_addome_pelvi_peritoneo",
+      "anat_linf_organi_secondari"
+    ]
+  },
+  {
+    "id": "anat_urin_reni_morfologia",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Urinario",
+    "titolo": "Apparato urinifero: funzioni e anatomia macroscopica dei reni",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Funzioni dell'apparato urinifero: filtrazione del plasma ed eliminazione degli scarti (urina), regolazione di volume e pressione ematica, stabilizzazione del pH, conservazione di nutrienti utili e produzione di ormoni.",
+      "Reni: organi pari parenchimatosi rosso vivo a forma di fagiolo, retroperitoneali in regione lombare (prime vertebre lombari); il rene destro è leggermente più basso per il rapporto con il fegato; il polo superiore è in rapporto con il surrene.",
+      "Mezzi di fissità e rivestimenti: loggia renale delimitata dalla fascia renale, corpo adiposo del rene (protezione meccanica) e capsula fibrosa renale; sul margine mediale concavo si apre l'ilo renale (arteria renale dall'aorta addominale, vena renale, vasi linfatici, nervi e pelvi renale).",
+      "Architettura interna: zona corticale esterna e zona midollare interna organizzata in piramidi/lobi renali che drenano l'urina nei calici minori -> calici maggiori -> pelvi renale."
+    ],
+    "terminologia": [
+      "reni",
+      "ilo renale",
+      "loggia renale",
+      "fascia renale",
+      "corticale renale",
+      "midollare renale",
+      "piramidi renali",
+      "calici renali",
+      "pelvi renale"
+    ],
+    "correlati": [
+      "anat_gen_apparati_viscerali",
+      "anat_urin_nefrone",
+      "anat_urin_vie_urinarie_vescica",
+      "anat_endo_surreni_pancreas",
+      "anat_topo_addome_pelvi_peritoneo"
+    ]
+  },
+  {
+    "id": "anat_urin_nefrone",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Urinario",
+    "titolo": "Nefrone, corpuscolo renale e sistema tubulare",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Nefrone: unità morfo-funzionale del rene (milioni per rene), sede di ultrafiltrazione glomerulare (produzione di pre-urina), riassorbimento tubulare e secrezione tubulare.",
+      "Corpuscolo renale: formato dal glomerulo vascolare (capillari tra arteriola afferente e arteriola efferente) avvolto dalla capsula di Bowman (foglietto parietale esterno e foglietto viscerale interno costituito da podociti muniti di pedicelli che formano la barriera di filtrazione).",
+      "Sistema tubulare: dal polo urinifero il filtrato percorre il tubulo contorto prossimale (epitelio cilindrico), l'ansa di Henle (riassorbimento) e il tubulo contorto distale, per confluire nei dotti collettori che convogliano l'urina definitiva verso le papille e i calici renali."
+    ],
+    "terminologia": [
+      "nefrone",
+      "corpuscolo renale",
+      "capsula di Bowman",
+      "glomerulo",
+      "podociti",
+      "tubulo contorto prossimale",
+      "ansa di Henle",
+      "tubulo contorto distale",
+      "dotto collettore"
+    ],
+    "correlati": [
+      "anat_urin_reni_morfologia",
+      "anat_urin_vie_urinarie_vescica",
+      "anat_cardio_capillari"
+    ]
+  },
+  {
+    "id": "anat_urin_vie_urinarie_vescica",
+    "materia": "Anatomia",
+    "macro_area": "Apparato Urinario",
+    "titolo": "Vie urinarie superiori e inferiori, vescica e uretra",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Organi cavi deputati a trasporto, accumulo ed eliminazione dell'urina; divisi in vie urinarie superiori (calici renali, pelvi renale, ureteri) e vie urinarie inferiori (vescica e uretra).",
+      "Mucosa urinaria: rivestita da epitelio di transizione (urotelio, con cellule basali rotondeggianti e cellule apicali claviformi/a ombrello distensibili) sostenuto da connettivo elastico e robusta tonaca muscolare (specie in vescica).",
+      "Vescica urinaria: organo muscolo-membranoso a forma di pera nella vera pelvi, tra sinfisi pubica e retto (nella donna in rapporto anche con utero/cervice).",
+      "Uretra: più breve nella donna (maggiore predisposizione alle infezioni urinarie) e più lunga nell'uomo, dove si distingue in uretra prostatica, membranosa e spugnosa."
+    ],
+    "terminologia": [
+      "vie urinarie",
+      "ureteri",
+      "vescica urinaria",
+      "uretra",
+      "uretra prostatica",
+      "uretra membranosa",
+      "uretra spugnosa"
+    ],
+    "correlati": [
+      "anat_urin_reni_morfologia",
+      "anat_ist_epiteli_specializzati",
+      "anat_topo_addome_pelvi_peritoneo"
+    ]
+  },
+  {
+    "id": "anat_nerv_organizzazione_divisioni",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Organizzazione anatomica e funzionale del sistema nervoso",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Suddivisione anatomica: Sistema Nervoso Centrale (SNC: encefalo nella cavità cranica e midollo spinale nel canale vertebrale) e Sistema Nervoso Periferico (SNP: gangli, ovvero raggruppamenti di pirenofori fuori dal SNC, nervi periferici e recettori sensitivi).",
+      "Suddivisione funzionale del SNP: componente sensitiva o afferente (sensibilità generale somatica/viscerale e sensibilità specifica: vista, olfatto, gusto, udito, equilibrio) e componente motrice o efferente (somatica volontaria verso i muscoli scheletrici; viscerale involontaria verso muscolatura liscia, cardiaca e ghiandole).",
+      "Somatotopia: corrispondenza ordinata punto-a-punto tra un'area corporea e una specifica regione del SNC.",
+      "Sistema nervoso autonomo: suddiviso in ortosimpatico (attivo in situazioni di stress e attività fisica tramite adrenalina/noradrenalina) e parasimpatico (regola le attività di riposo, digestione e svuotamento vescicale)."
+    ],
+    "terminologia": [
+      "gangli",
+      "nervi periferici",
+      "recettori sensitivi",
+      "sensibilità generale",
+      "sensibilità specifica",
+      "somatotopia",
+      "sistema nervoso ortosimpatico",
+      "sistema nervoso parasimpatico"
+    ],
+    "correlati": [
+      "anat_gen_sistemi_controllo_difesa",
+      "anat_topo_cavita_dorsali",
+      "anat_nerv_encefalo_sviluppo",
+      "anat_nerv_cellule_gliali_nervi"
+    ]
+  },
+  {
+    "id": "anat_nerv_encefalo_sviluppo",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Suddivisione dell'encefalo, sostanza grigia e bianca e sviluppo dal tubo neurale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Sostanza grigia e bianca: nel SNP la sostanza grigia corrisponde ai gangli e la bianca ai nervi; nel SNC la sostanza grigia forma corteccia nervosa, nuclei e centri, mentre la sostanza bianca è formata da fasci/tratti di assoni mielinizzati.",
+      "Quattro regioni principali dell'encefalo (nella scatola cranica): telencefalo (funzioni cognitive, motorie e sensoriali superiori), diencefalo (talamo, ipotalamo e integrazione sensitiva), cervelletto (coordinazione motoria ed equilibrio) e tronco encefalico (bulbo/midollo allungato, ponte e mesencefalo).",
+      "Sviluppo embrionale: dal foglietto ectodermico si forma un solco che si chiude nel tubo neurale; l'espansione della porzione rostrale del tubo neurale genera le vescicole da cui derivano le regioni encefaliche."
+    ],
+    "terminologia": [
+      "encefalo",
+      "telencefalo",
+      "diencefalo",
+      "cervelletto",
+      "tronco encefalico",
+      "sostanza grigia",
+      "sostanza bianca",
+      "tubo neurale"
+    ],
+    "correlati": [
+      "anat_nerv_organizzazione_divisioni",
+      "anat_nerv_tronco_encefalico",
+      "anat_nerv_cervelletto",
+      "anat_nerv_diencefalo",
+      "anat_nerv_telencefalo_corteccia"
+    ]
+  },
+  {
+    "id": "anat_nerv_neurone_sinapsi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Il neurone: morfologia, tipologie strutturali e sinapsi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Neurone: unità morfo-funzionale del sistema nervoso, composta da pirenoforo o soma (contenente nucleo, organuli e sostanza di Nissl, ossia RER e ribosomi), dendriti, assone (spesso mielinizzato) e terminazioni/bottoni sinaptici.",
+      "Sinapsi: giunzioni di comunicazione (prevalentemente chimiche nell'uomo, oltre che elettriche) tra due neuroni (sinapsi neuronali) o tra neurone ed effettore (sinapsi neuromuscolari e neuroghiandolari).",
+      "Tipologie morfologiche: neuroni pseudounipolari (tipicamente sensitivi nei gangli), multipolari (interneuroni e motoneuroni), bipolari (retina e alcuni gangli sensoriali) e unipolari (sviluppo embrionale)."
+    ],
+    "terminologia": [
+      "neurone",
+      "pirenoforo",
+      "sostanza di Nissl",
+      "assone",
+      "dendriti",
+      "sinapsi",
+      "bottone sinaptico",
+      "interneuroni"
+    ],
+    "correlati": [
+      "anat_ist_tessuto_nervoso",
+      "anat_nerv_cellule_gliali_nervi",
+      "anat_nerv_riflessi"
+    ]
+  },
+  {
+    "id": "anat_nerv_cellule_gliali_nervi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Cellule gliali, involucri del nervo e classificazione dei recettori",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Cellule gliali del SNP: cellule satelliti (supporto trofico neuronale) e cellule di Schwann (formano la guaina mielinica fosfolipidica accelerando la conduzione del potenziale d'azione).",
+      "Cellule gliali del SNC: oligodendrociti (mielinizzazione nel SNC), astrociti (forma stellata, formano la barriera ematoencefalica attorno ai capillari cerebrali), microglia (fagocitosi di detriti cellulari) e cellule ependimali (produzione/rivestimento del liquor/liquido cefalorachidiano).",
+      "Involucri connettivali del nervo: endonevrio (attorno alle singole fibre nervose / assoni), perinevrio (attorno ai fascicoli) ed epinevrio (guaina esterna dell'intero nervo).",
+      "Classificazione dei recettori sensitivi: esterocettori (cute, sensibilità esterna), propriocettori (muscoli, tendini e articolazioni, percezione della posizione nello spazio) e interocettori (organi interni, sensibilità viscerale)."
+    ],
+    "terminologia": [
+      "cellule gliali",
+      "cellule di Schwann",
+      "oligodendrociti",
+      "astrociti",
+      "barriera ematoencefalica",
+      "microglia",
+      "cellule ependimali",
+      "esterocettori",
+      "propriocettori"
+    ],
+    "correlati": [
+      "anat_nerv_neurone_sinapsi",
+      "anat_nerv_organizzazione_divisioni",
+      "anat_nerv_midollo_somatotopia_radici"
+    ]
+  },
+  {
+    "id": "anat_nerv_riflessi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Riflessi nervosi: classificazione per sede, sinapsi, effettore e origine",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Per sede di integrazione: riflessi spinali (elaborati nel midollo spinale, es. riflesso patellare) e riflessi encefalici (elaborati nell'encefalo, es. riflesso oculo-cefalico).",
+      "Per numero di sinapsi: riflessi monosinaptici (una sola sinapsi diretta neurone sensitivo-motoneurone, es. patellare) e riflessi polisinaptici (coinvolgono interneuroni per risposte complesse, es. retrazione da ustione con contemporanea percezione dolorifica corticale).",
+      "Per effettore: riflessi somatici (muscolatura scheletrica) e riflessi viscerali (organi interni e ghiandole, es. riduzione della salivazione da stress).",
+      "Per origine evolutiva: riflessi innati (presenti alla nascita, es. riflesso di Moro neonatale) e riflessi acquisiti (appresi con l'esperienza, es. riflessi di equilibrio posturale)."
+    ],
+    "terminologia": [
+      "riflessi spinali",
+      "riflessi encefalici",
+      "riflessi monosinaptici",
+      "riflessi polisinaptici",
+      "riflesso patellare",
+      "riflesso di Moro"
+    ],
+    "correlati": [
+      "anat_nerv_neurone_sinapsi",
+      "anat_nerv_midollo_spinale_meningi",
+      "anat_nerv_midollo_somatotopia_radici"
+    ]
+  },
+  {
+    "id": "anat_nerv_midollo_spinale_meningi",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Midollo spinale: morfologia, mielomeri, sviluppo e meningi",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Morfologia: cilindro appiattito in senso antero-posteriore nel canale vertebrale, dotato di rigonfiamento cervicale e rigonfiamento lombosacrale per l'innervazione degli arti; sostanza grigia centrale a forma di 'H' (pirenofori e riflessi) circondata da sostanza bianca periferica (vie ascendenti sensitive e discendenti motorie).",
+      "Accrescimento differenziale: nell'adulto il midollo termina a livello di L1 (nel feto fino a L3) perché la colonna continua a crescere più del midollo, rendendo progressivamente più obliquo il decorso caudale delle radici spinali.",
+      "Suddivisione in 31 mielomeri (ciascuno dà origine a un paio di nervi spinali): 8 cervicali (il 1° emerge tra occipitale e atlante), 12 toracici, 5 lombari, 5 sacrali e 1 coccigeo.",
+      "Meningi spinali (dall'esterno all'interno): dura madre (spessa e fibrosa), aracnoide (sottile, a tela di ragno) e pia madre (strettamente aderente al tessuto nervoso); tra aracnoide e pia madre scorre il liquido cerebrospinale (CSF)."
+    ],
+    "terminologia": [
+      "midollo spinale",
+      "rigonfiamento cervicale",
+      "mielomeri",
+      "meningi",
+      "dura madre",
+      "aracnoide",
+      "pia madre",
+      "liquido cerebrospinale"
+    ],
+    "correlati": [
+      "anat_topo_cavita_dorsali",
+      "anat_loc_colonna_curvature",
+      "anat_nerv_midollo_somatotopia_radici",
+      "anat_nerv_tronco_encefalico"
+    ]
+  },
+  {
+    "id": "anat_nerv_midollo_somatotopia_radici",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Somatotopia midollare, radici e rami dei nervi spinali e decussazione",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Somatotopia della sostanza grigia: corna dorsali (sensitive: apice per sensibilità somatica esterocettiva/propriocettiva, base per sensibilità viscerale) e corna ventrali (motorie: apice per motoneuroni somatici, base per motricità viscerale autonoma).",
+      "Radici del nervo spinale: radice dorsale (sensitiva, provvista del ganglio della radice dorsale con i pirenofori dei neuroni pseudounipolari) e radice ventrale (motoria); unendosi formano il nervo spinale misto.",
+      "Rami del nervo spinale: ramo dorsale (dorso), ramo ventrale (pareti antero-laterali del tronco e arti) e rami viscerali (sistema nervoso autonomo).",
+      "Decussazione: incrocio controlaterale di molte vie sensitive e motorie che garantisce ridondanza funzionale limitando il deficit in caso di lesioni unilaterali."
+    ],
+    "terminologia": [
+      "corna dorsali",
+      "corna ventrali",
+      "radice dorsale",
+      "ganglio della radice dorsale",
+      "radice ventrale",
+      "nervi spinali",
+      "decussazione"
+    ],
+    "correlati": [
+      "anat_nerv_midollo_spinale_meningi",
+      "anat_nerv_organizzazione_divisioni",
+      "anat_nerv_riflessi"
+    ]
+  },
+  {
+    "id": "anat_nerv_tronco_encefalico",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Tronco encefalico: bulbo, ponte, mesencefalo, IV ventricolo e peduncoli cerebellari",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "In continuità con il midollo spinale a livello del forame magno, poggia sulla porzione basilare dell'osso occipitale ed è composto in senso caudo-craniale da midollo allungato (bulbo), ponte e mesencefalo (progressivamente più larghi).",
+      "Organizzazione interna simile al midollo spinale: sostanza grigia centrale suddivisa in nuclei specifici e sostanza bianca periferica con fasci ascendenti e discendenti.",
+      "Quarto ventricolo: cavità posta posteriormente al tronco encefalico che si continua caudalmente nel canale centrale midollare e drena il liquido cerebrospinale nello spazio subaracnoideo tramite il forame mediano di Magendie.",
+      "Peduncoli cerebellari: fasci di fibre posteriori che connettono bidirezionalmente tronco encefalico e cervelletto integrando segnali sensitivi e motori."
+    ],
+    "terminologia": [
+      "midollo allungato",
+      "bulbo",
+      "ponte",
+      "mesencefalo",
+      "quarto ventricolo",
+      "forame di Magendie",
+      "peduncoli cerebellari"
+    ],
+    "correlati": [
+      "anat_nerv_midollo_spinale_meningi",
+      "anat_nerv_nervi_cranici",
+      "anat_nerv_cervelletto",
+      "anat_resp_alveoli_ematosi_controllo"
+    ]
+  },
+  {
+    "id": "anat_nerv_nervi_cranici",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "I dodici nervi cranici: classificazione e funzioni principali",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Numerati cranio-caudalmente (I–XII); 10 paia (III–XII) emergono dal tronco encefalico, mentre I e II originano da telencefalo e diencefalo.",
+      "Nervi puramente sensitivi: I olfattivo (olfatto), II ottico (vista), VIII vestibolococleare (udito ed equilibrio).",
+      "Nervi puramente motori: III oculomotore (muscoli oculari estrinseci/intrinseci), IV trocleare (obliquo superiore), VI abducente (retto laterale), XI accessorio (trapezio e sternocleidomastoideo) e XII ipoglosso (muscolatura intrinseca ed estrinseca della lingua).",
+      "Nervi misti: V trigemino (branche oftalmica, mascellare e mandibolare: sensibilità del volto e muscoli masticatori), VII facciale (mimica facciale e gusto dei 2/3 anteriori della lingua), IX glossofaringeo (gusto del 1/3 posteriore linguale e motricità faringea) e X vago (principale nervo autonomo da testa/laringe ai visceri toraco-addominali)."
+    ],
+    "terminologia": [
+      "nervi cranici",
+      "nervo trigemino",
+      "nervo facciale",
+      "nervo vestibolococleare",
+      "nervo glossofaringeo",
+      "nervo vago",
+      "nervo accessorio",
+      "nervo ipoglosso"
+    ],
+    "correlati": [
+      "anat_nerv_tronco_encefalico",
+      "anat_dig_lingua_sopraioidei",
+      "anat_sens_occhio_orbita_annessi",
+      "anat_sens_orecchio_interno_coclea"
+    ]
+  },
+  {
+    "id": "anat_nerv_cervelletto",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Cervelletto: sede, organizzazione istologica e controllo motorio",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Alloggiato nelle fosse cerebellari della fossa cranica posteriore (osso occipitale), separato dai lobi occipitali telencefalici dal tentorio del cervelletto (piega di dura madre); formato da due emisferi uniti medialmente dal verme.",
+      "Organizzazione istologica: corteccia cerebellare esterna di sostanza grigia (contenente neuroni specializzati come le cellule di Purkinje), sostanza bianca interna arborizzata (arbor vitae) e nuclei profondi immersi nella sostanza bianca.",
+      "Funzione motoria e cognitiva: memorizza e richiama schemi motori (somatici e viscerali) in bypass rispetto alla corteccia motoria primaria, rifinendo i movimenti grazie alle afferenze propriocettive e vestibolari; è coinvolto anche nell'immagazzinamento e rielaborazione dei ricordi.",
+      "Suddivisione funzionale ed evolutiva: area propriocettiva (più antica), area vestibolare (integrata con l'apparato vestibolo-cocleare) e ampia area neocerebellare dedicata a schemi motori complessi e memoria."
+    ],
+    "terminologia": [
+      "cervelletto",
+      "verme cerebellare",
+      "tentorio del cervelletto",
+      "corteccia cerebellare",
+      "cellule di Purkinje",
+      "arbor vitae",
+      "fossa cranica posteriore"
+    ],
+    "correlati": [
+      "anat_nerv_tronco_encefalico",
+      "anat_nerv_encefalo_sviluppo",
+      "anat_sens_apparato_vestibolare",
+      "anat_loc_neurocranio_occipitale_parietale_temporale"
+    ]
+  },
+  {
+    "id": "anat_nerv_diencefalo",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Diencefalo: talamo, subtalamo, epitalamo e ipotalamo",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Struttura ovoidale profonda circondata dagli emisferi telencefalici, situata sotto il corpo calloso, sopra il mesencefalo e attorno al terzo ventricolo.",
+      "Talamo (due masse ovoidali): principale stazione di relè per tutte le informazioni sensitive dirette alla corteccia; comprende i corpi genicolati mediale (stazione delle vie uditive) e laterale (stazione delle vie ottiche).",
+      "Subtalamo: a contatto con il mesencefalo, collabora con i nuclei della base nel controllo della motricità involontaria.",
+      "Epitalamo: comprende l'epifisi (pinealociti), che regola i ritmi circadiani producendo melatonina in base agli stimoli luminosi retinici (inibita dalla luce intensa/blu).",
+      "Ipotalamo: centro integratore del metabolismo e del sistema nervoso autonomo (es. integra le afferenze pressorie rilevate dai barocettori dei seni carotidei), collegato all'adenoipofisi via sistema portale e alla neuroipofisi via assoni (rilascio di ADH e ossitocina)."
+    ],
+    "terminologia": [
+      "talamo",
+      "terzo ventricolo",
+      "corpo genicolato mediale",
+      "corpo genicolato laterale",
+      "subtalamo",
+      "epitalamo",
+      "ipotalamo",
+      "seni carotidei"
+    ],
+    "correlati": [
+      "anat_nerv_encefalo_sviluppo",
+      "anat_endo_ipofisi",
+      "anat_endo_epifisi",
+      "anat_sens_occhio_bulbo_vie_ottiche",
+      "anat_sens_orecchio_interno_coclea"
+    ]
+  },
+  {
+    "id": "anat_nerv_telencefalo_corteccia",
+    "materia": "Anatomia",
+    "macro_area": "Sistema Nervoso",
+    "titolo": "Telencefalo: lobi, scissure, corteccia cerebrale, nuclei della base e sistema limbico",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Costituito da due emisferi separati dalla scissura longitudinale e uniti dal corpo calloso (fibre commissurali); sostanza grigia superficiale piegata in solchi e circonvoluzioni (corteccia cerebrale) e sostanza bianca profonda contenente i nuclei della base (motricità involontaria e sistema autonomo).",
+      "Scissure di repere e lobi: scissura centrale (di Rolando, separa lobo frontale e parietale), scissura laterale (di Silvio, delimita il lobo temporale) e solco parieto-occipitale (separa parietale e occipitale); in profondità nella scissura laterale risiede il lobo dell'insula.",
+      "Aree funzionali principali: lobo frontale (decisione, linguaggio, corteccia motoria primaria davanti alla scissura centrale), lobo parietale (sensibilità generale cosciente, corteccia sensitiva primaria dietro alla scissura centrale), lobo temporale (corteccia uditiva) e lobo occipitale (corteccia visiva primaria).",
+      "Insula e sistema limbico: l'insula ospita corteccia gustativa e olfattiva e coopera col sistema limbico, che associa gli stimoli sensoriali alla valenza emotiva consolidando la memoria."
+    ],
+    "terminologia": [
+      "corteccia cerebrale",
+      "corpo calloso",
+      "nuclei della base",
+      "scissura di Rolando",
+      "scissura di Silvio",
+      "lobo dell'insula",
+      "sistema limbico",
+      "corteccia motoria primaria",
+      "corteccia sensitiva primaria"
+    ],
+    "correlati": [
+      "anat_nerv_encefalo_sviluppo",
+      "anat_nerv_diencefalo",
+      "anat_nerv_cervelletto",
+      "anat_sens_occhio_bulbo_vie_ottiche",
+      "anat_sens_orecchio_interno_coclea"
+    ]
+  },
+  {
+    "id": "anat_sens_occhio_orbita_annessi",
+    "materia": "Anatomia",
+    "macro_area": "Organi di Senso",
+    "titolo": "Cavità orbitale, capsula di Tenone, muscoli estrinseci dell'occhio e apparato lacrimale",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Cavità orbitale: piramide tronca quadrangolare formata da ossa del neurocranio e splancnocranio (tetto: frontale; parete laterale: frontale e zigomatico; pavimento: zigomatico e mascellare; parete mediale: mascellare, lacrimale ed etmoide; fondo: sfenoide con forame ottico per nervo ottico/arteria oftalmica e fessure orbitali superiore e inferiore).",
+      "Capsula di Tenone: guaina di connettivo denso che avvolge il bulbo (fermandosi prima del limbus sclero-corneale per lasciare libera la cornea) separandolo dal grasso periorbitario e limitando rotazioni eccessive.",
+      "Sette muscoli estrinseci: elevatore della palpebra superiore, 4 retti (superiore, inferiore, mediale, laterale) e 2 obliqui (superiore attraverso la troclea, inferiore); innervazione: retto laterale dal VI (abducente), obliquo superiore dal IV (trocleare), tutti gli altri dal III (oculomotore).",
+      "Apparato lacrimale: ghiandola lacrimale nella fossa lacrimale del frontale -> fluido antibatterico sulla cornea -> punti lacrimali nel canto mediale -> dotto nasolacrimale nella cavità nasale; riflesso lacrimale mediato da trigemino (V) e facciale (VII)."
+    ],
+    "terminologia": [
+      "cavità orbitale",
+      "forame ottico",
+      "capsula di Tenone",
+      "limbus sclero-corneale",
+      "muscoli estrinseci dell'occhio",
+      "ghiandola lacrimale",
+      "dotto nasolacrimale"
+    ],
+    "correlati": [
+      "anat_sens_occhio_bulbo_vie_ottiche",
+      "anat_nerv_nervi_cranici",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide",
+      "anat_resp_naso_cavita_nasali"
+    ]
+  },
+  {
+    "id": "anat_sens_occhio_bulbo_vie_ottiche",
+    "materia": "Anatomia",
+    "macro_area": "Organi di Senso",
+    "titolo": "Bulbo oculare, tonache, fotorecettori e vie ottiche",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Bulbo oculare: organo cavo con cavità anteriore (piena di umor acqueo) e cavità posteriore (riempita dal corpo/umor vitreo gelatinoso), organizzato in tre tonache.",
+      "Tonache: fibrosa esterna (cornea trasparente con collagene ortogonale anteriormente; sclera bianca posteriormente), vascolare intermedia o uvea (iride che regola la pupilla, corpo ciliare che sospende il cristallino, coroide) e nervosa interna o retina.",
+      "Retina e fotorecettori: coni (concentrati nella fovea, visione cromatica a luce intensa) e bastoncelli (periferia, visione a bassa luminosità) trasmettono il segnale a cellule bipolari e cellule gangliari, i cui assoni convergono nella papilla formando il nervo ottico (II).",
+      "Vie ottiche: al chiasma ottico (sul solco ottico dello sfenoide) le fibre nasali decussano proiettando ciascun emicampo visivo all'emisfero controlaterale -> tratti ottici -> corpi genicolati laterali del talamo -> radiazioni ottiche -> corteccia visiva del lobo occipitale (immagine ribaltata orizzontalmente e verticalmente); i movimenti di lettura/inseguimento sono saccadici sincroni."
+    ],
+    "terminologia": [
+      "cornea",
+      "sclera",
+      "uvea",
+      "cristallino",
+      "retina",
+      "fovea",
+      "chiasma ottico",
+      "movimenti saccadici"
+    ],
+    "correlati": [
+      "anat_sens_occhio_orbita_annessi",
+      "anat_nerv_diencefalo",
+      "anat_nerv_telencefalo_corteccia",
+      "anat_nerv_nervi_cranici"
+    ]
+  },
+  {
+    "id": "anat_sens_orecchio_esterno_medio",
+    "materia": "Anatomia",
+    "macro_area": "Organi di Senso",
+    "titolo": "Orecchio esterno e orecchio medio: timpano, ossicini e trasduzione meccanica",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "L'orecchio media udito ed equilibrio; orecchio medio e interno sono scavati nella rocca petrosa dell'osso temporale (osso pneumatico rivestito internamente da mucosa respiratoria).",
+      "Orecchio esterno: padiglione auricolare (impalcatura di cartilagine elastica con elice, antelice, trago, antitrago, conca e lobulo carnoso) e meato acustico esterno (decorso sigmoide, cartilagineo poi osseo, dotato di ghiandole ceruminose e tragi protettivi).",
+      "Membrana timpanica: separa orecchio esterno (rivestito da cute) e cavità timpanica (rivestita da mucosa respiratoria); vibra sotto l'onda di pressione acustica.",
+      "Orecchio medio (cavità timpanica, collegata alla rinofaringe dalla tuba di Eustachio): accoglie la catena degli ossicini — martello (aderente al timpano, regolato dal muscolo tensore del timpano), incudine (processo breve e lungo con processo lenticolare) e staffa (descritta da G. F. Ingrassia, regolata dal muscolo stapedio; la base poggia sulla finestra ovale trasformando l'energia meccanica in energia idraulica nella perilinfa)."
+    ],
+    "terminologia": [
+      "padiglione auricolare",
+      "meato acustico esterno",
+      "membrana timpanica",
+      "cavità timpanica",
+      "martello",
+      "incudine",
+      "staffa",
+      "finestra ovale",
+      "muscolo stapedio"
+    ],
+    "correlati": [
+      "anat_sens_orecchio_interno_coclea",
+      "anat_resp_faringe_anatomia_tonsille",
+      "anat_loc_neurocranio_occipitale_parietale_temporale",
+      "anat_ist_tessuto_cartilagineo"
+    ]
+  },
+  {
+    "id": "anat_sens_orecchio_interno_coclea",
+    "materia": "Anatomia",
+    "macro_area": "Organi di Senso",
+    "titolo": "Orecchio interno: labirinto, coclea, organo del Corti e vie uditive",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Orecchio interno (apparato vestibolo-cocleare nella rocca petrosa): costituito da un labirinto osseo esterno contenente perilinfa e da un labirinto membranoso interno contenente endolinfa.",
+      "Coclea (porzione anteriore a chiocciola, deputata all'udito): suddivisa in tre compartimenti o scale — scala vestibolare (superiore, perilinfa), scala timpanica (inferiore, perilinfa) e scala media o dotto cocleare (centrale, endolinfa).",
+      "Organo del Corti (nella scala media, sulla membrana basilare): ospita le cellule capellute (recettori cigliati) sormontate dalla membrana tettoria; il movimento idraulico generato dalla staffa fa oscillare le membrane piegando le ciglia in base alla frequenza sonora e generando potenziali d'azione.",
+      "Vie uditive: branca cocleare del nervo vestibolococleare (VIII) -> nuclei cocleari del tronco encefalico -> collicolo inferiore del mesencefalo -> corpo genicolato mediale del talamo -> corteccia uditiva del lobo temporale."
+    ],
+    "terminologia": [
+      "labirinto osseo",
+      "labirinto membranoso",
+      "perilinfa",
+      "endolinfa",
+      "coclea",
+      "scala media",
+      "organo del Corti",
+      "membrana tettoria",
+      "nuclei cocleari"
+    ],
+    "correlati": [
+      "anat_sens_orecchio_esterno_medio",
+      "anat_sens_apparato_vestibolare",
+      "anat_nerv_nervi_cranici",
+      "anat_nerv_diencefalo",
+      "anat_nerv_telencefalo_corteccia"
+    ]
+  },
+  {
+    "id": "anat_sens_apparato_vestibolare",
+    "materia": "Anatomia",
+    "macro_area": "Organi di Senso",
+    "titolo": "Apparato vestibolare: vestibolo, otoliti, canali semicircolari e vie vestibolari",
+    "fonte": "Appunti di studio — Anatomia",
+    "concetti_chiave": [
+      "Porzione postero-laterale dell'orecchio interno preposta all'equilibrio e alla percezione della posizione e dei movimenti del capo nello spazio; composta da vestibolo (utricolo e sacculo) e tre canali semicircolari.",
+      "Vestibolo (utricolo e sacculo): ospita cellule capellute sormontate da sostanza gelatinosa e cristalli minerali (otoliti o statoconi) che, spostandosi per gravità o accelerazione/decelerazione lineare, stimolano le ciglia.",
+      "Canali semicircolari (disposti quasi perpendicolarmente sui tre piani cartesiani): canale anteriore (flesso-estensione del capo), canale laterale (rotazione orizzontale) e canale posteriore (inclinazione laterale).",
+      "Vie vestibolari: branca vestibolare del nervo VIII -> cervelletto (integrazione con la propriocezione) e nuclei oculomotori (III, IV, VI) per i riflessi coordinati testa-occhi (riflesso vestibolo-oculare e orientamento verso stimoli sonori)."
+    ],
+    "terminologia": [
+      "apparato vestibolare",
+      "utricolo",
+      "sacculo",
+      "otoliti",
+      "canali semicircolari",
+      "branca vestibolare"
+    ],
+    "correlati": [
+      "anat_sens_orecchio_interno_coclea",
+      "anat_nerv_cervelletto",
+      "anat_nerv_nervi_cranici",
+      "anat_sens_occhio_orbita_annessi"
+    ]
+  }
+]

@@ -1,0 +1,1279 @@
+[
+  {
+    "id": "orl_anat_piramide_setto_fosse_nasali",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Anatomia e fisiologia rinosinusale",
+    "titolo": "Piramide nasale, setto nasale, fosse nasali, turbinati e meati",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "La piramide nasale è la struttura esterna visibile con funzione respiratoria ed estetica, formata da un'impalcatura ossea superiormente (ossa proprie del naso) e cartilaginea inferiormente.",
+      "Le principali cartilagini della piramide sono le cartilagini nasali laterali (o triangolari), le cartilagini alari maggiori e minori (che conformano l'ala del naso) e la cartilagine del setto, in rapporto con la spina nasale anteriore.",
+      "Il setto nasale funge da sostegno interno della piramide (come il palo centrale di una tenda) e separa le due cavità (fosse) nasali; anteriormente è formato dalla cartilagine quadrangolare, posteriormente dalla componente ossea costituita dalla lamina perpendicolare dell'etmoide (superiormente) e dal vomere (inferiormente).",
+      "Sulla parete laterale di ciascuna fossa nasale sporgono tre rilievi ossei rivestiti da mucosa, detti turbinati o cornetti (superiore, medio e inferiore), al di sotto dei quali si trovano i rispettivi meati (superiore, medio e inferiore), sedi di sbocco dei seni paranasali.",
+      "Anteriormente si riconoscono il vestibolo del naso e il limen nasi; posteriormente le due fosse nasali terminano a livello delle coane, oltre le quali la separazione del setto scompare e si accede allo spazio unico del rinofaringe."
+    ],
+    "terminologia": [
+      "Piramide nasale",
+      "Cartilagini nasali laterali (triangolari)",
+      "Cartilagini alari",
+      "Cartilagine quadrangolare",
+      "Lamina perpendicolare dell'etmoide",
+      "Vomere",
+      "Turbinati (cornetti)",
+      "Meati nasali",
+      "Coane"
+    ],
+    "correlati": [
+      "orl_anat_rinofaringe_tuba_eustachio",
+      "orl_anat_vascolarizzazione_nasale",
+      "orl_anat_seni_paranasali_sviluppo",
+      "orl_fis_funzioni_naso_ciclo_nasale",
+      "anat_resp_naso_cavita_nasali",
+      "anat_loc_splancnocranio_massiccio"
+    ]
+  },
+  {
+    "id": "orl_anat_rinofaringe_tuba_eustachio",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Anatomia e fisiologia rinosinusale",
+    "titolo": "Rinofaringe, tuba di Eustachio e tessuto linfoide faringeo",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il rinofaringe è uno spazio unico che comunica anteriormente con le fosse nasali tramite le coane e continua inferiormente con l'orofaringe; la parete posteriore poggia sul piano vertebrale, mentre la volta (tetto) corrisponde al pavimento del seno sfenoidale.",
+      "Il palato (duro e molle) funge da separazione anatomica tra i due comparti, costituendo il pavimento delle fosse nasali e il tetto della cavità orale.",
+      "Sulla parete laterale del rinofaringe si apre l'orifizio faringeo della tuba uditiva (o tuba di Eustachio), delimitato dal torus tubarius e affiancato dalle pliche salpingofaringea e salpingopalatina, sollevate dai muscoli salpingofaringeo e tensore del velo palatino.",
+      "La tuba di Eustachio collega il rinofaringe all'orecchio medio garantendo la ventilazione (equilibrio pressorio) e il drenaggio delle secrezioni mucose; presenta un tratto faringeo cartilagineo (modulabile dai muscoli durante la deglutizione, es. compensazione in aereo), un restringimento centrale (istmo) e un tratto timpanico osseo rigido fino all'orifizio timpanico (in rapporto con il promontorio).",
+      "Sulla volta rinofaringea risiede il tessuto linfoide delle adenoidi (tonsilla faringea), mentre più in basso nell'orofaringe si trovano le tonsille palatine, anch'esse tessuto linfatico associato alla mucosa."
+    ],
+    "terminologia": [
+      "Rinofaringe",
+      "Tuba di Eustachio (tuba uditiva)",
+      "Torus tubarius",
+      "Plica salpingofaringea",
+      "Plica salpingopalatina",
+      "Muscolo tensore del velo palatino",
+      "Istmo tubarico",
+      "Adenoidi (tonsilla faringea)"
+    ],
+    "correlati": [
+      "orl_anat_piramide_setto_fosse_nasali",
+      "anat_resp_faringe_anatomia_tonsille",
+      "aud_fis_orecchio_medio",
+      "deg_anat_incrocio_aerodigestivo_apparato"
+    ]
+  },
+  {
+    "id": "orl_anat_vascolarizzazione_nasale",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Anatomia e fisiologia rinosinusale",
+    "titolo": "Vascolarizzazione nasale e area di Kiesselbach",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il distretto nasale possiede una vascolarizzazione estremamente ricca garantita da due sistemi arteriosi principali, la carotide esterna e la carotide interna, che si anastomizzano ampiamente tra loro spiegando l'elevata frequenza di epistassi.",
+      "Dal sistema della carotide esterna originano l'arteria mascellare (interna) — che fornisce l'arteria sfenopalatina e l'arteria palatina discendente — e l'arteria facciale, che tramite l'arteria labiale superiore contribuisce all'arteria del sottosetto.",
+      "L'arteria sfenopalatina rappresenta il vaso principale del distretto nasale, fornendo circa l'80–90% dell'apporto ematico (definita il 'rubinetto principale' del naso) e costituendo il target chiave nel trattamento chirurgico delle epistassi gravi.",
+      "Dal sistema della carotide interna origina l'arteria oftalmica (vaso che irrora anche nervo ottico e retina, la cui lesione può causare cecità), che invia al naso lungo il tetto etmoidale le arterie etmoidali anteriore e posteriore.",
+      "Nella porzione anteriore del setto nasale, a ridosso dell'ingresso delle fosse nasali, le anastomosi tra i due sistemi formano il plesso di Kiesselbach (o Locus Valsalvae), zona di particolare vulnerabilità emorragica e sede frequente di varici settali."
+    ],
+    "terminologia": [
+      "Arteria sfenopalatina",
+      "Arteria mascellare interna",
+      "Arteria oftalmica",
+      "Arterie etmoidali anteriore e posteriore",
+      "Area di Kiesselbach (Locus Valsalvae)",
+      "Anastomosi arteriosa"
+    ],
+    "valori_soglia": [
+      "Apporto ematico nasale dell'arteria sfenopalatina: 80–90% del totale"
+    ],
+    "correlati": [
+      "orl_anat_piramide_setto_fosse_nasali",
+      "anat_resp_naso_cavita_nasali"
+    ]
+  },
+  {
+    "id": "orl_anat_seni_paranasali_sviluppo",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Anatomia e fisiologia rinosinusale",
+    "titolo": "Seni paranasali: anatomia, complesso osteomeatale e pneumatizzazione",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "I seni paranasali sono quattro gruppi di cavità aeree comunicanti con le fosse nasali: seni mascellari, seni frontali, labirinto etmoidale (cellule etmoidali) e seni sfenoidali.",
+      "Il seno mascellare è situato sotto l'orbita e sopra l'arcata dentaria superiore (rapporto anatomico che spiega le sinusiti mascellari di origine odontogena); i seni frontali sono localizzati nella fronte; i seni sfenoidali sono scavati nell'osso sfenoide e il loro pavimento forma la volta del rinofaringe.",
+      "Il labirinto etmoidale è un complesso di lamelle ossee al centro del massiccio facciale che partecipa sia al setto nasale (lamina perpendicolare) sia alla parete mediale dell'orbita tramite una sottile e delicata lamella detta lamina papiracea.",
+      "I seni paranasali sono rivestiti da mucosa secernente muco e necessitano di ventilazione e drenaggio; seno frontale, etmoide e seno mascellare drenano nel meato medio (sotto il turbinato medio) attraverso il complesso osteomeatale.",
+      "La pneumatizzazione (riempimento aereo) segue tappe di sviluppo differenti: l'etmoide è già presente e abbastanza sviluppato alla nascita; il seno mascellare è presente e si espande nei primi anni in rapporto all'eruzione dentaria; i seni sfenoidali sono visibilmente pneumatizzati entro il 3° anno; i seni frontali non sono di solito aerati fino al 6° anno e continuano ad accrescersi fino all'età adulta."
+    ],
+    "terminologia": [
+      "Seni paranasali",
+      "Labirinto etmoidale",
+      "Lamina papiracea",
+      "Complesso osteomeatale",
+      "Pneumatizzazione",
+      "Seno mascellare",
+      "Seno sfenoidale",
+      "Seno frontale"
+    ],
+    "valori_soglia": [
+      "Etmoide: presente e abbastanza sviluppato già alla nascita",
+      "Seni sfenoidali: pneumatizzazione visibile entro il 3° anno di vita",
+      "Seni frontali: aerazione generalmente a partire dal 6° anno di vita"
+    ],
+    "correlati": [
+      "orl_anat_piramide_setto_fosse_nasali",
+      "orl_anat_rinofaringe_tuba_eustachio",
+      "anat_resp_naso_cavita_nasali",
+      "anat_loc_neurocranio_frontale_etmoide_sfenoide"
+    ]
+  },
+  {
+    "id": "orl_fis_funzioni_naso_ciclo_nasale",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Anatomia e fisiologia rinosinusale",
+    "titolo": "Fisiologia nasale: condizionamento dell'aria, ciclo nasale e olfatto",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il naso svolge funzioni respiratoria (filtrazione, riscaldamento, umidificazione), difensiva (epitelio cilindrico con ciglia vibratili e ghiandole sierose/mucose) e olfattiva; la funzione di risonanza vocale dei seni paranasali è tradizionalmente riportata nei manuali, ma sperimentalmente la chiusura dei seni non modifica il timbro vocale.",
+      "La rete vascolare e le ghiandole sierose producono circa 500 ml di acqua al giorno per umidificare e riscaldare l'aria (un'aria troppo fredda irrita i polmoni, come osservato nei tracheostomizzati).",
+      "In fase inspiratoria i turbinati creano vortici che rallentano l'aria per ripulirla e condizionarla; è invece durante la fase espiratoria che l'aria entra nei seni paranasali.",
+      "Il ciclo nasale è l'alternanza fisiologica (ogni 1–5 ore), regolata dal sistema nervoso centrale tramite innervazione simpatica e parasimpatica, di vasodilatazione/congestione in una narice (che produce muco, si deterge e riposa) e vasocostrizione/pervietà nell'altra; è impercettibile nel soggetto sano, mentre nel raffreddore virale viene perso causando ostruzione e disagio.",
+      "La percezione olfattiva avviene nella fessura olfattoria (sopra il turbinato superiore, al limite con la base cranica) tramite rami del nervo olfattivo; olfatto e gusto agiscono in sinergia (i nervi gustativi linguali rilevano i sapori base come dolce, salato e amaro, mentre l'olfatto definisce il sapore specifico dell'alimento)."
+    ],
+    "terminologia": [
+      "Epitelio cilindrico ciliato",
+      "Ciclo nasale",
+      "Fessura olfattoria",
+      "Nervo olfattivo",
+      "Sinergia olfatto-gusto"
+    ],
+    "valori_soglia": [
+      "Produzione idrica nasale per umidificazione: ~500 ml/die",
+      "Durata del ciclo nasale: alternanza ogni 1–5 ore"
+    ],
+    "correlati": [
+      "orl_anat_piramide_setto_fosse_nasali",
+      "orl_anat_vascolarizzazione_nasale",
+      "orl_anat_seni_paranasali_sviluppo",
+      "anat_resp_mucose_olfattiva"
+    ]
+  },
+  {
+    "id": "orl_pat_epistassi_epidemiologia_eziologia",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Epistassi: epidemiologia, sede ed eziologia locale e sistemica",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'epistassi (emorragia nasale) è tra le urgenze ORL più frequenti: interessa il 5–10% della popolazione e circa il 10% dei casi richiede ricovero ospedaliero; l'incidenza aumenta con l'età, è maggiore negli uomini (maggiore patologia cardiovascolare) e presenta picchi in inverno (secchezza e fessurazioni mucose da freddo) e in estate (vasodilatazione da caldo).",
+      "In base alla sede si distingue in epistassi anteriore (sangue dalle narici, entità limitata, nel 90% dei casi originata dall'area di Kiesselbach, comprimibile dall'esterno) ed epistassi posteriore (sangue che scende in gola, grave entità, non comprimibile manualmente, spesso legata all'arteria sfenopalatina, crisi ipertensive, traumi con fratture della base cranica o neoplasie).",
+      "Le cause locali includono varici dell'area di Kiesselbach (frequenti nella prima infanzia per fattori ormonali e manipolazione), emangioma del setto, riniti acute e croniche, traumi nasali, corpi estranei (massima urgenza per batterie a bottone, che provocano lesioni caustiche per corrente tra polo positivo e negativo) e neoplasie.",
+      "Un'epistassi monolaterale o il riscontro di una neoformazione monolaterale rappresentano un campanello d'allarme per tumori maligni rinosinusali o rinofaringei fino a prova contraria.",
+      "L'angiofibroma giovanile della pubertà maschile è una neoformazione benigna rara ma riccamente vascolarizzata (asse dell'arteria mascellare interna) tipica dei giovani maschi, causa di epistassi posteriori; nel sospetto clinico-radiologico non va mai bioptizzato ma sottoposto ad angiografia con embolizzazione pre-operatoria.",
+      "Le cause sistemiche comprendono ipertensione arteriosa, cardiopatie, farmaci anticoagulanti, emopatie/coagulopatie (linfomi, leucemie), diabete mellito (danno del microcircolo), malattie epatobiliari (deficit sintesi fattori vitamina K-dipendenti), malattie renali (ipertensione e iperazotemia), disfunzioni endocrine (gravidanza, mestruazioni), infezioni virali/batteriche e aneurismi arteriosi (es. sfenopalatina).",
+      "La malattia di Rendu-Osler (teleangectasia emorragica congenita) è una patologia rara caratterizzata da teleangectasie diffuse con parete endoteliale debole (naso, bocca, talvolta polmoni ed encefalo); provoca sanguinamenti gravi con rapida anemizzazione e non risponde in modo risolutivo a cauterizzazioni o embolizzazioni."
+    ],
+    "terminologia": [
+      "Epistassi anteriore",
+      "Epistassi posteriore",
+      "Varici del setto",
+      "Emangioma del setto",
+      "Angiofibroma giovanile",
+      "Malattia di Rendu-Osler (teleangectasia emorragica congenita)",
+      "Lesione caustica da batteria"
+    ],
+    "valori_soglia": [
+      "Prevalenza dell'epistassi nella popolazione: 5–10%",
+      "Casi di epistassi che richiedono ricovero ospedaliero: ~10%",
+      "Epistassi anteriori originate nell'area di Kiesselbach: 90% dei casi"
+    ],
+    "correlati": [
+      "orl_anat_vascolarizzazione_nasale",
+      "orl_anat_rinofaringe_tuba_eustachio"
+    ]
+  },
+  {
+    "id": "orl_diag_epistassi_iter_diagnostico",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Epistassi: anamnesi, endoscopia nasale e iter diagnostico",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'anamnesi è fondamentale (anche a sanguinamento fermo) per definire sede e direzione del sangue (dalle narici = anteriore; verso la bocca/gola = posteriore), lateralità (monolaterale vs bilaterale), durata e frequenza degli episodi, fattori scatenanti (caldo/freddo), allergie/riniti, comorbidità (ipertensione, cardiopatie, diabete) e terapia farmacologica (anticoagulanti).",
+      "La rinoscopia anteriore tradizionale è oggi considerata obsoleta; il gold standard diagnostico è l'endoscopia nasale con fibre ottiche collegate a colonna video, che consente l'esplorazione dettagliata di setto, turbinati, coane, rinofaringe, volta adenoidea e orifizio tubarico.",
+      "Durante un sanguinamento attivo copioso l'endoscopia non è eseguibile perché il sangue impedisce la visione e sporca l'ottica: in acuto si procede prima al tamponamento e si rivaluta endoscopicamente alla rimozione.",
+      "L'iter diagnostico va completato con misurazione della pressione arteriosa, esami ematici (emocromo/emoglobina per valutare anemizzazione e assetto coagulativo), TC del massiccio facciale nel sospetto di neoplasia e valutazione internistica per cause sistemiche complesse."
+    ],
+    "terminologia": [
+      "Endoscopia nasale a fibre ottiche",
+      "Rinoscopia anteriore",
+      "TC del massiccio facciale",
+      "Assetto coagulativo"
+    ],
+    "esami_e_reperti": [
+      "Endoscopia nasale: visualizzazione ingrandita di varici settali, sanguinamento arterioso zampillante dall'area di Kiesselbach, emangiomi del setto, neoformazioni monolaterali o rinofaringe libero",
+      "Esami ematici: dosaggio emoglobina (valutazione anemizzazione) e studio della coagulazione",
+      "TC massiccio facciale: indicata nel sospetto di neoplasia rinosinusale o rinofaringea",
+      "Rilevazione pressione arteriosa: valutazione di crisi ipertensive misconosciute"
+    ],
+    "correlati": [
+      "orl_pat_epistassi_epidemiologia_eziologia"
+    ]
+  },
+  {
+    "id": "orl_ter_epistassi_gestione_trattamento",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Epistassi: primo soccorso, tamponamento e gestione invasiva",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Primo soccorso: tranquillizzare il paziente (l'agitazione aumenta la pressione arteriosa), posizionarlo seduto con capo chinato in avanti e bocca aperta, ed esercitare compressione digitale delle ali del naso tra pollice e indice per alcuni minuti.",
+      "La testa non va mai piegata indietro (falso mito): il sangue ingerito ha un forte potere emetico nello stomaco, può indurre vomito e riattivare il sanguinamento.",
+      "Se il vaso sanguinante è visibile, si esegue cauterizzazione: chimica (nitrato d'argento o acido tricloroacetico su cotonoidi; più delicata, indicata nei bambini e per sanguinamenti venosi modesti) oppure elettrica (più efficace, indicata per sanguinamenti arteriosi negli adulti).",
+      "Quando compressione e cauterizzazione non bastano o la sede non è visibile, si esegue tamponamento anteriore con spugne espansibili (es. Merocel) dotate di filo guida esterno, lasciate in sede per circa 3 giorni con copertura antibiotica per prevenire infezioni da corpo estraneo e ristagno.",
+      "Nelle epistassi posteriori refrattarie al tampone anteriore si impiegano tamponi posteriori a doppio palloncino (ispirati al catetere di Foley), gonfiati con siringa d'acqua (palloncino anteriore fino a 30 cc, posteriore fino a 10 cc) e mantenuti per 3–5 giorni con possibilità di sgonfiaggio graduale.",
+      "Il paziente con tamponamento nasale (specie posteriore) richiede ospedalizzazione e monitoraggio per il rischio di ipercapnia (aumento CO₂) e ipossia: servono idratazione, dieta liquida, monitoraggio parametri vitali, emogasanalisi e controllo della coagulazione (e trasfusione in caso di grave anemizzazione).",
+      "In caso di fallimento dei tamponamenti si procede a legatura/coagulazione endoscopica dell'arteria sfenopalatina (o dell'arteria mascellare interna); come ultima risorsa (o in fase pre-operatoria per l'angiofibroma giovanile) interviene il radiologo interventista con angiografia ed embolizzazione endovascolare (spesso non risolutiva nella malattia di Rendu-Osler)."
+    ],
+    "terminologia": [
+      "Cauterizzazione chimica",
+      "Cauterizzazione elettrica",
+      "Tamponamento nasale anteriore (Merocel)",
+      "Tamponamento nasale posteriore a palloncino",
+      "Legatura dell'arteria sfenopalatina",
+      "Angiografia con embolizzazione endovascolare",
+      "Ipercapnia"
+    ],
+    "valori_soglia": [
+      "Permanenza tamponamento anteriore (Merocel): ~3 giorni con copertura antibiotica",
+      "Volume gonfiaggio tampone posteriore a doppio palloncino: palloncino anteriore fino a 30 cc d'acqua, palloncino posteriore fino a 10 cc d'acqua",
+      "Permanenza tamponamento posteriore a palloncino: 3–5 giorni"
+    ],
+    "correlati": [
+      "orl_anat_vascolarizzazione_nasale",
+      "orl_pat_epistassi_epidemiologia_eziologia",
+      "orl_diag_epistassi_iter_diagnostico"
+    ]
+  },
+  {
+    "id": "orl_pat_rinosinusite_definizione_classificazione",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Rinosinusite: definizione, criteri diagnostici e classificazione temporale",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "La rinosinusite è un processo infiammatorio che coinvolge sia la mucosa nasale sia uno o più seni paranasali (anche contemporaneamente).",
+      "La diagnosi clinica richiede almeno due sintomi principali tra: ostruzione/congestione nasale o rinorrea (anteriore o retronasale), iposmia/anosmia (riduzione o perdita dell'olfatto), dolore o senso di pressione facciale.",
+      "I sintomi (che possono sovrapporsi a quelli della rinite) devono essere associati a segni oggettivi endoscopici che documentino il coinvolgimento sinusale (polipi nasali, edema o ostruzione del meato medio, secrezioni abbondanti nei meati).",
+      "La classificazione temporale utilizza il cut-off di 12 settimane (~3 mesi): la rinosinusite acuta si risolve completamente entro 12 settimane; la rinosinusite cronica persiste oltre le 12 settimane senza remissione completa."
+    ],
+    "terminologia": [
+      "Rinosinusite acuta",
+      "Rinosinusite cronica",
+      "Rinorrea anteriore",
+      "Post-nasal drip (scolo retronasale)",
+      "Iposmia",
+      "Anosmia"
+    ],
+    "valori_soglia": [
+      "Criterio diagnostico clinico: ≥2 sintomi principali associati a segni oggettivi endoscopici",
+      "Cut-off temporale acuta vs cronica: 12 settimane (~3 mesi)"
+    ],
+    "correlati": [
+      "orl_anat_seni_paranasali_sviluppo",
+      "orl_anat_piramide_setto_fosse_nasali"
+    ]
+  },
+  {
+    "id": "orl_pat_rinosinusite_acuta_eziologia_clinica",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Rinosinusite acuta: eziologia, vie di accesso, anatomia patologica e rinolalia",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Circa l'80% delle rinosinusiti acute ha origine virale (soprattutto rhinovirus) e si risolve spontaneamente in 7–10 giorni; le forme batteriche (principalmente Streptococcus pneumoniae e Haemophilus influenzae) derivano più spesso da sovrainfezione di una forma virale per stasi mucosa, segnalata dal viraggio delle secrezioni da trasparenti a giallo-verdi.",
+      "Le vie di accesso dei patogeni ai seni sono: rinogena (via aerea superiore, favorita da allergie), odontogena (risalita da infezioni dentarie al seno mascellare), traumatica (fratture del massiccio facciale con emoseno che funge da terreno di coltura) e barotraumatica (variazioni pressorie in volo, specie in atterraggio per pressione negativa intranasale; in caso di raffreddore utili spray nasali, inutili i tappi auricolari e da evitare Valsalva forzata).",
+      "La rinosinusite odontogena si presenta tipicamente con cefalea gravativa mascellare, rinorrea purulenta, cacosmia (percezione oggettiva di cattivo odore) e, più raramente, febbre (campanello d'allarme per estensione profonda dell'infezione).",
+      "Classificazione anatomopatologica per gravità crescente: catarrale (muco denso trasparente, sintomi sfumati come cefalea), mucopurulenta/purulenta (infezione batterica, secrezioni giallo-verdi, febbre, dolore facciale, ostruzione, cacosmia, rinolalia chiusa), ulcero-necrotica (estensione oltre l'epitelio all'osso) e sinusite osteomielitica (necrosi e lisi ossea).",
+      "La rinolalia è l'alterazione fonatoria da alterato flusso aereo nasale: può essere chiusa (anteriore da raffreddore/poliposi; posteriore da ipertrofia adenoidea rinofaringea) oppure aperta (eccessiva apertura rinofaringea con fuga d'aria nasale, es. transitoria post-adenoidectomia per mancato adattamento del palato molle o da deficit neurologici del velopendulo)."
+    ],
+    "terminologia": [
+      "Emoseno",
+      "Rinosinusite odontogena",
+      "Cacosmia",
+      "Rinosinusite catarrale",
+      "Rinosinusite ulcero-necrotica",
+      "Sinusite osteomielitica",
+      "Rinolalia chiusa",
+      "Rinolalia aperta"
+    ],
+    "valori_soglia": [
+      "Quota di rinosinusiti acute di origine virale: ~80%",
+      "Risoluzione spontanea della rinosinusite virale: 7–10 giorni"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_definizione_classificazione",
+      "orl_anat_rinofaringe_tuba_eustachio",
+      "aud_pat_ome_quadro_clinico_fonologico"
+    ]
+  },
+  {
+    "id": "orl_ter_rinosinusite_acuta",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Rinosinusite acuta: trattamento medico e sintomatico",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'antibioticoterapia non è indicata nelle forme virali (~80% dei casi), ma va riservata esclusivamente alle forme batteriche per accelerare la risoluzione e prevenire complicanze.",
+      "I decongestionanti nasali topici riducono l'edema mucoso e favoriscono il drenaggio dei seni (utili specie nelle forme batteriche), ma devono essere limitati a 2–4 giorni per evitare l'insorgenza di rinite medicamentosa.",
+      "I FANS (es. aspirina, ibuprofene) svolgono un ruolo sintomatico su dolore, infiammazione e febbre; i mucolitici fluidificano le secrezioni prevenendo ristagno e sovrainfezioni batteriche.",
+      "Gli antistaminici non risolvono l'infezione virale o batterica, ma possono supportare i pazienti allergici nel limitare le sovrainfezioni stagionali."
+    ],
+    "terminologia": [
+      "Rinite medicamentosa",
+      "Decongestionanti nasali",
+      "Mucolitici"
+    ],
+    "valori_soglia": [
+      "Durata massima consigliata dei decongestionanti nasali topici: 2–4 giorni"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_acuta_eziologia_clinica"
+    ]
+  },
+  {
+    "id": "orl_pat_rinosinusite_cronica_fisiopatologia_clinica",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Rinosinusite cronica: fisiopatologia, classificazione topografica e quadro clinico",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "La rinosinusite cronica (>12 settimane) si suddivide in forme non polipoidi (CRSsNP) e forme polipoidi (CRSwNP, più severe e complesse); l'etmoide è quasi sempre coinvolto, dando luogo a quadri combinati (etmoido-mascellare, etmoido-frontale, etmoido-sfenoidale, etmoido-fronto-mascellare) fino alla pansinusopatia cronica.",
+      "Fisiopatologia: l'ostruzione degli osti sinusali provoca ristagno mucoso, ridotta ventilazione, calo della pO₂ e alterazione del pH locale; ciò paralizza la clearance mucociliare innescando un circolo vizioso di infiammazione cronica.",
+      "Fattori predisponenti: rinite allergica, asma bronchiale (manifestazioni diverse di un'unica infiammazione respiratoria), sensibilità all'aspirina/FANS, familiarità genetica, immunodeficienze (deficit anticorpali o linfocitari) e forme atipiche/tardive di fibrosi cistica.",
+      "Sintomi cardinali: ostruzione respiratoria nasale (da congestione vascolare e/o polipi), rinorrea (mucosa, purulenta, mucopurulenta o acquosa; anteriore o post-nasal drip causa di tosse persistente e fenomeni asmatici), iposmia/anosmia (meccanica da ostruzione o neurologica post-virale/cronica, con recupero post-chirurgico non garantito se il danno nervoso è consolidato).",
+      "La cefalea rinosinusitica è tipicamente gravativa e localizzata in base al seno: sottorbitaria con irradiazione dentaria (mascellare), radice del naso (etmoide), fronte centrale (frontale), occipitale o al vertice del capo (sfenoide); va distinta dall'emicrania (lancinante, spesso temporale, con fotofobia e nausea). Sintomi minori includono otalgia, alitosi, odontalgia, tosse, affaticamento e febbre nelle riacutizzazioni."
+    ],
+    "terminologia": [
+      "CRSwNP (rinosinusite cronica con poliposi)",
+      "CRSsNP (rinosinusite cronica senza poliposi)",
+      "Pansinusopatia cronica",
+      "Clearance mucociliare",
+      "Cefalea rinosinusitica"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_definizione_classificazione",
+      "orl_fis_funzioni_naso_ciclo_nasale",
+      "orl_anat_seni_paranasali_sviluppo"
+    ]
+  },
+  {
+    "id": "orl_pat_poliposi_nasale_varianti",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Poliposi nasale, sindrome di Woakes e polipo antro-coanale",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il polipo nasale è un'estroflessione edematosa della mucosa cronicamente infiammata attraverso gli osti sinusali; appare come massa multipla, liscia, traslucida e scarsamente vascolarizzata (non sanguina facilmente, elemento rassicurante rispetto alle neoplasie maligne, sospettabili invece in caso di lesioni unilaterali, carnose, irregolari o sanguinanti).",
+      "Le cause includono infezioni ricorrenti, allergie, disfunzioni vasomotorie non allergiche (con eosinofili e mastociti), fattori anatomici ostruttivi e difetti genetici della clearance mucociliare come la fibrosi cistica (alterazione canali epiteliali con muco denso) e la sindrome di Kartagener (discinesia ciliare con possibile situs inversus/dextrocardia).",
+      "La poliposi ha elevata tendenza alla recidiva anche dopo chirurgia se persistono i fattori predisponenti; nei casi severi e trascurati l'espansione dei polipi deforma e allarga le ossa nasali determinando la sindrome di Woakes.",
+      "Il polipo antro-coanale è un'entità benigna distinta: è singolo e monolaterale, origina dal seno mascellare e cresce posteriormente attraverso la coana fino al rinofaringe causando grave ostruzione respiratoria; non risponde alla terapia medica e richiede asportazione chirurgica."
+    ],
+    "terminologia": [
+      "Polipo nasale",
+      "Fibrosi cistica",
+      "Sindrome di Kartagener",
+      "Sindrome di Woakes",
+      "Polipo antro-coanale"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_cronica_fisiopatologia_clinica",
+      "orl_anat_piramide_setto_fosse_nasali"
+    ]
+  },
+  {
+    "id": "orl_diag_rinosinusite_endoscopia_imaging",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Diagnostica della rinosinusite cronica: rinofibroscopia, TC, RM e varianti anatomiche",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "La rinoscopia anteriore con speculum offre solo una visione parziale; l'esame obiettivo di riferimento è la rinofibroscopia flessibile transnasale (di norma senza anestesia, consigliato digiuno nei soggetti con riflesso emetico), che esplora fosse nasali, rinofaringe, orofaringe e laringe, evidenziando ipertrofia dei turbinati, deviazioni/speroni settali, polipi e pus nel meato medio o in sede sfenoidale.",
+      "La radiografia (RX) standard del massiccio facciale è sconsigliata perché bidimensionale, poco definita e fonte di radiazioni inutili.",
+      "La TC del massiccio facciale (proiezioni coronale, sagittale e assiale, di norma senza mezzo di contrasto; con MdC solo per sospetti tumori o infiltrazioni) è il gold standard radiologico: definisce estensione della malattia e fornisce una 'mappa anatomica personalizzata' pre-operatoria per evitare lesioni di orbita ed encefalo.",
+      "La TC identifica varianti anatomiche predisponenti o a rischio chirurgico: turbinato medio bolloso (espansione pneumatica a palloncino che può ostruire l'ostio mascellare), turbinato paradosso (curvatura invertita) e rapporti critici tra cellule etmoidali/seno sfenoidale e nervo ottico (possibile deiscenza del canale).",
+      "La risonanza magnetica (RM) è un esame complementare dedicato ai tessuti molli (sospette neoplasie, estensione endocranica/orbitaria, fistola rinoliquorale, encefalocele nasale congenito o post-chirurgico da non confondere con un polipo), ma presenta limiti legati a costi, tempi, claustrofobia e protesi metalliche."
+    ],
+    "terminologia": [
+      "Rinofibroscopia",
+      "Turbinato medio bolloso",
+      "Turbinato paradosso",
+      "Fistola rinoliquorale",
+      "Encefalocele nasale"
+    ],
+    "esami_e_reperti": [
+      "Rinofibroscopia: visualizzazione di edema mucoso, polipi traslucidi, deviazione settale con sperone, ipertrofia dei turbinati inferiori, secrezioni purulente nel meato medio o dal seno sfenoidale",
+      "TC massiccio facciale (senza MdC): gold standard per anatomia ossea, polipi, ispessimenti mucosi, erosioni, turbinato bolloso/paradosso e integrità del canale ottico",
+      "RM massiccio facciale: caratterizzazione di tessuti molli, masse sospette/ipervascolarizzate, encefalocele e fistola rinoliquorale"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_cronica_fisiopatologia_clinica",
+      "orl_pat_poliposi_nasale_varianti",
+      "orl_diag_epistassi_iter_diagnostico"
+    ]
+  },
+  {
+    "id": "orl_ter_rinosinusite_cronica_fess_biologici",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Terapia della rinosinusite cronica: terapia medica, FESS e anticorpi monoclonali",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'approccio terapeutico è progressivo: nelle forme lievi si utilizzano lavaggi con soluzione salina e corticosteroidi topici; nelle forme moderate-gravi si associano corticosteroidi sistemici (efficaci ma non utilizzabili a lungo termine per effetti collaterali quali cataratta, aumento ponderale, osteoporosi e alterazioni metaboliche).",
+      "In caso di fallimento della terapia medica si ricorre alla FESS (Functional Endoscopic Sinus Surgery), chirurgia endoscopica mininvasiva endonasale finalizzata a rimuovere i polipi e ripristinare ventilazione e drenaggio fisiologico dei seni.",
+      "Nei pazienti con poliposi nasale severa, asma eosinofilico associato e resistenza alle terapie convenzionali sono indicati i farmaci biologici (anticorpi monoclonali) mirati contro la cascata infiammatoria di tipo 2 (citochine IL-4, IL-5, IL-13 e IgE).",
+      "Principali biologici impiegati: dupilumab (anti-IL-4/IL-13), omalizumab (anti-IgE) e mepolizumab (anti-IL-5); evitano gli effetti collaterali del cortisone e i reinterventi chirurgici multipli, ma hanno costi elevati a carico del SSN e richiedono previa valutazione di cortisone e indicazione chirurgica."
+    ],
+    "terminologia": [
+      "FESS (Functional Endoscopic Sinus Surgery)",
+      "Infiammazione di tipo 2",
+      "Dupilumab",
+      "Omalizumab",
+      "Mepolizumab"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_cronica_fisiopatologia_clinica",
+      "orl_pat_poliposi_nasale_varianti",
+      "orl_diag_rinosinusite_endoscopia_imaging"
+    ]
+  },
+  {
+    "id": "orl_pat_sinusiti_micotiche_non_invasive",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Sinusiti micotiche non invasive: micetoma (fungus ball) e sinusite micotica allergica (AFS)",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Le sinusiti micotiche si dividono in non invasive (confinate alla cavità sinusale, senza penetrazione fungina nella mucosa né nei vasi) e invasive (aggressive, con distruzione tessutale).",
+      "Il micetoma (o fungus ball) è un agglomerato compatto di ife fungine (tipicamente Aspergillus) in soggetti immunocompetenti, localizzato soprattutto nel seno mascellare (spesso di origine odontogena dopo ripetute terapie antibiotiche che alterano l'equilibrio batteri-funghi) o nel seno sfenoidale (origine aerogena); fattori predisponenti includono pregressa chirurgia sinusale, fistola oro-antrale e chemioterapia.",
+      "Il trattamento del micetoma è esclusivamente chirurgico (rimozione endoscopica completa del materiale micotico) con prognosi buona; gli antifungini sistemici sono inutili perché non raggiungono la cavità sinusale in assenza di invasione mucosa.",
+      "La sinusite micotica allergica (AFS, 5–10% delle sinusiti croniche) colpisce giovani atopici immunocompetenti (spesso in ambienti umidi/con muffe) con reazione IgE-mediata verso funghi ambientali (es. Bipolaris, Curvularia), associata ad asma, poliposi nasale e 'mucina allergica' (muco denso giallastro ricco di eosinofili e IgE).",
+      "I 5 criteri diagnostici dell'AFS sono: mucina allergica eosinofila; positività istologica/colturale per funghi nel muco senza invasione mucosa; test allergici positivi (Prick test/RAST/PRIST); TC suggestiva con aree di elevata attenuazione (metalli pesanti e sali di calcio); poliposi nasale associata.",
+      "La terapia dell'AFS prevede rimozione chirurgica endoscopica della mucina e ripristino del drenaggio, corticosteroidi topici e orali ed eventuale immunoterapia specifica (a carico del paziente, pluriennale); non sono indicati antifungini sistemici. La prognosi è buona ma con rischio di recidive."
+    ],
+    "terminologia": [
+      "Micetoma (fungus ball)",
+      "Aspergillus",
+      "Sinusite micotica allergica (AFS)",
+      "Mucina allergica",
+      "Fistola oro-antrale"
+    ],
+    "esami_e_reperti": [
+      "Endoscopia (micetoma): massa compatta biancastra filamentosa senza necrosi della mucosa circostante",
+      "Endoscopia (AFS): mucina allergica giallastra densa associata a poliposi",
+      "TC (AFS): opacamento sinusale con aree di elevata attenuazione eterogenea (sali di calcio e metalli pesanti)",
+      "Test allergologici (AFS): Prick test, RAST e PRIST positivi per funghi"
+    ],
+    "valori_soglia": [
+      "Quota di sinusiti croniche rappresentata dalla sinusite micotica allergica (AFS): 5–10%"
+    ],
+    "correlati": [
+      "orl_pat_rinosinusite_cronica_fisiopatologia_clinica",
+      "orl_pat_rinosinusite_acuta_eziologia_clinica",
+      "orl_diag_rinosinusite_endoscopia_imaging"
+    ]
+  },
+  {
+    "id": "orl_pat_sinusiti_micotiche_invasive",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Sinusiti micotiche invasive: acuta fulminante, cronica e granulomatosa",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Classificazione delle forme invasive: sono caratterizzate dalla penetrazione attiva delle ife fungine (soprattutto Aspergillus, Mucor, Rhizopus) nella mucosa, nei vasi e nell'osso; si distinguono in sinusite micotica acuta invasiva (fulminante), cronica invasiva e invasiva granulomatosa.",
+      "Sinusite micotica acuta invasiva (fulminante): colpisce pazienti gravemente immunocompromessi (trapiantati in terapia immunosoppressiva, malattie ematologiche/leucemie, diabetici scompensati con chetoacidosi, AIDS) e ha decorso fulminante (giorni/poche settimane) e spesso fatale per invasione vascolare trombotica e necrosi tessutale; i sintomi iniziali sono paradossalmente scarsi (dolenzia lieve, febbre intermittente) per deficit della risposta infiammatoria.",
+      "All'endoscopia la forma acuta invasiva mostra mucosa pallida, ischemica e avascolare che non sanguina al contatto, con filamenti biancastri simili a cotone; TC e RM documentano necrosi ed estensione verso orbita ed encefalo.",
+      "Trattamento d'urgenza della forma acuta invasiva: debridement chirurgico endoscopico immediato fino a tessuto sano (indispensabile perché i farmaci non penetrano nel tessuto necrotico), antimicotici sistemici (es. amfotericina B), ossigenoterapia iperbarica (contrasta l'anaerobiosi) e tentativo di correzione dell'immunodeficienza; la prognosi resta infausta.",
+      "Sinusite micotica invasiva cronica: colpisce pazienti con immunocompromissione lieve-moderata o diabete mellito (Aspergillus, Mucor, Rhizopus), evolve in settimane o mesi provocando necrosi tessutale con invasione vascolare ed estensione ossea/orbitaria, ma può precipitare in una forma acuta; si tratta con debridement chirurgico endoscopico e antimicotici sistemici endovenosi (prognosi severa, sopravvivenza ~30%).",
+      "Sinusite micotica invasiva granulomatosa: sostenuta tipicamente da Aspergillus flavus, può colpire anche soggetti immunocompetenti; la risposta immunitaria macrofagica forma un granuloma non caseoso (con cellule giganti multinucleate) che contiene l'infezione limitando l'invasione vascolare, garantendo decorso cronico indolente e prognosi discreta/buona dopo chirurgia endoscopica e antimicotici sistemici."
+    ],
+    "terminologia": [
+      "Sinusite micotica invasiva acuta",
+      "Sinusite micotica invasiva cronica",
+      "Sinusite micotica invasiva granulomatosa",
+      "Mucor",
+      "Rhizopus",
+      "Debridement chirurgico",
+      "Amfotericina B",
+      "Ossigenoterapia iperbarica",
+      "Granuloma non caseoso"
+    ],
+    "esami_e_reperti": [
+      "Endoscopia (invasiva acuta): mucosa nasale pallida, avascolare, ischemica che non sanguina al contatto con strumenti/aspiratore; filamenti biancastri simili a cotone",
+      "TC e RM (invasiva acuta): opacamenti diffusi e tessuto infiammatorio-necrotico esteso verso base cranica ed encefalo"
+    ],
+    "valori_soglia": [
+      "Sopravvivenza nella sinusite micotica invasiva cronica: ~30%"
+    ],
+    "correlati": [
+      "orl_pat_sinusiti_micotiche_non_invasive"
+    ]
+  },
+  {
+    "id": "orl_pat_complicanze_ossee_pott_puffy_tumour",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Complicanze delle rinosinusiti: quadro generale, osteomielite frontale e Pott's Puffy Tumour",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Per la posizione centrale dei seni paranasali in contiguità con orbita ed encefalo, le rinosinusiti possono generare complicanze orbitarie (60–80% dei casi, rischio di cecità), endocraniche (15–20%, potenzialmente fatali) e ossee.",
+      "L'osteomielite del seno frontale è la principale complicanza ossea osservata nella pratica clinica (più frequente nei maschi pediatrici da rinosinusite acuta batterica, o negli adulti da forme croniche riacutizzate); colpisce il seno frontale perché il suo tavolato anteriore è costituito da osso spugnoso ricco di lacune vascolarizzate vulnerabili all'infiltrazione batterica.",
+      "Il quadro classico è il Pott's Puffy Tumour: ascesso sottoperiosteo/sottocutaneo frontale associato a osteomielite del tavolato anteriore, che si manifesta con febbre elevata, cefalea frontale intensa, edema e tumefazione arrossata della fronte (con rischio di fistolizzazione cutanea esterna).",
+      "Se il paziente è stabile senza segni neurologici o settici gravi, si inizia con terapia medica (antibiotici ad ampio spettro, decongestionanti/corticosteroidi nasali ed eventuali cortisonici sistemici in fase subacuta) per favorire il drenaggio fisiologico endonasale, seguito da chirurgia elettiva di ampliamento dell'ostio frontale; il drenaggio cutaneo esterno va evitato per motivi funzionali ed estetici."
+    ],
+    "terminologia": [
+      "Osteomielite del seno frontale",
+      "Pott's Puffy Tumour",
+      "Ascesso sottoperiosteo frontale"
+    ],
+    "valori_soglia": [
+      "Frequenza delle complicanze orbitarie tra le complicanze rinosinusitiche: 60–80%",
+      "Frequenza delle complicanze endocraniche tra le complicanze rinosinusitiche: 15–20%"
+    ],
+    "correlati": [
+      "orl_anat_seni_paranasali_sviluppo",
+      "orl_pat_rinosinusite_acuta_eziologia_clinica"
+    ]
+  },
+  {
+    "id": "orl_pat_complicanze_orbitarie_chandler",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Complicanze orbitarie delle rinosinusiti: classificazione di Chandler, clinica e gestione",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "I seni più coinvolti nelle complicanze orbitarie sono, in ordine di frequenza: etmoide (separato dall'orbita solo dalla sottile e porosa lamina papiracea), mascellare (edema palpebra inferiore), frontale (edema palpebra superiore) e sfenoide; la diffusione avviene per contiguità o (più raramente) per via ematogena.",
+      "Il setto orbitario (membrana fibrosa continua con l'elevatore della palpebra) separa i tessuti palpebrali esterni dal contenuto orbitario vero e proprio (bulbo, nervo ottico, muscoli estrinseci, grasso, avvolti da periostio e periorbita).",
+      "Classificazione di Chandler (5 gradi): 1) Cellulite presettale (anteriore al setto, extraorbitaria, spesso non sinusitica ma da dacriocistiti/infezioni cutanee; edema ed eritema palpebrale senza proptosi né deficit visivi); 2) Cellulite orbitaria (infezione diffusa del grasso intraorbitario con proptosi, dolore, limitazione oculomotoria, diplopia, chemosi, febbre); 3) Ascesso subperiosteo (raccolta purulenta extraconale tra osso e periostio); 4) Ascesso intraorbitario (raccolta profonda intraconale vicino al nervo ottico, altissimo rischio di cecità permanente poiché il nervo ottico non si rigenera); 5) Tromboflebite del seno cavernoso (infezione venosa endocranica con oftalmoplegia, edema bilaterale, sepsi, rischio di exitus).",
+      "Limiti concettuali di Chandler: solo i gradi 2, 3 e 4 sono autentiche complicanze orbitarie; il grado 1 è extraorbitario e il grado 5 è tecnicamente una complicanza endocranica.",
+      "Diagnostica: la TC con mezzo di contrasto è l'esame di prima scelta per distinguere cellulite da ascesso e guidare la chirurgia (RM solo se sospetta estensione encefalica); fondamentale la valutazione oculistica del visus e il test clinico rapido della percezione del colore rosso (primo colore perso nella sofferenza del nervo ottico).",
+      "Gestione: cellulite presettale → antibiotici sistemici; cellulite orbitaria → ricovero e antibiotici EV ad ampio spettro (chirurgia endoscopica se mancato miglioramento in 24–48 ore); ascesso subperiosteo/intraorbitario → antibiotici EV e chirurgia endoscopica (etmoidectomia e apertura della lamina papiracea) immediata se presente deficit visivo grave, oppure dopo 24 ore di osservazione se il visus è conservato."
+    ],
+    "terminologia": [
+      "Classificazione di Chandler",
+      "Setto orbitario",
+      "Periorbita",
+      "Cellulite presettale",
+      "Cellulite orbitaria",
+      "Ascesso subperiosteo",
+      "Ascesso intraorbitario",
+      "Proptosi",
+      "Chemosi",
+      "Oftalmoplegia"
+    ],
+    "esami_e_reperti": [
+      "TC con mezzo di contrasto: esame di prima scelta per distinguere cellulite diffusa da raccolta ascessuale (extraconale vs intraconale) e pianificare il drenaggio",
+      "Test della percezione del colore rosso: la mancata identificazione del rosso è un segnale precoce di sofferenza del nervo ottico"
+    ],
+    "valori_soglia": [
+      "Finestra di osservazione con antibiotici EV nella cellulite orbitaria prima della chirurgia: 24–48 ore",
+      "Finestra di osservazione con antibiotici EV nell'ascesso orbitario a visus conservato prima della chirurgia: 24 ore (chirurgia immediata se deficit visivo)"
+    ],
+    "correlati": [
+      "orl_anat_seni_paranasali_sviluppo",
+      "orl_pat_complicanze_ossee_pott_puffy_tumour",
+      "anat_sens_occhio_orbita_annessi"
+    ]
+  },
+  {
+    "id": "orl_pat_complicanze_endocraniche_rinosinusiti",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Complicanze endocraniche delle rinosinusiti: sedi anatomiche, clinica e gestione multidisciplinare",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Le complicanze endocraniche (15–20% delle complicanze rinosinusitiche) originano soprattutto da sinusiti fronto-etmoidali e sfenoidali per contiguità ossea (più frequente) o via ematogena.",
+      "In base agli strati meningei (osso cranico, dura madre, aracnoide con liquor, pia madre) si distinguono: ascesso epidurale (tra osso e dura madre), ascesso subdurale (tra dura madre e aracnoide), leptomeningite purulenta (infiammazione acuta delle meningi interne con diffusione liquorale), ascesso intracerebrale (sotto la pia madre, nel parenchima cerebrale) e tromboflebite del seno cavernoso.",
+      "La gravità e l'urgenza chirurgica aumentano con la profondità anatomica della raccolta (un ascesso a contatto diretto con l'encefalo è un'emergenza chirurgica assoluta).",
+      "Quadro clinico: febbre, cefalea, nausea e vomito (da ipertensione endocranica), instabilità e vertigini, fotofobia, rigidità nucale (segno tipico di irritazione meningea) e segni neurologici focali in fase avanzata (es. oftalmoplegia nella tromboflebite del seno cavernoso).",
+      "Trattamento: antibioticoterapia immediata associata a gestione chirurgica multidisciplinare combinata (ORL per bonifica e drenaggio dei seni paranasali + neurochirurgo per craniotomia e drenaggio diretto dell'ascesso cerebrale); nell'ascesso epidurale è talvolta possibile monitorare inizialmente la risposta medica."
+    ],
+    "terminologia": [
+      "Ascesso epidurale",
+      "Ascesso subdurale",
+      "Ascesso intracerebrale",
+      "Leptomeningite purulenta",
+      "Tromboflebite del seno cavernoso",
+      "Rigidità nucale"
+    ],
+    "correlati": [
+      "orl_pat_complicanze_ossee_pott_puffy_tumour",
+      "orl_pat_complicanze_orbitarie_chandler",
+      "anat_nerv_midollo_spinale_meningi"
+    ]
+  },
+  {
+    "id": "orl_ter_epistassi_procedure_complicanze_casi",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Procedure operative nell'epistassi: pinza bipolare, riflesso nasocardiaco, sfenopalatina e radionecrosi",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Causticazione ambulatoriale di angiomi o varici delimitate del setto: si applica cotone con anestetico locale e lo si spinge leggermente posteriormente alla lesione per proteggere le vie aeree in caso di sanguinamento improvviso; si coagula quindi con pinza bipolare.",
+      "Tamponamento posteriore a doppio palloncino (rimozione in 48–96 ore, copertura antibiotica, pulsossimetria continua): nei pazienti con comorbidità cardio-polmonari può richiedere ricovero in terapia intensiva per il rischio di attivazione del riflesso nasocardiaco.",
+      "Coagulazione endoscopica dell'arteria sfenopalatina (per epistassi gravi refrattarie): in sala operatoria si scolla la mucosa vicino al seno mascellare per esporre l'osso, si identifica il vaso pulsante e lo si coagula definitivamente con pinza bipolare dedicata.",
+      "Radionecrosi rinofaringea post-radiochemioterapia: complicanza tardiva ischemica che può mimare alla RM una recidiva di carcinoma del rinofaringe e indebolire criticamente la parete dell'arteria carotide interna; in caso di rottura carotidea durante biopsia/emorragia, la sopravvivenza dipende dal compenso del Circolo di Willis (rischio di ischemia cerebrale massiva ed exitus)."
+    ],
+    "terminologia": [
+      "Pinza bipolare",
+      "Riflesso nasocardiaco",
+      "Radionecrosi rinofaringea",
+      "Circolo di Willis"
+    ],
+    "valori_soglia": [
+      "Rimozione del tamponamento posteriore a doppio palloncino: 48–96 ore"
+    ],
+    "correlati": [
+      "orl_ter_epistassi_gestione_trattamento",
+      "orl_pat_carcinoma_rinofaringe"
+    ]
+  },
+  {
+    "id": "orl_ter_chirurgia_sinusale_samter_debrider_biologici",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Rinologia e patologia nasale",
+    "titolo": "Chirurgia endoscopica rinosinusale (debrider), triade di Samter, Dupilumab e gestione della periorbita",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Nel polipo antro-coanale (monolaterale, non-Type 2) il punto chirurgico cruciale è l'apertura del seno mascellare e la rimozione completa della base d'impianto ('radice') intrasinusalmente per evitare recidive rapide.",
+      "Triade di Samter: associazione di asma, intolleranza all'aspirina/FANS e poliposi nasale diffusa (CRSwNP eosinofilica). L'intervento FESS con debrider (shaver: aspiratore con lama rotante) non cura l'infiammazione cronica ma 'libera il naso' creando un'ampia cavità comunicante che ritarda le recidive e consente la penetrazione degli steroidi topici post-operatori.",
+      "Nel trattamento della poliposi severa refrattaria (es. sindrome di Woakes dopo plurime FESS), Dupilumab (anti-IL-4/IL-13) determina miglioramento rapido (già a 2 mesi) di NPS (Nasal Polyp Score), SNOT-22, qualità di vita, Sniffin' test e riduzione dell'uso di corticosteroidi orali (OCS).",
+      "Nel papilloma invertito impiantato sulla lamina papiracea, la radicalità richiede l'asportazione dell'osso coinvolto esponendo la periorbita (la cui integrità è verificata intraoperatoriamente tramite lieve pressione esterna sul bulbo oculare, senza fuoriuscita di grasso orbitario); non servono ricostruzioni perché la mucosa nasale si rigenera per rimucosizzazione spontanea."
+    ],
+    "terminologia": [
+      "Triade di Samter",
+      "Debrider (shaver)",
+      "NPS (Nasal Polyp Score)",
+      "SNOT-22",
+      "Sniffin' test",
+      "Rimucosizzazione spontanea"
+    ],
+    "esami_e_reperti": [
+      "Outcome clinici con Dupilumab: valutazione tramite NPS, questionario SNOT-22, Sniffin' test (olfatto) e consumo di OCS",
+      "Test di integrità della periorbita intraoperatorio: la pressione esterna sul bulbo oculare trasmette movimento visibile in endoscopia senza erniazione di grasso orbitario"
+    ],
+    "correlati": [
+      "orl_pat_poliposi_nasale_varianti",
+      "orl_ter_rinosinusite_cronica_fess_biologici",
+      "orl_pat_papilloma_invertito"
+    ]
+  },
+  {
+    "id": "orl_pat_neoplasie_nasosinusali_inquadramento",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Oncologia testa-collo",
+    "titolo": "Neoplasie naso-sinusali: classificazione, sedi, clinica e iter diagnostico-terapeutico",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Le neoplasie naso-sinusali sono tumori rari ma istologicamente molto vari (per la complessa origine embriologica del naso); comprendono forme benigne (fibromi, adenomi, papillomi, polipo sanguinante del setto, osteomi, papilloma invertito) e maligne (carcinomi epidermoidi e indifferenziati, adenocarcinomi, sarcomi, linfomi, neuroestesioepitelioma/estesioneuroblastoma).",
+      "In base alla sede nel massiccio facciale si distinguono: tumori della sovrastruttura (etmoide, sfenoide, osso frontale, parete superiore e posteriore del seno mascellare) e tumori dell'infrastruttura (parete anteriore e inferiore del seno mascellare, palato osseo, mascellare superiore).",
+      "Sintomi generali delle neoplasie maligne: epistassi monolaterale, rinorrea striata di sangue, ostruzione nasale unilaterale, nevralgie (soprattutto trigeminali) e turbe della sensibilità.",
+      "Segni di invasione locale: orbito-palpebrale (esoftalmo, diplopia, oftalmoplegia, amaurosi), endocranica (cefalea e ipertensione endocranica con nausea, vomito e fotofobia) e del processo alveolare del mascellare (caduta dentale negli stadi avanzati).",
+      "Diagnostica: endoscopia nasale (neoformazione irregolare, fragile, friabile e immediatamente sanguinante al tocco, a differenza del polipo liscio e avascolare), TC (valutazione dei limiti ossei) e RM (caratterizzazione dei tessuti molli).",
+      "Terapia (protocolli standardizzati singoli o combinati in base all'istotipo): chirurgia (anche endoscopica), radioterapia (specie per tumori avanzati inoperabili con coinvolgimento oculare o encefalico), chemioterapia e approcci radio-chemioterapici."
+    ],
+    "terminologia": [
+      "Tumori della sovrastruttura",
+      "Tumori dell'infrastruttura",
+      "Estesioneuroblastoma (neuroestesioepitelioma)",
+      "Esoftalmo",
+      "Amaurosi",
+      "Ipertensione endocranica"
+    ],
+    "esami_e_reperti": [
+      "Endoscopia nasale: neoformazione endonasale irregolare, friabile e immediatamente sanguinante al tocco (vs polipo liscio/avascolare; estesioneuroblastoma carnoso)",
+      "TC: valutazione dello sconfinamento osseo",
+      "RM: valutazione dei tessuti molli e delle caratteristiche tumorali"
+    ],
+    "correlati": [
+      "orl_anat_seni_paranasali_sviluppo",
+      "orl_pat_epistassi_epidemiologia_eziologia",
+      "orl_diag_rinosinusite_endoscopia_imaging"
+    ]
+  },
+  {
+    "id": "orl_pat_osteoma_seni_paranasali",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Oncologia testa-collo",
+    "titolo": "Osteoma dei seni paranasali: clinica, imaging e gestione 'wait and scan'",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'osteoma è il tumore benigno osseo più frequente dei seni paranasali (insieme a displasia fibrosa e fibroma ossificante), localizzato soprattutto nel seno frontale; prevale nel sesso maschile tra la 3ª e la 4ª decade di vita.",
+      "Può essere asintomatico (incidentaloma) o causare cefalea frontale e sinusiti ricorrenti da ingombro volumetrico, fino a comprimere strutture adiacenti come orbita ed encefalo.",
+      "La TC è l'esame di riferimento (evidenzia neoformazioni ossee anomale nei seni); la RM ha scarsa utilità salvo sospetta progressione verso le fosse nasali.",
+      "Gestione: nei pazienti asintomatici si adotta l'approccio 'wait and scan' (follow-up periodico con TC per monitorare la crescita); in presenza di sintomi o crescita significativa è indicata l'asportazione chirurgica."
+    ],
+    "terminologia": [
+      "Osteoma",
+      "Incidentaloma",
+      "Wait and scan",
+      "Displasia fibrosa",
+      "Fibroma ossificante"
+    ],
+    "esami_e_reperti": [
+      "TC massiccio facciale: evidenzia masse ossee dense (osteoma) all'interno del seno paranasale"
+    ],
+    "correlati": [
+      "orl_pat_neoplasie_nasosinusali_inquadramento"
+    ]
+  },
+  {
+    "id": "orl_pat_papilloma_invertito",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Oncologia testa-collo",
+    "titolo": "Papilloma invertito: istologia, iperostosi, trasformazione maligna e diagnosi",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il papilloma invertito è il tumore benigno per eccellenza della mucosa naso-sinusale (membrana schneideriana); rappresenta lo 0,4–4,7% dei tumori naso-sinusali, colpisce prevalentemente uomini caucasici nella 5ª–6ª decade ed è quasi sempre monolaterale (bilateralità 1,9%).",
+      "Istologicamente presenta crescita endofitica verso i tessuti sottostanti ma senza mai superare la membrana basale (criterio di benignità), con conservazione dello strato superficiale ciliato.",
+      "Induce iperostosi locale nell'osso sottostante con microfessure in cui si annidano residui tumorali: chirurgicamente è obbligatorio rimuovere anche la base ossea di impianto per prevenire recidive.",
+      "Caratteristiche cliniche peculiari: multifocalità, recidività (12–20%) e potenziale trasformazione in carcinoma squamocellulare sincrona (già presente al momento dell'asportazione) o metacrona (recidiva direttamente maligna).",
+      "Distribuzione topografica: 95% in seno mascellare ed etmoide, 3% nel frontale, 2% nello sfenoide; le recidive sono più frequenti in sfenoide (vicinanza a carotide, nervi e seno cavernoso) e frontale (difficile radicalità endoscopica).",
+      "Iter diagnostico: endoscopia (aspetto carnoso-cerebroide grigiastro vascolarizzato), TC (individua l'iperostosi della base di impianto), RM (tipico pattern convoluto cerebroide) e solo successivamente biopsia ambulatoriale (mai bioptizzare prima dell'imaging per rischio emorragico; limite della biopsia: la trasformazione maligna spesso origina al centro della massa)."
+    ],
+    "terminologia": [
+      "Papilloma invertito",
+      "Membrana schneideriana",
+      "Crescita endofitica",
+      "Iperostosi locale",
+      "Trasformazione sincrona",
+      "Trasformazione metacrona",
+      "Pattern convoluto cerebroide"
+    ],
+    "esami_e_reperti": [
+      "Endoscopia: neoformazione carnosa, cerebroide, grigiastra e vascolarizzata",
+      "TC: ispessimento osseo (iperostosi) che localizza la base di impianto",
+      "RM: pattern convoluto cerebroide patognomonico"
+    ],
+    "valori_soglia": [
+      "Frequenza del papilloma invertito tra i tumori naso-sinusali: 0,4–4,7% (bilateralità: 1,9%)",
+      "Tasso di recidiva del papilloma invertito: 12–20%",
+      "Sedi del papilloma invertito: mascellare ed etmoide 95%, frontale 3%, sfenoide 2%"
+    ],
+    "correlati": [
+      "orl_pat_neoplasie_nasosinusali_inquadramento"
+    ]
+  },
+  {
+    "id": "orl_pat_carcinoma_adenocarcinoma_nasosinusale",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Oncologia testa-collo",
+    "titolo": "Tumori maligni naso-sinusali: carcinoma squamocellulare e adenocarcinoma",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "I tumori maligni naso-sinusali sono rari (3–5% delle neoplasie testa-collo) e spesso diagnosticati tardivamente per sintomi iniziali banali; sintomi nasali unilaterali persistenti dopo un breve ciclo di terapia medica rappresentano un campanello d'allarme.",
+      "Il carcinoma squamocellulare (origine epiteliale mucosa) è il più frequente (60% delle neoplasie maligne naso-sinusali, incidenza 0,36/100.000/anno) e può rappresentare l'evoluzione maligna del papilloma invertito.",
+      "L'adenocarcinoma (origine da ghiandole salivari o tessuto ghiandolare) rappresenta circa il 27% delle neoplasie maligne naso-sinusali.",
+      "Fattori di rischio professionali e ambientali comuni a entrambi: esposizione a polveri di legno e cuoio, colla, nichel, polveri tessili, formaldeide, arsenico, biossido di torio e fumo di sigaretta.",
+      "Terapia: chirurgia per malattia resecabile, radioterapia, chemioterapia (per malattia localmente avanzata) o radio-chemioterapia combinata."
+    ],
+    "terminologia": [
+      "Carcinoma squamocellulare naso-sinusale",
+      "Adenocarcinoma naso-sinusale"
+    ],
+    "valori_soglia": [
+      "Quota dei tumori maligni naso-sinusali sulle neoplasie testa-collo: 3–5%",
+      "Carcinoma squamocellulare: 60% delle neoplasie maligne naso-sinusali (incidenza 0,36/100.000)",
+      "Adenocarcinoma: ~27% delle neoplasie maligne naso-sinusali"
+    ],
+    "correlati": [
+      "orl_pat_neoplasie_nasosinusali_inquadramento",
+      "orl_pat_papilloma_invertito"
+    ]
+  },
+  {
+    "id": "orl_pat_carcinoma_rinofaringe",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Oncologia testa-collo",
+    "titolo": "Carcinoma del rinofaringe: epidemiologia, clinica, diagnosi e terapia",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il carcinoma del rinofaringe è una neoplasia epiteliale che origina dalla volta o dalla parete laterale del rinofaringe; è il 3° tumore più frequente del distretto testa-collo (15%), dopo cavo orale e laringe.",
+      "Colpisce soprattutto uomini tra 30 e 60 anni, con elevata incidenza nel Sud-Est asiatico, in Nord Africa e nella popolazione eschimese; fattori di rischio sono familiarità, dieta ricca di pesce salato o affumicato e infezione da virus di Epstein-Barr (EBV, herpesvirus della mononucleosi).",
+      "Esordio subdolo e metastasi locoregionali: il 27% dei pazienti presenta metastasi locoregionali ai linfonodi cervicali (laterocervicali) già alla diagnosi come primo segno clinico; gli altri sintomi includono epistassi anteriore/posteriore, rinorrea ematica, ostruzione nasale unilaterale, sintomi otologici da compressione della tuba di Eustachio (ovattamento auricolare, ipoacusia trasmissiva da otite media effusiva monolaterale, autofonia) e, negli stadi localmente avanzati, paralisi dei nervi cranici per invasione della base cranica.",
+      "Iter diagnostico e stadiazione: endoscopia naso-rinofaringea (massa irregolare, molto vascolarizzata, sanguinolenta e friabile, a differenza delle adenoidi compatte e lisce) con biopsia del tumore primitivo, ecografia del collo (stadiazione delle metastasi locoregionali linfonodali cervicali), RM/TC del massiccio facciale e del collo e PET con FDG / TC total body per la ricerca di eventuali metastasi a distanza.",
+      "Terapia di prima scelta: radioterapia e chemioterapia (alta radiosensibilità/chemiosensibilità); la chirurgia è riservata raramente come 'chirurgia di salvataggio' nei non-responder ed è molto invasiva. Frequenti sequele post-RT/CT: disfagia (da secchezza/mancata lubrificazione delle fauci) e disfonia (da irrigidimento delle corde vocali)."
+    ],
+    "terminologia": [
+      "Carcinoma del rinofaringe",
+      "Virus di Epstein-Barr (EBV)",
+      "Autofonia",
+      "PET (tomografia a emissione di positroni)",
+      "Chirurgia di salvataggio"
+    ],
+    "esami_e_reperti": [
+      "Endoscopia rinofaringea: massa irregolare, friabile e sanguinolenta (vs tessuto adenoideo compatto, liscio e non sanguinante)",
+      "Ecografia del collo: valutazione di linfoadenopatie cervicali sospette",
+      "PET con tracciante glucidico: identificazione di accumuli metabolici tumorali e metastasi"
+    ],
+    "valori_soglia": [
+      "Frequenza del carcinoma del rinofaringe tra i tumori testa-collo: 15% (3° posto dopo cavo orale e laringe)",
+      "Pazienti con metastasi locoregionali ai linfonodi cervicali già alla diagnosi: 27%",
+      "Fascia d'età prevalente: maschi 30–60 anni"
+    ],
+    "correlati": [
+      "orl_anat_rinofaringe_tuba_eustachio",
+      "orl_pat_neoplasie_nasosinusali_inquadramento",
+      "aud_pat_otite_media_effusiva_tuba",
+      "deg_pat_cause_extradigestive_disfagia_disfonia"
+    ]
+  },
+  {
+    "id": "orl_diag_carcinoma_rinofaringe_percorso_sequele",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Oncologia testa-collo",
+    "titolo": "Carcinoma del rinofaringe: percorso diagnostico, biopsia del primitivo e sequele post-attiniche",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Segni clinici di presentazione tipici: metastasi locoregionale ai linfonodi laterocervicali omolaterali e ovattamento auricolare da otite media catarrale/effusiva monolaterale (timpano giallo-ambrato all'otoscopia, timpanogramma piatto tipo B, riflessi stapediali assenti e ipoacusia trasmissiva omolaterale alla massa rinofaringea).",
+      "Regola diagnostica fondamentale: in presenza di massa rinofaringea sospetta e linfonodo cervicale patologico, si esegue sempre la biopsia del tumore primitivo rinofaringeo e mai in prima battuta la biopsia del linfonodo laterocervicale (rischio di disseminazione tumorale e mancata identificazione del primitivo).",
+      "La stadiazione completa include RM massiccio facciale/collo, sierologia EBV e TC total body per escludere metastasi a distanza; la terapia gold standard resta la radio-chemioterapia.",
+      "Sequele croniche post-attiniche: xerostomia (secchezza di fauci e naso per danno a ghiandole salivari e mucipare), disfagia (da fibrosi post-attinica) e disfunzione tubarica cronica (l'eventuale drenaggio transtimpanico non si esegue mai in via preventiva, ma solo in caso di sintomatologia persistente o peggiorativa)."
+    ],
+    "terminologia": [
+      "Carcinoma a cellule squamose non cheratinizzante",
+      "Xerostomia",
+      "Fibrosi post-attinica"
+    ],
+    "esami_e_reperti": [
+      "Otoscopia e audiologia nel Ca rinofaringe: timpano giallo-ambrato, timpanogramma tipo B, riflessi stapediali assenti e ipoacusia trasmissiva monolaterale omolaterale alla lesione"
+    ],
+    "correlati": [
+      "orl_pat_carcinoma_rinofaringe",
+      "orl_pat_ipertrofia_adenoidea_clinica_facies",
+      "aud_diag_impedenzometria_timpanometria_jerger",
+      "deg_pat_cause_extradigestive_disfagia_disfonia",
+      "deg_pat_disfunzioni_salivari_iposalivazione"
+    ]
+  },
+  {
+    "id": "orl_anat_nervi_cranici_posteriori",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Neurologia ORL e nervi cranici",
+    "titolo": "Nervi cranici posteriori (IX, X, XI, XII) e topografia del forame giugulare",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "I 12 nervi cranici sono numerati in ordine antero-posteriore; i quattro nervi posteriori (IX glossofaringeo, X vago, XI accessorio, XII ipoglosso) sono centrali in ambito ORL e logopedico perché controllano deglutizione, fonazione e motilità linguale.",
+      "Forame giugulare vs canale dell'ipoglosso: il forame giugulare (foro lacero posteriore) dà passaggio alla vena giugulare interna e ai nervi cranici IX (glossofaringeo), X (vago) e XI (accessorio), mentre il XII nervo cranico (ipoglosso) non passa dal forame giugulare ma emerge separatamente attraverso il canale dell'ipoglosso nell'osso occipitale; la stretta contiguità topografica nella base cranica posteriore e nello spazio retrostiliano spiega le lesioni singole o associate da neoplasie rinofaringee, adenopatie o patologie vascolari.",
+      "Nervo glossofaringeo (IX, misto): motorio per la muscolatura faringea (muscolo stilofaringeo e contributo al costrittore faringeo superiore/medio, visibile in orofaringoscopia; elevazione faringea nella deglutizione) e parasimpatico secretorio per la parotide; sensitivo generale e gustativo per il 1/3 posteriore della lingua, oltre che sensitivo per faringe e loggia tonsillare (branca afferente del riflesso faringeo/velo-faringeo, mentre i 2/3 anteriori della lingua sono innervati dal V trigemino per la sensibilità generale e dal VII facciale/corda del timpano per il gusto). Lesione: disfagia, ipoageusia/ageusia del 1/3 posteriore della lingua e abolizione/riduzione del riflesso faringeo.",
+      "Nervo vago (X, misto): principale nervo parasimpatico (rallenta frequenza cardiaca, regola respirazione e motilità/secrezioni gastroenteriche, bilanciando il simpatico) e innerva palato, faringe e laringe. Lesione: paralisi cordale (disfonia/voce flebile), disfagia e, nelle lesioni alte, disturbi neurovegetativi (aritmie, crisi bronchiali).",
+      "Nervo accessorio (XI): ha una branca interna (integra il vago innervando velo palatino, faringe e corde vocali vere) e una branca esterna motoria (muscoli sternocleidomastoideo e trapezio; lesione → spalla cadente e difficoltà a ruotare il capo/sollevare il braccio).",
+      "Nervo ipoglosso (XII, esclusivamente motorio): unico nervo responsabile dei movimenti della lingua (muscoli intrinseci ed estrinseci). Lesione: atrofia monolaterale, deviazione della lingua protrusa verso il lato lesionato (paralisi del genioglosso), grave disfagia e disartria."
+    ],
+    "terminologia": [
+      "Forame giugulare (foro lacero posteriore)",
+      "Canale dell'ipoglosso",
+      "Nervo glossofaringeo (IX)",
+      "Nervo vago (X)",
+      "Nervo accessorio (XI)",
+      "Nervo ipoglosso (XII)",
+      "Muscolo costrittore medio del faringe",
+      "Ipoageusia"
+    ],
+    "correlati": [
+      "orl_anat_rinofaringe_tuba_eustachio",
+      "orl_pat_carcinoma_rinofaringe",
+      "anat_nerv_nervi_cranici",
+      "anat_loc_cranio_suddivisione",
+      "deg_anat_intestino_cefalico_cavita_orale"
+    ]
+  },
+  {
+    "id": "orl_pat_sindromi_paralitiche_posteriori",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Neurologia ORL e nervi cranici",
+    "titolo": "Sindromi paralitiche associate posteriori: Longhi-Avellis, Schmidt, Vernet, Collet-Sicard e Villaret",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Le sindromi paralitiche associate posteriori derivano da lesioni della base cranica posteriore (spesso da carcinoma del rinofaringe, patologie linfonodali o vascolari) che colpiscono uno o più nervi cranici posteriori, determinando deficit monolaterali ipsilaterali.",
+      "Sindrome di Longhi-Avellis: lesione della branca interna del nervo accessorio (XI) → paralisi dell'emipalato molle, della corda vocale vera ipsilaterale e del costrittore faringeo, con disfonia e disfagia.",
+      "Sindrome di Schmidt: lesione di entrambe le branche (interna ed esterna) del nervo accessorio (XI) → quadro di Longhi-Avellis più paralisi di sternocleidomastoideo e trapezio (spalla cadente e deficit di elevazione del braccio, frequente anche dopo svuotamenti linfonodali cervicali).",
+      "Sindrome di Vernet (o del foro lacero posteriore): lesione di IX, X e XI nervo cranico → disfonia (paralisi cordale alla laringoscopia), disfagia grave con episodi di soffocamento e reflusso di liquidi nel naso, asimmetria del palato molle e della parete faringea con movimento a 'tendina', deficit sensitivo/gustativo della base lingua, possibili aritmie e crisi respiratorie bronchiali.",
+      "Sindrome di Collet-Sicard: lesione di IX, X, XI e XII (ipoglosso) → quadro di Vernet aggravato da paralisi motoria linguale (deviazione della lingua protrusa verso il lato leso per paralisi del genioglosso) con disfagia ancora più severa.",
+      "Sindrome di Villaret: sindrome di Vernet (o Collet-Sicard) associata a lesione del simpatico cervicale → miosi (mancata dilatazione pupillare al buio), enoftalmo (bulbo rientrato) e ptosi palpebrale."
+    ],
+    "terminologia": [
+      "Sindrome di Longhi-Avellis",
+      "Sindrome di Schmidt",
+      "Sindrome di Vernet (foro lacero posteriore)",
+      "Sindrome di Collet-Sicard",
+      "Sindrome di Villaret",
+      "Segno della tendina",
+      "Enoftalmo",
+      "Ptosi palpebrale"
+    ],
+    "esami_e_reperti": [
+      "Orofaringoscopia: deviazione laterale asimmetrica ('a tendina') del palato molle e della parete posteriore faringea; deviazione della lingua protrusa verso il lato leso nella lesione del XII",
+      "Laringoscopia: conferma la paralisi monolaterale della corda vocale"
+    ],
+    "correlati": [
+      "orl_anat_nervi_cranici_posteriori",
+      "orl_pat_carcinoma_rinofaringe",
+      "anat_nerv_nervi_cranici",
+      "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+    ]
+  },
+  {
+    "id": "orl_anat_anello_waldeyer_adenoidi",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Faringologia e patologia adeno-tonsillare",
+    "titolo": "Anello di Waldeyer e tessuto linfatico faringeo",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'anello linfatico di Waldeyer è l'insieme organizzato del tessuto linfatico associato alle mucose delle alte vie aeree e digestive superiori.",
+      "Le sue tre componenti principali sono: la tonsilla faringea (adenoidi, nel rinofaringe), le tonsille palatine (visibili nell'orofaringe) e la tonsilla linguale (alla base della lingua).",
+      "A differenza delle tonsille palatine, che sono racchiuse in una capsula fibrosa e asportabili in blocco, le adenoidi sono prive di capsula e si diffondono direttamente nella mucosa della volta rinofaringea (causa anatomica della tendenza alla recidiva dopo adenoidectomia)."
+    ],
+    "terminologia": [
+      "Anello di Waldeyer",
+      "Tonsilla faringea (adenoidi)",
+      "Tonsille palatine",
+      "Tonsilla linguale"
+    ],
+    "correlati": [
+      "orl_anat_rinofaringe_tuba_eustachio",
+      "anat_resp_faringe_anatomia_tonsille",
+      "anat_linf_organi_secondari",
+      "deg_anat_intestino_cefalico_cavita_orale"
+    ]
+  },
+  {
+    "id": "orl_pat_ipertrofia_adenoidea_clinica_facies",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Faringologia e patologia adeno-tonsillare",
+    "titolo": "Ipertrofia adenoidea: quadro clinico, facies adenoidea, otite catarrale e audiometria",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'ipertrofia adenoidea (vegetazioni adenoidee) ostruisce il rinofaringe causando respirazione orale persistente diurna e notturna, infezioni ricorrenti delle alte vie, stasi mucosa, dislalie e rinolalia chiusa posteriore.",
+      "La respirazione orale cronica impedisce l'appoggio fisiologico della lingua sul palato duro, provocando la facies adenoidea: volto allungato, occhiaie e occhi infossati, labbra ipotoniche/incompetenti, alterazioni posturali cervico-mandibolari, deglutizione disfunzionale/atipica, palato stretto e ogivale (con sollevamento del pavimento nasale, deviazione settale e affollamento dentario) e disturbi del sonno (nel bambino manifestati come iperattività, irritabilità e disattenzione).",
+      "L'ostruzione della tuba di Eustachio predispone a otiti medie ricorrenti e otite media catarrale cronica (accumulo di muco denso e vischioso dietro il timpano, detto 'glue ear').",
+      "Quadro audiologico nell'otite catarrale: ipoacusia trasmissiva (via ossea normale 10–20 dB, via aerea depressa con gap tipico di 40–50 dB, causa di possibili dislalie); alla timpanometria curva tipo B (piatta, da versamento endotimpanico) o tipo C (picco spostato su pressioni negative, da disfunzione tubarica senza versamento; normale = tipo A centrata su 0 daPa).",
+      "Le adenoidi non regrediscono sempre spontaneamente (possibile persistenza anche a 30–40 anni, forse per inquinamento ambientale); la correzione morfologica del palato è efficace solo entro la fine dello sviluppo scheletrico (~14 anni)."
+    ],
+    "terminologia": [
+      "Ipertrofia adenoidea (vegetazioni adenoidee)",
+      "Facies adenoidea",
+      "Palato ogivale",
+      "Deglutizione disfunzionale",
+      "Otite media catarrale (glue ear)",
+      "Ipoacusia trasmissiva",
+      "Timpanogramma tipo A, B, C"
+    ],
+    "esami_e_reperti": [
+      "Audiometria tonale: via ossea normale (10–20 dB) e via aerea depressa con gap trasmissivo di 40–50 dB",
+      "Timpanometria: tipo A (normale, 0 daPa), tipo B (curva piatta da catarro endotimpanico), tipo C (picco su pressioni negative da disfunzione tubarica)"
+    ],
+    "valori_soglia": [
+      "Gap trasmissivo tipico nell'otite media catarrale: 40–50 dB (con via ossea 10–20 dB)",
+      "Limite d'età per la correzione scheletrica del palato ogivale: ~14 anni"
+    ],
+    "correlati": [
+      "orl_anat_anello_waldeyer_adenoidi",
+      "orl_pat_rinosinusite_acuta_eziologia_clinica",
+      "aud_pat_otite_media_effusiva_tuba",
+      "aud_pat_ome_quadro_clinico_fonologico",
+      "aud_diag_impedenzometria_timpanometria_jerger"
+    ]
+  },
+  {
+    "id": "orl_pat_osas_pediatrica_polisonnografia",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Faringologia e patologia adeno-tonsillare",
+    "titolo": "Apnee ostruttive del sonno (OSAS) in età pediatrica: fisiopatologia e classificazione",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Nel bambino il russamento abituale non è mai fisiologico e può anticipare la sindrome delle apnee ostruttive del sonno (OSAS), caratterizzata da interruzioni respiratorie notturne con ipossia intermittente (danno cognitivo, ridotta ossigenazione encefalica, fattore di rischio per ipertensione arteriosa).",
+      "Impatto sul sonno profondo non-REM e sull'ormone della crescita (GH): l'ostruzione delle alte vie comporta aumento dello sforzo respiratorio (reclutamento dei muscoli accessori di collo, spalla e torace) e frammentazione del sonno profondo a onde lente (sonno non-REM), fase in cui avviene il picco fisiologico di secrezione ipofisaria dell'ormone della crescita (GH), con conseguente rallentamento dell'accrescimento staturo-ponderale.",
+      "La diagnosi e la stratificazione della priorità chirurgica si eseguono tramite polisonnografia (monitoraggio multiparametrico del sonno) calcolando l'AHI (Apnea-Hypopnea Index).",
+      "Classificazione di gravità dell'OSAS pediatrica (diversa dall'adulto, poiché nel bambino anche ≥ 1 evento/ora è patologico): lieve 1–5 eventi/ora (AHI); moderata 5–10 eventi/ora; severa > 10 eventi/ora (massima priorità chirurgica)."
+    ],
+    "terminologia": [
+      "OSAS (sindrome delle apnee ostruttive del sonno)",
+      "AHI (Apnea-Hypopnea Index)",
+      "Polisonnografia",
+      "Ipossia intermittente",
+      "Ormone della crescita (GH)"
+    ],
+    "esami_e_reperti": [
+      "Polisonnografia: quantifica numero e durata degli eventi apnoici/ora (AHI) e definisce gravità e priorità chirurgica"
+    ],
+    "valori_soglia": [
+      "OSAS pediatrica lieve: AHI 1–5 eventi/ora",
+      "OSAS pediatrica moderata: AHI 5–10 eventi/ora",
+      "OSAS pediatrica severa: AHI > 10 eventi/ora"
+    ],
+    "correlati": [
+      "orl_pat_ipertrofia_adenoidea_clinica_facies"
+    ]
+  },
+  {
+    "id": "orl_diag_ter_ipertrofia_adenoidea",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Faringologia e patologia adeno-tonsillare",
+    "titolo": "Ipertrofia adenoidea: classificazione endoscopica, diagnosi differenziale e terapia",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "La diagnosi di ipertrofia adenoidea si esegue con fibroscopia nasale (tessuto linfatico di aspetto cerebriforme), classificando l'ostruzione rinofaringea in 5 gradi: Grado 0 (assenti), Grado 1 (~25%), Grado 2 (50%, non interferisce con la tuba), Grado 3 (75%, lambisce la tuba di Eustachio), Grado 4 (100%, ostruisce completamente la tuba).",
+      "Diagnosi differenziale: diaframma coanale congenito (membrana fibrosa o ossea; unilaterale spesso misconosciuta, bilaterale emergenza neonatale potenzialmente letale perché il neonato è respiratore nasale obbligato → screening con sondino naso-gastrico, trattamento con ricanalizzazione chirurgica) e angiofibroma giovanile della pubertà maschile (unilaterale, superficie liscia e ipervascolarizzata con epistassi ricorrenti; richiede TC, RM ed embolizzazione selettiva pre-operatoria per evitare emorragie letali).",
+      "Terapia medica di prima linea (gradi 1–2 e tentativo iniziale anche nei gradi 3–4 senza gravi comorbidità): lavaggi/docce nasali (fisiologica, ipertonica, con corticosteroidi o antibiotici) e nebulizzazione nasale mirata tramite Rinowash (~5 minuti); l'aerosol tradizionale è inefficace sulle adenoidi perché ~90% del farmaco finisce nei polmoni. Fondamentale la compliance pediatrica.",
+      "Terapia chirurgica (adenoidectomia): indicata in caso di mancato miglioramento dopo 3 mesi di terapia medica o in presenza di comorbidità (OSAS, otiti ricorrenti/OME/OMA, sinusiti, alterazioni cranio-facciali). Si esegue in anestesia generale per via transorale (spesso 'alla cieca' o con guida endoscopica nelle recidive).",
+      "Se il catarro endotimpanico persiste oltre 3 mesi, all'adenoidectomia si associa miringotomia (incisione timpanica con aspirazione del muco) e posizionamento microscopico di un tubicino di ventilazione transtimpanico (a espulsione spontanea)."
+    ],
+    "terminologia": [
+      "Classificazione endoscopica delle adenoidi (gradi 0–4)",
+      "Rinowash",
+      "Adenoidectomia",
+      "Miringotomia",
+      "Drenaggio transtimpanico",
+      "Diaframma coanale"
+    ],
+    "esami_e_reperti": [
+      "Fibroscopia nasale: visualizzazione del tessuto adenoideo cerebriforme e stadiazione in gradi 0–4 rispetto alla tuba di Eustachio",
+      "Test del sondino naso-gastrico neonatale: screening per atresia/diaframma coanale"
+    ],
+    "valori_soglia": [
+      "Gradi endoscopici adenoidi: Grado 0 = 0%, Grado 1 = ~25%, Grado 2 = 50%, Grado 3 = 75%, Grado 4 = 100%",
+      "Quota di farmaco dell'aerosol tradizionale che finisce nelle vie inferiori: ~90%",
+      "Durata della terapia medica di prova prima dell'indicazione chirurgica: 3 mesi",
+      "Persistenza di catarro endotimpanico per indicazione a miringotomia e drenaggio transtimpanico: >3 mesi"
+    ],
+    "correlati": [
+      "orl_anat_anello_waldeyer_adenoidi",
+      "orl_pat_ipertrofia_adenoidea_clinica_facies",
+      "orl_pat_osas_pediatrica_polisonnografia",
+      "orl_pat_epistassi_epidemiologia_eziologia",
+      "aud_pat_otite_media_effusiva_tuba"
+    ]
+  },
+  {
+    "id": "orl_pat_osas_definizioni_eventi_respiratori",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "OSAS: classificazione delle apnee, ipopnee, RERA e respiro di Cheyne-Stokes",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "I disturbi respiratori del sonno comprendono russamento occasionale, russamento persistente (semplice, senza apnee), OSAHS (Obstructive Sleep Apnea-Hypopnea Syndrome) e ipoventilazione dell'obeso.",
+      "Apnea: interruzione o riduzione ≥90% del flusso aereo oro-nasale per durata ≥10 secondi (non è necessaria desaturazione o arousal EEG). Si distingue in ostruttiva (flusso assente con persistenza dei movimenti toraco-addominali), centrale (assenza simultanea di flusso e movimenti toraco-addominali, di pertinenza neurologica) e mista (fase iniziale centrale seguita da fase ostruttiva).",
+      "Ipopnea: riduzione ≥30% del flusso aereo oro-nasale per durata ≥10 secondi accompagnata da desaturazione ossiemoglobinica ≥4%.",
+      "RERA (Respiratory Effort-Related Arousals): aumento dello sforzo respiratorio con riduzione del flusso >30% per ≥10 secondi, senza desaturazione ma con arousal (microrisveglio) documentato all'EEG; non rientrano nel calcolo AHI ma frammentano il sonno e favoriscono iperfagia e aumento ponderale.",
+      "Respiro di Cheyne-Stokes: pattern periodico con oscillazione ciclica crescendo-decrescendo dell'ampiezza respiratoria (almeno 3 cicli consecutivi ≥10 secondi oppure ≥5 apnee centrali/ora), tipico di scompenso cardiaco congestizio o patologie neurologiche centrali."
+    ],
+    "terminologia": [
+      "Apnea ostruttiva",
+      "Apnea centrale",
+      "Apnea mista",
+      "Ipopnea",
+      "Arousal",
+      "RERA (Respiratory Effort-Related Arousals)",
+      "Respiro di Cheyne-Stokes",
+      "Russamento semplice"
+    ],
+    "valori_soglia": [
+      "Apnea: riduzione flusso ≥90% per durata ≥10 secondi (desaturazione non necessaria)",
+      "Ipopnea: riduzione flusso ≥30% per durata ≥10 secondi con desaturazione ≥4%",
+      "RERA: riduzione flusso >30% per ≥10 secondi con arousal EEG, senza desaturazione",
+      "Respiro di Cheyne-Stokes: ≥3 cicli consecutivi (durata ≥10 s) o ≥5 apnee centrali/ora"
+    ],
+    "correlati": [
+      "orl_pat_osas_pediatrica_polisonnografia"
+    ]
+  },
+  {
+    "id": "orl_pat_osas_fisiopatologia_complicanze_sistemiche",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "OSAS: fisiopatologia del collasso, fattori predisponenti e conseguenze sistemiche",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Il russamento è generato dalla vibrazione dei tessuti molli delle alte vie aeree (palato molle, ugola, tonsille, adenoidi, base lingua, faringe, laringe, epiglottide).",
+      "Meccanica delle vie aeree (principio di Bernoulli e meccanismo di Starling): tra i segmenti rigidi (naso e laringe) si interpone il segmento molle faringeo; in inspirazione la pressione negativa risucchia i tessuti molli, specie in presenza di ostruzione nasale, ipertrofia adenotonsillare o riduzione notturna del tono muscolare.",
+      "Fattori predisponenti: sesso maschile, obesità viscerale con accumulo adiposo cervicale, gravidanza/menopausa, dismorfismi cranio-facciali (micrognazia, retrognazia, palato ogivale), alcol serale e farmaci sedativi/antidepressivi. Le vibrazioni e pressioni negative ispessiscono progressivamente il palato molle autoalimentando la patologia.",
+      "Conseguenze cardiovascolari: ipertensione arteriosa (spesso farmaco-resistente, da picchi notturni, ipertono simpatico, attivazione baroriflessa, calo di ossido nitrico endoteliale e insulino/leptino-resistenza), cardiopatia ischemica/infarto (aterosclerosi, turbe emodinamiche e ipossiemia notturna) e ictus.",
+      "Conseguenze metaboliche, neurocognitive e sociali: diabete di tipo 2, frammentazione del sonno con mancato raggiungimento del sonno ristoratore, eccessiva sonnolenza diurna (rischio di colpi di sonno alla guida), cefalea mattutina, depressione, deficit cognitivi e disfunzioni sessuali."
+    ],
+    "terminologia": [
+      "Principio di Bernoulli",
+      "Meccanismo di Starling",
+      "Micrognazia",
+      "Retrognazia",
+      "Ipertono simpatico",
+      "Ossido nitrico endoteliale"
+    ],
+    "correlati": [
+      "orl_pat_osas_definizioni_eventi_respiratori"
+    ]
+  },
+  {
+    "id": "orl_diag_osas_criteri_gravita_polisonnografia",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "OSAS: criteri diagnostici clinici, indici predittivi, gravità AHI e monitoraggio notturno",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Criteri diagnostici clinico-strumentali dell'OSAS — formula (A o B) + C: la diagnosi richiede la presenza del criterio clinico A (eccessiva sonnolenza diurna non spiegabile da altri fattori) OPPURE del criterio clinico B (almeno 2 segni/sintomi tra risvegli notturni con senso di soffocamento, microrisvegli ripetuti, sonno non ristoratore, affaticamento diurno e deficit di concentrazione), associati obbligatoriamente al criterio strumentale polisonnografico C (AHI ≥ 5 eventi respiratori ostruttivi/ora di sonno nell'adulto, o ≥ 1 evento/ora in età pediatrica).",
+      "Classificazione di gravità OSAHS in base all'AHI: nell'adulto lieve 5–15 eventi/ora, moderata 15–30 (16–30) eventi/ora, severa > 30 eventi/ora; in età pediatrica lieve 1–5 eventi/ora, moderata 5–10 eventi/ora, severa > 10 eventi/ora.",
+      "Valutazione clinica e antropometrica: anamnesi (Epworth Sleepiness Scale, impatto funzionale da TV a guida), BMI, circonferenza collo (>43 cm uomo, >41 cm donna = alto rischio), esame obiettivo ORL, fibroscopia a fibre ottiche ed eventuale cefalometria/TC.",
+      "Esami notturni: polisonnografia completa in laboratorio (gold standard con EEG, EOG, EMG e video, indispensabile per sospette forme centrali) o monitoraggio cardiorespiratorio portatile completo (flusso, russamento, movimenti toraco-addominali, FC, posizione, SpO₂; sufficiente per forme ostruttive ORL). Entrambi richiedono almeno 5 ore di sonno registrato per essere attendibili.",
+      "Nel bambino piccolo non collaborante la pulsossimetria notturna può supportare la diagnosi in presenza di ipertrofia adenotonsillare evidente se documenta ≥3 episodi di desaturazione ≥4% in una notte."
+    ],
+    "terminologia": [
+      "Epworth Sleepiness Scale",
+      "Monitoraggio cardiorespiratorio notturno",
+      "Pulsossimetria notturna",
+      "Cefalometria"
+    ],
+    "esami_e_reperti": [
+      "Polisonnografia completa: registra flusso oro-nasale, movimenti toraco-addominali, SpO₂, ECG, posizione, EEG, EOG, EMG",
+      "Monitoraggio cardiorespiratorio portatile completo: distingue apnee ostruttive da centrali mediante fascia toraco-addominale",
+      "Pulsossimetria notturna pediatrica: ≥3 desaturazioni ≥4% in una notte a supporto clinico"
+    ],
+    "valori_soglia": [
+      "Formula diagnostica OSAS: (A o B) + C, con criterio strumentale C pari ad AHI ≥ 5 eventi/ora nell'adulto (≥ 1 evento/ora nel bambino)",
+      "Gravità OSAHS adulto: lieve 5–15, moderata 16–30, severa >30 eventi/ora",
+      "Gravità OSAHS bambino: lieve 1–5, moderata 5–10, severa > 10 eventi/ora (AHI)",
+      "Circonferenza collo ad alto rischio OSAS: >43 cm (uomo), >41 cm (donna)",
+      "Durata minima di sonno registrato per validità polisonnografica: ≥5 ore"
+    ],
+    "correlati": [
+      "orl_pat_osas_definizioni_eventi_respiratori",
+      "orl_pat_osas_fisiopatologia_complicanze_sistemiche",
+      "orl_pat_osas_pediatrica_polisonnografia"
+    ]
+  },
+  {
+    "id": "orl_diag_osas_odi_classi_scheletriche_obiettivita",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "OSAS: ODI vs AHI, classi scheletriche cranio-facciali e score tonsillare",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "L'ODI (Oxygen Desaturation Index) misura gli episodi di desaturazione ossiemoglobinica per ora di sonno (valore soglia suggestivo di OSAS >10); può differire dall'AHI (ODI > AHI per desaturazioni non ostruttive; ODI < AHI per eventi senza desaturazione rilevante come i RERA).",
+      "Classi scheletriche cranio-facciali: Classe I (normale, mascella leggermente avanti alla mandibola), Classe II (retrognazia mandibolare, spesso con micrognazia: massima predisposizione anatomica all'OSAS anche in pazienti normopeso per spinta posteriore dei tessuti molli), Classe III (prognatismo mandibolare).",
+      "Esame obiettivo orofaringeo: valutazione di palato duro (ogivale), palato molle/ugola (velo ipotonico, ugola allungata da vibrazioni croniche, palato ipertrofico/ridondante), macroglossia, classificazione di Mallampati e score tonsillare.",
+      "Score tonsillare (5 gradi rispetto all'ugola): Grado 0 (assenti), Grado 1 (~25%), Grado 2 (50%), Grado 3 (75%), Grado 4 (100%, 'kissing tonsils' che si toccano sulla linea mediana)."
+    ],
+    "terminologia": [
+      "ODI (Oxygen Desaturation Index)",
+      "Classi scheletriche (I, II, III)",
+      "Prognatismo",
+      "Score tonsillare",
+      "Kissing tonsils",
+      "Macroglossia",
+      "Classificazione di Mallampati"
+    ],
+    "valori_soglia": [
+      "ODI suggestivo di OSAS: >10 desaturazioni/ora",
+      "Score tonsillare: Grado 0 = 0%, Grado 1 = ~25%, Grado 2 = 50%, Grado 3 = 75%, Grado 4 = 100% (kissing tonsils)"
+    ],
+    "correlati": [
+      "orl_diag_osas_criteri_gravita_polisonnografia",
+      "orl_pat_osas_fisiopatologia_complicanze_sistemiche"
+    ]
+  },
+  {
+    "id": "orl_diag_osas_manovra_muller_dise_noh",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "Valutazione endoscopica dinamica nell'OSAS: Manovra di Müller, DISE, sistema NOH e floppy epiglottis",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Manovra di Müller: durante fibrolaringoscopia da sveglio (seduto o supino), il paziente esegue un'inspirazione forzata a bocca e naso chiusi per simulare la pressione negativa notturna; limiti principali sono soggettività, collaborazione del paziente e stato di veglia (tono muscolare più alto → sottostima del collasso).",
+      "DISE (Drug-Induced Sleep Endoscopy): endoscopia in sala operatoria durante sonno indotto farmacologicamente dall'anestesista; supera i limiti della Manovra di Müller mostrando il collasso reale in condizioni di ipotonia muscolare (limite: costi e disponibilità di sala operatoria).",
+      "Classificazione NOH: valuta tre distretti — N (Nose, rigido, score statico per deviazioni/turbinati), O (Oropharynx: palato molle, ugola, tonsille) e H (Hypopharynx: base lingua ed epiglottide) — con punteggio di chiusura da 1 (25%), 2 (50%), 3 (50–75%) a 4 (>75% fino a 100%).",
+      "Pattern di collasso faringeo: antero-posteriore (palato/base lingua), trasversale/latero-laterale (pareti laterali e tonsille) e circonferenziale (chiusura concentrica simmetrica, più complessa).",
+      "Floppy epiglottis (epiglottide lassamente collassabile): l'epiglottide è anatomicamente costituita da cartilagine elastica (a differenza di tiroide, cricoide e gran parte delle aritenoidi, formate da cartilagine ialina); in caso di eccessiva lassità strutturale della cartilagine elastica, durante l'inspirazione notturna l'epiglottide viene risucchiata posteriormente ripiegandosi come un coperchio sull'aditus laringeo e ostruendo la via aerea. È trattabile con MAD o chirurgia dedicata (resezione parziale o epiglottopessia con cauterizzazione della faccia linguale; procedura sicura nel 98% dei casi, previo consenso informato sul basso rischio di disfagia post-operatoria)."
+    ],
+    "terminologia": [
+      "Manovra di Müller",
+      "DISE (Drug-Induced Sleep Endoscopy)",
+      "Classificazione NOH",
+      "Collasso circonferenziale",
+      "Floppy epiglottis",
+      "Epiglottopessia",
+      "Cartilagine elastica dell'epiglottide"
+    ],
+    "esami_e_reperti": [
+      "DISE: identificazione in tempo reale di sede (N, O, H), grado (1–4) e geometria del collasso (antero-posteriore, latero-laterale, circonferenziale) e di floppy epiglottis"
+    ],
+    "valori_soglia": [
+      "Punteggio ostruttivo NOH: 1 = 25%, 2 = 50%, 3 = 50–75%, 4 = >75–100%",
+      "Sicurezza dell'epiglottopessia (assenza di complicanze gravi): 98% dei casi"
+    ],
+    "correlati": [
+      "orl_diag_osas_odi_classi_scheletriche_obiettivita",
+      "anat_resp_laringe_cartilagini",
+      "deg_anat_incrocio_aerodigestivo_apparato"
+    ]
+  },
+  {
+    "id": "orl_ter_osas_comportamentale_mad_cpap",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "Terapia non chirurgica dell'OSAS: misure comportamentali, terapia posizionale, MAD e CPAP",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "Terapia comportamentale: calo ponderale nei soggetti obesi (prioritario), attività fisica, igiene del sonno (abolizione di alcolici serali e rivalutazione medica di ansiolitici/sedativi) e terapia posizionale per OSAS supino-dipendente (dalla pallina da tennis ai moderni collari vibranti).",
+      "MAD (Mandibular Advancement Devices / Oral Appliances): dispositivi intraorali gestiti da odontoiatri/ortodontisti che protrudono la mandibola ampliando lo spazio aereo posteriore; indicati in OSAS lieve-moderata (AHI 15–30) con retrognazia/micrognazia o intolleranza a CPAP. Richiedono dentatura stabile; possibili effetti collaterali su muscoli masticatori, denti e rachide cervicale.",
+      "CPAP (Continuous Positive Airway Pressure): 'splint pneumatico' a pressione positiva continua che impedisce il collasso faringeo; terapia di prima linea nell'OSAS grave (AHI >30) e moderata sintomatica (sonnolenza, insonnia, deficit cognitivi, comorbidità cardiovascolari). Per essere efficace richiede aderenza ≥4 ore/notte.",
+      "Configurazioni CPAP: CPAP titolata (fissa, calibrata manualmente dallo pneumologo, più precisa ma richiede ricalibrazioni in caso di variazioni ponderali) vs Auto-CPAP (autoadattativa, migliora la compliance iniziale ma meno precisa nelle regolazioni fini).",
+      "Definizione di successo terapeutico: guarigione = scomparsa completa degli eventi; efficacia clinica riconosciuta = riduzione del 50% dell'AHI rispetto al valore iniziale."
+    ],
+    "terminologia": [
+      "Terapia posizionale",
+      "MAD (Mandibular Advancement Device)",
+      "CPAP (Continuous Positive Airway Pressure)",
+      "Auto-CPAP",
+      "Titolazione CPAP"
+    ],
+    "valori_soglia": [
+      "Utilizzo minimo della CPAP per efficacia clinica: ≥4 ore/notte",
+      "Criterio di efficacia terapeutica nell'OSAS: riduzione ≥50% dell'AHI iniziale"
+    ],
+    "correlati": [
+      "orl_diag_osas_criteri_gravita_polisonnografia",
+      "orl_diag_osas_odi_classi_scheletriche_obiettivita"
+    ]
+  },
+  {
+    "id": "orl_ter_osas_chirurgia_palato_ipofaringe_tracheotomia",
+    "materia": "Otorinolaringoiatria",
+    "macro_area": "Medicina del sonno e roncopatia (OSAS)",
+    "titolo": "Chirurgia dell'OSAS: palato molle, ipofaringe, avanzamento bimascellare e tracheotomia",
+    "fonte": "Appunti di studio — Otorinolaringoiatria",
+    "concetti_chiave": [
+      "La chirurgia è modulata per gravità e sede di collasso (DISE): nel bambino non sindromico l'adenotonsillectomia è spesso risolutiva; nell'adulto le sedi sono multiple e i risultati chirurgici tendono ad attenuarsi nel tempo per cedimento dei tessuti molli (fondamentale informare il paziente).",
+      "Chirurgia nasale (settoplastica, turbinoplastica, polipectomia) e tonsillectomia (da sola se il palato è tonico, o associata a palatoplastica; nell'OSAS severa ha ruolo coadiuvante per migliorare la tolleranza alla CPAP).",
+      "Chirurgia del palato molle (obiettivo: irrigidimento fibrotico): tecniche mininvasive (radiofrequenza con lesioni 5×12 mm a mucosa integra, laser, iniezioni sclerosanti, Pillar implants) e ricostruttive (faringoplastica anteriore per collassi antero-posteriori; faringoplastica laterale per collassi latero-laterali o circonferenziali; UPPP).",
+      "Chirurgia dell'ipofaringe: glossectomia riduttiva; sospensione ioidea (unione tra osso ioide e cartilagine tiroidea per tendere passivamente genioglosso e costrittori faringei); avanzamento del genioglosso (traslazione anteriore e fissazione con viti in titanio del tassello osseo mandibolare alle apofisi geni).",
+      "Interventi maggiori: avanzamento bimascellare (MMA, osteotomia e avanzamento in blocco di mascellare e mandibola con placche/viti) e tracheotomia (ultima istanza in obesità patologica non intubabile o gravi dismorfismi; la variante skin-lined riveste lo stoma con lembi cutanei impedendone la chiusura spontanea). Implicazione logopedica: conoscere l'intervento eseguito è essenziale per la riabilitazione di eventuale disfagia post-operatoria."
+    ],
+    "terminologia": [
+      "Faringoplastica anteriore",
+      "Faringoplastica laterale",
+      "Pillar implants",
+      "Sospensione ioidea",
+      "Avanzamento del genioglosso",
+      "Avanzamento bimascellare (MMA)",
+      "Tracheotomia skin-lined"
+    ],
+    "valori_soglia": [
+      "Dimensioni tipiche delle lesioni sottomucose da radiofrequenza sul palato molle: 5×12 mm"
+    ],
+    "correlati": [
+      "orl_diag_osas_manovra_muller_dise_noh",
+      "orl_ter_osas_comportamentale_mad_cpap",
+      "orl_diag_ter_ipertrofia_adenoidea",
+      "anat_dig_lingua_sopraioidei",
+      "deg_ter_traumi_toracici_ventilazione_riabilitazione"
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+# Dipendenze Node.js e Ambiente
+node_modules/
+**/node_modules/
+.env
+.env.*
+
+# Area di staging / bozze Knowledge Base e backup storici (solo sviluppo)
+kb_bozze/
+backups/
+
+# Output temporanei e log
+output.txt
+*.log
+npm-debug.log*
+
+# File di sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# File temporanei di editor e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
