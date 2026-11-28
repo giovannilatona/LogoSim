@@ -1898,29 +1898,42 @@ historyDifficultyFilters: [],
       loadRealPubMedCasesFromBackend().then((realCases) => {
         if (!state.useDemoStats && realCases.length > 0) {
           window.CLINICAL_CASES_DB = realCases;
+          const activeMainViewNow = (() => {
+            try {
+              return sessionStorage.getItem('logosim_active_view') || initialView || 'home';
+            } catch (e) {
+              return initialView || 'home';
+            }
+          })();
           if (savedCaseId && initialSubView === 'case') {
             const matchedReal = realCases.find(c => c.id === savedCaseId);
             if (matchedReal) {
               state.currentCase = matchedReal;
               state.simulatorSubView = 'case';
-              restoreOpenedCaseAndCorrections(matchedReal, 'case', savedViewMode, savedStatsCaseId);
+              if (activeMainViewNow === 'simulator') {
+                restoreOpenedCaseAndCorrections(matchedReal, 'case', savedViewMode, savedStatsCaseId);
+              }
             } else if (state.currentCase && !realCases.some(c => c.id === state.currentCase.id)) {
               state.currentCase = null;
               renderEmptyCasePlaceholder();
-              setSimulatorSubView('setup', { skipScroll: true });
+              if (activeMainViewNow === 'simulator') {
+                setSimulatorSubView('setup', { skipScroll: true });
+              }
             }
           } else if (state.currentCase && !realCases.some(c => c.id === state.currentCase.id)) {
             state.currentCase = null;
             renderEmptyCasePlaceholder();
-            setSimulatorSubView('setup', { skipScroll: true });
+            if (activeMainViewNow === 'simulator') {
+              setSimulatorSubView('setup', { skipScroll: true });
+            }
           }
           renderCaseList();
           updateDemoSourceUI('btnToggleDemoSetup', null, getActiveHistory().length);
-          // Fix race condition al ricaricamento: se la vista attiva è Repository o Statistiche, scatena subito il re-render
-          if (isViewCurrentlyActive('repository')) {
-            renderRepositoryView();
-          } else if (isViewCurrentlyActive('stats')) {
-            renderStatsDashboard();
+          // Fix race condition al ricaricamento: se la vista attiva è Repository o Statistiche, mantienila attiva e scatena subito il re-render
+          if (activeMainViewNow === 'repository' || isViewCurrentlyActive('repository')) {
+            switchMainView('repository', { instantScroll: true, isInitialLoad: true, preserveRepoFilters: true });
+          } else if (activeMainViewNow === 'stats' || isViewCurrentlyActive('stats')) {
+            switchMainView('stats', { instantScroll: true, isInitialLoad: true });
           }
         }
       });
@@ -2236,15 +2249,17 @@ historyDifficultyFilters: [],
     updateDemoSourceUI('btnToggleDemoSetup', null, getActiveHistory().length);
 
     if (caseToRestore && initialSubView === 'case') {
-      // Imposta PRIMA state.currentCase così switchMainView('simulator') -> setSimulatorSubView('case') mantiene 'case'
+      // Imposta PRIMA state.currentCase; se la vista attiva salvata non è 'simulator' (es. 'repository' o 'stats'), non forzare l'apertura del simulatore
       state.currentCase = caseToRestore;
       state.simulatorSubView = 'case';
-      restoreOpenedCaseAndCorrections(caseToRestore, 'case', savedViewMode, savedStatsCaseId);
-      switchMainView(initialView, { instantScroll: true, isInitialLoad: true });
+      if (initialView === 'simulator') {
+        restoreOpenedCaseAndCorrections(caseToRestore, 'case', savedViewMode, savedStatsCaseId);
+      }
+      switchMainView(initialView, { instantScroll: true, isInitialLoad: true, preserveRepoFilters: true });
     } else if (savedCaseId && initialSubView === 'case' && !state.useDemoStats) {
       // In modalità Reale, se il fetch di real-test-cases.json è ancora in corso, non sovrascrivere sessionStorage a 'setup'
       state.simulatorSubView = 'case';
-      switchMainView(initialView, { instantScroll: true, isInitialLoad: true });
+      switchMainView(initialView, { instantScroll: true, isInitialLoad: true, preserveRepoFilters: true });
     } else {
       state.currentCase = null;
       state.simulatorSubView = 'setup';
@@ -2253,7 +2268,7 @@ historyDifficultyFilters: [],
         sessionStorage.setItem('logosim_sim_view_mode', 'neutral');
       } catch (e) {}
       renderEmptyCasePlaceholder();
-      switchMainView(initialView, { instantScroll: true, isInitialLoad: true });
+      switchMainView(initialView, { instantScroll: true, isInitialLoad: true, preserveRepoFilters: true });
     }
 
     // Rende visibile l'interfaccia SOLO dopo aver letto lo stato salvato e attivato la vista corretta (Fix FOUC v0.7)
@@ -2405,6 +2420,15 @@ historyDifficultyFilters: [],
   }
 
   function switchMainView(viewName, options = {}) {
+    const validViews = ['home', 'simulator', 'stats', 'repository'];
+    if (!validViews.includes(viewName)) {
+      try {
+        const stored = sessionStorage.getItem('logosim_active_view');
+        viewName = validViews.includes(stored) ? stored : 'home';
+      } catch (e) {
+        viewName = 'home';
+      }
+    }
     if (typeof updateMobileNavLabel === 'function') updateMobileNavLabel(viewName);
     if (document.documentElement && typeof document.documentElement.removeAttribute === 'function') {
       document.documentElement.removeAttribute('data-initial-view');
@@ -2489,7 +2513,14 @@ historyDifficultyFilters: [],
         homeView.style.display = 'none';
         homeView.classList.remove('active');
       }
-      if (simView) simView.style.display = 'none';
+      if (simView) {
+        simView.style.display = 'none';
+        simView.classList.remove('active');
+      }
+      const setupView = document.getElementById('simulatorSetupView');
+      const caseView = document.getElementById('simulatorCaseView');
+      if (setupView) setupView.style.display = 'none';
+      if (caseView) caseView.style.setProperty('display', 'none', 'important');
       if (statsView) {
         statsView.style.display = 'none';
         statsView.classList.remove('active');
@@ -2505,15 +2536,17 @@ historyDifficultyFilters: [],
       if (btnConfigSession) btnConfigSession.style.display = 'none';
 
       // Reset automatico dei filtri e della ricerca della repository al ritorno da altre pagine
-      state.repoCategoryFilters = [];
-      state.repoCategoryFilter = 'ALL';
-      state.repoSearchQuery = '';
-      const rSearch = document.getElementById('repoSearchInput');
-      if (rSearch) rSearch.value = '';
-      const rCatBtns = document.querySelectorAll('#repoCategoryFilterGroup .kpi-subj-btn');
-      rCatBtns.forEach(b => {
-        b.classList.toggle('active', (b.dataset.repocat || 'ALL') === 'ALL');
-      });
+      if (!options.preserveRepoFilters) {
+        state.repoCategoryFilters = [];
+        state.repoCategoryFilter = 'ALL';
+        state.repoSearchQuery = '';
+        const rSearch = document.getElementById('repoSearchInput');
+        if (rSearch) rSearch.value = '';
+        const rCatBtns = document.querySelectorAll('#repoCategoryFilterGroup .kpi-subj-btn');
+        rCatBtns.forEach(b => {
+          b.classList.toggle('active', (b.dataset.repocat || 'ALL') === 'ALL');
+        });
+      }
       renderRepositoryView();
     } else {
       // Simulator view (default per simulazione)
@@ -6778,6 +6811,21 @@ historyDifficultyFilters: [],
     } else if (normalized === 'flashcards') {
       renderFlashcardsView({ reshuffle: wasDifferent || !Array.isArray(state.fcShuffledDeck) || state.fcShuffledDeck.length === 0 });
     }
+
+    // Assicura che il cambio sotto-tab mantenga sempre visibile la Repository e nascosto il Simulatore
+    const repoViewEl = document.getElementById('repositoryFullscreenView');
+    const simViewEl = document.getElementById('simulatorMainView');
+    const simCaseEl = document.getElementById('simulatorCaseView');
+    if (repoViewEl && repoViewEl.classList.contains('active')) {
+      repoViewEl.style.display = 'flex';
+      if (simViewEl) {
+        simViewEl.style.display = 'none';
+        simViewEl.classList.remove('active');
+      }
+      if (simCaseEl) {
+        simCaseEl.style.setProperty('display', 'none', 'important');
+      }
+    }
   }
 
   function getOrderedKbSubjects() {
@@ -7980,7 +8028,9 @@ historyDifficultyFilters: [],
   function initMobileControls() {
     const navDropdownWrap = document.getElementById('mobileNavSelector');
     const btnToggle = document.getElementById('btnMobileNavDropdown');
-    const menuItems = document.querySelectorAll('.mobile-nav-item');
+    // Seleziona ESCLUSIVAMENTE le voci della navbar principale (#mobileNavDropdownMenu),
+    // evitando di intercettare le sotto-tab mobile della Repository (#repoMobileSubtabDropdownMenu)
+    const menuItems = document.querySelectorAll('#mobileNavDropdownMenu .mobile-nav-item[data-view]');
 
     if (btnToggle && navDropdownWrap) {
       btnToggle.addEventListener('click', (e) => {
@@ -7995,10 +8045,13 @@ historyDifficultyFilters: [],
       });
 
       menuItems.forEach(item => {
-        item.addEventListener('click', () => {
+        item.addEventListener('click', (e) => {
+          e.stopPropagation();
           const view = item.dataset.view;
           navDropdownWrap.classList.remove('open');
-          switchMainView(view);
+          if (view) {
+            switchMainView(view);
+          }
         });
       });
     }
@@ -8029,7 +8082,7 @@ historyDifficultyFilters: [],
   function updateMobileNavLabel(viewName) {
     const iconEl = document.getElementById('mobileNavActiveIcon');
     const labelEl = document.getElementById('mobileNavActiveLabel');
-    const items = document.querySelectorAll('.mobile-nav-item');
+    const items = document.querySelectorAll('#mobileNavDropdownMenu .mobile-nav-item[data-view]');
     items.forEach(it => it.classList.toggle('active', it.dataset.view === viewName));
 
     if (!iconEl || !labelEl) return;
@@ -8818,6 +8871,11 @@ historyDifficultyFilters: [],
     translateY: 0,
     isDragging: false,
     dragMoved: false,
+    activePointerId: null,
+    activePointers: new Map(),
+    initialPinchDist: 0,
+    initialPinchScale: 1,
+    lastTapTime: 0,
     startX: 0,
     startY: 0,
     originX: 0,
@@ -8872,6 +8930,9 @@ historyDifficultyFilters: [],
     lightboxPanZoomState.translateY = 0;
     lightboxPanZoomState.isDragging = false;
     lightboxPanZoomState.dragMoved = false;
+    lightboxPanZoomState.activePointerId = null;
+    lightboxPanZoomState.activePointers.clear();
+    lightboxPanZoomState.initialPinchDist = 0;
     applyLightboxPanZoomTransform();
   }
 
@@ -8913,7 +8974,7 @@ historyDifficultyFilters: [],
         <span class="lightbox-zoom-pct" aria-live="polite">100%</span>
         <button type="button" class="lightbox-zoom-btn" data-lb-action="zoom-in" title="Aumenta zoom (+25%)" aria-label="Aumenta zoom">+</button>
         <button type="button" class="lightbox-zoom-btn lightbox-zoom-reset-btn" data-lb-action="zoom-reset" title="Ripristina vista 100%">Reset</button>
-        <span class="lightbox-pan-hint">Rotella: Zoom • Trascina: Sposta • Doppio clic: 2x/1x</span>
+        <span class="lightbox-pan-hint">Zoom: +/− o Pinch • Trascina: Sposta • Doppio tocco/clic: 2x/1x</span>
       `;
       if (stageEl && stageEl.nextSibling) {
         contentEl.insertBefore(toolbarEl, stageEl.nextSibling);
@@ -8948,6 +9009,8 @@ historyDifficultyFilters: [],
     });
 
     if (stageEl) {
+      stageEl.style.touchAction = 'none';
+
       // Zoom con rotella del mouse
       stageEl.addEventListener(
         'wheel',
@@ -8960,10 +9023,7 @@ historyDifficultyFilters: [],
         { passive: false }
       );
 
-      // Doppio clic sull'immagine: alterna tra 1x (centrata) e 2x
-      stageEl.addEventListener('dblclick', (ev) => {
-        if (!ev.target.closest('.clinical-image-lightbox-img')) return;
-        ev.preventDefault();
+      const toggleDoubleZoom = () => {
         if (lightboxPanZoomState.scale > 1) {
           resetLightboxPanZoom();
         } else {
@@ -8972,40 +9032,108 @@ historyDifficultyFilters: [],
           lightboxPanZoomState.translateY = 0;
           applyLightboxPanZoomTransform();
         }
+      };
+
+      // Doppio clic sull'immagine: alterna tra 1x (centrata) e 2x
+      stageEl.addEventListener('dblclick', (ev) => {
+        if (!ev.target.closest('.clinical-image-lightbox-img')) return;
+        ev.preventDefault();
+        toggleDoubleZoom();
       });
 
-      // Avvio trascinamento (Pan) quando scale > 1
-      stageEl.addEventListener('mousedown', (ev) => {
-        if (ev.button !== 0 || lightboxPanZoomState.scale <= 1) return;
+      // Gestione unificata Mouse + Touch tramite PointerEvent (con setPointerCapture e Pinch-to-Zoom a 2 dita)
+      stageEl.addEventListener('pointerdown', (ev) => {
+        if (ev.pointerType === 'mouse' && ev.button !== 0) return;
         ev.preventDefault();
+        try {
+          stageEl.setPointerCapture(ev.pointerId);
+        } catch (e) {}
+
+        lightboxPanZoomState.activePointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+
+        // Se ci sono 2 dita sullo schermo, avvia Pinch-to-Zoom
+        if (lightboxPanZoomState.activePointers.size === 2) {
+          lightboxPanZoomState.isDragging = false;
+          const pts = Array.from(lightboxPanZoomState.activePointers.values());
+          lightboxPanZoomState.initialPinchDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+          lightboxPanZoomState.initialPinchScale = lightboxPanZoomState.scale;
+          return;
+        }
+
+        // Rilevamento doppio tap su touch per zoom rapido 2x/1x
+        if (ev.pointerType === 'touch' && lightboxPanZoomState.activePointers.size === 1) {
+          const now = Date.now();
+          if (now - lightboxPanZoomState.lastTapTime < 280 && !lightboxPanZoomState.dragMoved) {
+            lightboxPanZoomState.lastTapTime = 0;
+            toggleDoubleZoom();
+            return;
+          }
+          lightboxPanZoomState.lastTapTime = now;
+        }
+
+        if (lightboxPanZoomState.scale <= 1) return;
+
         lightboxPanZoomState.isDragging = true;
         lightboxPanZoomState.dragMoved = false;
+        lightboxPanZoomState.activePointerId = ev.pointerId;
         lightboxPanZoomState.startX = ev.clientX;
         lightboxPanZoomState.startY = ev.clientY;
         lightboxPanZoomState.originX = lightboxPanZoomState.translateX;
         lightboxPanZoomState.originY = lightboxPanZoomState.translateY;
         applyLightboxPanZoomTransform();
       });
+
+      stageEl.addEventListener('pointermove', (ev) => {
+        if (lightboxPanZoomState.activePointers.has(ev.pointerId)) {
+          lightboxPanZoomState.activePointers.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+        }
+
+        // Gestione Pinch-to-Zoom a 2 dita
+        if (lightboxPanZoomState.activePointers.size === 2 && lightboxPanZoomState.initialPinchDist > 10) {
+          ev.preventDefault();
+          const pts = Array.from(lightboxPanZoomState.activePointers.values());
+          const curDist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+          const ratio = curDist / lightboxPanZoomState.initialPinchDist;
+          setLightboxScale(lightboxPanZoomState.initialPinchScale * ratio);
+          return;
+        }
+
+        if (!lightboxPanZoomState.isDragging) return;
+        if (lightboxPanZoomState.activePointerId !== null && ev.pointerId !== lightboxPanZoomState.activePointerId) return;
+        ev.preventDefault();
+        const dx = ev.clientX - lightboxPanZoomState.startX;
+        const dy = ev.clientY - lightboxPanZoomState.startY;
+        if (Math.abs(dx) > 3 || Math.abs(dy) > 3) {
+          lightboxPanZoomState.dragMoved = true;
+        }
+        lightboxPanZoomState.translateX = lightboxPanZoomState.originX + dx;
+        lightboxPanZoomState.translateY = lightboxPanZoomState.originY + dy;
+        applyLightboxPanZoomTransform();
+      });
+
+      const endPointerDrag = (ev) => {
+        lightboxPanZoomState.activePointers.delete(ev.pointerId);
+        try {
+          if (stageEl.hasPointerCapture && stageEl.hasPointerCapture(ev.pointerId)) {
+            stageEl.releasePointerCapture(ev.pointerId);
+          }
+        } catch (e) {}
+
+        if (lightboxPanZoomState.activePointers.size < 2) {
+          lightboxPanZoomState.initialPinchDist = 0;
+        }
+
+        if (lightboxPanZoomState.isDragging && (lightboxPanZoomState.activePointerId === null || ev.pointerId === lightboxPanZoomState.activePointerId)) {
+          lightboxPanZoomState.isDragging = false;
+          lightboxPanZoomState.activePointerId = null;
+          applyLightboxPanZoomTransform();
+        }
+      };
+
+      stageEl.addEventListener('pointerup', endPointerDrag);
+      stageEl.addEventListener('pointercancel', endPointerDrag);
     }
   }
-
-  window.addEventListener('mousemove', (ev) => {
-    if (!lightboxPanZoomState.isDragging) return;
-    const dx = ev.clientX - lightboxPanZoomState.startX;
-    const dy = ev.clientY - lightboxPanZoomState.startY;
-    if (Math.abs(dx) > 2 || Math.abs(dy) > 2) {
-      lightboxPanZoomState.dragMoved = true;
-    }
-    lightboxPanZoomState.translateX = lightboxPanZoomState.originX + dx;
-    lightboxPanZoomState.translateY = lightboxPanZoomState.originY + dy;
-    applyLightboxPanZoomTransform();
-  });
-
-  window.addEventListener('mouseup', () => {
-    if (!lightboxPanZoomState.isDragging) return;
-    lightboxPanZoomState.isDragging = false;
-    applyLightboxPanZoomTransform();
-  });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {

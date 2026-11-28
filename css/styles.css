@@ -5634,6 +5634,7 @@ html[data-initial-view="home"] .app-header {
   overflow: hidden;
   position: relative;
   user-select: none;
+  touch-action: none;
 }
 
 .clinical-image-lightbox-stage.is-zoomed {
@@ -5683,6 +5684,7 @@ html[data-initial-view="home"] .app-header {
   transition: transform 0.12s ease-out;
   user-select: none;
   -webkit-user-drag: none;
+  touch-action: none;
 }
 
 .clinical-image-lightbox-stage.is-zoomed .clinical-image-lightbox-img {
