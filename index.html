@@ -70,7 +70,7 @@
       </div>
 
       <div class="header-actions-row">
-        <button type="button" class="btn btn-secondary btn-sm" id="btnToggleEnvHeader" title="Passa tra Modalità Demo (casi precaricati) e Modalità Reale (12 casi estratti da PubMed)">
+        <button type="button" class="btn btn-secondary btn-sm dev-only-control" id="btnToggleEnvHeader" hidden style="display:none;" title="Passa tra Modalità Demo e Modalità Reale">
           <span id="envHeaderStatusDot" style="width:8px;height:8px;border-radius:999px;background:#34d399;display:inline-block;"></span>
           <span id="envHeaderLabel" class="btn-label-text">Modalità: Reale (PubMed)</span>
         </button>
@@ -673,7 +673,7 @@
       <div>
         <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.25rem;">
           <span class="badge-academic">STATISTICHE & PROGRESSI</span>
-          <span class="meta-pill" id="statsSourceBadge">Dati Simulazione</span>
+          <span class="meta-pill dev-only-control" id="statsSourceBadge" hidden style="display:none;">Dati Simulazione</span>
         </div>
         <h2 style="font-size:1.35rem;font-weight:800;">📊 Andamento Clinico e Aree di Miglioramento</h2>
         <p style="font-size:0.86rem;color:var(--text-muted);">
@@ -855,7 +855,7 @@
         <div class="panel-header" style="margin-bottom:0.9rem;padding-bottom:0.85rem;border-bottom:1px solid var(--border-subtle);">
           <div>
             <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.25rem;flex-wrap:wrap;">
-              <span class="meta-pill" id="repoSourceBadge">Dati Simulazione</span>
+              <span class="meta-pill dev-only-control" id="repoSourceBadge" hidden style="display:none;">Dati Simulazione</span>
             </div>
             <h2 style="font-size:1.35rem;font-weight:800;">📖 Definizioni Sbloccate</h2>
             <span style="font-size:0.84rem;color:var(--text-muted);">

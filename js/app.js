@@ -44,15 +44,23 @@ window.DEV_MODE = false;
   const DEV_UNLOCK_TOKEN = 'logosim_admin_2026';
   const DEV_STORAGE_KEY = 'logosim_dev_unlocked';
 
+  function isStrictLocalDevHost() {
+    try {
+      const host = String(window.location.hostname || '').toLowerCase();
+      return host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || host === '::1';
+    } catch (e) {
+      return false;
+    }
+  }
+
   // Rilevamento blindato di DEV_MODE esclusivamente su localhost tramite chiave dedicata (?devkey=...) persistita in localStorage
   try {
-    const host = String(window.location.hostname || '').toLowerCase();
-    const isLocalHost = host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || host === '::1';
-    if (!isLocalHost) {
+    if (!isStrictLocalDevHost()) {
       localStorage.removeItem(DEV_STORAGE_KEY);
       localStorage.removeItem('logosim_dev_mode');
       localStorage.setItem('logosim_demo_mode', '0');
       sessionStorage.removeItem('logosim_dev_mode');
+      sessionStorage.removeItem(DEV_STORAGE_KEY);
       window.DEV_MODE = false;
     } else {
       const url = new URL(window.location.href);
@@ -1938,9 +1946,19 @@ historyDifficultyFilters: [],
       });
     }
 
-    // Gestione Modalità Sviluppo (DEV_MODE): visibilità controlli Demo/Debug (attivabile esclusivamente via URL ?dev=1 / ?dev=0)
+    // Gestione Modalità Sviluppo (DEV_MODE): attiva e visibile SOLO su localhost
     function applyDevModeUI() {
-      const isDev = Boolean(window.DEV_MODE);
+      if (!isStrictLocalDevHost()) {
+        window.DEV_MODE = false;
+        try {
+          localStorage.removeItem(DEV_STORAGE_KEY);
+          localStorage.removeItem('logosim_dev_mode');
+          localStorage.setItem('logosim_demo_mode', '0');
+          sessionStorage.removeItem('logosim_dev_mode');
+          sessionStorage.removeItem(DEV_STORAGE_KEY);
+        } catch (e) {}
+      }
+      const isDev = Boolean(window.DEV_MODE) && isStrictLocalDevHost();
       document.documentElement.setAttribute('data-dev-mode', isDev ? 'true' : 'false');
       const devElementIds = [
         'btnToggleEnvHeader',
@@ -1956,8 +1974,11 @@ historyDifficultyFilters: [],
         const el = document.getElementById(id);
         if (el) {
           if (!isDev) {
+            el.hidden = true;
             el.style.setProperty('display', 'none', 'important');
           } else {
+            el.hidden = false;
+            el.removeAttribute('hidden');
             el.style.removeProperty('display');
           }
         }
