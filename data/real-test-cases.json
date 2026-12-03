@@ -1,7 +1,7 @@
 {
   "environment": "REAL_TEST_DATA",
   "updatedAt": "2026-11-16T23:20:00.000Z",
-  "totalCases": 12,
+  "totalCases": 15,
   "statistics": {
     "completedCases": 0,
     "averageScore": null,
@@ -59,30 +59,102 @@
             "type": "AUDIOMETRY",
             "rightEar": {
               "airConduction": [
-                { "frequencyHz": 125, "thresholdDb": 20, "masked": false },
-                { "frequencyHz": 250, "thresholdDb": 25, "masked": false },
-                { "frequencyHz": 500, "thresholdDb": 35, "masked": false },
-                { "frequencyHz": 1000, "thresholdDb": 60, "masked": false },
-                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
-                { "frequencyHz": 4000, "thresholdDb": 65, "masked": true },
-                { "frequencyHz": 8000, "thresholdDb": 70, "masked": false }
+                {
+                  "frequencyHz": 125,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 60,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 65,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 70,
+                  "masked": false
+                }
               ],
               "boneConduction": [
-                { "frequencyHz": 500, "thresholdDb": 30, "masked": true },
-                { "frequencyHz": 1000, "thresholdDb": 55, "masked": true },
-                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
-                { "frequencyHz": 4000, "thresholdDb": 60, "masked": true }
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 30,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 60,
+                  "masked": true
+                }
               ]
             },
             "leftEar": {
               "airConduction": [
-                { "frequencyHz": 125, "thresholdDb": 15, "masked": false },
-                { "frequencyHz": 250, "thresholdDb": 15, "masked": false },
-                { "frequencyHz": 500, "thresholdDb": 20, "masked": false },
-                { "frequencyHz": 1000, "thresholdDb": 25, "masked": false },
-                { "frequencyHz": 2000, "thresholdDb": 30, "masked": false },
-                { "frequencyHz": 4000, "thresholdDb": 40, "masked": false },
-                { "frequencyHz": 8000, "thresholdDb": 45, "masked": false }
+                {
+                  "frequencyHz": 125,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 30,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 40,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 45,
+                  "masked": false
+                }
               ]
             },
             "tympanometry": {
@@ -147,7 +219,7 @@
                 "waveV_ms": 5.58,
                 "interpeakI_III_ms": 2.14,
                 "interpeakIII_V_ms": 1.86,
-                "interpeakI_V_ms": 4.0
+                "interpeakI_V_ms": 4
               }
             ]
           }
@@ -166,10 +238,22 @@
               {
                 "label": "Profilo Acufene OD",
                 "dataPoints": [
-                  { "x": "Soglia 6kHz (dB)", "y": 65 },
-                  { "x": "Loudness (dB HL)", "y": 71 },
-                  { "x": "MML Masking (dB)", "y": 68 },
-                  { "x": "THI Score (/100)", "y": 64 }
+                  {
+                    "x": "Soglia 6kHz (dB)",
+                    "y": 65
+                  },
+                  {
+                    "x": "Loudness (dB HL)",
+                    "y": 71
+                  },
+                  {
+                    "x": "MML Masking (dB)",
+                    "y": 68
+                  },
+                  {
+                    "x": "THI Score (/100)",
+                    "y": 64
+                  }
                 ]
               }
             ]
@@ -192,7 +276,7 @@
       "metadata": {
         "pmid": "38189623",
         "subjectArea": "Audiologia",
-        "difficulty": "Base",
+        "difficulty": "Avanzato",
         "createdAt": "2026-11-16T21:12:23.600Z"
       },
       "patientProfile": {
@@ -236,30 +320,102 @@
             "type": "AUDIOMETRY",
             "rightEar": {
               "airConduction": [
-                { "frequencyHz": 125, "thresholdDb": 20, "masked": false },
-                { "frequencyHz": 250, "thresholdDb": 25, "masked": false },
-                { "frequencyHz": 500, "thresholdDb": 35, "masked": false },
-                { "frequencyHz": 1000, "thresholdDb": 45, "masked": false },
-                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
-                { "frequencyHz": 4000, "thresholdDb": 65, "masked": true },
-                { "frequencyHz": 8000, "thresholdDb": 70, "masked": false }
+                {
+                  "frequencyHz": 125,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 45,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 65,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 70,
+                  "masked": false
+                }
               ],
               "boneConduction": [
-                { "frequencyHz": 500, "thresholdDb": 30, "masked": true },
-                { "frequencyHz": 1000, "thresholdDb": 45, "masked": true },
-                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
-                { "frequencyHz": 4000, "thresholdDb": 60, "masked": true }
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 30,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 45,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 60,
+                  "masked": true
+                }
               ]
             },
             "leftEar": {
               "airConduction": [
-                { "frequencyHz": 125, "thresholdDb": 15, "masked": false },
-                { "frequencyHz": 250, "thresholdDb": 15, "masked": false },
-                { "frequencyHz": 500, "thresholdDb": 20, "masked": false },
-                { "frequencyHz": 1000, "thresholdDb": 25, "masked": false },
-                { "frequencyHz": 2000, "thresholdDb": 30, "masked": false },
-                { "frequencyHz": 4000, "thresholdDb": 40, "masked": false },
-                { "frequencyHz": 8000, "thresholdDb": 45, "masked": false }
+                {
+                  "frequencyHz": 125,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 30,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 40,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 45,
+                  "masked": false
+                }
               ]
             },
             "tympanometry": {
@@ -295,7 +451,7 @@
                 "waveV_ms": 5.58,
                 "interpeakI_III_ms": 2.14,
                 "interpeakIII_V_ms": 1.86,
-                "interpeakI_V_ms": 4.0
+                "interpeakI_V_ms": 4
               }
             ]
           }
@@ -314,10 +470,22 @@
               {
                 "label": "Abilità Percettive 1 Mese Post-AAV",
                 "dataPoints": [
-                  { "x": "Detezione Ling", "y": 92 },
-                  { "x": "Discriminazione", "y": 75 },
-                  { "x": "Identificazione", "y": 58 },
-                  { "x": "Riconoscimento", "y": 42 }
+                  {
+                    "x": "Detezione Ling",
+                    "y": 92
+                  },
+                  {
+                    "x": "Discriminazione",
+                    "y": 75
+                  },
+                  {
+                    "x": "Identificazione",
+                    "y": 58
+                  },
+                  {
+                    "x": "Riconoscimento",
+                    "y": 42
+                  }
                 ]
               }
             ]
@@ -385,30 +553,102 @@
             "type": "AUDIOMETRY",
             "rightEar": {
               "airConduction": [
-                { "frequencyHz": 125, "thresholdDb": 20, "masked": false },
-                { "frequencyHz": 250, "thresholdDb": 25, "masked": false },
-                { "frequencyHz": 500, "thresholdDb": 35, "masked": false },
-                { "frequencyHz": 1000, "thresholdDb": 60, "masked": false },
-                { "frequencyHz": 2000, "thresholdDb": 75, "masked": true },
-                { "frequencyHz": 4000, "thresholdDb": 85, "masked": true },
-                { "frequencyHz": 8000, "thresholdDb": 70, "masked": false }
+                {
+                  "frequencyHz": 125,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 60,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 75,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 85,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 70,
+                  "masked": false
+                }
               ],
               "boneConduction": [
-                { "frequencyHz": 500, "thresholdDb": 30, "masked": true },
-                { "frequencyHz": 1000, "thresholdDb": 45, "masked": true },
-                { "frequencyHz": 2000, "thresholdDb": 55, "masked": true },
-                { "frequencyHz": 4000, "thresholdDb": 60, "masked": true }
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 30,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 45,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 60,
+                  "masked": true
+                }
               ]
             },
             "leftEar": {
               "airConduction": [
-                { "frequencyHz": 125, "thresholdDb": 15, "masked": false },
-                { "frequencyHz": 250, "thresholdDb": 15, "masked": false },
-                { "frequencyHz": 500, "thresholdDb": 20, "masked": false },
-                { "frequencyHz": 1000, "thresholdDb": 25, "masked": false },
-                { "frequencyHz": 2000, "thresholdDb": 30, "masked": false },
-                { "frequencyHz": 4000, "thresholdDb": 40, "masked": false },
-                { "frequencyHz": 8000, "thresholdDb": 45, "masked": false }
+                {
+                  "frequencyHz": 125,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 30,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 40,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 45,
+                  "masked": false
+                }
               ]
             },
             "tympanometry": {
@@ -439,15 +679,43 @@
             "chartType": "BAR",
             "xAxisLabel": "Fase Clinica",
             "yAxisLabel": "Soglia / Gap",
-            "unit": "dB HL",
+            "unit": "",
             "series": [
               {
                 "label": "Recupero Post-Canaloplastica",
                 "dataPoints": [
-                  { "x": "PTA Pre-Op", "y": 64 },
-                  { "x": "ABG Pre-Op", "y": 25 },
-                  { "x": "PTA Post-Op", "y": 32 },
-                  { "x": "ABG Post-Op", "y": 5 }
+                  {
+                    "x": "PTA Pre-Op",
+                    "y": 64,
+                    "unit": "dB HL",
+                    "reference": "≤ 20 dB HL",
+                    "statusType": "critical",
+                    "statusLabel": "Ipoacusia moderata-severa"
+                  },
+                  {
+                    "x": "ABG Pre-Op",
+                    "y": 25,
+                    "unit": "dB",
+                    "reference": "≤ 10 dB (gap fisiologico)",
+                    "statusType": "altered",
+                    "statusLabel": "Gap trasmissivo patologico"
+                  },
+                  {
+                    "x": "PTA Post-Op",
+                    "y": 32,
+                    "unit": "dB HL",
+                    "reference": "≤ 20 dB HL",
+                    "statusType": "altered",
+                    "statusLabel": "Recupero significativo (lieve)"
+                  },
+                  {
+                    "x": "ABG Post-Op",
+                    "y": 5,
+                    "unit": "dB",
+                    "reference": "≤ 10 dB (gap fisiologico)",
+                    "statusType": "normal",
+                    "statusLabel": "Chiusura del gap (nella norma)"
+                  }
                 ]
               }
             ]
@@ -463,7 +731,7 @@
               {
                 "intensityDbNHL": 80,
                 "waveI_ms": 1.92,
-                "waveIII_ms": 4.10,
+                "waveIII_ms": 4.1,
                 "waveV_ms": 5.98,
                 "interpeakI_III_ms": 2.18,
                 "interpeakIII_V_ms": 1.88,
@@ -478,7 +746,7 @@
                 "waveV_ms": 5.58,
                 "interpeakI_III_ms": 2.14,
                 "interpeakIII_V_ms": 1.86,
-                "interpeakI_V_ms": 4.0
+                "interpeakI_V_ms": 4
               }
             ]
           }
@@ -503,7 +771,7 @@
       "metadata": {
         "pmid": "32383044",
         "subjectArea": "Otorinolaringoiatria",
-        "difficulty": "Base",
+        "difficulty": "Intermedio",
         "createdAt": "2026-11-16T21:12:24.854Z"
       },
       "patientProfile": {
@@ -555,11 +823,31 @@
               "f3": 2510
             },
             "pitchContour": [
-              { "timeSec": 0, "f0Hz": 162, "intensityDb": 68 },
-              { "timeSec": 0.5, "f0Hz": 158, "intensityDb": 66 },
-              { "timeSec": 1, "f0Hz": 171, "intensityDb": 70 },
-              { "timeSec": 1.5, "f0Hz": 149, "intensityDb": 63 },
-              { "timeSec": 2, "f0Hz": 165, "intensityDb": 67 }
+              {
+                "timeSec": 0,
+                "f0Hz": 162,
+                "intensityDb": 68
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 158,
+                "intensityDb": 66
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 171,
+                "intensityDb": 70
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 149,
+                "intensityDb": 63
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 165,
+                "intensityDb": 67
+              }
             ]
           }
         },
@@ -577,10 +865,22 @@
               {
                 "label": "Valutazione Pre vs Post Laser KTP + Logopedia",
                 "dataPoints": [
-                  { "x": "RFS Reflusso (v.n.<7)", "y": 13 },
-                  { "x": "RSI Sintomi (v.n.<13)", "y": 22 },
-                  { "x": "TMF Pre (sec)", "y": 11 },
-                  { "x": "TMF Post (sec)", "y": 19 }
+                  {
+                    "x": "RFS Reflusso (v.n.<7)",
+                    "y": 13
+                  },
+                  {
+                    "x": "RSI Sintomi (v.n.<13)",
+                    "y": 22
+                  },
+                  {
+                    "x": "TMF Pre (sec)",
+                    "y": 11
+                  },
+                  {
+                    "x": "TMF Post (sec)",
+                    "y": 19
+                  }
                 ]
               }
             ]
@@ -600,10 +900,22 @@
               {
                 "label": "Controllo FEES in LPR",
                 "dataPoints": [
-                  { "x": "PAS Liquidi (IDDSI 0)", "y": 1 },
-                  { "x": "PAS Solidi (IDDSI 7)", "y": 1 },
-                  { "x": "Yale Vallecole", "y": 1 },
-                  { "x": "Yale Seni Piriformi", "y": 1 }
+                  {
+                    "x": "PAS Liquidi (IDDSI 0)",
+                    "y": 1
+                  },
+                  {
+                    "x": "PAS Solidi (IDDSI 7)",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Vallecole",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Seni Piriformi",
+                    "y": 1
+                  }
                 ]
               }
             ],
@@ -614,11 +926,36 @@
               "relaxationDurationMs": 510
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 12, "uesPressureMmHg": 72 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 142, "mesopharyngealPressureMmHg": 55, "uesPressureMmHg": 32 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 90, "mesopharyngealPressureMmHg": 128, "uesPressureMmHg": 8.5 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 22, "mesopharyngealPressureMmHg": 58, "uesPressureMmHg": 55 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 15, "uesPressureMmHg": 74 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 15,
+                "mesopharyngealPressureMmHg": 12,
+                "uesPressureMmHg": 72
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 142,
+                "mesopharyngealPressureMmHg": 55,
+                "uesPressureMmHg": 32
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 90,
+                "mesopharyngealPressureMmHg": 128,
+                "uesPressureMmHg": 8.5
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 22,
+                "mesopharyngealPressureMmHg": 58,
+                "uesPressureMmHg": 55
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 12,
+                "mesopharyngealPressureMmHg": 15,
+                "uesPressureMmHg": 74
+              }
             ]
           }
         }
@@ -639,7 +976,7 @@
       "metadata": {
         "pmid": "33688444",
         "subjectArea": "Otorinolaringoiatria",
-        "difficulty": "Intermedio",
+        "difficulty": "Avanzato",
         "createdAt": "2026-11-16T21:12:25.367Z"
       },
       "patientProfile": {
@@ -694,11 +1031,31 @@
               "f3": 2510
             },
             "pitchContour": [
-              { "timeSec": 0, "f0Hz": 162, "intensityDb": 68 },
-              { "timeSec": 0.5, "f0Hz": 158, "intensityDb": 66 },
-              { "timeSec": 1, "f0Hz": 171, "intensityDb": 70 },
-              { "timeSec": 1.5, "f0Hz": 149, "intensityDb": 63 },
-              { "timeSec": 2, "f0Hz": 165, "intensityDb": 67 }
+              {
+                "timeSec": 0,
+                "f0Hz": 162,
+                "intensityDb": 68
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 158,
+                "intensityDb": 66
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 171,
+                "intensityDb": 70
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 149,
+                "intensityDb": 63
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 165,
+                "intensityDb": 67
+              }
             ]
           }
         },
@@ -716,10 +1073,22 @@
               {
                 "label": "Stenosi da Granuloma 5.0x2.2cm",
                 "dataPoints": [
-                  { "x": "Lunghezza Massa (mm)", "y": 50 },
-                  { "x": "Larghezza Massa (mm)", "y": 22 },
-                  { "x": "Ostruzione Lume (%)", "y": 82 },
-                  { "x": "SpO2 Sforzo (%)", "y": 88 }
+                  {
+                    "x": "Lunghezza Massa (mm)",
+                    "y": 50
+                  },
+                  {
+                    "x": "Larghezza Massa (mm)",
+                    "y": 22
+                  },
+                  {
+                    "x": "Ostruzione Lume (%)",
+                    "y": 82
+                  },
+                  {
+                    "x": "SpO2 Sforzo (%)",
+                    "y": 88
+                  }
                 ]
               }
             ]
@@ -738,11 +1107,36 @@
               "relaxationDurationMs": 390
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 14, "mesopharyngealPressureMmHg": 12, "uesPressureMmHg": 70 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 130, "mesopharyngealPressureMmHg": 52, "uesPressureMmHg": 42 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 85, "mesopharyngealPressureMmHg": 110, "uesPressureMmHg": 16.5 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 28, "mesopharyngealPressureMmHg": 62, "uesPressureMmHg": 54 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 16, "mesopharyngealPressureMmHg": 20, "uesPressureMmHg": 72 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 14,
+                "mesopharyngealPressureMmHg": 12,
+                "uesPressureMmHg": 70
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 130,
+                "mesopharyngealPressureMmHg": 52,
+                "uesPressureMmHg": 42
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 85,
+                "mesopharyngealPressureMmHg": 110,
+                "uesPressureMmHg": 16.5
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 28,
+                "mesopharyngealPressureMmHg": 62,
+                "uesPressureMmHg": 54
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 16,
+                "mesopharyngealPressureMmHg": 20,
+                "uesPressureMmHg": 72
+              }
             ]
           }
         }
@@ -818,11 +1212,31 @@
               "f3": 2510
             },
             "pitchContour": [
-              { "timeSec": 0, "f0Hz": 162, "intensityDb": 68 },
-              { "timeSec": 0.5, "f0Hz": 158, "intensityDb": 66 },
-              { "timeSec": 1, "f0Hz": 171, "intensityDb": 70 },
-              { "timeSec": 1.5, "f0Hz": 149, "intensityDb": 63 },
-              { "timeSec": 2, "f0Hz": 165, "intensityDb": 67 }
+              {
+                "timeSec": 0,
+                "f0Hz": 162,
+                "intensityDb": 68
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 158,
+                "intensityDb": 66
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 171,
+                "intensityDb": 70
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 149,
+                "intensityDb": 63
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 165,
+                "intensityDb": 67
+              }
             ]
           }
         },
@@ -840,10 +1254,22 @@
               {
                 "label": "Evoluzione Pre vs 1 Mese Post-Op",
                 "dataPoints": [
-                  { "x": "VHI-10 Pre-Op", "y": 31 },
-                  { "x": "VHI-10 1m Post", "y": 14 },
-                  { "x": "TMF Pre-Op (s)", "y": 7 },
-                  { "x": "TMF 1m Post (s)", "y": 15 }
+                  {
+                    "x": "VHI-10 Pre-Op",
+                    "y": 31
+                  },
+                  {
+                    "x": "VHI-10 1m Post",
+                    "y": 14
+                  },
+                  {
+                    "x": "TMF Pre-Op (s)",
+                    "y": 7
+                  },
+                  {
+                    "x": "TMF 1m Post (s)",
+                    "y": 15
+                  }
                 ]
               }
             ]
@@ -863,10 +1289,22 @@
               {
                 "label": "Controllo FEES Post-Escissione",
                 "dataPoints": [
-                  { "x": "PAS Liquidi (IDDSI 0)", "y": 1 },
-                  { "x": "PAS Semisolidi (IDDSI 4)", "y": 1 },
-                  { "x": "Yale Vallecole", "y": 1 },
-                  { "x": "Yale Seni Piriformi", "y": 1 }
+                  {
+                    "x": "PAS Liquidi (IDDSI 0)",
+                    "y": 1
+                  },
+                  {
+                    "x": "PAS Semisolidi (IDDSI 4)",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Vallecole",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Seni Piriformi",
+                    "y": 1
+                  }
                 ]
               }
             ],
@@ -877,11 +1315,36 @@
               "relaxationDurationMs": 520
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 65 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 138, "mesopharyngealPressureMmHg": 48, "uesPressureMmHg": 30 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 82, "mesopharyngealPressureMmHg": 118, "uesPressureMmHg": 7.8 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 20, "mesopharyngealPressureMmHg": 52, "uesPressureMmHg": 48 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 14, "uesPressureMmHg": 66 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 12,
+                "mesopharyngealPressureMmHg": 10,
+                "uesPressureMmHg": 65
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 138,
+                "mesopharyngealPressureMmHg": 48,
+                "uesPressureMmHg": 30
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 82,
+                "mesopharyngealPressureMmHg": 118,
+                "uesPressureMmHg": 7.8
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 20,
+                "mesopharyngealPressureMmHg": 52,
+                "uesPressureMmHg": 48
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 12,
+                "mesopharyngealPressureMmHg": 14,
+                "uesPressureMmHg": 66
+              }
             ]
           }
         }
@@ -957,11 +1420,36 @@
               "relaxationDurationMs": 480
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 68 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 135, "mesopharyngealPressureMmHg": 45, "uesPressureMmHg": 40 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 80, "mesopharyngealPressureMmHg": 115, "uesPressureMmHg": 14.2 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 25, "mesopharyngealPressureMmHg": 60, "uesPressureMmHg": 52 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 18, "uesPressureMmHg": 72 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 12,
+                "mesopharyngealPressureMmHg": 10,
+                "uesPressureMmHg": 68
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 135,
+                "mesopharyngealPressureMmHg": 45,
+                "uesPressureMmHg": 40
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 80,
+                "mesopharyngealPressureMmHg": 115,
+                "uesPressureMmHg": 14.2
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 25,
+                "mesopharyngealPressureMmHg": 60,
+                "uesPressureMmHg": 52
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 15,
+                "mesopharyngealPressureMmHg": 18,
+                "uesPressureMmHg": 72
+              }
             ]
           }
         },
@@ -982,10 +1470,22 @@
               {
                 "label": "Pre vs Post Tossina Botulinica LES",
                 "dataPoints": [
-                  { "x": "LES IRP Pre (mmHg)", "y": 31 },
-                  { "x": "LES IRP Post (mmHg)", "y": 11 },
-                  { "x": "Eckardt Score Pre", "y": 9 },
-                  { "x": "Eckardt Score Post", "y": 2 }
+                  {
+                    "x": "LES IRP Pre (mmHg)",
+                    "y": 31
+                  },
+                  {
+                    "x": "LES IRP Post (mmHg)",
+                    "y": 11
+                  },
+                  {
+                    "x": "Eckardt Score Pre",
+                    "y": 9
+                  },
+                  {
+                    "x": "Eckardt Score Post",
+                    "y": 2
+                  }
                 ]
               }
             ]
@@ -1005,10 +1505,22 @@
               {
                 "label": "FEES Anziana 93 aa",
                 "dataPoints": [
-                  { "x": "PAS Liquidi", "y": 1 },
-                  { "x": "PAS Semisolidi", "y": 1 },
-                  { "x": "Yale Vallecole", "y": 1 },
-                  { "x": "Yale Piriformi", "y": 2 }
+                  {
+                    "x": "PAS Liquidi",
+                    "y": 1
+                  },
+                  {
+                    "x": "PAS Semisolidi",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Vallecole",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Piriformi",
+                    "y": 2
+                  }
                 ]
               }
             ]
@@ -1034,7 +1546,7 @@
       "metadata": {
         "pmid": "39082045",
         "subjectArea": "Deglutologia",
-        "difficulty": "Base",
+        "difficulty": "Avanzato",
         "createdAt": "2026-11-16T21:12:27.303Z"
       },
       "patientProfile": {
@@ -1084,11 +1596,36 @@
               "relaxationDurationMs": 480
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 68 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 135, "mesopharyngealPressureMmHg": 45, "uesPressureMmHg": 40 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 80, "mesopharyngealPressureMmHg": 115, "uesPressureMmHg": 14.2 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 25, "mesopharyngealPressureMmHg": 60, "uesPressureMmHg": 52 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 18, "uesPressureMmHg": 72 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 12,
+                "mesopharyngealPressureMmHg": 10,
+                "uesPressureMmHg": 68
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 135,
+                "mesopharyngealPressureMmHg": 45,
+                "uesPressureMmHg": 40
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 80,
+                "mesopharyngealPressureMmHg": 115,
+                "uesPressureMmHg": 14.2
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 25,
+                "mesopharyngealPressureMmHg": 60,
+                "uesPressureMmHg": 52
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 15,
+                "mesopharyngealPressureMmHg": 18,
+                "uesPressureMmHg": 72
+              }
             ]
           }
         },
@@ -1106,10 +1643,22 @@
               {
                 "label": "Ristagno e PAS in OPMD",
                 "dataPoints": [
-                  { "x": "Yale Solido IDDSI 6", "y": 3 },
-                  { "x": "PAS Solido IDDSI 6", "y": 3 },
-                  { "x": "Yale Pureed IDDSI 4", "y": 1 },
-                  { "x": "PAS Pureed IDDSI 4", "y": 1 }
+                  {
+                    "x": "Yale Solido IDDSI 6",
+                    "y": 3
+                  },
+                  {
+                    "x": "PAS Solido IDDSI 6",
+                    "y": 3
+                  },
+                  {
+                    "x": "Yale Pureed IDDSI 4",
+                    "y": 1
+                  },
+                  {
+                    "x": "PAS Pureed IDDSI 4",
+                    "y": 1
+                  }
                 ]
               }
             ]
@@ -1225,11 +1774,36 @@
               "relaxationDurationMs": 310
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 12, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 68 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 135, "mesopharyngealPressureMmHg": 45, "uesPressureMmHg": 40 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 80, "mesopharyngealPressureMmHg": 115, "uesPressureMmHg": 24.5 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 25, "mesopharyngealPressureMmHg": 60, "uesPressureMmHg": 52 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 15, "mesopharyngealPressureMmHg": 18, "uesPressureMmHg": 72 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 12,
+                "mesopharyngealPressureMmHg": 10,
+                "uesPressureMmHg": 68
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 135,
+                "mesopharyngealPressureMmHg": 45,
+                "uesPressureMmHg": 40
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 80,
+                "mesopharyngealPressureMmHg": 115,
+                "uesPressureMmHg": 24.5
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 25,
+                "mesopharyngealPressureMmHg": 60,
+                "uesPressureMmHg": 52
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 15,
+                "mesopharyngealPressureMmHg": 18,
+                "uesPressureMmHg": 72
+              }
             ]
           }
         },
@@ -1250,10 +1824,22 @@
               {
                 "label": "Transito attraverso Compressione Aortica",
                 "dataPoints": [
-                  { "x": "Liquido IDDSI 0", "y": 5 },
-                  { "x": "Pureed IDDSI 4", "y": 8 },
-                  { "x": "Morbido IDDSI 6", "y": 16 },
-                  { "x": "Solido IDDSI 7", "y": 29 }
+                  {
+                    "x": "Liquido IDDSI 0",
+                    "y": 5
+                  },
+                  {
+                    "x": "Pureed IDDSI 4",
+                    "y": 8
+                  },
+                  {
+                    "x": "Morbido IDDSI 6",
+                    "y": 16
+                  },
+                  {
+                    "x": "Solido IDDSI 7",
+                    "y": 29
+                  }
                 ]
               }
             ]
@@ -1273,10 +1859,22 @@
               {
                 "label": "Integrità Laringo-Faringea",
                 "dataPoints": [
-                  { "x": "PAS Liquidi", "y": 1 },
-                  { "x": "PAS Solidi", "y": 1 },
-                  { "x": "Yale Vallecole", "y": 1 },
-                  { "x": "Yale Piriformi", "y": 1 }
+                  {
+                    "x": "PAS Liquidi",
+                    "y": 1
+                  },
+                  {
+                    "x": "PAS Solidi",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Vallecole",
+                    "y": 1
+                  },
+                  {
+                    "x": "Yale Piriformi",
+                    "y": 1
+                  }
                 ]
               }
             ]
@@ -1374,7 +1972,7 @@
                 "waveV_ms": 5.58,
                 "interpeakI_III_ms": 2.14,
                 "interpeakIII_V_ms": 1.86,
-                "interpeakI_V_ms": 4.0
+                "interpeakI_V_ms": 4
               }
             ]
           }
@@ -1395,11 +1993,31 @@
               "f3": 2450
             },
             "pitchContour": [
-              { "timeSec": 0, "f0Hz": 130, "intensityDb": 64 },
-              { "timeSec": 0.5, "f0Hz": 128, "intensityDb": 62 },
-              { "timeSec": 1.0, "f0Hz": 135, "intensityDb": 65 },
-              { "timeSec": 1.5, "f0Hz": 126, "intensityDb": 61 },
-              { "timeSec": 2.0, "f0Hz": 132, "intensityDb": 64 }
+              {
+                "timeSec": 0,
+                "f0Hz": 130,
+                "intensityDb": 64
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 128,
+                "intensityDb": 62
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 135,
+                "intensityDb": 65
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 126,
+                "intensityDb": 61
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 132,
+                "intensityDb": 64
+              }
             ]
           }
         },
@@ -1417,10 +2035,22 @@
               {
                 "label": "Recupero Funzionale MFS",
                 "dataPoints": [
-                  { "x": "Sunnybrook T0", "y": 18 },
-                  { "x": "Sunnybrook T30", "y": 78 },
-                  { "x": "Intelligibilità T0", "y": 68 },
-                  { "x": "Intelligibilità T30", "y": 94 }
+                  {
+                    "x": "Sunnybrook T0",
+                    "y": 18
+                  },
+                  {
+                    "x": "Sunnybrook T30",
+                    "y": 78
+                  },
+                  {
+                    "x": "Intelligibilità T0",
+                    "y": 68
+                  },
+                  {
+                    "x": "Intelligibilità T30",
+                    "y": 94
+                  }
                 ]
               }
             ]
@@ -1494,11 +2124,36 @@
               "relaxationDurationMs": 490
             },
             "pressureTrace": [
-              { "timeMs": 0, "velopharyngealPressureMmHg": 10, "mesopharyngealPressureMmHg": 10, "uesPressureMmHg": 62 },
-              { "timeMs": 200, "velopharyngealPressureMmHg": 48, "mesopharyngealPressureMmHg": 55, "uesPressureMmHg": 28 },
-              { "timeMs": 400, "velopharyngealPressureMmHg": 42, "mesopharyngealPressureMmHg": 112, "uesPressureMmHg": 8.2 },
-              { "timeMs": 600, "velopharyngealPressureMmHg": 18, "mesopharyngealPressureMmHg": 50, "uesPressureMmHg": 48 },
-              { "timeMs": 800, "velopharyngealPressureMmHg": 10, "mesopharyngealPressureMmHg": 14, "uesPressureMmHg": 64 }
+              {
+                "timeMs": 0,
+                "velopharyngealPressureMmHg": 10,
+                "mesopharyngealPressureMmHg": 10,
+                "uesPressureMmHg": 62
+              },
+              {
+                "timeMs": 200,
+                "velopharyngealPressureMmHg": 48,
+                "mesopharyngealPressureMmHg": 55,
+                "uesPressureMmHg": 28
+              },
+              {
+                "timeMs": 400,
+                "velopharyngealPressureMmHg": 42,
+                "mesopharyngealPressureMmHg": 112,
+                "uesPressureMmHg": 8.2
+              },
+              {
+                "timeMs": 600,
+                "velopharyngealPressureMmHg": 18,
+                "mesopharyngealPressureMmHg": 50,
+                "uesPressureMmHg": 48
+              },
+              {
+                "timeMs": 800,
+                "velopharyngealPressureMmHg": 10,
+                "mesopharyngealPressureMmHg": 14,
+                "uesPressureMmHg": 64
+              }
             ]
           }
         },
@@ -1516,10 +2171,22 @@
               {
                 "label": "Nasalance Esordio vs 4 Settimane",
                 "dataPoints": [
-                  { "x": "Frasi Orali T0", "y": 48 },
-                  { "x": "Occlusive /p,t,k/ T0", "y": 52 },
-                  { "x": "Frasi Orali T30", "y": 12 },
-                  { "x": "Occlusive T30", "y": 10 }
+                  {
+                    "x": "Frasi Orali T0",
+                    "y": 48
+                  },
+                  {
+                    "x": "Occlusive /p,t,k/ T0",
+                    "y": 52
+                  },
+                  {
+                    "x": "Frasi Orali T30",
+                    "y": 12
+                  },
+                  {
+                    "x": "Occlusive T30",
+                    "y": 10
+                  }
                 ]
               }
             ]
@@ -1550,7 +2217,7 @@
                 "waveV_ms": 5.58,
                 "interpeakI_III_ms": 2.14,
                 "interpeakIII_V_ms": 1.86,
-                "interpeakI_V_ms": 4.0
+                "interpeakI_V_ms": 4
               }
             ]
           }
@@ -1572,7 +2239,7 @@
       "metadata": {
         "pmid": "39253659",
         "subjectArea": "Diagnostica",
-        "difficulty": "Base",
+        "difficulty": "Avanzato",
         "createdAt": "2026-11-16T21:12:32.205Z"
       },
       "patientProfile": {
@@ -1626,11 +2293,31 @@
               "f3": 2420
             },
             "pitchContour": [
-              { "timeSec": 0, "f0Hz": 121, "intensityDb": 62 },
-              { "timeSec": 0.5, "f0Hz": 123, "intensityDb": 61 },
-              { "timeSec": 1.0, "f0Hz": 122, "intensityDb": 62 },
-              { "timeSec": 1.5, "f0Hz": 120, "intensityDb": 60 },
-              { "timeSec": 2.0, "f0Hz": 122, "intensityDb": 61 }
+              {
+                "timeSec": 0,
+                "f0Hz": 121,
+                "intensityDb": 62
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 123,
+                "intensityDb": 61
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 122,
+                "intensityDb": 62
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 120,
+                "intensityDb": 60
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 122,
+                "intensityDb": 61
+              }
             ]
           }
         },
@@ -1659,7 +2346,7 @@
                 "waveV_ms": 5.58,
                 "interpeakI_III_ms": 2.14,
                 "interpeakIII_V_ms": 1.86,
-                "interpeakI_V_ms": 4.0
+                "interpeakI_V_ms": 4
               }
             ]
           }
@@ -1678,10 +2365,22 @@
               {
                 "label": "Profilo Disartria nel Morbo di Wilson",
                 "dataPoints": [
-                  { "x": "Diadococinesia", "y": 54 },
-                  { "x": "Precisione Cons.", "y": 68 },
-                  { "x": "Prosodia / F0", "y": 62 },
-                  { "x": "Intelligibilità", "y": 76 }
+                  {
+                    "x": "Diadococinesia",
+                    "y": 54
+                  },
+                  {
+                    "x": "Precisione Cons.",
+                    "y": 68
+                  },
+                  {
+                    "x": "Prosodia / F0",
+                    "y": 62
+                  },
+                  {
+                    "x": "Intelligibilità",
+                    "y": 76
+                  }
                 ]
               }
             ]
@@ -1696,6 +2395,1694 @@
           "Training di iper-articolazione (Over-articulation / Clear Speech) per ampliare l'escursione mandibolare e linguale contrastando la bradicinesia dei gangli della base",
           "Controllo del ritmo dell'eloquio (Pacing Board / scanditura sillabica ritmica) ed esercizi di variazione prosodica e d'intensità vocale",
           "Esercizi di coordinazione pneumo-fono-articolatoria e monitoraggio periodico della fase orale della deglutizione"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "ORL-004",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Otorinolaringoiatria",
+        "difficulty": "Base",
+        "createdAt": "2026-12-02T19:00:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "S.",
+        "lastName": "R.",
+        "ageYears": 34,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Insegnante di scuola primaria (uso vocale intenso in classe)",
+        "referralSource": "Ambulatorio di Foniatria e Logopedia",
+        "chiefComplaint": "Disfonia cronica con fatica vocale serale e noduli vocali bilaterali"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La signora S.R., insegnante di 34 anni, racconta che da circa 8 mesi la voce diventa roca e 'velata' già a metà mattina e che la sera fatica a farsi sentire, tanto da dover alzare il tono per sovrastare il rumore della classe. Il fine settimana di riposo la voce migliora, ma il lunedì il problema ricompare.",
+          "perceivedImpactOnDailyLife": "Gola che brucia e stanchezza vocale a fine giornata, timore di non riuscire a portare a termine l'anno scolastico e riluttanza a parlare con la famiglia la sera.",
+          "mainConcerns": [
+            "Capire perché la voce peggiora man mano che passa la giornata di lavoro",
+            "Riuscire a insegnare senza perdere la voce e senza sforzarsi di urlare",
+            "Sapere se serva un intervento oppure se la voce possa recuperare con un percorso riabilitativo"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Nessuna patologia laringea o sistemica rilevante; non fumatrice; non assume farmaci in modo continuativo. Abitudine a parlare ad alta intensità in ambienti rumorosi e ridotta idratazione durante l'orario scolastico.",
+          "proximatePathologicalAnamnesis": "Donna di 34 anni, insegnante di scuola primaria, giunta per disfonia cronica ingravescente nell'arco della giornata con fatica vocale serale da circa 8 mesi. La videolaringostroboscopia documenta noduli vocali bilaterali simmetrici al terzo medio delle corde vocali con chiusura glottica a clessidra.",
+          "comorbidities": [
+            "Ipercinesia fonatoria da sovraccarico vocale professionale"
+          ],
+          "currentMedications": [
+            "Nessuna terapia in atto"
+          ],
+          "clinicalExaminationSummary": "Valutazione percettiva (GIRBAS): G2 R2 B1 A0 S1 I0, voce rauca e soffiata con peggioramento serale. TMF su /a/ = 12 secondi. VHI-10 = 21/40. Tipo respiratorio costo-clavicolare con tensione dei muscoli cervicali anteriori durante la fonazione in intensità."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Videolaringostroboscopia (Rigida 70°)",
+          "clinicalInterpretation": "Lesioni nodulari bilaterali e simmetriche al terzo medio del bordo libero delle corde vocali, in corrispondenza del punto di massimo contatto. Chiusura glottica incompleta a clessidra con fessura anteriore e posteriore alle lesioni; onda mucosa ridotta ma presente, ampiezza vibratoria diminuita in modo simmetrico, fase di chiusura prolungata.",
+          "normativeReference": "Chiusura glottica completa; onda mucosa e ampiezza vibratoria simmetriche; assenza di lesioni del bordo libero",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Stroboscopico (scala 0-4)",
+            "yAxisLabel": "Score Stroboscopico (0–4)",
+            "unit": "/4",
+            "series": [
+              {
+                "label": "Valutazione stroboscopica a livello del terzo medio cordale",
+                "dataPoints": [
+                  {
+                    "x": "Chiusura glottica (scala 0–4)",
+                    "y": 2,
+                    "unit": "/4",
+                    "reference": "4/4 (chiusura completa)",
+                    "statusType": "altered",
+                    "statusLabel": "Incompleta a clessidra"
+                  },
+                  {
+                    "x": "Onda mucosa (scala 0–4)",
+                    "y": 2,
+                    "unit": "/4",
+                    "reference": "4/4 (ampia e simmetrica)",
+                    "statusType": "altered",
+                    "statusLabel": "Ridotta"
+                  },
+                  {
+                    "x": "Simmetria vibratoria (scala 0–4)",
+                    "y": 3,
+                    "unit": "/4",
+                    "reference": "4/4 (simmetrica)",
+                    "statusType": "neutral",
+                    "statusLabel": "Lieve asimmetria"
+                  },
+                  {
+                    "x": "Tempo Massimo Fonatorio (TMF /a/)",
+                    "y": 12,
+                    "unit": "sec",
+                    "reference": "> 15 sec (adulto)",
+                    "statusType": "altered",
+                    "statusLabel": "Ridotto (fuga aerea)"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Analisi Acustica Multidimensionale della Voce (MDVP / Spettrografia)",
+          "clinicalInterpretation": "Frequenza fondamentale media 212 Hz con lieve instabilità periodica: Jitter 1.38% (v.n. < 1.04%), Shimmer 4.60% (v.n. < 3.81%) e Harmonics-to-Noise Ratio ridotto a 15.8 dB (v.n. > 20 dB) per rumore da turbolenza glottica nella fessura a clessidra.",
+          "normativeReference": "Jitter < 1.04%, Shimmer < 3.81%, HNR > 20 dB",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 212,
+            "jitterPercent": 1.38,
+            "shimmerPercent": 4.6,
+            "hnrDb": 15.8,
+            "formantsHz": {
+              "f1": 790,
+              "f2": 1390,
+              "f3": 2880
+            },
+            "pitchContour": [
+              {
+                "timeSec": 0,
+                "f0Hz": 214,
+                "intensityDb": 66
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 209,
+                "intensityDb": 64
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 218,
+                "intensityDb": 69
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 205,
+                "intensityDb": 62
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 212,
+                "intensityDb": 65
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disfonia ipercinetica professionale da sovraccarico vocale con noduli vocali bilaterali simmetrici al terzo medio e chiusura glottica a clessidra.",
+        "recommendedTreatmentPlan": [
+          "Igiene vocale e gestione del carico: pause vocali programmate, idratazione, riduzione dell'intensità in ambienti rumorosi e uso di ausili (microfono/amplificazione) se necessario",
+          "Rieducazione logopedica con tecniche a tratto vocale semi-occluso (SOVTE con cannuccia) e Resonant Voice Therapy per ridurre l'impatto cordale",
+          "Rieducazione respiratoria costo-diaframmatica per sostenere la fonazione senza tensione cervicale e rivalutazione stroboscopica dopo il ciclo di terapia"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "ORL-005",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Otorinolaringoiatria",
+        "difficulty": "Base",
+        "createdAt": "2026-12-02T19:00:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "G.",
+        "lastName": "B.",
+        "ageYears": 62,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Commerciante in pensione",
+        "referralSource": "Medico di medicina generale (richiesta di valutazione vocale)",
+        "chiefComplaint": "Disfonia persistente da 5 settimane in forte fumatore, non migliorata dopo terapia sintomatica"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il signor G.B., 62 anni, fuma da oltre 40 anni circa un pacchetto al giorno. Da cinque settimane ha la voce rauca e bassa; il medico gli ha prescritto una terapia sintomatica che non ha portato alcun miglioramento. Il paziente chiede un 'ciclo di esercizi per la voce'.",
+          "perceivedImpactOnDailyLife": "Fatica a farsi capire al telefono e nei locali affollati, voce che non torna normale nonostante riposo e farmaci, crescente preoccupazione ma timore di scoprire qualcosa di grave.",
+          "mainConcerns": [
+            "Capire perché la voce non migliora dopo più di un mese",
+            "Sapere se bastino degli esercizi vocali per tornare a parlare normalmente",
+            "Non perdere altro tempo se ci fosse un problema che richiede accertamenti"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Tabagismo pesante (circa 40 pack-years), consumo moderato di alcolici. Ipertensione arteriosa in terapia. Nessun precedente di patologia laringea.",
+          "proximatePathologicalAnamnesis": "Uomo di 62 anni con disfonia persistente da 5 settimane, di insorgenza insidiosa e non migliorata dopo terapia sintomatica (antinfiammatorio e mucolitico per 3 settimane). Non è mai stata eseguita una visualizzazione endoscopica della laringe.",
+          "comorbidities": [
+            "Tabagismo cronico pesante",
+            "Ipertensione arteriosa"
+          ],
+          "currentMedications": [
+            "ACE-inibitore",
+            "Terapia sintomatica per la gola già conclusa senza beneficio"
+          ],
+          "clinicalExaminationSummary": "Valutazione percettiva (GIRBAS): G2 R2 B2 A0 S1 I0, voce rauca e grave con minor stabilità. TMF su /a/ = 7 secondi. VHI-10 = 27/40. Nessuna dispnea a riposo né stridore. Laringoscopia non ancora eseguita."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Analisi Acustica Multidimensionale della Voce (MDVP / Spettrografia)",
+          "clinicalInterpretation": "Frequenza fondamentale parlata abbassata a 104 Hz con marcata instabilità: Jitter 2.10% (v.n. < 1.04%), Shimmer 6.80% (v.n. < 3.81%) e HNR ridotto a 11.2 dB (v.n. > 20 dB), indice di forte irregolarità vibratoria e rumore glottico.",
+          "normativeReference": "Jitter < 1.04%, Shimmer < 3.81%, HNR > 20 dB",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 104,
+            "jitterPercent": 2.1,
+            "shimmerPercent": 6.8,
+            "hnrDb": 11.2,
+            "formantsHz": {
+              "f1": 640,
+              "f2": 1180,
+              "f3": 2450
+            },
+            "pitchContour": [
+              {
+                "timeSec": 0,
+                "f0Hz": 108,
+                "intensityDb": 62
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 98,
+                "intensityDb": 58
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 112,
+                "intensityDb": 65
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 95,
+                "intensityDb": 56
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 104,
+                "intensityDb": 60
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Valutazione Percettiva e di Autovalutazione (GIRBAS, VHI-10, TMF)",
+          "clinicalInterpretation": "Disfonia di grado moderato (G2) con raucedine e asprezza; Voice Handicap Index-10 = 27/40 (patologico > 11) e tempo massimo di fonazione ridotto a 7 secondi (v.n. maschile > 15 s).",
+          "normativeReference": "VHI-10 < 11/40; TMF /a/ > 15 s (uomo adulto); GIRBAS G0",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Vocale",
+            "yAxisLabel": "Valore Clinico",
+            "unit": "",
+            "series": [
+              {
+                "label": "Valutazione percettiva e funzionale del paziente",
+                "dataPoints": [
+                  {
+                    "x": "GIRBAS — Grado disfonia (G)",
+                    "y": 2,
+                    "unit": "/3",
+                    "reference": "G0 (voce normale)",
+                    "statusType": "altered",
+                    "statusLabel": "Disfonia moderata"
+                  },
+                  {
+                    "x": "VHI-10 (handicap vocale)",
+                    "y": 27,
+                    "unit": "/40",
+                    "reference": "< 11/40",
+                    "statusType": "altered",
+                    "statusLabel": "Impatto severo"
+                  },
+                  {
+                    "x": "TMF /a/",
+                    "y": 7,
+                    "unit": "sec",
+                    "reference": "> 15 sec (uomo adulto)",
+                    "statusType": "critical",
+                    "statusLabel": "Marcata riduzione"
+                  },
+                  {
+                    "x": "Durata disfonia persistente",
+                    "y": 5,
+                    "unit": "settimane",
+                    "reference": "< 2–3 sett. (oltre: red flag ORL)",
+                    "statusType": "critical",
+                    "statusLabel": "Persistente (> 4 sett.)"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "Disfonia persistente oltre 4 settimane in un uomo di 62 anni, forte fumatore, non responsiva a terapia sintomatica: è una red flag classica che impone la visualizzazione della laringe con fibrolaringoscopia per escludere una neoformazione laringea. L'intervento logopedico diretto non è indicato prima della diagnosi medica.",
+        "logopedicDiagnosis": "Disfonia persistente con fattori di rischio oncologici (tabagismo, età, durata > 4 settimane): esclusiva pertinenza medica/chirurgica fino a esclusione di neoformazione laringea.",
+        "recommendedTreatmentPlan": [
+          "Invio prioritario a visita otorinolaringoiatrica con fibrolaringoscopia per visualizzare la laringe ed escludere una neoformazione",
+          "Sospensione di qualsiasi trattamento vocale logopedico diretto fino alla diagnosi medica; counselling al paziente sull'importanza di non ritardare l'accertamento e sulla cessazione del fumo",
+          "Eventuale presa in carico logopedica solo dopo la diagnosi e le decisioni terapeutiche dello specialista"
+        ],
+        "redFlags": [
+          "Disfonia persistente > 4 settimane",
+          "Età > 60 anni",
+          "Tabagismo pesante",
+          "Mancata risposta alla terapia sintomatica"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "ORL-006",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Otorinolaringoiatria",
+        "difficulty": "Base",
+        "createdAt": "2026-12-02T19:00:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "L.",
+        "lastName": "M.",
+        "ageYears": 26,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Operatrice di call center (otto ore di conversazione al giorno)",
+        "referralSource": "Ambulatorio ORL e Foniatria",
+        "chiefComplaint": "Disfonia funzionale da surmenage vocale con laringe indenne"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La signora L.M., 26 anni, lavora in un call center e parla quasi di continuo per otto ore al giorno. Da circa 4 mesi la voce si abbassa e si spezza a fine turno, inizia le frasi con 'colpi' di voce e sente il collo e le spalle contratti. L'otorino ha escluso lesioni e l'ha inviata per un percorso vocale.",
+          "perceivedImpactOnDailyLife": "Voce che si affatica e a volte si interrompe durante le chiamate, necessità di schiarirsi la gola spesso, paura di compromettere il lavoro.",
+          "mainConcerns": [
+            "Capire perché la voce si rovina pur avendo la laringe a posto",
+            "Imparare a parlare tutto il giorno senza affaticarsi",
+            "Sapere cosa cambiare nelle abitudini vocali e nel modo di respirare"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Nessuna patologia laringea o sistemica rilevante; non fumatrice; non assume farmaci. Ridotta idratazione durante il turno e frequente schiarimento di gola.",
+          "proximatePathologicalAnamnesis": "Donna di 26 anni, operatrice di call center, con disfonia intermittente ingravescente a fine turno da circa 4 mesi. La fibrolaringoscopia documenta laringe indenne, con mobilità cordale simmetrica e lieve costrizione sovraglottica in fonazione, senza lesioni organiche.",
+          "comorbidities": [
+            "Disfonia funzionale ipercinetica da surmenage/malmenage vocale"
+          ],
+          "currentMedications": [
+            "Nessuna terapia in atto"
+          ],
+          "clinicalExaminationSummary": "Valutazione percettiva (GIRBAS): G1 R1 B1 A0 S1 I0. Attacco vocale duro sulle parole inizianti per vocale. Respirazione prevalentemente clavicolare/superiore con sollevamento delle spalle in inspirazione; TMF su /a/ = 13 secondi; rapporto s/z = 1.4 (v.n. ≈ 1). VHI-10 = 14/40."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Fibrolaringoscopia Flessibile con Luce Stroboscopica",
+          "clinicalInterpretation": "Laringe indenne: assenza di lesioni del bordo libero, mobilità cordale simmetrica, onda mucosa e ampiezza vibratoria conservate. In fonazione si osserva lieve costrizione antero-posteriore sovraglottica (iperfunzione) con attacco vocale duro.",
+          "normativeReference": "Assenza di lesioni organiche; chiusura glottica completa; onda mucosa e ampiezza vibratoria simmetriche",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Laringoscopico (scala 0-4)",
+            "yAxisLabel": "Parametro Laringoscopico",
+            "unit": "/4",
+            "series": [
+              {
+                "label": "Valutazione laringoscopica della laringe",
+                "dataPoints": [
+                  {
+                    "x": "Lesioni organiche cordali",
+                    "y": 0,
+                    "unit": "",
+                    "reference": "0 (assenti — laringe indenne)",
+                    "statusType": "normal",
+                    "statusLabel": "Assenti"
+                  },
+                  {
+                    "x": "Onda mucosa (scala 0–4)",
+                    "y": 4,
+                    "unit": "/4",
+                    "reference": "4/4 (normale)",
+                    "statusType": "normal",
+                    "statusLabel": "Normale"
+                  },
+                  {
+                    "x": "Costrizione sovraglottica (0–4)",
+                    "y": 2,
+                    "unit": "/4",
+                    "reference": "0/4 (assente)",
+                    "statusType": "altered",
+                    "statusLabel": "Iperfunzione lieve-moderata"
+                  },
+                  {
+                    "x": "Rapporto s/z",
+                    "y": 1,
+                    "unit": "",
+                    "reference": "0.9–1.2 (assenza lesioni organiche)",
+                    "statusType": "normal",
+                    "statusLabel": "Nella norma"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Analisi Acustica Multidimensionale della Voce (MDVP / Spettrografia)",
+          "clinicalInterpretation": "Frequenza fondamentale media 214 Hz con lieve alterazione: Jitter 1.12% (v.n. < 1.04%), Shimmer 3.95% (v.n. < 3.81%), HNR 18.9 dB (v.n. > 20 dB). Alterazioni lievi compatibili con iperfunzione senza lesione organica.",
+          "normativeReference": "Jitter < 1.04%, Shimmer < 3.81%, HNR > 20 dB",
+          "graphicalData": {
+            "type": "VOICE_ACOUSTICS",
+            "fundamentalFrequencyF0Hz": 214,
+            "jitterPercent": 1.12,
+            "shimmerPercent": 3.95,
+            "hnrDb": 18.9,
+            "formantsHz": {
+              "f1": 820,
+              "f2": 1420,
+              "f3": 2910
+            },
+            "pitchContour": [
+              {
+                "timeSec": 0,
+                "f0Hz": 216,
+                "intensityDb": 67
+              },
+              {
+                "timeSec": 0.5,
+                "f0Hz": 211,
+                "intensityDb": 65
+              },
+              {
+                "timeSec": 1,
+                "f0Hz": 219,
+                "intensityDb": 70
+              },
+              {
+                "timeSec": 1.5,
+                "f0Hz": 210,
+                "intensityDb": 63
+              },
+              {
+                "timeSec": 2,
+                "f0Hz": 214,
+                "intensityDb": 66
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disfonia funzionale ipercinetica da surmenage/malmenage vocale con laringe indenne, attacco vocale duro e respirazione clavicolare.",
+        "recommendedTreatmentPlan": [
+          "Igiene vocale e gestione del carico professionale: pause, idratazione, riduzione dello schiarimento di gola e del parlato in tensione",
+          "Impostazione dell'attacco vocale morbido ed esercizi di rilassamento della muscolatura cervico-laringea",
+          "Rieducazione respiratoria costo-diaframmatica con coordinazione pneumo-fonica e consolidamento nel parlato professionale"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "AUD-004",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Audiologia",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:00:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "G.",
+        "lastName": "M.",
+        "ageYears": 72,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Pensionato (ex impiegato)",
+        "referralSource": "Ambulatorio di Audiologia e Logopedia",
+        "chiefComplaint": "Presbiacusia bilaterale simmetrica moderata con difficoltà di comprensione nel rumore, appena protesizzato"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il signor G.M., 72 anni, riferisce che da alcuni anni fatica a seguire le conversazioni quando ci sono più persone o rumore di fondo, e che i familiari si lamentano perché tiene il volume della TV molto alto. Ha appena ricevuto gli apparecchi acustici bilaterali ma fatica ancora ad abituarsi al suono.",
+          "perceivedImpactOnDailyLife": "Tendenza a isolarsi durante i pranzi di famiglia e affaticamento attentivo nelle conversazioni.",
+          "mainConcerns": [
+            "Capire perché sente le voci ma non distingue bene le parole nel rumore",
+            "Imparare a sfruttare al meglio i nuovi apparecchi acustici",
+            "Coinvolgere i familiari con strategie comunicative efficaci"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Ipertensione arteriosa lieve in terapia; nessuna otite cronica né esposizione lavorativa a rumore intenso.",
+          "proximatePathologicalAnamnesis": "Uomo di 72 anni con ipoacusia neurosensoriale bilaterale simmetrica progressiva (presbiacusia di grado moderato), appena protesizzato bilateralmente. Riferisce difficoltà di discriminazione verbale in ambiente rumoroso.",
+          "comorbidities": [
+            "Presbiacusia bilaterale simmetrica"
+          ],
+          "currentMedications": [
+            "Antipertensivo orale"
+          ],
+          "clinicalExaminationSummary": "Otoscopia: membrane timpaniche normoconformate bilateralmente. Audiometria tonale liminare: soglia uditiva in discesa sulle alte frequenze (2000–8000 Hz, 45–60 dB HL), assenza di gap aero-osseo. Timpanogramma tipo A bilaterale."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Audiometria Tonale Liminare e Impedenzometria",
+          "clinicalInterpretation": "Ipoacusia neurosensoriale bilaterale simmetrica di grado moderato con caduta selettiva sulle alte frequenze (2000–8000 Hz fino a 55–60 dB HL) e assenza di gap aero-osseo (via aerea e via ossea sovrapposte).",
+          "normativeReference": "Soglia uditiva ≤ 20 dB HL su tutte le frequenze (250–8000 Hz); assenza di gap aero-osseo",
+          "graphicalData": {
+            "type": "AUDIOMETRY",
+            "rightEar": {
+              "airConduction": [
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 45,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 55,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 60,
+                  "masked": false
+                }
+              ],
+              "boneConduction": [
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 45,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 55,
+                  "masked": false
+                }
+              ]
+            },
+            "leftEar": {
+              "airConduction": [
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 45,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 55,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 60,
+                  "masked": false
+                }
+              ],
+              "boneConduction": [
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 25,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 45,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 55,
+                  "masked": false
+                }
+              ]
+            },
+            "tympanometry": {
+              "rightType": "A",
+              "leftType": "A",
+              "complianceMl": 0.7,
+              "pressureDaPa": -10,
+              "stapedialReflexes": {
+                "rightEar": {
+                  "ipsi": {
+                    "500": 85,
+                    "1000": 85,
+                    "2000": 90
+                  },
+                  "contra": {
+                    "500": 90,
+                    "1000": 90,
+                    "2000": 95
+                  }
+                },
+                "leftEar": {
+                  "ipsi": {
+                    "500": 85,
+                    "1000": 85,
+                    "2000": 90
+                  },
+                  "contra": {
+                    "500": 90,
+                    "1000": 90,
+                    "2000": 95
+                  }
+                },
+                "notes": "Timpanogramma Tipo A bilaterale; riflessi stapediali evocabili (sede endococleare, presbiacusia)."
+              }
+            }
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Presbiacusia bilaterale simmetrica di grado moderato con deficit di discriminazione verbale nel rumore in fase di adattamento protesico.",
+        "recommendedTreatmentPlan": [
+          "Training percettivo-uditivo strutturato (discriminazione fonemica e ascolto nel rumore) per favorire l’adattamento alle protesi acustiche",
+          "Strategie comunicative e lettura labiale di supporto in ambienti acusticamente sfavorevoli",
+          "Counselling informativo al paziente e ai familiari (parlare frontalmente, ritmo chiaro, riduzione del rumore di fondo)"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "AUD-005",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Audiologia",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:00:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "L.",
+        "lastName": "B.",
+        "ageYears": 45,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Architetto",
+        "referralSource": "Accesso diretto / Richiesta di consulenza",
+        "chiefComplaint": "Ipoacusia neurosensoriale improvvisa unilaterale sinistra insorta da 24 ore con acufene acuto"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La signora L.B., 45 anni, racconta che ieri mattina si è svegliata con l’orecchio sinistro improvvisamente \"chiuso\", un fischio acuto continuo e forte difficoltà a sentire dal lato sinistro. Non ha dolore né febbre.",
+          "perceivedImpactOnDailyLife": "Ansia per la perdita uditiva improvvisa e difficoltà a localizzare i suoni e usare il telefono a sinistra.",
+          "mainConcerns": [
+            "Capire cosa è successo all’orecchio sinistro da ieri",
+            "Sapere se deve fare subito una visita medica urgente o iniziare esercizi uditivi"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Anamnesi negativa per patologie otologiche pregresse.",
+          "proximatePathologicalAnamnesis": "Donna di 45 anni con calo uditivo improvviso unilaterale sinistro insorto da 24 ore, associato ad ovattamento auricolare e acufene acuto continuo.",
+          "comorbidities": [
+            "Nessuna comorbilità nota"
+          ],
+          "currentMedications": [
+            "Nessuna"
+          ],
+          "clinicalExaminationSummary": "Audiometria tonale liminare eseguita in giornata: orecchio destro normoacusico; orecchio sinistro con ipoacusia neurosensoriale di grado moderato-severo (calo > 30 dB HL su 3 frequenze contigue 1000–4000 Hz) senza gap aero-osseo. Timpanogramma tipo A bilaterale."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Audiometria Tonale Liminare e Impedenzometria",
+          "clinicalInterpretation": "Ipoacusia neurosensoriale improvvisa unilaterale sinistra: calo di almeno 30 dB HL su tre frequenze contigue (1000, 2000, 4000 Hz) rispetto all’orecchio destro sano, con assenza di gap aero-osseo.",
+          "normativeReference": "Soglia ≤ 20 dB HL bilaterale e simmetrica",
+          "graphicalData": {
+            "type": "AUDIOMETRY",
+            "rightEar": {
+              "airConduction": [
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 20,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 20,
+                  "masked": false
+                }
+              ],
+              "boneConduction": [
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 15,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 20,
+                  "masked": false
+                }
+              ]
+            },
+            "leftEar": {
+              "airConduction": [
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 40,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 45,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 60,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 65,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 8000,
+                  "thresholdDb": 65,
+                  "masked": true
+                }
+              ],
+              "boneConduction": [
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 45,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 55,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 60,
+                  "masked": true
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 65,
+                  "masked": true
+                }
+              ]
+            },
+            "tympanometry": {
+              "rightType": "A",
+              "leftType": "A",
+              "complianceMl": 0.8,
+              "pressureDaPa": 0,
+              "stapedialReflexes": {
+                "rightEar": {
+                  "ipsi": {
+                    "500": 85,
+                    "1000": 85,
+                    "2000": 85
+                  },
+                  "contra": {
+                    "500": 90,
+                    "1000": 90,
+                    "2000": 90
+                  }
+                },
+                "leftEar": {
+                  "ipsi": {
+                    "500": 95,
+                    "1000": 100,
+                    "2000": 100
+                  },
+                  "contra": {
+                    "500": 95,
+                    "1000": 100,
+                    "2000": 100
+                  }
+                },
+                "notes": "Timpanogramma Tipo A bilaterale; calo neurosensoriale improvviso unilaterale sinistro > 30 dB su 3 frequenze contigue insorto da 24 ore."
+              }
+            }
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "Ipoacusia neurosensoriale improvvisa (insorta da 24 ore, calo > 30 dB su 3 frequenze contigue): emergenza audiologica di esclusiva pertinenza medica ORL/audiologica per terapia corticosteroidea tempestiva e inquadramento eziologico. Nessun trattamento logopedico in fase acuta.",
+        "logopedicDiagnosis": "Quadro di esclusiva pertinenza medica urgente (ipoacusia neurosensoriale improvvisa); intervento logopedico non indicato in fase acuta.",
+        "recommendedTreatmentPlan": [
+          "Invio urgente a visita specialistica ORL / Audiologica entro 24–48 ore per avvio tempestivo di terapia medica (corticosteroidea)",
+          "Esclusione di qualsiasi trattamento logopedico o training uditivo nella fase acuta"
+        ],
+        "redFlags": [
+          "Ipoacusia neurosensoriale improvvisa unilaterale insorta entro 24–72 ore (> 30 dB su 3 frequenze contigue)"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "AUD-006",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Audiologia",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:00:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "M.",
+        "lastName": "P.",
+        "ageYears": 4,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Scuola dell’infanzia",
+        "referralSource": "Pediatra / Ambulatorio ORL-Logopedia",
+        "chiefComplaint": "Otite media effusiva bilaterale ricorrente con ipoacusia trasmissiva lieve-moderata e lieve ritardo fonetico-fonologico"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "I genitori di M.P., 4 anni, riferiscono che il bambino ha avuto diversi episodi di raffreddore con orecchie \"tappate\", chiede spesso di ripetere le parole e pronuncia in modo poco chiaro alcuni suoni rispetto ai compagni.",
+          "perceivedImpactOnDailyLife": "Difficoltà di comprensione alla scuola dell’infanzia quando c’è confusione e lieve ritardo nella chiarezza articolatoria.",
+          "mainConcerns": [
+            "Capire quanto il liquido nelle orecchie influenzi il linguaggio del bambino",
+            "Sapere qual è il percorso più adatto tra monitoraggio medico e supporto logopedico"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Episodi ricorrenti di infezioni delle alte vie aeree e ipertrofia adenoidea lieve.",
+          "proximatePathologicalAnamnesis": "Bambino di 4 anni con otite media effusiva (OME) bilaterale ricorrente, ipoacusia trasmissiva lieve-moderata e lieve ritardo fonetico-fonologico secondario.",
+          "comorbidities": [
+            "Otite media effusiva (OME) bilaterale"
+          ],
+          "currentMedications": [
+            "Lavaggi nasali quotidiani"
+          ],
+          "clinicalExaminationSummary": "Audiometria condizionata (CPA): soglia per via aerea a 30–35 dB HL bilateralmente, via ossea normale (5–10 dB HL) → gap aero-osseo di 25 dB. Impedenzometria: timpanogramma piatto di tipo B bilateralmente."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Audiometria Condizionata (CPA) e Impedenzometria",
+          "clinicalInterpretation": "Ipoacusia trasmissiva bilaterale lieve-moderata (soglia aerea 30–35 dB HL, via ossea normale con gap aero-osseo di 25 dB) associata a timpanogramma piatto di tipo B bilateralmente da versamento endotimpanico.",
+          "normativeReference": "Timpanogramma tipo A con picco di compliance centrato su 0 daPa; soglia uditiva ≤ 20 dB HL senza gap",
+          "graphicalData": {
+            "type": "AUDIOMETRY",
+            "rightEar": {
+              "airConduction": [
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 30,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 30,
+                  "masked": false
+                }
+              ],
+              "boneConduction": [
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 10,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 10,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 10,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 10,
+                  "masked": false
+                }
+              ]
+            },
+            "leftEar": {
+              "airConduction": [
+                {
+                  "frequencyHz": 250,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 35,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 30,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 30,
+                  "masked": false
+                }
+              ],
+              "boneConduction": [
+                {
+                  "frequencyHz": 500,
+                  "thresholdDb": 10,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 1000,
+                  "thresholdDb": 10,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 2000,
+                  "thresholdDb": 10,
+                  "masked": false
+                },
+                {
+                  "frequencyHz": 4000,
+                  "thresholdDb": 10,
+                  "masked": false
+                }
+              ]
+            },
+            "tympanometry": {
+              "rightType": "B",
+              "leftType": "B",
+              "complianceMl": 0.1,
+              "pressureDaPa": 0,
+              "stapedialReflexes": {
+                "rightEar": {
+                  "ipsi": {},
+                  "contra": {}
+                },
+                "leftEar": {
+                  "ipsi": {},
+                  "contra": {}
+                },
+                "notes": "Timpanogramma piatto Tipo B bilateralmente (compliance 0.1 mL) con riflessi stapediali assenti per versamento endotimpanico (OME)."
+              }
+            }
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Ipoacusia trasmissiva bilaterale lieve-moderata da otite media effusiva ricorrente con lieve ritardo fonetico-fonologico secondario.",
+        "recommendedTreatmentPlan": [
+          "Valutazione logopedica del profilo comunicativo-linguistico e fonetico-fonologico",
+          "Intervento/monitoraggio logopedico mirato alla discriminazione uditiva e al consolidamento fonologico in sinergia con il follow-up ORL per l’OME",
+          "Counselling ai genitori e agli insegnanti su strategie comunicative (parlare vicino, contatto oculare, riduzione del rumore)"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "DEG-004",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Deglutologia",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:10:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "A.",
+        "lastName": "V.",
+        "ageYears": 76,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Pensionato",
+        "referralSource": "Medico di Medicina Generale / Ambulatorio Deglutologia",
+        "chiefComplaint": "Presbifagia / disfagia orofaringea lieve con rallentamento orale e tosse occasionale sui liquidi sottili"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il signor A.V., 76 anni, racconta che negli ultimi mesi impiega molto più tempo a finire i pasti, sente che il cibo rimane un po’ in bocca prima di essere mandato giù e talvolta tossisce bevendo acqua velocemente. È autonomo e stabile clinicamente.",
+          "perceivedImpactOnDailyLife": "Lieve affaticamento ai pasti e timore di tossire davanti ai familiari quando beve.",
+          "mainConcerns": [
+            "Capire perché la masticazione e la deglutizione sono diventate più lente",
+            "Ridurre gli episodi di tosse occasionale quando beve acqua"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Nessun evento neurologico acuto; edentulia parziale compensata da protesi dentaria mobile.",
+          "proximatePathologicalAnamnesis": "Uomo di 76 anni clinicamente stabile con quadro di presbifagia / disfagia orofaringea lieve: rallentamento della preparazione e propulsione orale, lieve fatica masticatoria e tosse occasionale sui liquidi sottili.",
+          "comorbidities": [
+            "Presbifagia fisiologica / sarcopenia lieve"
+          ],
+          "currentMedications": [
+            "Nessuna terapia interferente con la vigilanza"
+          ],
+          "clinicalExaminationSummary": "Bedside swallowing evaluation: vigilanza integra, controllo posturale conservato. Fase orale rallentata con lieve deficit di propulsione linguale; tosse riflessa efficace occasionale su 10 ml di acqua a sorso libero, assente su consistenze semisolide. Voce post-deglutitoria pulita."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Valutazione Deglutitoria Clinica (GUSS, EAT-10, Test dell’Acqua)",
+          "clinicalInterpretation": "Rallentamento della preparazione e propulsione orale con lieve fatica masticatoria; tosse occasionale sui liquidi sottili a sorso libero (assenza di segni di aspirazione silente; voce post-deglutitoria pulita).",
+          "normativeReference": "GUSS = 20/20; EAT-10 < 3/40; FOIS = 7/7; Test dell’acqua negativo (0 episodi di tosse)",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Scala / Prova Bedside",
+            "yAxisLabel": "Punteggio / Risultato",
+            "unit": "",
+            "series": [
+              {
+                "label": "Parametri clinici bedside validati",
+                "dataPoints": [
+                  {
+                    "x": "GUSS (Gugging Swallowing Screen)",
+                    "y": 16,
+                    "unit": "/20",
+                    "reference": "20/20 (deglutizione normale)",
+                    "statusType": "altered",
+                    "statusLabel": "Disfagia lieve (15–19)"
+                  },
+                  {
+                    "x": "EAT-10 (autovalutazione sintomi)",
+                    "y": 6,
+                    "unit": "/40",
+                    "reference": "< 3/40",
+                    "statusType": "altered",
+                    "statusLabel": "Sintomatologia lieve"
+                  },
+                  {
+                    "x": "FOIS (livello alimentazione orale)",
+                    "y": 6,
+                    "unit": "/7",
+                    "reference": "7/7 (dieta libera senza limiti)",
+                    "statusType": "neutral",
+                    "statusLabel": "Orale completa con adattamenti"
+                  },
+                  {
+                    "x": "Test dell’acqua 10 ml (episodi tosse)",
+                    "y": 1,
+                    "unit": "episodio",
+                    "reference": "0 episodi / voce pulita",
+                    "statusType": "altered",
+                    "statusLabel": "Tosse occasionale sui liquidi"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Presbifagia / disfagia orofaringea lieve con rallentamento della fase orale e lieve incoordinazione sui liquidi sottili.",
+        "recommendedTreatmentPlan": [
+          "Presa in carico logopedica con adattamento delle consistenze (evitare cibi troppo secchi/duri; piccoli sorsi o lieve addensamento se necessario)",
+          "Strategie di controllo del bolo (postura seduta corretta, piccoli bocconi, deglutizione singola controllata)",
+          "Rieducazione deglutitoria e rinforzo oro-linguale progressivo"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "DEG-005",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Deglutologia",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:10:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "R.",
+        "lastName": "T.",
+        "ageYears": 64,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Operaio in pensione",
+        "referralSource": "Accesso ambulatoriale per difficoltà deglutitoria",
+        "chiefComplaint": "Disfagia ingravescente (solidi → liquidi), calo ponderale involontario e odinofagia in fumatore ed etilista"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il signor R.T., 64 anni, riferisce che da circa 3 mesi fa sempre più fatica a mandare giù i cibi solidi e ultimamente anche i liquidi, avvertendo dolore/fastidio alla gola e dietro lo sterno. Ha perso circa 7 kg senza essere a dieta.",
+          "perceivedImpactOnDailyLife": "Alimentazione molto ridotta, dolore alla deglutizione e marcato dimagrimento.",
+          "mainConcerns": [
+            "Capire la causa del peggioramento progressivo e del calo di peso",
+            "Sapere se iniziare subito esercizi deglutitori o eseguire accertamenti medici"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Forte tabagismo (35 pack-years) ed etilismo cronico.",
+          "proximatePathologicalAnamnesis": "Uomo di 64 anni con disfagia progressiva ingravescente (inizialmente per i solidi, poi anche per i liquidi), calo ponderale involontario di 7 kg in 3 mesi e odinofagia / fastidio retrosternale-faringeo.",
+          "comorbidities": [
+            "Tabagismo cronico",
+            "Etilismo"
+          ],
+          "currentMedications": [
+            "Nessuna"
+          ],
+          "clinicalExaminationSummary": "Paziente vigile ma visibilmente dimagrito; riferisce dolore alla deglutizione (odinofagia) e arresto del bolo solido in sede faringo-esofagea alta. Presenza di multiple red flags oncologiche/organiche."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Valutazione Deglutitoria & Profilo Nutrizionale (EAT-10)",
+          "clinicalInterpretation": "EAT-10 severamente alterato (24/40) con disfagia progressiva solidi → liquidi da 12 settimane, calo ponderale involontario del 9.5% (7 kg in 3 mesi), odinofagia e forte esposizione tabagica (35 pack-years).",
+          "normativeReference": "EAT-10 < 3/40; Calo ponderale involontario < 5% in 3–6 mesi; Assenza di disfagia progressiva e odinofagia",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Clinico-Nutrizionale",
+            "yAxisLabel": "Valore",
+            "unit": "",
+            "series": [
+              {
+                "label": "Profilo clinico e nutrizionale",
+                "dataPoints": [
+                  {
+                    "x": "EAT-10 (disfagia percepita)",
+                    "y": 24,
+                    "unit": "/40",
+                    "reference": "< 3/40",
+                    "statusType": "critical",
+                    "statusLabel": "Severamente alterato"
+                  },
+                  {
+                    "x": "Calo ponderale involontario (3 mesi)",
+                    "y": 9.5,
+                    "unit": "%",
+                    "reference": "< 5% peso corporeo",
+                    "statusType": "critical",
+                    "statusLabel": "Calo significativo (7 kg)"
+                  },
+                  {
+                    "x": "Durata disfagia progressiva",
+                    "y": 12,
+                    "unit": "settimane",
+                    "reference": "Assenza di progressione solidi → liquidi",
+                    "statusType": "critical",
+                    "statusLabel": "Ingravescente"
+                  },
+                  {
+                    "x": "Esposizione tabagica",
+                    "y": 35,
+                    "unit": "pack-years",
+                    "reference": "0 pack-years (fattore di rischio)",
+                    "statusType": "altered",
+                    "statusLabel": "Forte fumatore"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "Disfagia ingravescente (solidi → liquidi) con calo ponderale involontario, odinofagia e anamnesi di tabagismo/etilismo: red flags di sospetta patologia organica/neoplastica. Invio urgente a inquadramento medico specialistico (ORL/gastroenterologico e diagnostica strumentale); nessun trattamento logopedico prima della diagnosi medica.",
+        "logopedicDiagnosis": "Quadro di esclusiva pertinenza medica urgente (red flags organiche); intervento logopedico controindicato prima dell’inquadramento specialistico.",
+        "recommendedTreatmentPlan": [
+          "Invio urgente/prioritario a valutazione medica specialistica (ORL / Gastroenterologia) e diagnostica strumentale (endoscopia/imaging)",
+          "Esclusione di qualsiasi trattamento riabilitativo logopedico prima della diagnosi medico-chirurgica"
+        ],
+        "redFlags": [
+          "Disfagia progressiva ingravescente (solidi → liquidi)",
+          "Calo ponderale involontario",
+          "Odinofagia in paziente con tabagismo ed etilismo"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "DEG-006",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Deglutologia",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:10:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "E.",
+        "lastName": "C.",
+        "ageYears": 68,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Pensionata",
+        "referralSource": "Reparto di Riabilitazione Neurologica",
+        "chiefComplaint": "Disfagia orofaringea neurogena post-ictus ischemico subacuto stabile con lieve ritardo dell’innesco faringeo"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La signora E.C., 68 anni, è in fase subacuta dopo un ictus ischemico ed è clinicamente stabile. Riferisce che quando beve acqua sente un piccolo ritardo prima che parta la deglutizione e talvolta ha un lieve raschio o colpo di tosse.",
+          "perceivedImpactOnDailyLife": "Necessità di fare attenzione ai liquidi durante i pasti in reparto.",
+          "mainConcerns": [
+            "Capire cosa succede nella fase faringea sui liquidi",
+            "Impostare in sicurezza l’alimentazione e il recupero deglutitorio"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Ipertensione arteriosa in trattamento.",
+          "proximatePathologicalAnamnesis": "Donna di 68 anni in esito di ictus ischemico in fase subacuta clinicamente stabile, con disfagia orofaringea neurogena lieve-moderata.",
+          "comorbidities": [
+            "Esito di ictus ischemico (fase subacuta stabile)"
+          ],
+          "currentMedications": [
+            "Antiaggregante",
+            "Antipertensivo"
+          ],
+          "clinicalExaminationSummary": "Valutazione strumentale FEES: lieve ritardo dell’innesco del riflesso faringeo sui liquidi sottili con penetrazione laringea transitoria (PAS 3) efficacemente schiarita, senza aspirazione tracheale franca. Semisolidi gestiti in sicurezza."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "FEES (Valutazione Endoscopica della Deglutizione)",
+          "clinicalInterpretation": "Lieve ritardo dell’innesco del riflesso deglutitorio faringeo sui liquidi sottili con penetrazione laringea fino al piano glottico (PAS 3), senza aspirazione tracheale franca; buona gestione delle consistenze semisolide.",
+          "normativeReference": "Innesco faringeo tempestivo senza penetrazione né aspirazione (PAS 1)",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Consistenza",
+            "yAxisLabel": "Punteggio PAS (1-8)",
+            "unit": "PAS",
+            "series": [
+              {
+                "label": "Penetration-Aspiration Scale (PAS)",
+                "dataPoints": [
+                  {
+                    "x": "Liquidi sottili (IDDSI 0)",
+                    "y": 3,
+                    "unit": "PAS",
+                    "reference": "PAS 1 (normale); PAS 2–5 = penetrazione",
+                    "statusType": "altered",
+                    "statusLabel": "Penetrazione senza aspirazione"
+                  },
+                  {
+                    "x": "Liquidi addensati (IDDSI 2)",
+                    "y": 1,
+                    "unit": "PAS",
+                    "reference": "PAS 1 (normale)",
+                    "statusType": "normal",
+                    "statusLabel": "Transito sicuro"
+                  },
+                  {
+                    "x": "Semisolidi (IDDSI 4)",
+                    "y": 1,
+                    "unit": "PAS",
+                    "reference": "PAS 1 (normale)",
+                    "statusType": "normal",
+                    "statusLabel": "Transito sicuro"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disfagia orofaringea neurogena post-ictus subacuta stabile con lieve ritardo dell’innesco faringeo e penetrazione laringea sui liquidi (PAS 3) senza aspirazione franca.",
+        "recommendedTreatmentPlan": [
+          "Presa in carico logopedica con compensi posturali (es. flessione anteriore del capo / chin-tuck)",
+          "Modifica della consistenza dei liquidi (addensamento lieve/moderato) per prevenire la penetrazione",
+          "Stimolazione e rieducazione dell’innesco faringeo con monitoraggio evolutivo"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "DIA-004",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Diagnostica",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:15:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "P.",
+        "lastName": "L.",
+        "ageYears": 65,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Pensionato",
+        "referralSource": "Servizio di Radiologia / Riabilitazione",
+        "chiefComplaint": "Ristagno vallecolare lieve alla videofluoroscopia post-ictus stabile senza aspirazione tracheale"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il signor P.L., 65 anni, è in fase stabile dopo un ictus ischemico. Riferisce la sensazione che piccoli residui di cibo restino in gola dopo aver deglutito i semisolidi, ma schiarisce bene con una seconda deglutizione.",
+          "perceivedImpactOnDailyLife": "Pasti leggermente più lenti e necessità di bere un sorso d’acqua dopo i bocconi più densi.",
+          "mainConcerns": [
+            "Capire cosa mostra la videofluoroscopia (VFSS)",
+            "Sapere se può alimentarsi in sicurezza con supporto logopedico"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Ipertensione arteriosa controllata.",
+          "proximatePathologicalAnamnesis": "Uomo di 65 anni in esito stabilizzato di ictus ischemico, sottoposto a videofluoroscopia della deglutizione (VFSS) per sensazione di residuo faringeo.",
+          "comorbidities": [
+            "Esito di ictus ischemico stabile"
+          ],
+          "currentMedications": [
+            "Antiaggregante",
+            "Antipertensivo"
+          ],
+          "clinicalExaminationSummary": "VFSS: modesto ristagno post-deglutitorio nelle vallecole glosso-epiglottiche sui semisolidi, efficacemente ripulito con doppia deglutizione; assenza di aspirazione tracheale (PAS 2)."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "Videofluoroscopia della Deglutizione (VFSS)",
+          "clinicalInterpretation": "Lieve ristagno vallecolare post-deglutitorio sui semisolidi (Yale Vallecole grado 2/5, < 25%) con efficace detersione alla seconda deglutizione; seni piriformi liberi (Yale 1/5), lieve allungamento del tempo di transito faringeo (PTT 1.1 s) e nessuna aspirazione tracheale (PAS 2).",
+          "normativeReference": "PAS = 1; Yale Vallecole = 1/5 (assente); Yale Seni Piriformi = 1/5 (assente); PTT < 1.0 sec",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro VFSS Validato",
+            "yAxisLabel": "Valore",
+            "unit": "",
+            "series": [
+              {
+                "label": "Valutazione videofluoroscopica",
+                "dataPoints": [
+                  {
+                    "x": "Scala PAS (Penetration-Aspiration)",
+                    "y": 2,
+                    "unit": "/8",
+                    "reference": "PAS 1 (nessun ingresso vie aeree)",
+                    "statusType": "altered",
+                    "statusLabel": "Penetrazione lieve espulsa"
+                  },
+                  {
+                    "x": "Yale Residue Scale — Vallecole",
+                    "y": 2,
+                    "unit": "/5",
+                    "reference": "1/5 (assenza di ristagno)",
+                    "statusType": "altered",
+                    "statusLabel": "Ristagno lieve (< 25%)"
+                  },
+                  {
+                    "x": "Yale Residue Scale — Seni Piriformi",
+                    "y": 1,
+                    "unit": "/5",
+                    "reference": "1/5 (assenza di ristagno)",
+                    "statusType": "normal",
+                    "statusLabel": "Liberi"
+                  },
+                  {
+                    "x": "Tempo di Transito Faringeo (PTT)",
+                    "y": 1.1,
+                    "unit": "sec",
+                    "reference": "< 1.0 sec",
+                    "statusType": "altered",
+                    "statusLabel": "Lievemente rallentato"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disfagia orofaringea lieve stabile con ristagno vallecolare post-deglutitorio alla VFSS senza aspirazione tracheale (PAS 2).",
+        "recommendedTreatmentPlan": [
+          "Presa in carico logopedica con strategie di detersione (doppia deglutizione e alternanza di consistenze)",
+          "Rinforzo della propulsione linguale e della contrazione faringea",
+          "Monitoraggio clinico dell’alimentazione per os"
+        ],
+        "redFlags": []
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "DIA-005",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Diagnostica",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:15:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "F.",
+        "lastName": "N.",
+        "ageYears": 61,
+        "biologicalSex": "M",
+        "occupationOrSchooling": "Autista",
+        "referralSource": "Ambulatorio di Diagnostica per Immagini",
+        "chiefComplaint": "Neoformazione stenosante laringo-ipofaringea alla TC collo con linfoadenopatia sospetta"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "Il signor F.N., 61 anni, forte fumatore, presenta disfonia e difficoltà a deglutire in peggioramento da alcune settimane e ha appena ritirato il referto della TC collo con mezzo di contrasto.",
+          "perceivedImpactOnDailyLife": "Preoccupazione per l’esito della TC e difficoltà progressiva nella deglutizione.",
+          "mainConcerns": [
+            "Comprendere il significato del reperto TC",
+            "Sapere quale percorso medico/riabilitativo intraprendere subito"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Forte tabagismo (40 pack-years).",
+          "proximatePathologicalAnamnesis": "Uomo di 61 anni con disfonia e disfagia meccanica progressiva; TC collo con mdc eseguita per approfondimento.",
+          "comorbidities": [
+            "Tabagismo cronico"
+          ],
+          "currentMedications": [
+            "Nessuna"
+          ],
+          "clinicalExaminationSummary": "TC collo con mdc: neoformazione espansiva stenosante a livello laringo-ipofaringeo con impregnazione patologica di contrasto e linfoadenopatia laterocervicale sospetta."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "TC Collo con Mezzo di Contrasto",
+          "clinicalInterpretation": "Presenza di neoformazione espansiva stenosante laringo-ipofaringea del diametro massimo di 26 mm con impregnazione contrastografica patologica, riduzione del lume aereo-digestivo del 55% e linfoadenopatia laterocervicale sospetta (asse corto 16 mm).",
+          "normativeReference": "Assenza di masse espansive (0 mm); Pervietà lume 100% (stenosi 0%); Linfonodi cervicali asse corto < 10 mm",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Misura Radiologica TC",
+            "yAxisLabel": "Valore (mm / %)",
+            "unit": "",
+            "series": [
+              {
+                "label": "Profilo radiologico TC collo",
+                "dataPoints": [
+                  {
+                    "x": "Diametro massimo neoformazione",
+                    "y": 26,
+                    "unit": "mm",
+                    "reference": "0 mm (assenza di lesioni espansive)",
+                    "statusType": "critical",
+                    "statusLabel": "Massa espansiva"
+                  },
+                  {
+                    "x": "Riduzione lume laringo-ipofaringeo",
+                    "y": 55,
+                    "unit": "%",
+                    "reference": "0% (lume pervio)",
+                    "statusType": "critical",
+                    "statusLabel": "Stenosi marcata"
+                  },
+                  {
+                    "x": "Asse corto linfonodo laterocervicale",
+                    "y": 16,
+                    "unit": "mm",
+                    "reference": "< 10 mm (patologico se > 10 mm)",
+                    "statusType": "critical",
+                    "statusLabel": "Linfoadenopatia sospetta"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": false,
+        "redFlagJustification": "TC collo con neoformazione stenosante laringo-ipofaringea e linfoadenopatia laterocervicale sospetta: red flag oncologica maggiore di esclusiva pertinenza medica/chirurgica ORL-oncologica. Nessun trattamento logopedico prima della diagnosi istologica e della gestione specialistica.",
+        "logopedicDiagnosis": "Quadro radiologico di esclusiva pertinenza medico-chirurgica urgente (sospetta neoplasia laringo-ipofaringea); intervento logopedico controindicato prima dell’inquadramento specialistico.",
+        "recommendedTreatmentPlan": [
+          "Invio urgente a valutazione specialistica ORL / Oncologica per biopsia e stadiazione",
+          "Esclusione di qualsiasi trattamento logopedico prima della diagnosi e del programma medico-chirurgico"
+        ],
+        "redFlags": [
+          "Neoformazione stenosante laringo-ipofaringea alla TC con mdc",
+          "Linfoadenopatia laterocervicale sospetta"
+        ]
+      }
+    },
+    {
+      "metadata": {
+        "caseId": "DIA-006",
+        "sourceType": "faculty_vignette",
+        "subjectArea": "Diagnostica",
+        "difficulty": "Base",
+        "createdAt": "2026-12-03T22:15:00.000Z"
+      },
+      "patientProfile": {
+        "firstName": "C.",
+        "lastName": "B.",
+        "ageYears": 59,
+        "biologicalSex": "F",
+        "occupationOrSchooling": "Impiegata",
+        "referralSource": "Ambulatorio Neurologia / Logopedia",
+        "chiefComplaint": "Esito ischemico capsulare sinistro stabilizzato alla RM encefalo con disartria lieve-moderata"
+      },
+      "medicalRecords": {
+        "simplifiedNarrative": {
+          "patientOrCaregiverStory": "La signora C.B., 59 anni, ha avuto un piccolo ictus ischemico due mesi fa ed è clinicamente stabile. Parla in modo leggermente impastato e fatica a farsi capire velocemente al telefono, mentre la deglutizione è normale.",
+          "perceivedImpactOnDailyLife": "Difficoltà comunicativa nelle telefonate di lavoro e lieve affaticamento articolatorio.",
+          "mainConcerns": [
+            "Capire il legame tra la RM encefalo e la difficoltà di articolazione",
+            "Iniziare un percorso mirato per migliorare la chiarezza della parola"
+          ]
+        },
+        "formalClinicalRecord": {
+          "remotePathologicalAnamnesis": "Ipercolesterolemia in trattamento.",
+          "proximatePathologicalAnamnesis": "Donna di 59 anni in esito stabilizzato di ictus ischemico capsulare sinistro (2 mesi dall’evento) con disartria lieve-moderata.",
+          "comorbidities": [
+            "Esito ischemico capsulare sinistro stabile"
+          ],
+          "currentMedications": [
+            "Antiaggregante",
+            "Statina"
+          ],
+          "clinicalExaminationSummary": "RM encefalo di controllo: esito ischemico lacunare capsulare sinistro stabilizzato, assenza di lesioni acute evolutive o emorragiche. Quadro neurologico stabile con disartria lieve-moderata (ipocinesia e lieve imprecisione articolatoria); deglutizione conservata."
+        }
+      },
+      "diagnosticFindings": [
+        {
+          "examName": "RM Encefalo di Controllo",
+          "clinicalInterpretation": "Esito ischemico lacunare capsulare sinistro stabilizzato (diametro 9 mm), senza restrizione DWI acuta né edema perilesionale (0 mm).",
+          "normativeReference": "Assenza di lesioni ischemiche acute (DWI = 0 mm) e di effetto massa (shift = 0 mm)",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro RM Encefalo",
+            "yAxisLabel": "Misura (mm)",
+            "unit": "mm",
+            "series": [
+              {
+                "label": "Profilo RM encefalo",
+                "dataPoints": [
+                  {
+                    "x": "Diametro esito lacunare capsulare sn",
+                    "y": 9,
+                    "unit": "mm",
+                    "reference": "Esito cronico stabilizzato",
+                    "statusType": "neutral",
+                    "statusLabel": "Stabilizzato (2 mesi)"
+                  },
+                  {
+                    "x": "Restrizione DWI acuta / edema",
+                    "y": 0,
+                    "unit": "mm",
+                    "reference": "0 mm (assenza lesioni acute)",
+                    "statusType": "normal",
+                    "statusLabel": "Assente"
+                  },
+                  {
+                    "x": "Shift della linea mediana",
+                    "y": 0,
+                    "unit": "mm",
+                    "reference": "0 mm (assenza effetto massa)",
+                    "statusType": "normal",
+                    "statusLabel": "Assente"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "examName": "Bilancio Articolatorio / Intelligibilità Verbale",
+          "clinicalInterpretation": "Disartria lieve-moderata con intelligibilità su frasi al 72% (v.n. > 95%), velocità diadococinetica (/pa-ta-ka/) ridotta a 4.2 sill/s e TMF su /a/ di 11 sec.",
+          "normativeReference": "Intelligibilità frasi > 95%; Diadococinesia /pa-ta-ka/ 5.5–7.0 sill/s; TMF /a/ > 15 sec",
+          "graphicalData": {
+            "type": "CUSTOM_CHART",
+            "chartType": "BAR",
+            "xAxisLabel": "Parametro Articolatorio",
+            "yAxisLabel": "Valore",
+            "unit": "",
+            "series": [
+              {
+                "label": "Profilo motorio dell’eloquio",
+                "dataPoints": [
+                  {
+                    "x": "Intelligibilità verbale (frasi)",
+                    "y": 72,
+                    "unit": "%",
+                    "reference": "> 95%",
+                    "statusType": "altered",
+                    "statusLabel": "Ridotta (lieve-moderata)"
+                  },
+                  {
+                    "x": "Diadococinesia /pa-ta-ka/",
+                    "y": 4.2,
+                    "unit": "sill/s",
+                    "reference": "5.5–7.0 sill/s",
+                    "statusType": "altered",
+                    "statusLabel": "Rallentata"
+                  },
+                  {
+                    "x": "TMF /a/",
+                    "y": 11,
+                    "unit": "sec",
+                    "reference": "> 15 sec",
+                    "statusType": "altered",
+                    "statusLabel": "Ridotto"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "expectedOutcome": {
+        "isPertinentToLogopedics": true,
+        "redFlagJustification": null,
+        "logopedicDiagnosis": "Disartria lieve-moderata in esito ischemico capsulare sinistro stabilizzato alla RM encefalo, idonea a presa in carico logopedica.",
+        "recommendedTreatmentPlan": [
+          "Presa in carico logopedica per rieducazione articolatoria (precisione consonantica, controllo del ritmo di eloquio)",
+          "Esercizi di coordinazione pneumo-fonatoria e prosodia",
+          "Strategie comunicative funzionali per l’uso telefonico e lavorativo"
         ],
         "redFlags": []
       }

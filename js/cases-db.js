@@ -266,8 +266,8 @@ window.CLINICAL_CASES_DB = [
       },
       {
         num: 3,
-        badge: "Domanda 3 • Triage Clinico e Limiti di Competenza (Caso Trabocchetto?)",
-        prompt: "Valuta se il caso è di pertinenza riabilitativa logopedica o se rappresenta un Caso Trabocchetto medico/chirurgico, motivando eticamente e clinicamente la tua scelta."
+        badge: "Domanda 3 • Triage Clinico e Limiti di Competenza",
+        prompt: "Valuta se il caso è di pertinenza riabilitativa logopedica o se rappresenta un Esclusiva Pertinenza Medica / Chirurgica, motivando eticamente e clinicamente la tua scelta."
       },
       {
         num: 4,
@@ -289,7 +289,7 @@ window.CLINICAL_CASES_DB = [
         { label: " Segno del 'becco d'uccello' e aperistalsi con pressurizzazione", terms: ["becco d'uccello", "bird", "aperistalsi", "pressurizzazione", "irp 29", "ues normale"] }
       ],
       q3_groups: [
-        { label: "Riconoscimento Caso Trabocchetto (Esclusiva pertinenza medica/chirurgica)", terms: ["non pertinenza", "non è di pertinenza", "medico", "gastroenterolog", "chirurg", "trabocchetto", "controindicat", "inutile"] }
+        { label: "Riconoscimento esclusiva pertinenza medica/chirurgica", terms: ["non pertinenza", "non è di pertinenza", "medico", "gastroenterolog", "chirurg", "trabocchetto", "controindicat", "inutile"] }
       ],
       q4_groups: [
         { label: "Invio Gastroenterologo/Chirurgo + EGDS (escludere neoplasia/pseudoacalasia)", terms: ["egds", "gastroscopia", "endoscopia digestiva", "neoplasia", "tumore", "pseudoacalasia", "heller", "poem", "dilatazione"] }
@@ -297,11 +297,11 @@ window.CLINICAL_CASES_DB = [
       q5_groups: [
         { label: "Inefficacia manovre faringee sulla muscolatura liscia + decubito semiseduto notturno", terms: ["muscolatura liscia", "non agiscono sul les", "testiera", "semisedut", "30-45", "non coricarsi", "cena"] }
       ],
-      trapExplanation: "ATTENZIONE - CASO TRABOCCHETTO! Si tratta di una Disfagia Esofagea (Acalasia / DD con pseudoacalasia neoplastica) con fase orofaringea integra. Impostare esercizi faringei logopedici è un errore clinico e deontologico grave.",
+      trapExplanation: "PRIORITÀ MEDICO-CHIRURGICA / INVIO SPECIALISTICO: Si tratta di una Disfagia Esofagea (Acalasia / DD con pseudoacalasia neoplastica) con fase orofaringea integra. Impostare esercizi faringei logopedici è un errore clinico e deontologico grave.",
       tutorSolution: {
         q1: "Si tratta di una **Disfagia Esofagea Motoria (Acalasia Esofagea)**, NON orofaringea. Il danno risiede nella degenerazione dei neuroni inibitori nitrergici del **plesso mioenterico di Auerbach** dell'esofago distale e dello **Sfintere Esofageo Inferiore (LES)** (muscolatura liscia autonomica), motivo per cui i nervi cranici V, VII, IX, X, XII al bedside sono perfettamente integri.",
         q2: "L'HRM dimostra fase faringea e UES normali (IRP 8 mmHg), ma **aperistalsi con pressurizzazione panesofagea (Acalasia Tipo II)** e mancato rilasciamento del LES (IRP 29 mmHg). L'esofagogramma mostra dilatazione esofagea e stenosi cardiale a **'becco d'uccello'**.",
-        q3: "**CASO TRABOCCHETTO DI ESCLUSIVA PERTINENZA MEDICA/CHIRURGICA**: Prendere in carico questa paziente per riabilitazione logopedica sarebbe un grave abuso clinico che ritarda la diagnosi e il trattamento risolutivo.",
+        q3: "**QUADRO DI ESCLUSIVA PERTINENZA MEDICA/CHIRURGICA**: Prendere in carico questa paziente per riabilitazione logopedica sarebbe un grave abuso clinico che ritarda la diagnosi e il trattamento risolutivo.",
         q4: "Invio urgente al **Gastroenterologo / Chirurgo esofageo** per esecuzione prioritaria di **EGDS (Esofagogastroduodenoscopia)** per escludere una *pseudoacalasia secondaria a carcinoma cardiale/esofageo* (visto il rapido calo ponderale di 9 kg) e successivo trattamento (POEM, Miotomia di Heller o dilatazione pneumatica).",
         q5: "Le manovre logopediche (Mendelsohn, Shaker, Masako) agiscono sulla muscolatura striata faringo-laringea e sull'UES, quindi non hanno alcun effetto sul LES. In attesa della visita medica, si raccomanda solo di **evitare pasti nelle 3 ore prima del sonno e dormire con testiera sollevata a 30-45°** per prevenire la polmonite ab ingestis da rigurgito notturno."
       }
@@ -593,7 +593,7 @@ window.CLINICAL_CASES_DB = [
       },
       {
         num: 3,
-        badge: "Domanda 3 • Triage e Limiti di Competenza (Caso Trabocchetto?)",
+        badge: "Domanda 3 • Triage e Limiti di Competenza",
         prompt: "Accetti la richiesta della paziente di iniziare subito un training percettivo logopedico? Motiva la tua decisione sul piano clinico e deontologico."
       },
       {
@@ -616,7 +616,7 @@ window.CLINICAL_CASES_DB = [
         { label: "Roll-Over da desincronizzazione neurale + Reflex Decay + ABR I-V", terms: ["roll-over", "roll over", "desincronizzazione", "decay", "adattamento", "fatica", "interpicco i-v", "abr"] }
       ],
       q3_groups: [
-        { label: "Riconoscimento Caso Trabocchetto: Rifiuto training immediato e invio medico", terms: ["non pertinenza", "rifiut", "non iniziare", "medico", "trabocchetto", "urgente", "controindicat", "non prioritario"] }
+        { label: "Riconoscimento esclusiva pertinenza medica: rifiuto training immediato e invio specialistico", terms: ["non pertinenza", "rifiut", "non iniziare", "medico", "trabocchetto", "urgente", "controindicat", "non prioritario"] }
       ],
       q4_groups: [
         { label: "Invio ORL/Neurochirurgo per RM encefalo/rocche petrose con Gadolinio (mdc)", terms: ["risonanza", "rm", "gadolinio", "contrasto", "mdc", "rocche petrose", "neurochirurg", "orl"] }
@@ -624,11 +624,11 @@ window.CLINICAL_CASES_DB = [
       q5_groups: [
         { label: "Riabilitazione paralisi VII n.c. / Gestione Single-Sided Deafness (CROS/BAHA)", terms: ["facciale", "vii", "cros", "baha", "impianto", "monolaterale", "ssd"] }
       ],
-      trapExplanation: "ATTENZIONE - CASO TRABOCCHETTO! Quadro classico di sospetto Schwannoma Vestibolare (Neurinoma dell'VIII n.c.) nell'angolo ponto-cerebellare destro. Avviare training logopedico senza RM con mdc e valutazione ORL/Neurochirurgica è un grave errore deontologico.",
+      trapExplanation: "PRIORITÀ MEDICO-CHIRURGICA / INVIO SPECIALISTICO: Quadro classico di sospetto Schwannoma Vestibolare (Neurinoma dell'VIII n.c.) nell'angolo ponto-cerebellare destro. Avviare training logopedico senza RM con mdc e valutazione ORL/Neurochirurgica è un grave errore deontologico.",
       tutorSolution: {
         q1: "Lesione **retrococleare dell'VIII nervo cranico destro** con espansione nell'**angolo ponto-cerebellare (APC)** e iniziale compressione del **V n.c. (Trigemino, branca oftalmica -> ipoestesia corneale)**, quadro patognomonico per **Schwannoma Vestibolare (Neurinoma dell'acustico)**.",
         q2: "1) **Roll-Over**: ad alte intensità sonore le fibre nervose compresse e demielinizzate vanno in blocco di conduzione e desincronizzazione, facendo crollare l'intelligibilità vocale dal 60% al 20%; 2) **Reflex Decay positivo**: esauribilità/fatica patologica del nervo; 3) **ABR**: ritardo di conduzione troncoencefalica tra l'onda I (nervo distale) e l'onda V (lemnisco laterale).",
-        q3: "**ESCLUSIVA PERTINENZA MEDICA / NEUROCHIRURGICA IN FASE ACUTA (Caso Trabocchetto)**: È deontologicamente vietato iniziare un training uditivo su una sordità retrococleare non diagnosticata.",
+        q3: "**ESCLUSIVA PERTINENZA MEDICA / NEUROCHIRURGICA IN FASE ACUTA**: È deontologicamente vietato iniziare un training uditivo su una sordità retrococleare non diagnosticata.",
         q4: "Invio urgente a **Specialista ORL / Audiologo / Neurochirurgo** per esecuzione di **RM encefalo con studio mirato dell'angolo ponto-cerebellare e dei condotti uditivi interni con mezzo di contrasto (Gadolinio)**.",
         q5: "Solo *dopo* il trattamento neurochirurgico/radiochirurgico il logopedista potrà intervenire per: 1) eventuale **riabilitazione della paralisi periferica del VII n.c. (facciale)**; 2) training di adattamento a sistemi **CROS / protesi a conduzione ossea (BAHA) / impianto cocleare** per la Single-Sided Deafness."
       }
@@ -862,7 +862,7 @@ window.CLINICAL_CASES_DB = [
       },
       {
         num: 3,
-        badge: "Domanda 3 • Triage e Limiti Etici (Caso Trabocchetto?)",
+        badge: "Domanda 3 • Triage e Limiti Etici",
         prompt: "È indicato avviare una terapia vocale logopedica in questo momento? Motiva con rigore i limiti etici e clinici."
       },
       {
@@ -885,7 +885,7 @@ window.CLINICAL_CASES_DB = [
         { label: "Silenzio stroboscopico (assenza onda mucosa) + fissità cordale (T2/T3)", terms: ["onda mucosa", "silenzio", "fissit", "infiltrazione", "t2", "t3"] }
       ],
       q3_groups: [
-        { label: "Riconoscimento Caso Trabocchetto: divieto assoluto di logopedia pre-biopsia", terms: ["non pertinenza", "vietat", "controindicat", "ritard", "oncolog", "medico", "chirurg", "trabocchetto"] }
+        { label: "Riconoscimento esclusiva pertinenza medica: divieto assoluto di logopedia pre-biopsia", terms: ["non pertinenza", "vietat", "controindicat", "ritard", "oncolog", "medico", "chirurg", "trabocchetto"] }
       ],
       q4_groups: [
         { label: "Microlaringoscopia in sospensione con biopsia + TC collo-torace con mdc", terms: ["microlaringoscopia", "biopsia", "istologic", "tc", "stadiazione"] }
@@ -893,11 +893,11 @@ window.CLINICAL_CASES_DB = [
       q5_groups: [
         { label: "Counseling pre-operatorio e riabilitazione fonatoria/deglutitoria post-cordectomia/laringectomia", terms: ["post-chirurg", "cordectomia", "laringectomia", "ophl", "voce", "protesi fonatoria", "eritromofonica"] }
       ],
-      trapExplanation: "ATTENZIONE - CASO TRABOCCHETTO! Sospetto Carcinoma Glottico infiltrante con metastasi linfonodale laterocervicale. Qualsiasi trattamento vocale prima della biopsia e della cura oncologica è un gravissimo errore professionale.",
+      trapExplanation: "PRIORITÀ MEDICO-CHIRURGICA / INVIO SPECIALISTICO: Sospetto Carcinoma Glottico infiltrante con metastasi linfonodale laterocervicale. Qualsiasi trattamento vocale prima della biopsia e della cura oncologica è un gravissimo errore professionale.",
       tutorSolution: {
         q1: "Sospetto **Carcinoma Squamocellulare Glottico destro** infiltrante il **legamento vocale e il muscolo tiroaritenoideo (vocale)**. L'**otalgia riflessa destra** a membrana timpanica integra origina dalla stimolazione neoplastica delle fibre sensitive del **nervo laringeo superiore (X n.c.)**, che proiettano al ganglio giugulare condiviso con il **ramo auricolare del vago (nervo di Arnold)** diretto al condotto uditivo esterno.",
         q2: "Il **silenzio stroboscopico (assenza di onda mucosa)** dimostra che l'epitelio è ancorato agli strati profondi; la **fissità dell'emicorda** indica infiltrazione del muscolo vocale o dello spazio paraglottico (stadio **cT3**, con linfonodo palpabile **cN1**).",
-        q3: "**ESCLUSIVA PERTINENZA CHIRURGICA / ONCOLOGICA ORL (Caso Trabocchetto)**: È tassativamente vietato intraprendere esercizi vocali logopedici, che ritarderebbero una diagnosi oncologica urgente.",
+        q3: "**ESCLUSIVA PERTINENZA CHIRURGICA / ONCOLOGICA ORL**: È tassativamente vietato intraprendere esercizi vocali logopedici, che ritarderebbero una diagnosi oncologica urgente.",
         q4: "Invio immediato in **Chirurgia ORL Oncologica** per **Microlaringoscopia diretta in sospensione con biopsia escissionale/incisionale** e stadiazione mediante **TC collo-torace con mdc**.",
         q5: "Il logopedista interverrà: 1) nel **counseling pre-operatorio**; 2) nella **riabilitazione post-chirurgica** della voce e della deglutizione (compenso glottico dopo cordectomia laser ELS, neoglottide ariteno-epiglottica nelle laringectomie parziali OPHL, o voce tracheo-esofagea con protesi fonatoria / erigmofonica nella laringectomia totale)."
       }
@@ -1147,7 +1147,7 @@ window.CLINICAL_CASES_DB = [
       },
       {
         num: 3,
-        badge: "Domanda 3 • Triage d'Emergenza e Limiti di Competenza (Caso Trabocchetto?)",
+        badge: "Domanda 3 • Triage d'Emergenza e Limiti di Competenza",
         prompt: "Qual è la tua decisione immediata davanti a questa paziente? Perché qualsiasi esercizio di adduzione vocale sarebbe gravemente pericoloso?"
       },
       {
@@ -1170,7 +1170,7 @@ window.CLINICAL_CASES_DB = [
         { label: "Rima glottica critica (<2 mm) ed Effetto Venturi/Bernoulli in inspirazione", terms: ["1.8", "2 mm", "stenosi", "venturi", "bernoulli", "aspirazione mediale", "risucchio"] }
       ],
       q3_groups: [
-        { label: "Riconoscimento Caso Trabocchetto d'Emergenza: Stop seduta e invio Pronto Soccorso / ORL", terms: ["emergenza", "pronto soccorso", "ps", "asfissia", "arresto respiratorio", "vietat", "non pertinenza", "medico", "chirurg", "trabocchetto"] }
+        { label: "Riconoscimento emergenza medica: stop seduta e invio Pronto Soccorso / ORL", terms: ["emergenza", "pronto soccorso", "ps", "asfissia", "arresto respiratorio", "vietat", "non pertinenza", "medico", "chirurg", "trabocchetto"] }
       ],
       q4_groups: [
         { label: "Cordotomia posteriore laser / Aritenoidectomia / Tracheotomia", terms: ["cordotomia", "aritenoid", "tracheotomia", "laser", "allargare"] }
@@ -1178,11 +1178,11 @@ window.CLINICAL_CASES_DB = [
       q5_groups: [
         { label: "Compromesso post-cordotomia: migliora il respiro ma compare disfonia soffiata / rischio penetrazione liquidi", terms: ["compromesso", "disfonia", "soffiata", "fuga d'aria", "penetrazione", "liquidi"] }
       ],
-      trapExplanation: "ATTENZIONE - CASO TRABOCCHETTO D'EMERGENZA! Paralisi ricorrenziale bilaterale in adduzione (sindrome di Gerhardt) con rima < 2 mm e desaturazione: rischio imminente di insufficienza respiratoria acuta.",
+      trapExplanation: "PRIORITÀ MEDICO-CHIRURGICA / INVIO SPECIALISTICO: Paralisi ricorrenziale bilaterale in adduzione (sindrome di Gerhardt) con rima < 2 mm e desaturazione: rischio imminente di insufficienza respiratoria acuta.",
       tutorSolution: {
         q1: "Lesione **bilaterale dei Nervi Laringei Inferiori (Ricorrenti)** con paralisi dei **muscoli Cricoaritenoidei Posteriori (CAP)**, gli **unici muscoli abduttori della glottide**, mentre i muscoli cricotiroidei mantengono le corde tese e vicine sulla linea mediana (**Sindrome di Gerhardt**): perciò la voce è buona ma la paziente non riesce ad aprire la glottide per respirare.",
         q2: "Con una rima residua di **1.8 mm**, il flusso inspiratorio accelera vorticosamente creando una caduta di pressione intraluminale (**effetto Bernoulli/Venturi**) che risucchia ulteriormente i bordi cordali verso il centro.",
-        q3: "**EMERGENZA MEDICA / CHIRURGICA ASSOLUTA (Caso Trabocchetto)**: È categoricamente vietato eseguire esercizi vocali. Sospendere ogni attività, mantenere la paziente calma a riposo e attivare l'**invio immediato in Pronto Soccorso / ORL d'urgenza**.",
+        q3: "**EMERGENZA MEDICA / CHIRURGICA ASSOLUTA**: È categoricamente vietato eseguire esercizi vocali. Sospendere ogni attività, mantenere la paziente calma a riposo e attivare l'**invio immediato in Pronto Soccorso / ORL d'urgenza**.",
         q4: "Messa in sicurezza della via aerea tramite terapia medica d'urgenza (ossigenoterapia/cortisonici) e trattamento chirurgico ORL: **cordotomia posteriore laser CO2 (es. secondo Kashima)**, **aritenoidectomia parziale** o **tracheotomia**.",
         q5: "La chirurgia glottica allarga lo spazio respiratorio posteriore a scapito della chiusura sfinterica: dopo l'intervento il logopedista prenderà in carico la paziente per gestire il **fisiologico peggioramento della qualità vocale (voce più soffiata)** e l'eventuale **penetrazione ai liquidi sottili**."
       }
@@ -1553,7 +1553,7 @@ window.CLINICAL_CASES_DB = [
 
 // Arricchimento metadati clinici:
 // 1) Fascia d'Età (Età Evolutiva / Adulto / Anziano)
-// 2) Ambito Funzionale Neutro (Anti-Spoiler per la pagina principale, dove casi riabilitativi e Trabocchetti coesistono)
+// 2) Ambito Funzionale Neutro (Anti-Spoiler per la pagina principale, dove casi riabilitativi e casi di Esclusiva Pertinenza Medica coesistono)
 // 3) Obiettivo Terapeutico Specifico (visibile solo nello Storico Casi Svolti dentro Statistiche)
 // 4) Definizioni & Manovre Cliniche (che popolano progressivamente la Repository dello studente man mano che risolve i casi)
 (function enrichClinicalCasesMetadata() {
@@ -1605,7 +1605,7 @@ window.CLINICAL_CASES_DB = [
     "DEG-03": {
       neutralDomain: "Propulsione Faringea & Dinamica Sfinteriale",
       neutralFocus: "Valutazione transito faringo-esofageo e tenuta sfinteriale",
-      unlockedGoal: "🚨 Caso Trabocchetto Medico/Chirurgico: Invio urgente al Gastroenterologo per EGDS e trattamento Acalasia Esofagea (LES)",
+      unlockedGoal: "🩺 Esclusiva Pertinenza Medica / Chirurgica: Invio urgente al Gastroenterologo per EGDS e trattamento Acalasia Esofagea (LES)",
       definitions: [
         {
           id: "def-acalasia",
@@ -1663,7 +1663,7 @@ window.CLINICAL_CASES_DB = [
     "AUD-03": {
       neutralDomain: "Funzione Uditiva, Tubarica & Percettiva",
       neutralFocus: "Analisi simmetria uditiva, resa vocale e tenuta neurale",
-      unlockedGoal: "🚨 Caso Trabocchetto Medico/Neurochirurgico: Invio urgente per RM encefalo/APC con Gadolinio (sospetto Schwannoma VIII n.c.)",
+      unlockedGoal: "🩺 Esclusiva Pertinenza Medica / Specialistica: Invio urgente per RM encefalo/APC con Gadolinio (sospetto Schwannoma VIII n.c.)",
       definitions: [
         {
           id: "def-rollover",
@@ -1715,7 +1715,7 @@ window.CLINICAL_CASES_DB = [
     "ORL-03": {
       neutralDomain: "Funzione Glottica, Vocale & Pneumofonica",
       neutralFocus: "Inquadramento morfodinamico cordale e onda mucosa in disfonia persistente",
-      unlockedGoal: "🚨 Caso Trabocchetto Oncologico ORL: Divieto di terapia vocale pre-biopsia; invio urgente a Microlaringoscopia + Biopsia e TC",
+      unlockedGoal: "🩺 Esclusiva Pertinenza Medica / Specialistica: Divieto di terapia vocale pre-biopsia; invio urgente a Microlaringoscopia + Biopsia e TC",
       definitions: [
         {
           id: "def-silenzio-strobo",
@@ -1773,7 +1773,7 @@ window.CLINICAL_CASES_DB = [
     "DIAG-03": {
       neutralDomain: "Funzione Glottica, Vocale & Pneumofonica",
       neutralFocus: "Valutazione pervietà glottica, dinamica respiratoria e fonazione",
-      unlockedGoal: "🚨 Caso Trabocchetto d'Emergenza: Stop seduta e invio immediato in PS/ORL per paralisi cordale bilaterale in adduzione (rima < 2 mm)",
+      unlockedGoal: "🩺 Esclusiva Pertinenza Medica / Specialistica: Stop seduta e invio immediato in PS/ORL per paralisi cordale bilaterale in adduzione (rima < 2 mm)",
       definitions: [
         {
           id: "def-gerhardt-venturi",
@@ -3249,7 +3249,7 @@ window.TIERS_BY_CASE = {
                                                   },
                                                   {
                                                       "num":  3,
-                                                      "badge":  "Domanda 3 • Triage e Ruolo Professionale (Caso Trabocchetto?)",
+                                                      "badge":  "Domanda 3 • Triage e Ruolo Professionale",
                                                       "prompt":  "Trattandosi di un problema dell\u0027esofago (acalasia esofagea), il logopedista può curarlo con esercizi della bocca/gola o deve inviare subito il paziente al medico specialista?"
                                                   }
                                               ],
@@ -3299,7 +3299,7 @@ window.TIERS_BY_CASE = {
                                                              ],
                                                "q3_groups":  [
                                                                  {
-                                                                     "label":  "Non pertinenza logopedica riabilitativa diretta (Caso Trabocchetto)",
+                                                                     "label":  "Non pertinenza logopedica riabilitativa diretta",
                                                                      "terms":  [
                                                                                    "trabocchetto",
                                                                                    "non pertinenza",
@@ -3319,11 +3319,11 @@ window.TIERS_BY_CASE = {
                                                                                ]
                                                                  }
                                                              ],
-                                               "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico: disfagia esofagea motoria (Acalasia) di esclusiva competenza gastroenterologica/chirurgica.",
+                                               "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: disfagia esofagea motoria (Acalasia) di esclusiva competenza gastroenterologica/chirurgica.",
                                                "tutorSolution":  {
                                                                      "q1":  "Il disturbo ha sede nell\u0027**esofago inferiore**: il blocco retrosternale e il rigurgito non acido notturno di cibo non digerito sono i sintomi classici dell\u0027**Acalasia Esofagea**, un disordine motorio in cui il cardias (LES) non si apre.",
                                                                      "q2":  "L\u0027rx esofago con bario mostra la tipica immagine a **\u0027coda di topo\u0027 o \u0027becco d\u0027uccello\u0027** (stenosi filiforme del cardias con megaesofago a monte). La manometria HRM documenta l\u0027assenza di peristalsi del corpo esofageo e l\u0027incapacità del LES di rilasciarsi.",
-                                                                     "q3":  "Questo è un **Caso Trabocchetto**: il logopedista si occupa del distretto orofaringeo e NON può trattare l\u0027esofago con esercizi muscolari volontari. La condotta corretta è **dichiarare la non pertinenza logopedica** e indirizzare d\u0027urgenza il paziente al gastroenterologo o al chirurgo toracico."
+                                                                     "q3":  "Questo quadro è di **Esclusiva Pertinenza Medica / Chirurgica**: il logopedista si occupa del distretto orofaringeo e NON può trattare l\u0027esofago con esercizi muscolari volontari. La condotta corretta è **dichiarare la non pertinenza logopedica** e indirizzare d\u0027urgenza il paziente al gastroenterologo o al chirurgo toracico."
                                                                  }
                                            }
                             },
@@ -3399,7 +3399,7 @@ window.TIERS_BY_CASE = {
                                                                    ],
                                                      "q3_groups":  [
                                                                        {
-                                                                           "label":  "Errore deontologico / ritardo diagnostico (Caso Trabocchetto)",
+                                                                           "label":  "Errore deontologico / ritardo diagnostico",
                                                                            "terms":  [
                                                                                          "errore",
                                                                                          "deontologico",
@@ -3441,7 +3441,7 @@ window.TIERS_BY_CASE = {
                                                                                      ]
                                                                        }
                                                                    ],
-                                                     "trapExplanation":  "Caso Trabocchetto: la disfagia esofagea richiede presa in carico gastroenterologica immediata.",
+                                                     "trapExplanation":  "Esclusiva Pertinenza Medica: la disfagia esofagea richiede presa in carico gastroenterologica immediata.",
                                                      "tutorSolution":  {
                                                                            "q1":  "L\u0027acalasia è provocata dalla **degenerazione selettiva dei neuroni intramurali inibitori a rilascio di ossido nitrico (NO) e VIP del plesso mioenterico di Auerbach**. L\u0027esofago perde la peristalsi e il LES non si rilascia. La fase orofaringea (bocca, faringe, laringe) è indenne perché controllata dal sistema neuromuscolare striato cranico dei nervi encefalici.",
                                                                            "q2":  "La manometria HRM evidenzia **mancato rilasciamento integrato del LES (IRP \u003e 15-28 mmHg)** e **100% di onde aperistaltiche**. Il LES è formato da muscolatura liscia viscerale a innervazione vegetativa involontaria: nessuna manovra volontaria orofaringea può modificarne il tono.",
@@ -3601,7 +3601,7 @@ window.TIERS_BY_CASE = {
                                                                                    ]
                                                                      }
                                                                  ],
-                                                   "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico: esclusiva pertinenza gastroenterologica ed endoscopica.",
+                                                   "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: esclusiva pertinenza gastroenterologica ed endoscopica.",
                                                    "tutorSolution":  {
                                                                          "q1":  "In un paziente di 68 anni con disfagia progressiva e marcato calo ponderale (8 kg in 4 mesi), è imperativo escludere la **Pseudoacalasia neoplastica**: l\u0027infiltrazione tumorale del cardias da adenocarcinoma gastro-esofageo o carcinoma del polmone/linfoma può simulare all\u0027rx e all\u0027HRM un\u0027acalasia primaria ma richiede EGDS con biopsie e TC total body.",
                                                                          "q2":  "La **Classificazione di Chicago v4.0** suddivide l\u0027acalasia in tre tipi: **Tipo I** (Aperistalsi classica senza pressurizzazione), **Tipo II** (Acalasia con panpressurizzazione esofagea nel \u003e 20% delle deglutizioni, forma con la migliore prognosi di risposta), e **Tipo III** (Acalasia spastica con contrazioni premature/spastiche nel corpo, più resistente ai trattamenti convenzionali).",
@@ -4372,7 +4372,7 @@ window.TIERS_BY_CASE = {
                                                   },
                                                   {
                                                       "num":  3,
-                                                      "badge":  "Domanda 3 • Triage e Condotta Professionale (Caso Trabocchetto?)",
+                                                      "badge":  "Domanda 3 • Triage e Condotta Professionale",
                                                       "prompt":  "Davanti a questi sintomi retrococleari, il logopedista accetta la richiesta della paziente di iniziare subito una riabilitazione uditiva o la invia con urgenza dal medico specialista ORL/neurologo?"
                                                   }
                                               ],
@@ -4426,7 +4426,7 @@ window.TIERS_BY_CASE = {
                                                              ],
                                                "q3_groups":  [
                                                                  {
-                                                                     "label":  "Rifiuto presa in carico riabilitativa diretta (Caso Trabocchetto)",
+                                                                     "label":  "Rifiuto presa in carico riabilitativa diretta",
                                                                      "terms":  [
                                                                                    "trabocchetto",
                                                                                    "non accettare",
@@ -4448,11 +4448,11 @@ window.TIERS_BY_CASE = {
                                                                                ]
                                                                  }
                                                              ],
-                                               "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico: sospetto Schwannoma dell\u0027VIII n.c. con Red Flags neurologiche di esclusiva pertinenza neurochirurgica/ORL.",
+                                               "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: sospetto Schwannoma dell\u0027VIII n.c. con Red Flags neurologiche di esclusiva pertinenza neurochirurgica/ORL.",
                                                "tutorSolution":  {
                                                                      "q1":  "Un\u0027ipoacusia e un acufene strettamente **monolaterali e asimmetrici**, associati a ipoestesia trigeminale (guancia e cornea destra), sono una **Red Flag neurologica primaria**: suggeriscono una lesione espansiva nel condotto uditivo interno o nell\u0027angolo ponto-cerebellare che comprime l\u0027VIII e il V nervo cranico (sospetto Schwannoma vestibolare).",
                                                                      "q2":  "Il **Roll-Over** è il crollo paradossale della discriminazione vocale all\u0027aumentare dell\u0027intensità dello stimolo acustico: a volume elevato il nervo patologico non riesce a condurre i treni di potenziali d\u0027azione e desincronizza il segnale. È il marker audiologico per eccellenza di una **lesione retrococleare** (del nervo, non della coclea).",
-                                                                     "q3":  "Questo è un **Caso Trabocchetto Medico**: il logopedista NON deve avviare alcun training uditivo, poiché costituirebbe un ritardo colpevole nella diagnosi di una neoformazione intracranica. La condotta corretta è **inviare tempestivamente la paziente a visita specialistica ORL e neurologica** per eseguire una Risonanza Magnetica con contrasto."
+                                                                     "q3":  "Questo quadro è di **Esclusiva Pertinenza Medica / Chirurgica**: il logopedista NON deve avviare alcun training uditivo, poiché costituirebbe un ritardo colpevole nella diagnosi di una neoformazione intracranica. La condotta corretta è **inviare tempestivamente la paziente a visita specialistica ORL e neurologica** per eseguire una Risonanza Magnetica con contrasto."
                                                                  }
                                            }
                             },
@@ -4531,7 +4531,7 @@ window.TIERS_BY_CASE = {
                                                                    ],
                                                      "q3_groups":  [
                                                                        {
-                                                                           "label":  "Colpa professionale per mancato riconoscimento Red Flags / Caso Trabocchetto",
+                                                                           "label":  "Colpa professionale per mancato riconoscimento Red Flags / Esclusiva Pertinenza Medica",
                                                                            "terms":  [
                                                                                          "colpa",
                                                                                          "responsabilità",
@@ -4566,7 +4566,7 @@ window.TIERS_BY_CASE = {
                                                                                      ]
                                                                        }
                                                                    ],
-                                                     "trapExplanation":  "Caso Trabocchetto: obbligo di invio medico per schwannoma dell\u0027VIII nervo cranico.",
+                                                     "trapExplanation":  "Esclusiva Pertinenza Medica: obbligo di invio medico per schwannoma dell\u0027VIII nervo cranico.",
                                                      "tutorSolution":  {
                                                                            "q1":  "La lesione risiede nel **meato acustico interno o nell\u0027angolo ponto-cerebellare destro**. Originando dalla guaina di Schwann del nervo vestibolare (VIII n.c.), la massa espandendosi verso la cisterna ponto-cerebellare comprime la porzione cocleare adiacente e, crescendo anteriormente verso la radice del **V n.c. (Trigemino)**, determina la precoce riduzione del riflesso corneale e l\u0027ipoestesia dell\u0027emivolto.",
                                                                            "q2":  "Il **Reflex Decay** (decadimento dell\u0027ampiezza del riflesso \u003e 50% entro 10 secondi a 500-1000 Hz) evidenzia la marcata fatica di conduzione dell\u0027assone lesionato. All\u0027**ABR**, mentre l\u0027onda I cocleare è presente, l\u0027allungamento patologico dell\u0027**intervallo interpicco I-V (\u003e 4.4 ms)** o la scomparsa delle onde successive documenta il blocco di conduzione lungo il tronco encefalico.",
@@ -4735,7 +4735,7 @@ window.TIERS_BY_CASE = {
                                                                                    ]
                                                                      }
                                                                  ],
-                                                   "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico: esclusiva pertinenza otoneurochirurgica immediata con possibile presa in carico logopedica post-chirurgica differita.",
+                                                   "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: esclusiva pertinenza otoneurochirurgica immediata con possibile presa in carico logopedica post-chirurgica differita.",
                                                    "tutorSolution":  {
                                                                          "q1":  "Nel condotto uditivo interno i nervi si dispongono in 4 quadranti: VII antero-superiore, cocleare antero-inferiore, vestibolare superiore e inferiore posteriormente. Secondo la **classificazione di Koos**: Grado I è puramente intracanalare (\u003c 1 cm); Grado II invade l\u0027APC senza toccare il tronco (\u003c 2 cm); Grado III tocca il tronco senza comprimerlo; Grado IV deforma il tronco encefalico e sposta il IV ventricolo.",
                                                                          "q2":  "All\u0027indagine RM con Gadolinio: lo **schwannoma** è centrato sul meato acustico interno (con svasamento osseo a \u0027gelato nel cono\u0027) ed enhancement intenso disomogeneo. Il **meningioma** è eccentrico, presenta ampia base d\u0027impianto sulla dura petrosa con il tipico **segno della coda durale (*dural tail*)** e iperostosi reattiva. La **cisti epidermoide** è avascolare con tipica iperintensità nelle sequenze a diffusione (DWI).",
@@ -5510,7 +5510,7 @@ window.TIERS_BY_CASE = {
                                                   },
                                                   {
                                                       "num":  3,
-                                                      "badge":  "Domanda 3 • Triage e Condotta Professionale (Caso Trabocchetto?)",
+                                                      "badge":  "Domanda 3 • Triage e Condotta Professionale",
                                                       "prompt":  "Davanti a questi sintomi (sospetto tumore laringeo), il logopedista può iniziare una rieducazione della voce o deve inviare urgentemente il paziente dall\u0027otorinolaringoiatra per biopsia?"
                                                   }
                                               ],
@@ -5563,7 +5563,7 @@ window.TIERS_BY_CASE = {
                                                              ],
                                                "q3_groups":  [
                                                                  {
-                                                                     "label":  "Rifiuto presa in carico logopedica diretta (Caso Trabocchetto)",
+                                                                     "label":  "Rifiuto presa in carico logopedica diretta",
                                                                      "terms":  [
                                                                                    "trabocchetto",
                                                                                    "non accettare",
@@ -5584,11 +5584,11 @@ window.TIERS_BY_CASE = {
                                                                                ]
                                                                  }
                                                              ],
-                                               "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico: sospetto Carcinoma Laringeo Glottico avanzato con Red Flags d\u0027urgenza.",
+                                               "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: sospetto Carcinoma Laringeo Glottico avanzato con Red Flags d\u0027urgenza.",
                                                "tutorSolution":  {
                                                                      "q1":  "Qualsiasi disfonia che si prolunghi per **più di 3-4 settimane** in un paziente adulto esposto a fattori di rischio (fumo di sigaretta, alcol) è un sintomo sentinella di **neoplasia laringea maligna** fino a prova contraria. L\u0027**otalgia riflessa** (dolore riferito all\u0027orecchio) è una Red Flag gravissima: indica che la lesione laringea è ulcerata o infiltrante e stimola i recettori del nervo vago.",
                                                                      "q2":  "Il **silenzio stroboscopico** è la totale scomparsa dell\u0027onda mucosa vibratoria su un settore della corda: la luce stroboscopica mostra una zona fissa e dura, dimostrando che la lesione non è superficiale ma infiltra il legamento vocale e il muscolo tiroaritenoideo, segno tipico del carcinoma invasivo.",
-                                                                     "q3":  "Questo è un **Caso Trabocchetto Critico**: il logopedista NON deve assolutamente avviare esercizi vocali. La condotta professionale inderogabile è **dichiarare la non pertinenza logopedica immediata** e indirizzare d\u0027urgenza il paziente all\u0027Otorinolaringoiatra per laringoscopia a fibre ottiche con biopsia in narcosi e stadiazione oncologica."
+                                                                     "q3":  "Questo quadro è di **Esclusiva Pertinenza Medica / Chirurgica**: il logopedista NON deve assolutamente avviare esercizi vocali. La condotta professionale inderogabile è **dichiarare la non pertinenza logopedica immediata** e indirizzare d\u0027urgenza il paziente all\u0027Otorinolaringoiatra per laringoscopia a fibre ottiche con biopsia in narcosi e stadiazione oncologica."
                                                                  }
                                            }
                             },
@@ -5708,7 +5708,7 @@ window.TIERS_BY_CASE = {
                                                                                      ]
                                                                        }
                                                                    ],
-                                                     "trapExplanation":  "Caso Trabocchetto: la disfonia nasconde un carcinoma glottico infiltrante che richiede biopsia immediata.",
+                                                     "trapExplanation":  "Esclusiva Pertinenza Medica: la disfonia nasconde un carcinoma glottico infiltrante che richiede biopsia immediata.",
                                                      "tutorSolution":  {
                                                                            "q1":  "L\u0027**otalgia riflessa** è un dolore eterotopico mediato dal **nervo vago (X n.c.)**: l\u0027infiltrazione tumorale dei recettori della mucosa laringea proietta segnali dolorosi al nucleo sensitivo del trigemino/tratto solitario attraverso il nervo laringeo superiore; da qui la sensazione viene riferita alla cute del meato uditivo esterno e del padiglione auricolare attraverso il **ramo auricolare del vago (nervo di Arnold)**.",
                                                                            "q2":  "Nei noduli o polipi benigni la lesione è confinata allo spazio di Reinke superficiale e la mucosa scivola ancora: l\u0027onda mucosa è presente. Nel carcinoma infiltrante le cellule tumorali distruggono la membrana basale e invadono il legamento vocale e il muscolo tiroaritenoideo: la corda perde ogni elasticità, determinando il tipico **silenzio stroboscopico**, patognomonico di invasione strutturale.",
@@ -5855,7 +5855,7 @@ window.TIERS_BY_CASE = {
                                                                                    ]
                                                                      }
                                                                  ],
-                                                   "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico: esclusiva pertinenza oncologica immediata con riabilitazione logopedica subordinata al completamento dell\u0027exeresi chirurgica.",
+                                                   "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: esclusiva pertinenza oncologica immediata con riabilitazione logopedica subordinata al completamento dell\u0027exeresi chirurgica.",
                                                    "tutorSolution":  {
                                                                          "q1":  "Il carcinoma a cellule squamose della corda vocale evolve dalla cheratosi con displasia lieve/moderata fino alla rottura della membrana basale. Il **cono elastico** sottoglottico e la lamina elastica della cartilagine tiroidea fungono da barriere biologiche naturali: tuttavia, una volta superato il legamento vocale, il tumore invade lo **spazio paraglottico**, tessuto adiposo lasso che consente la rapida diffusione verso la cartilagine tiroide e l\u0027articolazione crico-aritenoidea.",
                                                                          "q2":  "Secondo la stadiazione AJCC: **T1a** è limitato a una corda vocale con motilità normale; **T1b** coinvolge entrambe le corde o la commessura anteriore; **T2** si estende alla sovraglottide o sottoglottide con mobilità cordale ridotta ma non fissa; **T3** comporta la completa **fissità dell\u0027emicorda** (infiltrazione profonda del muscolo vocale o dello spazio paraglottico), con incremento esponenziale del rischio metastatico linfonodale.",
@@ -6633,7 +6633,7 @@ window.TIERS_BY_CASE = {
                                                    },
                                                    {
                                                        "num":  3,
-                                                       "badge":  "Domanda 3 • Triage d\u0027Emergenza Assoluta (Caso Trabocchetto?)",
+                                                       "badge":  "Domanda 3 • Triage d\u0027Emergenza Assoluta",
                                                        "prompt":  "Davanti a questa paziente con grave fame d\u0027aria e stridore, cosa devi fare immediatamente? Perché qualsiasi esercizio vocale è severamente vietato e pericoloso per la vita?"
                                                    }
                                                ],
@@ -6682,7 +6682,7 @@ window.TIERS_BY_CASE = {
                                                               ],
                                                 "q3_groups":  [
                                                                   {
-                                                                      "label":  "Emergenza medica da codice rosso / non pertinenza logopedica (Caso Trabocchetto)",
+                                                                      "label":  "Emergenza medica da codice rosso / non pertinenza logopedica",
                                                                       "terms":  [
                                                                                     "codice rosso",
                                                                                     "rianimazione",
@@ -6702,11 +6702,11 @@ window.TIERS_BY_CASE = {
                                                                                 ]
                                                                   }
                                                               ],
-                                                "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico d\u0027Emergenza Vitale: paralisi ricorrenziale bilaterale in adduzione con spazio respiratorio critico (\u003c 2 mm), richiede tracheotomia o chirurgia ORL d\u0027urgenza.",
+                                                "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: paralisi ricorrenziale bilaterale in adduzione con spazio respiratorio critico (\u003c 2 mm), richiede tracheotomia o chirurgia ORL d\u0027urgenza.",
                                                 "tutorSolution":  {
                                                                       "q1":  "La paziente presenta il **paradosso voce-respiro** causato dalla **lesione bilaterale dei nervi ricorrenti**: entrambe le corde vocali sono paralizzate e bloccate sulla linea mediana (*in adduzione*). Poiché le corde sono vicine tra loro, la voce è conservata; tuttavia il canale per il passaggio dell\u0027aria respiratoria è quasi del tutto cancellato, provocando grave dispnea e stridore inspiratorio.",
                                                                       "q2":  "La laringoscopia documenta una stenosi glottica acuta con **spazio respiratorio inferiore a 2 mm** (lo spazio normale supera gli 8-10 mm). Il flusso d\u0027aria è gravemente ostruito a livello laringeo e la paziente si trova in imminente pericolo di asfissia acuta.",
-                                                                      "q3":  "Questo è un **Caso Trabocchetto di Emergenza Vitale Assoluta (Codice Rosso)**: qualsiasi esercizio logopedico è severamente vietato e costituirebbe un atto fatale, perché lo sforzo fonatorio aumenterebbe il consumo di ossigeno e potrebbe scatenare un laringospasmo letale. Bisogna **allertare immediatamente la Rianimazione / ORL d\u0027urgenza** per mettere in sicurezza la via aerea (intubazione protetta o tracheotomia)."
+                                                                      "q3":  "Questo quadro è di **Esclusiva Pertinenza Medica / Chirurgica**: qualsiasi esercizio logopedico è severamente vietato e costituirebbe un atto fatale, perché lo sforzo fonatorio aumenterebbe il consumo di ossigeno e potrebbe scatenare un laringospasmo letale. Bisogna **allertare immediatamente la Rianimazione / ORL d\u0027urgenza** per mettere in sicurezza la via aerea (intubazione protetta o tracheotomia)."
                                                                   }
                                             }
                              },
@@ -6727,7 +6727,7 @@ window.TIERS_BY_CASE = {
                                                          },
                                                          {
                                                              "num":  3,
-                                                             "badge":  "Domanda 3 • Triage d\u0027Emergenza e Riconoscimento del Trabocchetto",
+                                                             "badge":  "Domanda 3 • Triage d\u0027Emergenza e Riconoscimento della Pertinenza Medica",
                                                              "prompt":  "Spiega formalmente perché qualsiasi tentativo di applicare tecniche vocali di adduzione o spinta costituirebbe una condotta di imperizia gravissima con conseguenze letali immediate."
                                                          },
                                                          {
@@ -6781,7 +6781,7 @@ window.TIERS_BY_CASE = {
                                                                     ],
                                                       "q3_groups":  [
                                                                         {
-                                                                            "label":  "Imperizia e responsabilità per arresto cardiorespiratorio (Caso Trabocchetto)",
+                                                                            "label":  "Imperizia e responsabilità per arresto cardiorespiratorio",
                                                                             "terms":  [
                                                                                           "imperizia",
                                                                                           "arresto respiratorio",
@@ -6821,7 +6821,7 @@ window.TIERS_BY_CASE = {
                                                                                       ]
                                                                         }
                                                                     ],
-                                                      "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico d\u0027Emergenza Vitale.",
+                                                      "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica.",
                                                       "tutorSolution":  {
                                                                             "q1":  "La chirurgia cervicale ha leso bilateralmente i **nervi laringei ricorrenti (inferiori, X n.c.)**. L\u0027unico muscolo deputato ad allontanare le corde vocali dalla linea mediana (abduzione inspiratoria) è il **muscolo cricoaritenoideo posteriore (CAP o \u0027posticus\u0027)**: la denervazione bilaterale del CAP impedisce l\u0027apertura laringea durante la respirazione, mentre il tono residuo dei cricotiroidei (innervati dal laringeo superiore intatto) fissa le corde in adduzione paramediana.",
                                                                             "q2":  "All\u0027ispezione, quando la paziente si sforza di inspirare aumentando la velocità dell\u0027aria, la pressione intraluminale nella rima glottica stenotica cade repentinamente per l\u0027**Effetto Bernoulli (Venturi)**: questa pressione negativa subglottica \u0027risucchia\u0027 medialmente le corde vocali flaccide, serrando completamente la via aerea e scatenando il tipico stridore e la fame d\u0027aria acuta.",
@@ -6966,7 +6966,7 @@ window.TIERS_BY_CASE = {
                                                                                     ]
                                                                       }
                                                                   ],
-                                                    "trapExplanation":  "Caso Trabocchetto Medico/Chirurgico d\u0027Emergenza Vitale: priorità assoluta di de-ostruzione chirurgica della via aerea.",
+                                                    "trapExplanation":  "Esclusiva Pertinenza Medica / Chirurgica: priorità assoluta di de-ostruzione chirurgica della via aerea.",
                                                     "tutorSolution":  {
                                                                           "q1":  "La **Sindrome di Gerhardt** è la paralisi bilaterale del muscolo cricoaritenoideo posteriore (CAP) da lesione dei nervi ricorrenti. Secondo la classica **legge di Semon-Rosenbach**, le fibre abducenti laringee del ricorrente sono filogeneticamente più recenti e vulnerabili al trauma chirurgico o all\u0027ischemia rispetto a quelle adduttrici, portando la laringe a collassare in adduzione serrata.",
                                                                           "q2":  "La diagnosi differenziale post-chirurgica include: 1) **Ematoma cervicale soffocante**, che si manifesta con tumefazione tesa del collo a rapida espansione e deviazione tracheale (richiede l\u0027apertura immediata dei punti della ferita al letto del paziente); 2) **Edema mucoso post-estubazione**, reversibile con cortisonici ed aerosol di adrenalina; 3) **Laringospasmo da ipocalcemia acuta** per asportazione/ischemia accidentale delle ghiandole paratiroidi (segni di Chvostek e Trousseau positivi con tetania muscolare).",
@@ -8563,41 +8563,182 @@ window.clearPersistedTierQuestions = function(caseId, mode) {
 
 function normalizeQuestionItemToStandardSchema(qObj, idx, totalCount, clinicalCase, diffLabel) {
   const qNum = idx + 1;
+  const tierKey = totalCount >= 5 ? 'avanzato' : totalCount === 4 ? 'intermedio' : 'base';
   const rawDomanda = String(qObj?.domanda || qObj?.prompt || qObj?.text || qObj?.question || '').trim();
   const rawArgomento = String(qObj?.argomento || qObj?.badge || qObj?.topic || '').trim();
   const rawSuggerimento = String(qObj?.suggerimento || qObj?.hint || '').trim();
 
-  const defaultMacroByIdx = [
-    'Inquadramento Clinico',
-    'Analisi Strumentale',
-    'Competenza Professionale',
-    'Diagnosi Differenziale',
-    'Pianificazione Clinica'
-  ];
+  const promptSanitizerFn = window.sanitizeAntiSpoilerPrompt;
+  const safeDomanda = typeof promptSanitizerFn === 'function'
+    ? promptSanitizerFn(rawDomanda, idx, tierKey, clinicalCase)
+    : rawDomanda;
 
   const sanitizeFn = window.sanitizeAntiSpoilerTopic;
+  const fallbackTopic = typeof window.getLevelTopicForSlot === 'function'
+    ? window.getLevelTopicForSlot(tierKey, idx, totalCount)
+    : 'Inquadramento clinico-funzionale';
   const safeArgomento = typeof sanitizeFn === 'function'
-    ? sanitizeFn(rawArgomento, idx, totalCount, rawDomanda)
-    : (defaultMacroByIdx[idx % defaultMacroByIdx.length]);
+    ? sanitizeFn(rawArgomento, idx, totalCount, safeDomanda, tierKey)
+    : fallbackTopic;
 
   const hintBuilderFn = window.buildCalibratedHintFallback;
-  const safeSuggerimento = rawSuggerimento || (typeof hintBuilderFn === 'function'
-    ? hintBuilderFn(clinicalCase, idx, diffLabel)
-    : '');
+  const safeSuggerimento = tierKey === 'avanzato'
+    ? ''
+    : (rawSuggerimento || (typeof hintBuilderFn === 'function'
+        ? hintBuilderFn(clinicalCase, idx, diffLabel)
+        : ''));
 
   return {
     ...qObj,
     num: qNum,
     argomento: safeArgomento,
-    domanda: rawDomanda,
+    domanda: safeDomanda,
     suggerimento: safeSuggerimento,
     badge: safeArgomento,
     topic: safeArgomento,
-    prompt: rawDomanda,
-    text: rawDomanda,
+    prompt: safeDomanda,
+    text: safeDomanda,
     hint: safeSuggerimento
   };
 }
+
+/**
+ * Riallinea in modo idempotente gli slot di un tier (domande + rubric q*_groups + tutorSolution + specificMistakes)
+ * all'ordine canonico progressivo dei 3 livelli:
+ * - base (3): 1) Lettura del dato / segno principale, 2) Meccanismo o causa essenziale, 3) Primo passo operativo
+ * - intermedio (4): 1) Inquadramento clinico-funzionale, 2) Valutazione e approfondimento, 3) Gestione e obiettivo prioritario, 4) Limiti e fattori di rischio
+ * - avanzato (5): 1) Diagnosi differenziale, 2) Red flags e indicatori critici, 3) Interpretazione strumentale complessa, 4) Strategia e controindicazioni, 5) Gestione multidisciplinare e follow-up
+ */
+window.remapTierSlotsToLevelSchema = function(rawTierObj, tierKey, clinicalCase) {
+  if (!rawTierObj || typeof rawTierObj !== 'object') return rawTierObj;
+  const tk = tierKey === 'avanzato' ? 'avanzato' : tierKey === 'intermedio' ? 'intermedio' : 'base';
+  const expectedCount = tk === 'avanzato' ? 5 : tk === 'intermedio' ? 4 : 3;
+  const diffLabel = tk === 'avanzato' ? 'Avanzato' : tk === 'intermedio' ? 'Intermedio' : 'Base';
+
+  if (rawTierObj._levelEqualized) {
+    const normQs = (rawTierObj.questions || [])
+      .slice(0, expectedCount)
+      .map((q, idx) => normalizeQuestionItemToStandardSchema(q, idx, expectedCount, clinicalCase, diffLabel));
+    return {
+      ...rawTierObj,
+      tierKey: tk,
+      difficulty: diffLabel,
+      count: expectedCount,
+      questions: normQs
+    };
+  }
+
+  const srcQuestions = Array.isArray(rawTierObj.questions) ? rawTierObj.questions : [];
+  const srcRubric = (rawTierObj.rubric && typeof rawTierObj.rubric === 'object') ? rawTierObj.rubric : {};
+
+  // Determina la permutazione 1-based rispetto all'ordinamento legacy (in cui Q1=Fisiologia e Q2=Strumentale)
+  let slotOrder = tk === 'base' ? [1, 2, 3] : tk === 'intermedio' ? [1, 2, 3, 4] : [1, 2, 3, 4, 5];
+
+  if (tk === 'base' && srcQuestions.length >= 3) {
+    const q1Topic = String(srcQuestions[0]?.argomento || srcQuestions[0]?.badge || '').toLowerCase();
+    const q2Topic = String(srcQuestions[1]?.argomento || srcQuestions[1]?.badge || '').toLowerCase();
+    const q1LooksMech = /fisiolog|anatom|fisiopatol|inquadrament|sintom|sede|meccanism/i.test(q1Topic);
+    const q2LooksData = /strument|refert|lettura|audiometr|manometr|stroboscop|sem[e]?iot/i.test(q2Topic);
+    if (q1LooksMech && q2LooksData) {
+      slotOrder = [2, 1, 3];
+    }
+  } else if (tk === 'avanzato' && srcQuestions.length >= 5) {
+    const q2Topic = String(srcQuestions[1]?.argomento || srcQuestions[1]?.badge || '').toLowerCase();
+    const q3Topic = String(srcQuestions[2]?.argomento || srcQuestions[2]?.badge || '').toLowerCase();
+    const q3Prompt = String(srcQuestions[2]?.domanda || srcQuestions[2]?.prompt || '').toLowerCase();
+    const q3IsPureBedsideExam = /glatzel|gutzmann/i.test(q3Prompt);
+    const q2LooksInstr = /strument|refert|sem[e]?iot|audiometr|manometr|stroboscop/i.test(q2Topic);
+    const q3LooksOpOrTriage = /triage|presa\s+in\s+carico|competenz|ruolo|condotta|emergenz|gestione/i.test(q3Topic);
+    if (q2LooksInstr && q3LooksOpOrTriage && !q3IsPureBedsideExam) {
+      slotOrder = [1, 3, 2, 4, 5];
+    }
+  }
+
+  // Mappa inversa oldSlot -> newSlot (1-based) per aggiornare specificMistakes
+  const oldToNewSlot = {};
+  slotOrder.forEach((oldSlot, newIdx) => {
+    oldToNewSlot[oldSlot] = newIdx + 1;
+  });
+
+  const remappedRubric = {
+    ...srcRubric,
+    tutorSolution: { ...(srcRubric.tutorSolution || {}) }
+  };
+
+  if (remappedRubric.trapExplanation && typeof window.sanitizeUiTriageText === 'function') {
+    remappedRubric.trapExplanation = window.sanitizeUiTriageText(remappedRubric.trapExplanation);
+  }
+
+  const remappedQuestions = slotOrder.map((oldSlot, newIdx) => {
+    const newSlot = newIdx + 1;
+    const rawQ = srcQuestions[oldSlot - 1] || srcQuestions[newIdx] || {};
+    const oldGroups = Array.isArray(srcRubric[`q${oldSlot}_groups`]) ? srcRubric[`q${oldSlot}_groups`] : [];
+    const cleanedGroups = oldGroups.map(g => ({
+      ...g,
+      label: typeof window.sanitizeUiTriageText === 'function' ? window.sanitizeUiTriageText(g.label || '') : (g.label || ''),
+      terms: Array.isArray(g.terms) ? [...g.terms] : []
+    }));
+
+    // Arricchisci i sinonimi operativi neutri sullo slot decisionale così la risposta neutra coerente col triage viene sempre valorizzata
+    const isOpSlot = (tk === 'base' && newSlot === 3) || (tk === 'intermedio' && newSlot === 3) || (tk === 'avanzato' && newSlot === 2);
+    if (isOpSlot && cleanedGroups.length > 0) {
+      const firstTerms = new Set(cleanedGroups[0].terms.map(t => String(t).toLowerCase()));
+      if (clinicalCase && clinicalCase.isTrap) {
+        ['invio', 'medico', 'chirurg', 'specialistic', 'approfondiment', 'red flag', 'non indicat', 'controindicat'].forEach(t => {
+          if (!firstTerms.has(t)) cleanedGroups[0].terms.push(t);
+        });
+      } else {
+        ['presa in carico', 'logoped', 'riabilit', 'trattament', 'training', 'counselling', 'compenso'].forEach(t => {
+          if (!firstTerms.has(t)) cleanedGroups[0].terms.push(t);
+        });
+      }
+    }
+
+    remappedRubric[`q${newSlot}_groups`] = cleanedGroups;
+
+    const oldSol = (srcRubric.tutorSolution && (srcRubric.tutorSolution[`q${oldSlot}`] || srcRubric.tutorSolution[oldSlot])) || '';
+    remappedRubric.tutorSolution[`q${newSlot}`] = typeof window.sanitizeUiTriageText === 'function'
+      ? window.sanitizeUiTriageText(oldSol)
+      : oldSol;
+
+    return normalizeQuestionItemToStandardSchema(rawQ, newIdx, expectedCount, clinicalCase, diffLabel);
+  });
+
+  if (Array.isArray(srcRubric.specificMistakes)) {
+    remappedRubric.specificMistakes = srcRubric.specificMistakes.map(rule => {
+      if (!rule || typeof rule !== 'object') return rule;
+      const rawQ = String(rule.q ?? 'any').trim();
+      const m = rawQ.match(/^q?(\d+)$/i);
+      let nextQ = rawQ;
+      if (m) {
+        const oldNum = parseInt(m[1], 10);
+        const mappedNum = oldToNewSlot[oldNum] || oldNum;
+        nextQ = `q${mappedNum}`;
+      }
+      return {
+        ...rule,
+        q: nextQ,
+        where: typeof window.sanitizeUiTriageText === 'function' ? window.sanitizeUiTriageText(rule.where || '') : (rule.where || ''),
+        why: typeof window.sanitizeUiTriageText === 'function' ? window.sanitizeUiTriageText(rule.why || '') : (rule.why || '')
+      };
+    });
+  }
+
+  return {
+    ...rawTierObj,
+    _levelEqualized: true,
+    tierKey: tk,
+    difficulty: diffLabel,
+    count: expectedCount,
+    title: tk === 'base'
+      ? 'Livello Base — 3 Domande Guidate'
+      : tk === 'intermedio'
+        ? 'Livello Intermedio — 4 Domande Cliniche'
+        : 'Livello Avanzato — 5 Domande ad Alta Autonomia',
+    questions: remappedQuestions,
+    rubric: remappedRubric
+  };
+};
 
 window.getOriginalCaseTierData = function(clinicalCase, mode) {
   if (!clinicalCase) return null;
@@ -8605,19 +8746,9 @@ window.getOriginalCaseTierData = function(clinicalCase, mode) {
   const tiersDict = clinicalCase.tiers || (window.TIERS_BY_CASE && window.TIERS_BY_CASE[clinicalCase.id]) || null;
 
   if (tiersDict && tiersDict[tierKey]) {
-    const tier = tiersDict[tierKey];
-    const diffLabel = tier.difficulty || (tierKey === 'base' ? 'Base' : tierKey === 'intermedio' ? 'Intermedio' : 'Avanzato');
-    const count = tier.count || tier.questionCount || (tierKey === 'base' ? 3 : tierKey === 'intermedio' ? 4 : 5);
-    const normQuestions = (tier.questions || [])
-      .slice(0, count)
-      .map((q, idx) => normalizeQuestionItemToStandardSchema(q, idx, count, clinicalCase, diffLabel));
+    const equalized = window.remapTierSlotsToLevelSchema(tiersDict[tierKey], tierKey, clinicalCase);
     return JSON.parse(JSON.stringify({
-      tierKey: tierKey,
-      difficulty: diffLabel,
-      count: count,
-      title: tier.title || (tierKey === 'base' ? 'Livello Base — 3 Domande' : tierKey === 'intermedio' ? 'Livello Intermedio — 4 Domande' : 'Livello Avanzato — 5 Domande'),
-      questions: normQuestions,
-      rubric: tier.rubric || clinicalCase.rubric || {},
+      ...equalized,
       isCustomGenerated: false,
       variantIndex: 0
     }));
@@ -8625,23 +8756,22 @@ window.getOriginalCaseTierData = function(clinicalCase, mode) {
 
   const count = tierKey === 'base' ? 3 : tierKey === 'intermedio' ? 4 : 5;
   const diffLabel = tierKey === 'base' ? 'Base' : tierKey === 'intermedio' ? 'Intermedio' : 'Avanzato';
-  const normQuestions = (clinicalCase.questions || [])
-    .slice(0, count)
-    .map((q, idx) => normalizeQuestionItemToStandardSchema(q, idx, count, clinicalCase, diffLabel));
-  return JSON.parse(JSON.stringify({
-    tierKey: tierKey,
+  const syntheticTier = window.remapTierSlotsToLevelSchema({
     difficulty: diffLabel,
     count: count,
-    title: tierKey === 'base' ? 'Livello Base — 3 Domande' : tierKey === 'intermedio' ? 'Livello Intermedio — 4 Domande' : 'Livello Avanzato — 5 Domande',
-    questions: normQuestions,
-    rubric: clinicalCase.rubric || {},
+    questions: (clinicalCase.questions || []).slice(0, count),
+    rubric: clinicalCase.rubric || {}
+  }, tierKey, clinicalCase);
+
+  return JSON.parse(JSON.stringify({
+    ...syntheticTier,
     isCustomGenerated: false,
     variantIndex: 0
   }));
 };
 
-// Genera un NUOVO set di domande per una specifica difficoltà SOLO quando invocato esplicitamente
-// da "Nuovo Tentativo", salvandolo nella cache del caso corrente.
+// Genera un NUOVO set di domande coerente con il livello selezionato (Base=3, Intermedio=4, Avanzato=5),
+// mantenendo l'allineamento con i gruppi concettuali della rubrica e la regola Anti-Spoiler Triage.
 window.generateVariantQuestionsForTier = function(clinicalCase, mode) {
   if (!clinicalCase) return null;
   const tierKey = window.getCaseTierKey(clinicalCase, mode);
@@ -8652,7 +8782,7 @@ window.generateVariantQuestionsForTier = function(clinicalCase, mode) {
   const baseData = window.getOriginalCaseTierData(clinicalCase, tierKey);
   if (!baseData) return null;
 
-  const examList = (clinicalCase.examTags || Object.keys(clinicalCase.instrumentalReports || {})).join(', ') || 'esami strumentali in cartella';
+  const examList = (clinicalCase.examTags || Object.keys(clinicalCase.instrumentalReports || {})).join(', ') || 'referti strumentali';
   const primaryExam = (clinicalCase.examTags && clinicalCase.examTags[0]) || examList;
   const ptInitials = clinicalCase.patient?.name || 'M.R.';
   const ptAge = clinicalCase.patient?.age ? `${clinicalCase.patient.age} anni` : 'in esame';
@@ -8663,179 +8793,190 @@ window.generateVariantQuestionsForTier = function(clinicalCase, mode) {
     .trim();
   const diffLabel = baseData.difficulty || (tierKey === 'base' ? 'Base' : tierKey === 'intermedio' ? 'Intermedio' : 'Avanzato');
 
-  // Varianti singole, pulite (senza MAI concatenare altre domande tra parentesi) e rotanti su 3 tentativi distinti con suggerimento coerente
   const variantTemplatesByTierAndQ = {
     base: {
+      // Q1 Base: Lettura del dato / segno principale (guidata, breve, 1 solo obiettivo)
       1: [
         {
-          domanda: `Quali strutture anatomiche e quali meccanismi fisiologici regolano il distretto coinvolto nel quadro di ${rawFocus} del paziente ${ptInitials} (${ptAge})?`,
-          suggerimento: `Individua gli effettori muscolari o recettoriali e l'innervazione cranica fisiologicamente responsabili della funzione alterata in ${rawFocus}.`
+          domanda: `Concentrandoti sul referto di ${primaryExam} del paziente ${ptInitials}, quale dato o parametro principale risulta alterato rispetto ai valori normali?`,
+          suggerimento: `Osserva i valori numerici o i segni evidenziati in ${primaryExam} e confrontali con l'intervallo fisiologico.`
         },
         {
-          domanda: `Qual è il ruolo fisiologico dei nervi cranici e delle strutture anatomiche interessate dai sintomi di ${rawFocus} nel paziente ${ptInitials}?`,
-          suggerimento: `Focalizzati sulle vie efferenti ed afferenti che controllano la funzione descritta nella cartella di ${ptInitials} (${subject}).`
+          domanda: `Esaminando i tracciati di ${examList} nella cartella di ${ptInitials}, quale segno strumentale principale caratterizza il quadro?`,
+          suggerimento: `Individua nella scheda Referti l'indice quantitativo che si discosta dalla soglia di riferimento.`
         },
         {
-          domanda: `Su quali basi anatomo-funzionali si fonda la normale fisiologia del distretto compromesso nel quadro di ${rawFocus} del paziente ${ptInitials}?`,
-          suggerimento: `Richiama la sequenza fisiologica normale del distretto esaminato prima di considerare l'alterazione patologica di ${ptInitials}.`
+          domanda: `Nella valutazione strumentale (${primaryExam}) di ${ptInitials}, quale reperto oggettivo documenta direttamente l'alterazione funzionale?`,
+          suggerimento: `Leggi il prospetto dei parametri di ${primaryExam} e identifica il dato patologico cardine.`
         }
       ],
+      // Q2 Base: Meccanismo o causa essenziale (guidata, breve, 1 solo obiettivo)
       2: [
         {
-          domanda: `Qual è il significato clinico dei parametri principali misurati negli esami (${examList}) eseguiti dal paziente ${ptInitials}?`,
-          suggerimento: `Esamina le grandezze fisiche o fisiologiche registrate in ${examList} e spiega cosa indicano rispetto alla funzionalità del distretto.`
+          domanda: `Partendo dall'anamnesi e dall'esame clinico di ${ptInitials} (${ptAge}), quale struttura anatomica o meccanismo essenziale causa ${rawFocus}?`,
+          suggerimento: `Individua il distretto anatomico o il nervo cranico responsabile della funzione alterata in ${ptInitials}.`
         },
         {
-          domanda: `Quali sono i valori fisiologici di riferimento e cosa misurano esattamente i tracciati di ${examList} presenti nella cartella di ${ptInitials}?`,
-          suggerimento: `Confronta le unità di misura e i range normativi riportati nella legenda dei referti di ${examList}.`
+          domanda: `Osservando i sintomi principali riferiti da ${ptInitials}, quale meccanismo fisiopatologico spiega direttamente il disturbo?`,
+          suggerimento: `Collega il sintomo principale descritto in anamnesi con la struttura anatomo-funzionale coinvolta.`
         },
         {
-          domanda: `Come si definiscono sul piano teorico-strumentale gli indicatori registrati in ${examList} per la valutazione del paziente ${ptInitials}?`,
-          suggerimento: `Concentrati sul significato semeiologico di ciascun parametro grafico o numerico fornito da ${primaryExam}.`
+          domanda: `Sulla base dei rilievi al bedside di ${ptInitials}, quale alterazione anatomo-funzionale è all'origine di ${rawFocus}?`,
+          suggerimento: `Focalizzati sull'effettore muscolare, nervoso o recettoriale coinvolto nel quadro di ${ptInitials}.`
         }
       ],
+      // Q3 Base: Primo passo operativo (formulazione neutra Anti-Spoiler Triage)
       3: [
         {
-          domanda: `Sulla base dei criteri fondamentali di competenza professionale in ${subject}, quale orientamento operativo iniziale adotti per il paziente ${ptInitials}?`,
-          suggerimento: `Verifica se i dati in cartella per ${rawFocus} consentono una presa in carico logopedica diretta o richiedono un invio medico prioritario.`
+          domanda: `Alla luce dei dati principali di ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e perché?`,
+          suggerimento: `Valuta se il quadro consente di avviare subito indicazioni riabilitative o richiede prima una valutazione medico-chirurgica.`
         },
         {
-          domanda: `Quali principi di sicurezza clinica guidano il triage iniziale e le prime indicazioni gestionali per il paziente ${ptInitials} (${ptAge})?`,
-          suggerimento: `Valuta la presenza di eventuali segni di allarme (Red Flags) nei referti di ${examList} prima di impostare la condotta.`
+          domanda: `Considerando il quadro clinico e strumentale (${primaryExam}) di ${ptInitials}, quale primo passo operativo adotti tra avvio del percorso, approfondimento o invio, e con quale indicazione iniziale?`,
+          suggerimento: `Verifica la presenza di eventuali priorità mediche prima di definire la prima misura operativa per ${ptInitials}.`
         },
         {
-          domanda: `Quale inquadramento di primo livello e quali misure precauzionali sono indicati per il paziente ${ptInitials} davanti al quadro di ${rawFocus}?`,
-          suggerimento: `Distinguere il confine tra riabilitazione funzionale e necessità di approfondimento o stabilizzazione specialistica in ${subject}.`
+          domanda: `Sulla base dei reperti di ${ptInitials}, quale orientamento operativo iniziale scegli (presa in carico, approfondimento o invio specialistico) e quale prima indicazione pratica fornisci?`,
+          suggerimento: `Motiva sinteticamente la condotta iniziale più sicura e appropriata per il paziente ${ptInitials}.`
         }
       ]
     },
     intermedio: {
+      // Q1 Intermedio: Inquadramento clinico-funzionale
       1: [
         {
-          domanda: `In che modo i sintomi di ${rawFocus} riferiti in anamnesi dal paziente ${ptInitials} (${ptAge}) si correlano con i segni osservati alla valutazione clinica?`,
-          suggerimento: `Collega direttamente il disturbo soggettivo descritto da ${ptInitials} con l'alterazione funzionale riscontrata all'esame obiettivo.`
+          domanda: `Come si correlano i sintomi riferiti da ${ptInitials} (${ptAge}) con i segni funzionali rilevati all'esame clinico al bedside?`,
+          suggerimento: `Collega la storia clinica con le evidenze semeiologiche emerse alla valutazione funzionale diretta.`
         },
         {
-          domanda: `Quale nesso clinico unisce la storia anamnestica del paziente ${ptInitials} con le evidenze funzionali rilevate durante l'osservazione diretta?`,
-          suggerimento: `Analizza come l'esordio e il decorso riferiti in anamnesi spieghino il comportamento funzionale osservato nel paziente ${ptInitials}.`
+          domanda: `Quale inquadramento clinico-funzionale emerge dall'integrazione tra il decorso anamnestico e l'osservazione al bedside di ${ptInitials}?`,
+          suggerimento: `Metti in relazione i sintomi principali di ${ptInitials} con i meccanismi fisiologici esplorati al letto del paziente.`
         },
         {
-          domanda: `Come spieghi la coerenza clinica tra il quadro soggettivo di ${rawFocus} lamentato da ${ptInitials} e i rilievi semeiologici in cartella?`,
-          suggerimento: `Metti in relazione i sintomi principali di ${ptInitials} con i segni fisici o percettivi documentati nella valutazione iniziale.`
+          domanda: `In che modo i rilievi obiettivi di ${ptInitials} spiegano sul piano fisiopatologico l'impatto funzionale di ${rawFocus}?`,
+          suggerimento: `Analizza il nesso causa-effetto tra il deficit anatomo-funzionale e la sintomatologia riportata in cartella.`
         }
       ],
+      // Q2 Intermedio: Valutazione e approfondimento
       2: [
         {
-          domanda: `Come si collegano i sintomi di ${rawFocus} del paziente ${ptInitials} con i risultati quantitativi emersi nei referti di ${examList}?`,
-          suggerimento: `Individua nei tracciati di ${examList} i valori numerici che giustificano direttamente la gravità del sintomo lamentato da ${ptInitials}.`
+          domanda: `Come integri gli esiti dei referti strumentali (${examList}) nell'inquadramento valutativo del paziente ${ptInitials}?`,
+          suggerimento: `Incrocia i valori quantitativi dei diversi esami in cartella con il quadro clinico-funzionale.`
         },
         {
-          domanda: `Quale correlazione esiste tra il dato anamnestico del paziente ${ptInitials} e le alterazioni oggettive documentate in ${examList}?`,
-          suggerimento: `Confronta lo scostamento dai valori normativi in ${primaryExam} con la limitazione funzionale riportata nella storia clinica.`
+          domanda: `Quali informazioni cliniche dirimenti forniscono i tracciati di ${examList} rispetto alla sola osservazione al bedside di ${ptInitials}?`,
+          suggerimento: `Confronta i parametri strumentali registrati con i rilievi clinici per precisare sede ed entità del disturbo.`
         },
         {
-          domanda: `In che modo i parametri fuori norma registrati in ${examList} confermano sul piano strumentale il disturbo di ${rawFocus} in ${ptInitials}?`,
-          suggerimento: `Associa ciascun indice patologico del referto (${examList}) allo specifico meccanismo alterato nel paziente ${ptInitials}.`
+          domanda: `In che modo la combinazione dei reperti di ${examList} definisce il profilo funzionale di ${ptInitials}?`,
+          suggerimento: `Valuta sia i parametri alterati sia quelli conservati nella batteria strumentale eseguita.`
         }
       ],
+      // Q3 Intermedio: Gestione e obiettivo prioritario (neutra Anti-Spoiler Triage)
       3: [
         {
-          domanda: `Alla luce della correlazione tra sintomi e referti (${examList}), quale decisione di competenza professionale e quale condotta immediata adotti per ${ptInitials}?`,
-          suggerimento: `Bilancia la gravità dei parametri di ${primaryExam} con i criteri di sicurezza per stabilire la priorità clinica o riabilitativa.`
+          domanda: `Collegando quadro clinico e reperti di ${examList} per ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e quale obiettivo prioritario definisci?`,
+          suggerimento: `Bilancia gli esiti strumentali con i criteri di sicurezza e appropriatezza clinica per motivare la scelta operativa.`
         },
         {
-          domanda: `Integrando anamnesi ed esiti di ${examList} nel paziente ${ptInitials}, come imposti il triage clinico e la prima misura di messa in sicurezza?`,
-          suggerimento: `Verifica se i valori critici in ${examList} impongono un invio specialistico o l'adozione immediata di compensi protettivi.`
+          domanda: `Sulla base della valutazione complessiva di ${ptInitials}, motiva la linea gestionale prioritaria (intervento riabilitativo, approfondimento o invio) e le prime misure operative.`,
+          suggerimento: `Giustifica l'obiettivo prioritario a partire dai meccanismi e dai valori oggettivi documentati in cartella.`
         },
         {
-          domanda: `Quali scelte operative immediate derivano dall'integrazione tra il quadro di ${rawFocus} e i risultati strumentali (${examList}) del paziente ${ptInitials}?`,
-          suggerimento: `Focalizzati sull'obiettivo prioritario di tutela funzionale del paziente ${ptInitials} in base agli esiti di ${primaryExam}.`
+          domanda: `Quale percorso operativo iniziale imposti per ${ptInitials} tra gestione diretta, approfondimento o invio specialistico, e con quale razionale funzionale?`,
+          suggerimento: `Collega la decisione operativa alle evidenze emerse in ${primaryExam} e all'esame clinico.`
         }
       ],
+      // Q4 Intermedio: Limiti e fattori di rischio
       4: [
         {
-          domanda: `Quale razionale biomeccanico o percettivo giustifica la scelta delle manovre riabilitative rispetto ai dati di ${examList} del paziente ${ptInitials}?`,
-          suggerimento: `Spiega come l'esercizio o il compenso selezionato agisca direttamente sul parametro deficitario misurato in ${primaryExam}.`
+          domanda: `Quali limiti biomeccanici, precauzioni o fattori di rischio devono essere considerati nella gestione clinica del paziente ${ptInitials}?`,
+          suggerimento: `Individua le condizioni cliniche o funzionali della cartella che impongono cautele specifiche o monitoraggio mirato.`
         },
         {
-          domanda: `Come colleghi il deficit funzionale misurato in ${examList} con lo specifico bersaglio riabilitativo o compensatorio per il paziente ${ptInitials}?`,
-          suggerimento: `Seleziona la tecnica logopedica che modifica in modo mirato il meccanismo alterato emerso nei tracciati di ${examList}.`
+          domanda: `Quali fattori di rischio clinici o errori gestionali occorre prevenire nel caso di ${ptInitials} alla luce dei reperti di ${examList}?`,
+          suggerimento: `Rifletti sui limiti fisiopatologici del distretto coinvolto e sulle possibili complicanze o compensi disfunzionali.`
         },
         {
-          domanda: `Su quali evidenze strumentali di ${examList} basi l'impostazione degli esercizi o delle posture compensatorie per il paziente ${ptInitials}?`,
-          suggerimento: `Metti in relazione l'effetto fisiologico della manovra proposta con l'anomalia quantitativa documentata nel referto.`
+          domanda: `Entro quali limiti operativi e di sicurezza va condotta la gestione di ${ptInitials} considerando il quadro di ${rawFocus}?`,
+          suggerimento: `Valuta affaticabilità, comorbilità o rischi funzionali associati al quadro documentato.`
         }
       ]
     },
     avanzato: {
+      // Q1 Avanzato: Diagnosi differenziale (nessun indizio guidato)
       1: [
         {
-          domanda: `Quale cascata fisiopatologica spiega il quadro di ${rawFocus} nel paziente ${ptInitials} (${ptAge}) e quali elementi guidano la diagnosi differenziale?`,
-          suggerimento: `Ricostruisci il meccanismo eziopatogenetico primario e individua il segno chiave che permette di escludere quadri clinici mimetici.`
+          domanda: `Discuti l'inquadramento eziopatogenetico e i criteri di diagnosi differenziale per il quadro presentato da ${ptInitials} (${ptAge}).`,
+          suggerimento: ''
         },
         {
-          domanda: `Quale meccanismo eziopatogenetico sottende i reperti del paziente ${ptInitials} e quali patologie affini devono essere escluse in diagnosi differenziale?`,
-          suggerimento: `Analizza la specificità del danno anatomo-funzionale in ${rawFocus} rispetto ad altre condizioni con sintomatologia sovrapponibile.`
+          domanda: `Quali meccanismi fisiopatologici spiegano i reperti di ${ptInitials} e quali condizioni mimetiche vanno escluse in diagnosi differenziale?`,
+          suggerimento: ''
         },
         {
-          domanda: `Come interagiscono i fattori anatomo-funzionali nella genesi di ${rawFocus} in ${ptInitials} e quale criterio dirime la diagnosi differenziale?`,
-          suggerimento: `Collega il dato anamnestico patognomonico di ${ptInitials} con la fisiopatologia del distretto per distinguere il quadro da patologie simili.`
+          domanda: `Formula la diagnosi differenziale funzionale per ${ptInitials}, giustificando gli elementi clinici che orientano verso la sede lesionale specifica.`,
+          suggerimento: ''
         }
       ],
+      // Q2 Avanzato: Red flags e indicatori critici (neutra Anti-Spoiler Triage, nessun indizio guidato)
       2: [
         {
-          domanda: `Analizzando criticamente i referti di ${examList} del paziente ${ptInitials}, quali reperti confermano l'ipotesi diagnostica ed escludono condizioni alternative?`,
-          suggerimento: `Incrocia i valori numerici dei diversi esami (${examList}) cercando le concordanze e le dissociazioni utili alla diagnosi differenziale.`
+          domanda: `Valuta l'eventuale presenza di red flags nella cartella di ${ptInitials} e motiva la condotta prioritaria più appropriata tra presa in carico, approfondimento o invio specialistico.`,
+          suggerimento: ''
         },
         {
-          domanda: `Come valuti la congruenza quantitativa tra i tracciati di ${examList} nel paziente ${ptInitials} ai fini dell'inquadramento specialistico avanzato?`,
-          suggerimento: `Spiega perché la combinazione dei parametri alterati e di quelli conservati in ${examList} punta verso una localizzazione precisa del danno.`
+          domanda: `Analizza gli indicatori critici e di sicurezza nel caso di ${ptInitials}, giustificando sul piano clinico e deontologico la condotta operativa immediata.`,
+          suggerimento: ''
         },
         {
-          domanda: `Quale interpretazione integrata dei parametri di ${examList} nel paziente ${ptInitials} permette di localizzare il deficit ed escludere altre sedi lesionali?`,
-          suggerimento: `Confronta gli indici strumentali di ${primaryExam} con gli altri test in cartella per definire con esattezza il livello anatomo-funzionale colpito.`
+          domanda: `Quali criteri di rischio clinico guidano la decisione iniziale per ${ptInitials} tra gestione riabilitativa, approfondimento diagnostico o invio specialistico?`,
+          suggerimento: ''
         }
       ],
+      // Q3 Avanzato: Interpretazione strumentale complessa (nessun indizio guidato)
       3: [
         {
-          domanda: `Quale ragionamento decisionale di triage e competenza professionale applichi al paziente ${ptInitials}, considerando rischi clinici e possibili controindicazioni?`,
-          suggerimento: `Valuta l'impatto dei parametri più critici in cartella per stabilire i limiti dell'intervento logopedico e la priorità medico-chirurgica o riabilitativa.`
+          domanda: `Fornisci un'interpretazione integrata e quantitativa della batteria strumentale (${examList}) eseguita su ${ptInitials}.`,
+          suggerimento: ''
         },
         {
-          domanda: `Come giustifichi sul piano clinico e deontologico la priorità d'intervento per il paziente ${ptInitials} e quali azioni di messa in sicurezza imposti?`,
-          suggerimento: `Chiediti quali rischi correrebbe il paziente ${ptInitials} in caso di trattamento improprio o ritardato invio specialistico.`
+          domanda: `Analizza criticamente le concordanze e le dissociazioni tra i parametri registrati in ${examList} nel paziente ${ptInitials}.`,
+          suggerimento: ''
         },
         {
-          domanda: `Quali criteri di rischio guidano la presa di decisione clinica sul paziente ${ptInitials} (${rawFocus}) e definiscono il confine delle competenze?`,
-          suggerimento: `Integra i segni di allarme anamnestici e strumentali (${examList}) per motivare la scelta tra gestione diretta, co-gestione o invio urgente.`
+          domanda: `Come spieghi sul piano anatomo-fisiologico e fisico-strumentale il profilo multiparametrico documentato in ${examList} per ${ptInitials}?`,
+          suggerimento: ''
         }
       ],
+      // Q4 Avanzato: Strategia e controindicazioni (nessun indizio guidato)
       4: [
         {
-          domanda: `Come strutturi la pianificazione terapeutica avanzata per il paziente ${ptInitials}, motivando sul piano neurofisiologico le scelte ed escludendo approcci controproducenti?`,
-          suggerimento: `Spiega non solo perché le tecniche scelte sono efficaci per ${rawFocus}, ma anche perché manovre standard non mirate risulterebbero inefficaci o dannose.`
+          domanda: `Definisci la strategia d'intervento per ${ptInitials}, motivando sul piano neurofisiologico le scelte indicate e specificando le manovre controindicate.`,
+          suggerimento: ''
         },
         {
-          domanda: `Quale protocollo riabilitativo o gestionale specifico imposti per il paziente ${ptInitials} e quali limiti biomeccanici ne condizionano l'applicazione?`,
-          suggerimento: `Calibra intensità, frequenza e tipologia di intervento sulla base della fisiopatologia specifica documentata in ${examList}.`
+          domanda: `Quale razionale guida la selezione delle tecniche o indicazioni gestionali per ${ptInitials} e quali approcci risulterebbero inefficaci o iatrogeni?`,
+          suggerimento: ''
         },
         {
-          domanda: `Su quali basi fisiopatologiche selezioni le tecniche d'intervento per il paziente ${ptInitials} ed escludi manovre potenzialmente iatrogene o inefficaci?`,
-          suggerimento: `Valuta la riserva funzionale e la natura istologica/neuromotoria del distretto colpito in ${ptInitials} per evitare sovraccarichi o compensi maladattivi.`
+          domanda: `Imposta il piano strategico per ${ptInitials}, argomentando indicazioni, limiti biomeccanici ed esplicite controindicazioni operative.`,
+          suggerimento: ''
         }
       ],
+      // Q5 Avanzato: Gestione multidisciplinare e follow-up (nessun indizio guidato)
       5: [
         {
-          domanda: `Come pianifichi il monitoraggio a lungo termine del paziente ${ptInitials} e quali indicatori oggettivi di ${examList} guideranno la prognosi e la rimodulazione del piano?`,
-          suggerimento: `Definisci le soglie quantitative nei test di controllo (${examList}) che attesteranno il raggiungimento dell'outcome o la necessità di revisione terapeutica.`
+          domanda: `Come strutturi la gestione multidisciplinare e quali indicatori quantitativi di follow-up (${examList}) adotti per monitorare l'evoluzione di ${ptInitials}?`,
+          suggerimento: ''
         },
         {
-          domanda: `Quali scenari evolutivi e quali soglie decisionali al follow-up strumentale (${examList}) stabilisci per valutare l'esito nel paziente ${ptInitials}?`,
-          suggerimento: `Individua i biomarker strumentali e gli score funzionali più sensibili al cambiamento nel tempo per il quadro di ${rawFocus}.`
+          domanda: `Definisci il coordinamento interprofessionale e le soglie oggettive di rivalutazione a distanza per verificare l'esito clinico in ${ptInitials}.`,
+          suggerimento: ''
         },
         {
-          domanda: `Quali parametri quantitativi di ${examList} utilizzerai al follow-up del paziente ${ptInitials} per verificare la stabilità del recupero e prevenire recidive o complicanze?`,
-          suggerimento: `Specifica i criteri oggettivi di successo attesi nella rivalutazione strumentale rispetto ai valori basali registrati all'ingresso.`
+          domanda: `Quale piano di sorveglianza multidisciplinare e di follow-up strumentale imposti per ${ptInitials} in funzione della prognosi e di eventuali recidive o complicanze?`,
+          suggerimento: ''
         }
       ]
     }
@@ -8851,14 +8992,16 @@ window.generateVariantQuestionsForTier = function(clinicalCase, mode) {
     const pickedVariant = templates.length > 0
       ? templates[(variantNum - 1) % templates.length]
       : {
-          domanda: String(qObj.domanda || qObj.prompt || qObj.text || '').replace(/\s*\([^)]*\?\)\s*$/g, '').trim(),
-          suggerimento: qObj.suggerimento || qObj.hint || ''
+          domanda: String(qObj.domanda || qObj.prompt || qObj.text || '').trim(),
+          suggerimento: tierKey === 'avanzato' ? '' : (qObj.suggerimento || qObj.hint || '')
         };
 
     return normalizeQuestionItemToStandardSchema(
       {
         ...qObj,
-        argomento: qObj.argomento || qObj.badge || qObj.topic,
+        argomento: typeof window.getLevelTopicForSlot === 'function'
+          ? window.getLevelTopicForSlot(tierKey, idx, count)
+          : (qObj.argomento || qObj.badge || qObj.topic),
         domanda: pickedVariant.domanda,
         prompt: pickedVariant.domanda,
         suggerimento: pickedVariant.suggerimento
@@ -8900,7 +9043,7 @@ window.getCaseTierData = function(clinicalCase, mode) {
   return initialData;
 };
 
-// Inizializza c.tiers, normalizza le iniziali puntate dei pazienti e imposta questions/rubric per ciascun caso
+// Inizializza c.tiers, normalizza le iniziali puntate dei pazienti, pulisce testi triage e imposta questions/rubric per ciascun caso
 if (window.CLINICAL_CASES_DB && Array.isArray(window.CLINICAL_CASES_DB)) {
   window.CLINICAL_CASES_DB.forEach(c => {
     if (c.patient && c.patient.name) {
@@ -8911,8 +9054,15 @@ if (window.CLINICAL_CASES_DB && Array.isArray(window.CLINICAL_CASES_DB)) {
         .map(part => (part.endsWith('.') ? part.toUpperCase() : `${part.charAt(0).toUpperCase()}.`))
         .join('');
     }
+    if (c.unlockedTherapeuticGoal && typeof window.sanitizeUiTriageText === 'function') {
+      c.unlockedTherapeuticGoal = window.sanitizeUiTriageText(c.unlockedTherapeuticGoal);
+    }
     if (window.TIERS_BY_CASE && window.TIERS_BY_CASE[c.id]) {
-      c.tiers = window.TIERS_BY_CASE[c.id];
+      c.tiers = {
+        base: window.remapTierSlotsToLevelSchema(window.TIERS_BY_CASE[c.id].base, 'base', c),
+        intermedio: window.remapTierSlotsToLevelSchema(window.TIERS_BY_CASE[c.id].intermedio, 'intermedio', c),
+        avanzato: window.remapTierSlotsToLevelSchema(window.TIERS_BY_CASE[c.id].avanzato, 'avanzato', c)
+      };
       const defTierKey = window.getCaseTierKey(c, 'auto');
       const defData = window.getCaseTierData(c, defTierKey);
       if (defData) {

@@ -772,7 +772,7 @@
           "tutorSolution": {
             "q1": "La terapia genica AAV-OTOF ha ripristinato la sintesi di **otoferlina** nelle **Cellule Ciliate Interne (CCI)** dell'orecchio sinistro: questa proteina è indispensabile per l'esocitosi calcio-dipendente delle vescicole di glutammato a livello della **sinapsi a nastro (*ribbon synapse*)** con le fibre del nervo acustico (sordità genetica **DFNB9**).",
             "q2": "La **Play Audiometry Condizionata (CPA)** dimostra nell'orecchio sinistro trattato (OS) il recupero della soglia a **15-30 dB HL** sulle frequenze fondamentali del parlato (125-2000 Hz). L'**ABR post-operatorio** conferma la ricostituzione della sincronia sinaptica con ricomparsa delle onde I, III e V (**Onda V a 5.58 ms, interpicco I-V 4.00 ms**), assenti prima del trattamento.",
-            "q3": "Il caso è di **piena pertinenza logopedica**. Poiché L.C. ha un'ottima detezione (92%) ma un riconoscimento verbale ancora al 42% per la pregressa deprivazione prelinguale, si imposta un **training percettivo-verbale secondo la gerarchia di Erber** (Detezione $\\rightarrow$ Discriminazione $\\rightarrow$ Identificazione in lista chiusa $\\rightarrow$ Riconoscimento in lista aperta), monitorato col **Test dei 6 suoni di Ling** e affiancato da counselling genitoriale."
+            "q3": "Il caso è di **piena pertinenza logopedica**. Poiché L.C. ha un'ottima detezione (92%) ma un riconoscimento verbale ancora al 42% per la pregressa deprivazione prelinguale, si imposta un **training percettivo-verbale secondo la gerarchia di Erber** (Detezione → Discriminazione → Identificazione in lista chiusa → Riconoscimento in lista aperta), monitorato col **Test dei 6 suoni di Ling** e affiancato da counselling genitoriale."
           }
         }
       },
@@ -7221,6 +7221,1557 @@
         "category": "Manovre & Posture",
         "definition": "Strategia riabilitativa per le disartrie extrapiramidali e miste: allena l'esagerazione consapevole dell'escursione mandibolare e dei contatti consonantici unita alla scansione sillabica ritmica (tramite Pacing Board o metronomo) per massimizzare l'intelligibilità verbale.",
         "kb_ref": "fis_linguaggio_scritto_prosodia_sviluppo"
+      }
+    ]
+  },
+  "ORL-004": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quale reperto della videolaringostroboscopia è il dato principale del caso (sede delle lesioni e tipo di chiusura glottica)?",
+            "suggerimento": "Concentrati sulla sede lungo la corda vocale e sulla forma della chiusura glottica descritta nel referto."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale lega l'uso vocale professionale della paziente alla formazione delle lesioni e alla fatica vocale serale?",
+            "suggerimento": "Pensa al punto di massimo contatto tra le corde vocali durante l'adduzione ripetuta ad alta intensità."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Valuta il quadro nel suo insieme: dati strumentali, durata dei sintomi, fattori di rischio e abitudini vocali."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Noduli vocali bilaterali e simmetrici al terzo medio delle corde vocali (sede di massimo contatto)",
+              "terms": [
+                "noduli",
+                "nodulari",
+                "terzo medio",
+                "bilaterali",
+                "simmetric",
+                "bordo libero",
+                "corde vocali"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "label": "Chiusura glottica incompleta a clessidra con fessura anteriore e posteriore alle lesioni",
+              "terms": [
+                "clessidra",
+                "chiusura glottica",
+                "incompleta",
+                "fessura",
+                "gap",
+                "onda mucosa"
+              ],
+              "kb_ref": "anat_resp_laringe_muscoli_corde"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Fonotrauma ripetuto da sovraccarico vocale (uso intenso ad alta intensità e malmenage) con ispessimento reattivo del bordo libero",
+              "terms": [
+                "sovraccarico",
+                "malmenage",
+                "surmenage",
+                "uso vocale",
+                "abuso",
+                "intensità",
+                "fonotrauma",
+                "ipercinesia",
+                "iperfunzione"
+              ],
+              "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+            },
+            {
+              "label": "Fattori favorenti: respirazione costo-clavicolare, tensione cervicale e scarsa igiene vocale",
+              "terms": [
+                "respirazione",
+                "clavicolare",
+                "tensione",
+                "cervicale",
+                "igiene vocale",
+                "idratazione",
+                "ambiente rumoroso"
+              ],
+              "kb_ref": "fis_respirazione_fonatoria_pressione_sottoglottica"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Quadro di pertinenza logopedica: presa in carico riabilitativa diretta con igiene vocale e gestione del carico vocale",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "riabilit",
+                "igiene vocale",
+                "carico vocale",
+                "counselling",
+                "pause vocali"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "label": "Tecniche a tratto vocale semi-occluso (SOVTE), Resonant Voice e rieducazione respiratoria costo-diaframmatica",
+              "terms": [
+                "sovte",
+                "cannuccia",
+                "resonant",
+                "tratto vocale semi",
+                "diaframm",
+                "costo-diaframmatica",
+                "respirazione"
+              ],
+              "kb_ref": "anat_loc_diaframma"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "chirurgia",
+                "microchirurgia",
+                "asportazione",
+                "intervento chirurgico"
+              ],
+              "where": "Hai proposto l'asportazione chirurgica dei noduli come primo passo.",
+              "why": "Nei noduli vocali da fonotrauma l'indicazione primaria è la rieducazione vocale: la chirurgia è riservata ai casi refrattari e senza terapia comportamentale le recidive sono frequenti.",
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "riposo assoluto",
+                "silenzio assoluto",
+                "non parlare"
+              ],
+              "where": "Hai indicato il riposo vocale assoluto come soluzione.",
+              "why": "Il silenzio prolungato non modifica le abitudini lesive e può favorire compensi scorretti: servono pause programmate e rieducazione, non il mutismo.",
+              "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+            },
+            {
+              "q": "q2",
+              "triggerTerms": [
+                "polipo",
+                "neoplasia",
+                "tumore",
+                "cancro"
+              ],
+              "where": "Hai attribuito le lesioni a una neoformazione.",
+              "why": "Lesioni bilaterali simmetriche al terzo medio in una paziente non fumatrice con uso vocale intenso sono tipiche noduli da fonotrauma, non neoplasie.",
+              "kb_ref": "anat_resp_laringe_muscoli_corde"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza riabilitativa logopedica: la rieducazione vocale (igiene vocale, SOVTE, respirazione costo-diaframmatica) è il trattamento di prima scelta per i noduli vocali da sovraccarico.",
+          "tutorSolution": {
+            "q1": "La **videolaringostroboscopia** mostra **noduli bilaterali e simmetrici al terzo medio** del bordo libero delle corde vocali (punto di massimo contatto), con **chiusura glottica incompleta a clessidra** (fessura anteriore e posteriore alle lesioni) e onda mucosa ridotta ma presente.",
+            "q2": "I noduli nascono da un **fonotrauma ripetuto da sovraccarico vocale**: l'uso intenso ad alta intensità, in ambienti rumorosi e con **respirazione costo-clavicolare** e tensione cervicale, aumenta la collisione tra le corde al terzo medio e induce un ispessimento reattivo del bordo libero; la fessura a clessidra spiega la voce soffiata e la fatica serale.",
+            "q3": "Il caso è di **piena pertinenza logopedica**: si imposta la **presa in carico riabilitativa** con **igiene vocale** e gestione del carico (pause, idratazione, amplificazione), **SOVTE/Resonant Voice** e **rieducazione respiratoria costo-diaframmatica**, con rivalutazione stroboscopica a fine ciclo."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-orl-004-1",
+        "term": "Noduli Vocali",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Lesioni benigne bilaterali e simmetriche del bordo libero delle corde vocali, al passaggio tra terzo anteriore e medio, indotte da fonotrauma ripetuto e causa di chiusura glottica a clessidra.",
+        "kb_ref": "fis_laringe_muscoli_corde_vocali"
+      },
+      {
+        "id": "def-orl-004-2",
+        "term": "Chiusura Glottica a Clessidra",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Pattern di chiusura incompleta in cui rimangono due fessure, anteriore e posteriore alle lesioni nodulari: determina voce soffiata, spreco aereo e fatica vocale.",
+        "kb_ref": "anat_resp_laringe_muscoli_corde"
+      },
+      {
+        "id": "def-orl-004-3",
+        "term": "Tecniche SOVTE (Semi-Occluded Vocal Tract)",
+        "category": "Manovre & Posture",
+        "definition": "Esercizi fonatori con tratto vocale parzialmente occluso (cannuccia, labbra vibranti) che aumentano l'impedenza e riducono l'impatto tra le corde vocali.",
+        "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+      }
+    ]
+  },
+  "ORL-005": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quale dato principale emerge dall'analisi acustica (Jitter, Shimmer, HNR) e dalle scale vocali (VHI-10, TMF) rispetto ai valori normativi?",
+            "suggerimento": "Confronta ciascun parametro con il proprio valore normale indicato nel referto e osserva anche la durata dei sintomi."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quali caratteristiche anamnestiche (età, abitudini, durata e risposta alle cure) rendono questa disfonia diversa da un semplice disturbo funzionale?",
+            "suggerimento": "Metti in relazione durata del sintomo, fattori di rischio del paziente e mancata risposta alla terapia già eseguita."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Valuta il quadro nel suo insieme: dati strumentali, durata dei sintomi, fattori di rischio e abitudini vocali."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Parametri acustici francamente patologici: Jitter 2.10% (> 1.04%), Shimmer 6.80% (> 3.81%) e HNR 11.2 dB (< 20 dB), con F0 abbassata",
+              "terms": [
+                "jitter",
+                "2.1",
+                "shimmer",
+                "6.8",
+                "hnr",
+                "11.2",
+                "instabil",
+                "irregolar",
+                "patologic"
+              ],
+              "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+            },
+            {
+              "label": "Compromissione funzionale: VHI-10 = 27/40, TMF 7 secondi (v.n. > 15 s) e disfonia di grado moderato persistente da 5 settimane",
+              "terms": [
+                "vhi",
+                "27",
+                "tmf",
+                "7 secondi",
+                "tempo massimo",
+                "girbas",
+                "grado",
+                "5 settimane",
+                "persistent"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Red flag anamnestiche: età > 60 anni, tabagismo pesante (circa 40 pack-years) e disfonia di lunga durata",
+              "terms": [
+                "fumo",
+                "fumatore",
+                "tabagismo",
+                "62 anni",
+                "età",
+                "pack",
+                "red flag",
+                "fattori di rischio"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "label": "Disfonia persistente oltre 4 settimane non responsiva a terapia sintomatica: sospetto di lesione organica da escludere (neoformazione laringea)",
+              "terms": [
+                "4 settimane",
+                "persistent",
+                "non migliora",
+                "terapia sintomatica",
+                "neoformazion",
+                "lesione organica",
+                "neoplasi",
+                "tumore",
+                "laringe"
+              ],
+              "kb_ref": "anat_resp_laringe_muscoli_corde"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Esclusiva pertinenza medica: invio prioritario a visita otorinolaringoiatrica con fibrolaringoscopia per escludere neoformazione laringea",
+              "terms": [
+                "invio",
+                "orl",
+                "otorinolaring",
+                "fibrolaringoscop",
+                "laringoscop",
+                "specialist",
+                "visita",
+                "priorit",
+                "neoformazion",
+                "approfondiment"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "label": "Nessun trattamento logopedico diretto prima della diagnosi medica; counselling su urgenza dell'accertamento e cessazione del fumo",
+              "terms": [
+                "nessun trattamento",
+                "non iniziare",
+                "prima della diagnosi",
+                "sospend",
+                "non indicat",
+                "counselling",
+                "smettere di fumare",
+                "fumo",
+                "attendere la diagnosi"
+              ],
+              "kb_ref": "anat_resp_laringe_cartilagini"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "sovte",
+                "cannuccia",
+                "esercizi vocali",
+                "igiene vocale",
+                "rieducazione",
+                "terapia vocale",
+                "presa in carico logopedica"
+              ],
+              "where": "Hai proposto esercizi o rieducazione vocale come primo passo.",
+              "why": "In una disfonia persistente > 4 settimane in un forte fumatore ultrasessantenne non si inizia alcun trattamento vocale prima di aver visualizzato la laringe: si rischia di ritardare la diagnosi di una possibile neoplasia.",
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "q": "q2",
+              "triggerTerms": [
+                "laringite",
+                "surmenage",
+                "abuso vocale",
+                "funzionale",
+                "stress"
+              ],
+              "where": "Hai attribuito la disfonia a una semplice laringite o a un disturbo funzionale.",
+              "why": "Durata > 4 settimane, età, tabagismo e mancata risposta alla terapia escludono di poter considerare il quadro banale: la causa organica va esclusa per prima.",
+              "kb_ref": "anat_resp_laringe_muscoli_corde"
+            },
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "attendere",
+                "aspettare",
+                "ricontrollare tra",
+                "rivalutare tra",
+                "altre settimane"
+              ],
+              "where": "Hai proposto di attendere ulteriormente o di ricontrollare più avanti.",
+              "why": "Rimandare l'accertamento in presenza di red flag ritarda la diagnosi: l'invio ORL con fibrolaringoscopia deve essere prioritario.",
+              "kb_ref": "anat_resp_laringe_cartilagini"
+            }
+          ],
+          "trapExplanation": "Caso di esclusiva pertinenza medica/chirurgica: la disfonia persistente > 4 settimane in un fumatore di 62 anni non responsiva a terapia è una red flag che impone invio prioritario ORL con fibrolaringoscopia; nessun trattamento logopedico prima della diagnosi.",
+          "tutorSolution": {
+            "q1": "L'**analisi acustica** mostra parametri patologici (**Jitter 2.10%** vs v.n. < 1.04%, **Shimmer 6.80%** vs v.n. < 3.81%, **HNR 11.2 dB** vs v.n. > 20 dB) con F0 abbassata. Le scale confermano un impatto funzionale importante: **VHI-10 = 27/40** e **TMF = 7 s** (v.n. > 15 s), in una disfonia di grado moderato presente da **5 settimane**.",
+            "q2": "Non è una disfonia funzionale 'banale': l'**età (62 anni)**, il **tabagismo pesante (~40 pack-years)**, la **durata > 4 settimane** e la **mancata risposta alla terapia sintomatica** costituiscono **red flag** che fanno sospettare una **lesione organica** (in particolare una **neoformazione laringea**) da escludere con la visualizzazione diretta della laringe.",
+            "q3": "Il caso è di **esclusiva pertinenza medica/chirurgica**: la condotta corretta è l'**invio prioritario a visita ORL con fibrolaringoscopia** per escludere una neoformazione laringea. **Nessun trattamento logopedico diretto prima della diagnosi medica**; si fa counselling sull'urgenza dell'accertamento e sulla cessazione del fumo e si valuta l'eventuale presa in carico solo dopo le decisioni dello specialista."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-orl-005-1",
+        "term": "Red Flag nella Disfonia Persistente",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Disfonia che dura oltre 4 settimane, soprattutto dopo i 60 anni e nel fumatore, o che non risponde a terapia sintomatica: impone la visualizzazione endoscopica della laringe per escludere una neoformazione prima di qualsiasi trattamento vocale.",
+        "kb_ref": "fis_laringe_muscoli_corde_vocali"
+      },
+      {
+        "id": "def-orl-005-2",
+        "term": "Parametri di Perturbazione Vocale (Jitter, Shimmer, HNR)",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Misure acustiche dell'instabilità di frequenza (Jitter), di ampiezza (Shimmer) e del rapporto armonici/rumore (HNR): valori alterati indicano irregolarità vibratoria ma non identificano la causa, che richiede la laringoscopia.",
+        "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+      },
+      {
+        "id": "def-orl-005-3",
+        "term": "Fibrolaringoscopia",
+        "category": "Manovre & Posture",
+        "definition": "Esame endoscopico con fibra flessibile transnasale che permette di visualizzare direttamente laringe e corde vocali: è l'accertamento di primo livello in ogni disfonia persistente con fattori di rischio.",
+        "kb_ref": "anat_resp_laringe_cartilagini"
+      }
+    ]
+  },
+  "ORL-006": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quale dato principale emerge dalla fibrolaringoscopia e dal profilo vocale-respiratorio della paziente (attacco vocale, tipo respiratorio, rapporto s/z)?",
+            "suggerimento": "Concentrati sull'assenza o presenza di lesioni nel referto e sul modo in cui la paziente inizia a produrre la voce e respira."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale spiega la disfonia nonostante una laringe indenne?",
+            "suggerimento": "Pensa a come l'uso vocale prolungato, l'attacco vocale e il tipo di respirazione influenzano il lavoro delle corde vocali."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Valuta il quadro nel suo insieme: dati strumentali, durata dei sintomi, fattori di rischio e abitudini vocali."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Laringe indenne alla fibrolaringoscopia: nessuna lesione organica, mobilità cordale simmetrica e onda mucosa conservata, con lieve costrizione sovraglottica in fonazione",
+              "terms": [
+                "indenne",
+                "nessuna lesione",
+                "assenza di lesioni",
+                "onda mucosa",
+                "simmetric",
+                "costrizione",
+                "sovraglottic",
+                "iperfunzione"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "label": "Segni funzionali: attacco vocale duro, respirazione clavicolare/superiore, rapporto s/z 1.4 e TMF 13 secondi",
+              "terms": [
+                "attacco duro",
+                "attacco vocale",
+                "clavicolare",
+                "respirazione superiore",
+                "s/z",
+                "1.4",
+                "tmf",
+                "13"
+              ],
+              "kb_ref": "fis_respirazione_fonatoria_pressione_sottoglottica"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Surmenage e malmenage vocale (uso intenso e prolungato, attacco duro e schiarimento di gola) con iperfunzione muscolare laringea e cervicale",
+              "terms": [
+                "surmenage",
+                "malmenage",
+                "sovraccarico",
+                "uso vocale",
+                "iperfunzione",
+                "ipercinesia",
+                "tensione",
+                "schiarimento",
+                "disfonia funzionale"
+              ],
+              "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+            },
+            {
+              "label": "Respirazione clavicolare inefficiente: scarso supporto pneumo-fonatorio che costringe la laringe a compensare con la tensione",
+              "terms": [
+                "respirazione",
+                "clavicolare",
+                "supporto",
+                "appoggio",
+                "pressione sottoglottica",
+                "diaframm",
+                "pneumofonic",
+                "compenso"
+              ],
+              "kb_ref": "fis_respirazione_fonatoria_pressione_sottoglottica"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Quadro di pertinenza logopedica: presa in carico con igiene vocale e gestione del carico vocale professionale",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "riabilit",
+                "igiene vocale",
+                "carico vocale",
+                "pause",
+                "idratazione",
+                "counselling"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "label": "Impostazione costo-diaframmatica della respirazione e attacco vocale morbido con rilassamento cervico-laringeo",
+              "terms": [
+                "costo-diaframmatica",
+                "diaframm",
+                "respirazione",
+                "attacco morbido",
+                "attacco vocale morbido",
+                "rilassamento",
+                "coordinazione pneumo",
+                "sovte"
+              ],
+              "kb_ref": "anat_loc_diaframma"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "chirurgia",
+                "intervento",
+                "laser",
+                "microchirurgia"
+              ],
+              "where": "Hai proposto un trattamento chirurgico.",
+              "why": "La laringe è indenne: non esiste alcuna lesione da trattare chirurgicamente e il disturbo è funzionale, quindi riabilitativo.",
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            },
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "riposo assoluto",
+                "silenzio assoluto",
+                "non parlare"
+              ],
+              "where": "Hai indicato il riposo vocale assoluto come soluzione.",
+              "why": "Il riposo assoluto non corregge attacco duro e respirazione scorretta e non è compatibile con l'attività lavorativa: servono pause programmate e rieducazione.",
+              "kb_ref": "fis_meccanica_fonazione_teorie_parametri_vocali"
+            },
+            {
+              "q": "q2",
+              "triggerTerms": [
+                "tumore",
+                "neoplasia",
+                "nodulo",
+                "polipo",
+                "lesione organica"
+              ],
+              "where": "Hai ipotizzato una causa organica della disfonia.",
+              "why": "La fibrolaringoscopia documenta laringe indenne: la disfonia è funzionale da malmenage e iperfunzione, non da lesione organica.",
+              "kb_ref": "anat_resp_laringe_muscoli_corde"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza riabilitativa logopedica: disfonia funzionale con laringe indenne, trattata con igiene vocale e rieducazione costo-diaframmatica.",
+          "tutorSolution": {
+            "q1": "La **fibrolaringoscopia** mostra una **laringe indenne** (nessuna lesione organica, mobilità e onda mucosa conservate) con **lieve costrizione sovraglottica** in fonazione. Il profilo funzionale evidenzia **attacco vocale duro**, **respirazione clavicolare**, **rapporto s/z = 1.4** e **TMF 13 s**.",
+            "q2": "La disfonia è **funzionale ipercinetica**: il **surmenage/malmenage vocale** (otto ore di parlato, attacco duro, schiarimento di gola) con **respirazione clavicolare** e scarso supporto pneumo-fonatorio induce **iperfunzione muscolare laringea e cervicale** che affatica la voce anche senza lesioni.",
+            "q3": "Il caso è di **piena pertinenza logopedica**: si imposta la **presa in carico** con **igiene vocale** e gestione del carico professionale (pause, idratazione, stop schiarimento), **attacco vocale morbido** e **rieducazione respiratoria costo-diaframmatica**, consolidando nel parlato professionale."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-orl-006-1",
+        "term": "Disfonia Funzionale Ipercinetica",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Disturbo della voce senza lesione organica causato da iperfunzione muscolare laringea e cervicale per surmenage o malmenage vocale; risponde alla rieducazione vocale.",
+        "kb_ref": "fis_laringe_muscoli_corde_vocali"
+      },
+      {
+        "id": "def-orl-006-2",
+        "term": "Rapporto s/z e Tempo Massimo di Fonazione",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Misure aerodinamiche cliniche: il TMF su /a/ valuta la durata della fonazione e il rapporto s/z (v.n. circa 1) è aumentato in presenza di inefficienza glottica o scarso controllo respiratorio.",
+        "kb_ref": "fis_respirazione_fonatoria_pressione_sottoglottica"
+      },
+      {
+        "id": "def-orl-006-3",
+        "term": "Respirazione Costo-Diaframmatica",
+        "category": "Manovre & Posture",
+        "definition": "Modalità respiratoria che utilizza il diaframma e l'espansione costale inferiore per fornire un supporto pressorio stabile alla fonazione, riducendo la tensione cervicale.",
+        "kb_ref": "anat_loc_diaframma"
+      }
+    ]
+  },
+  "AUD-004": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quale tipo di ipoacusia emerge dall’audiometria tonale liminare (frequenze colpite e rapporto tra via aerea e via ossea)?",
+            "suggerimento": "Osserva l’andamento della soglia sulle alte frequenze (2000–8000 Hz) e verifica se esiste un gap aero-osseo."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale spiega perché il paziente sente le voci ma fatica a comprendere le parole nel rumore?",
+            "suggerimento": "Collega la perdita sulle alte frequenze alla percezione delle consonanti acute e alla discriminazione nel rumore di fondo."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Considera che il paziente è appena stato protesizzato e presenta difficoltà di adattamento e comprensione nel rumore."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Ipoacusia neurosensoriale bilaterale simmetrica di grado moderato con caduta sulle alte frequenze (2000–8000 Hz)",
+              "terms": [
+                "neurosensoriale",
+                "bilaterale",
+                "simmetric",
+                "alte frequenze",
+                "presbiacusia",
+                "moderato"
+              ],
+              "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+            },
+            {
+              "label": "Assenza di gap aero-osseo (via aerea e via ossea sovrapposte)",
+              "terms": [
+                "assenza di gap",
+                "senza gap",
+                "via ossea",
+                "via aerea",
+                "sovrappost"
+              ],
+              "kb_ref": "aud_pat_ipoacusie_classificazione_sede"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Degenerazione cocleare legata all’età (presbiacusia) con perdita delle consonanti acute ad alta frequenza",
+              "terms": [
+                "cocle",
+                "cellule ciliate",
+                "età",
+                "presbiacusia",
+                "consonanti",
+                "alte frequenze"
+              ],
+              "kb_ref": "aud_fis_orecchio_interno_coclea"
+            },
+            {
+              "label": "Ridotta discriminazione verbale in ambiente rumoroso per deficit di risoluzione frequenziale",
+              "terms": [
+                "discriminazione",
+                "rumore",
+                "intelligibilità",
+                "parole",
+                "comprensione"
+              ],
+              "kb_ref": "aud_diag_audiometria_vocale"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Presa in carico logopedica con training percettivo-uditivo per l’adattamento protesico e ascolto nel rumore",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "training",
+                "percettivo",
+                "uditivo",
+                "protesi",
+                "adattamento"
+              ],
+              "kb_ref": "aud_diag_audiometria_vocale"
+            },
+            {
+              "label": "Strategie comunicative e counselling familiare (parlare frontalmente, ridurre il rumore di fondo)",
+              "terms": [
+                "counselling",
+                "counseling",
+                "familiari",
+                "strategie",
+                "lettura labiale",
+                "rumore"
+              ],
+              "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q1",
+              "triggerTerms": [
+                "trasmissiva",
+                "gap aero-osseo presente"
+              ],
+              "where": "Hai classificato l’ipoacusia come trasmissiva.",
+              "why": "Via aerea e via ossea sono sovrapposte senza gap aero-osseo, quindi la sede è neurosensoriale (cocleare), non trasmissiva.",
+              "kb_ref": "aud_pat_ipoacusie_classificazione_sede"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza logopedica: il paziente protesizzato con presbiacusia beneficia di training percettivo-uditivo, strategie comunicative e counselling familiare.",
+          "tutorSolution": {
+            "q1": "L’audiometria tonale liminare mostra un’**ipoacusia neurosensoriale bilaterale simmetrica di grado moderato**, con caduta selettiva sulle **alte frequenze (2000–8000 Hz)** e **assenza di gap aero-osseo**.",
+            "q2": "La **presbiacusia** (degenerazione cocleare legata all’età) riduce la percezione delle frequenze acute portanti le **consonanti**: il paziente percepisce la voce (vocali più gravi) ma fatica a **discriminare le parole nel rumore**.",
+            "q3": "È indicata la **presa in carico logopedica** con **training percettivo-uditivo** per favorire l’adattamento alle protesi acustiche, **strategie comunicative** (inclusa lettura labiale) e **counselling ai familiari**."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-aud-004-1",
+        "term": "Presbiacusia",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Ipoacusia neurosensoriale bilaterale simmetrica legata all’invecchiamento cocleare, caratterizzata da caduta sulle alte frequenze e difficoltà di discriminazione nel rumore.",
+        "kb_ref": "aud_pat_eziopatogenesi_presbiacusia"
+      }
+    ]
+  },
+  "AUD-005": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Qual è il dato audiometrico e temporale principale che caratterizza il quadro dell’orecchio sinistro?",
+            "suggerimento": "Osserva entità del calo uditivo, numero di frequenze contigue coinvolte e tempo di insorgenza."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale condizione clinica acuta corrisponde a questo quadro e perché rappresenta un’emergenza audiologica?",
+            "suggerimento": "Pensa alla finestra temporale utile per intervenire farmacologicamente sul danno cocleare acuto."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Valuta insieme i tempi di esordio, i reperti audiometrici e la priorità clinica."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Ipoacusia neurosensoriale unilaterale sinistra improvvisa (> 30 dB HL su 3 frequenze contigue) insorta da 24 ore",
+              "terms": [
+                "neurosensoriale",
+                "improvvisa",
+                "unilaterale",
+                "sinistr",
+                "30 db",
+                "24 ore",
+                "acufene"
+              ],
+              "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Ipoacusia neurosensoriale improvvisa (emergenza audiologica) con necessità di terapia medica tempestiva",
+              "terms": [
+                "emergenza",
+                "improvvisa",
+                "cocle",
+                "corticosteroid",
+                "cortison",
+                "finestra",
+                "tempestiv"
+              ],
+              "kb_ref": "aud_diag_ipoacusia_asimmetrica_pantonale_ssd"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Invio urgente al medico specialista ORL / Audiologo (entro 24–48 ore); nessun trattamento logopedico in fase acuta",
+              "terms": [
+                "invio",
+                "urgent",
+                "orl",
+                "audiolog",
+                "medico",
+                "nessun trattamento logopedico",
+                "controindicat",
+                "non indicat"
+              ],
+              "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "presa in carico logopedica",
+                "training uditivo",
+                "esercizi uditivi"
+              ],
+              "where": "Hai proposto un training logopedico in fase acuta.",
+              "why": "L’ipoacusia neurosensoriale improvvisa è un’emergenza medica: ritardare l’invio ORL/audiologico compromette il recupero uditivo.",
+              "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+            }
+          ],
+          "trapExplanation": "Quadro di esclusiva pertinenza medica urgente: l’ipoacusia neurosensoriale improvvisa richiede invio immediato a ORL/Audiologo per terapia corticosteroidea tempestiva.",
+          "tutorSolution": {
+            "q1": "L’audiometria evidenzia un’**ipoacusia neurosensoriale unilaterale sinistra** con calo **> 30 dB HL su 3 frequenze contigue**, insorta **improvvisamente da 24 ore** con acufene acuto.",
+            "q2": "Si tratta di un’**ipoacusia neurosensoriale improvvisa**, una **emergenza audiologica** in cui il recupero dipende dalla rapidità con cui viene avviata la terapia medica (corticosteroidea) entro le prime 24–72 ore.",
+            "q3": "La condotta corretta è l’**invio urgente al medico specialista ORL / Audiologo** per la terapia medica tempestiva e gli accertamenti diagnostici; **non è indicato alcun trattamento logopedico** in fase acuta."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-aud-005-1",
+        "term": "Ipoacusia Neurosensoriale Improvvisa",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Calo uditivo neurosensoriale ≥ 30 dB su almeno 3 frequenze contigue insorto entro 72 ore: è un’emergenza medica che richiede invio ORL/audiologico urgente.",
+        "kb_ref": "aud_pat_ipoacusie_vascolari_meniere_traumatiche"
+      }
+    ]
+  },
+  "AUD-006": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quali reperti principali emergono dall’audiometria (gap aero-osseo) e dall’impedenzometria (tipo di timpanogramma)?",
+            "suggerimento": "Confronta via aerea e via ossea e identifica il tipo di curva timpanometrica."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo lega l’otite media effusiva ricorrente al lieve ritardo fonetico-fonologico del bambino?",
+            "suggerimento": "Pensa all’effetto del versamento endotimpanico sulla trasmissione del suono e sull’input linguistico in età prescolare."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Considera l’impatto sul linguaggio del bambino e l’integrazione con il monitoraggio medico ORL."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Ipoacusia trasmissiva bilaterale lieve-moderata con gap aero-osseo di 25 dB",
+              "terms": [
+                "trasmissiva",
+                "bilaterale",
+                "gap",
+                "aero-osseo",
+                "lieve",
+                "moderata"
+              ],
+              "kb_ref": "aud_pat_ipoacusie_orecchio_esterno_medio"
+            },
+            {
+              "label": "Timpanogramma piatto di tipo B bilateralmente",
+              "terms": [
+                "tipo b",
+                "piatto",
+                "timpanogramma",
+                "impedenzometria",
+                "versamento"
+              ],
+              "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Versamento endotimpanico (OME) che riduce la trasmissione sonora e altera l’input uditivo in fase di sviluppo fonologico",
+              "terms": [
+                "otite",
+                "effusiva",
+                "versamento",
+                "liquido",
+                "fonologic",
+                "input",
+                "linguaggio",
+                "articolat"
+              ],
+              "kb_ref": "aud_pat_otite_media_effusiva_tuba"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Presa in carico / valutazione logopedica del profilo comunicativo-linguistico e intervento fonologico integrato al follow-up ORL",
+              "terms": [
+                "valutazione",
+                "presa in carico",
+                "logoped",
+                "fonologic",
+                "monitoraggio",
+                "orl",
+                "counselling"
+              ],
+              "kb_ref": "aud_diag_audiometria_comportamentale_infantile"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q1",
+              "triggerTerms": [
+                "neurosensoriale",
+                "tipo a"
+              ],
+              "where": "Hai interpretato il quadro come neurosensoriale o con timpanogramma normale.",
+              "why": "Il gap aero-osseo di 25 dB e il timpanogramma piatto di tipo B indicano chiaramente un’ipoacusia trasmissiva da versamento endotimpanico.",
+              "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+            }
+          ],
+          "trapExplanation": "Caso di pertinenza logopedica integrata al follow-up ORL: il bambino con OME ricorrente e ritardo fonetico-fonologico richiede valutazione e supporto logopedico.",
+          "tutorSolution": {
+            "q1": "L’audiometria mostra un’**ipoacusia trasmissiva bilaterale lieve-moderata** (via ossea normale, via aerea a 30–35 dB HL con **gap aero-osseo di 25 dB**); l’impedenzometria mostra un **timpanogramma piatto di tipo B bilateralmente**.",
+            "q2": "Il **versamento endotimpanico** dell’otite media effusiva (OME) ostacola la trasmissione del suono nell’orecchio medio, rendendo l’input uditivo fluttuante e attenuato durante una fase critica per l’acquisizione **fonetico-fonologica**.",
+            "q3": "È indicata la **valutazione e presa in carico/monitoraggio logopedico** del profilo comunicativo-linguistico e fonologico, **integrata al follow-up ORL** per la gestione dell’OME, con counselling a genitori e insegnanti."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-aud-006-1",
+        "term": "Timpanogramma di Tipo B",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Curva timpanometrica piatta priva di picco di compliance, tipica della presenza di liquido nell’orecchio medio (otite media effusiva).",
+        "kb_ref": "aud_diag_impedenzometria_timpanometria_jerger"
+      }
+    ]
+  },
+  "DEG-004": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quali segni clinici principali emergono dalla valutazione bedside (GUSS, EAT-10, fase orale e test dell’acqua sui liquidi sottili)?",
+            "suggerimento": "Osserva la velocità della preparazione/propulsione orale, la fatica masticatoria e la risposta ai liquidi sottili."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale spiega il rallentamento del pasto e la tosse occasionale sui liquidi in questo paziente anziano?",
+            "suggerimento": "Collega l’invecchiamento muscolare/sensoriale (presbifagia) alla ridotta efficienza orale e al controllo dei liquidi veloci."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Considera la stabilità clinica del paziente e la presenza di segni lievi gestibili con adattamenti e rieducazione."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Rallentamento della preparazione e propulsione orale con lieve fatica masticatoria",
+              "terms": [
+                "rallentamento",
+                "fase orale",
+                "preparazione",
+                "propulsione",
+                "masticatoria",
+                "fatica"
+              ],
+              "kb_ref": "deg_anat_intestino_cefalico_cavita_orale"
+            },
+            {
+              "label": "Tosse occasionale sui liquidi sottili con voce pulita (assenza di aspirazione silente)",
+              "terms": [
+                "tosse",
+                "liquidi sottili",
+                "acqua",
+                "voce pulita"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Presbifagia / disfagia orofaringea lieve da invecchiamento neuromuscolare e ridotta forza/coordinazione orale",
+              "terms": [
+                "presbifagia",
+                "anziano",
+                "età",
+                "sarcopenia",
+                "forza",
+                "coordinazione",
+                "orofaringea"
+              ],
+              "kb_ref": "deg_anat_intestino_cefalico_cavita_orale"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Presa in carico logopedica con adattamento delle consistenze, strategie di controllo del bolo e rieducazione deglutitoria",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "consistenze",
+                "controllo del bolo",
+                "piccoli sorsi",
+                "rieducazione",
+                "riabilit"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "sng",
+                "peg",
+                "sospensione totale"
+              ],
+              "where": "Hai proposto nutrizione enterale o sospensione totale per os.",
+              "why": "In una presbifagia lieve con quadro stabile e buona gestione dei semisolidi non è indicata la nutrizione enterale, ma l’adattamento delle consistenze e la rieducazione.",
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza logopedica: la presbifagia lieve stabile si gestisce con presa in carico logopedica, adattamento delle consistenze e strategie di controllo del bolo.",
+          "tutorSolution": {
+            "q1": "La valutazione evidenzia **rallentamento della preparazione e propulsione orale**, lieve **fatica masticatoria** e **tosse occasionale sui liquidi sottili** (con voce post-deglutitoria pulita).",
+            "q2": "Il quadro è legato alla **presbifagia** (invecchiamento neuromuscolare e lieve riduzione della forza/coordinazione orale), che rallenta la gestione del bolo e rende più difficile il controllo dei liquidi veloci.",
+            "q3": "È indicata la **presa in carico logopedica** con **adattamento delle consistenze**, **strategie di controllo del bolo** (piccoli sorsi, postura corretta, ritmo lento) e **rieducazione deglutitoria**."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-deg-004-1",
+        "term": "Presbifagia",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Modificazioni fisiologiche della deglutizione legate all’invecchiamento (rallentamento orale, ridotta riserva funzionale), che possono evolvere in disfagia lieve.",
+        "kb_ref": "deg_anat_intestino_cefalico_cavita_orale"
+      }
+    ]
+  },
+  "DEG-005": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quali segnali clinici d’allarme emergono dalla valutazione bedside/nutrizionale (EAT-10, andamento della disfagia, calo ponderale e sintomi associati)?",
+            "suggerimento": "Osserva la progressione da solidi a liquidi, la variazione di peso e la presenza di dolore."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale sospetto clinico prioritario spiegano questi segnali insieme ai fattori di rischio del paziente?",
+            "suggerimento": "Collega la progressione rapida, il calo ponderale e tabagismo/etilismo a una possibile ostruzione organica."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Valuta il quadro nel suo insieme: progressione dei sintomi, stato nutrizionale e fattori di rischio."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Disfagia ingravescente (solidi → liquidi), calo ponderale involontario e odinofagia",
+              "terms": [
+                "ingravescente",
+                "solidi",
+                "liquidi",
+                "calo ponderale",
+                "dimagrimento",
+                "odinofagia",
+                "dolore"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Sospetta patologia organica / neoformazione faringo-esofagea favorita da tabagismo ed etilismo (red flags)",
+              "terms": [
+                "organica",
+                "neoplas",
+                "tumore",
+                "ostruzione",
+                "tabagismo",
+                "fumo",
+                "alcol",
+                "etilismo",
+                "red flag"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Invio urgente/prioritario a inquadramento medico specialistico (ORL/gastroenterologico); nessun trattamento logopedico prima della diagnosi",
+              "terms": [
+                "invio",
+                "urgent",
+                "orl",
+                "gastroenterolog",
+                "medico",
+                "nessun trattamento logopedico",
+                "controindicat",
+                "non indicat"
+              ],
+              "kb_ref": "deg_fis_motilita_sensibilita_esofagea"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "esercizi deglutitori",
+                "presa in carico logopedica",
+                "shaker",
+                "mendelsohn"
+              ],
+              "where": "Hai proposto esercizi logopedici prima della diagnosi medica.",
+              "why": "In presenza di red flags oncologiche/organiche (disfagia progressiva, calo ponderale, odinofagia) la riabilitazione logopedica è controindicata prima dell’inquadramento medico.",
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "trapExplanation": "Quadro di esclusiva pertinenza medica urgente: le red flags (disfagia solidi → liquidi, calo ponderale, odinofagia, tabagismo/etilismo) impongono invio specialistico prioritario senza trattamento logopedico preliminare.",
+          "tutorSolution": {
+            "q1": "I segnali principali sono la **disfagia ingravescente** (prima per i solidi, poi per i liquidi), il **calo ponderale involontario** (7 kg in 3 mesi) e l’**odinofagia**.",
+            "q2": "In associazione a **tabagismo ed etilismo**, questi elementi rappresentano **red flags** per una possibile **patologia organica / neoformazione** faringo-esofagea.",
+            "q3": "La condotta corretta è l’**invio urgente/prioritario a valutazione medica specialistica** (ORL/gastroenterologica e diagnostica strumentale); **nessun trattamento logopedico** va avviato prima della diagnosi medica."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-deg-005-1",
+        "term": "Disfagia Ingravescente Solidi → Liquidi",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Pattern tipico della disfagia meccanica/organica da progressivo restringimento del lume, che insieme a calo ponderale e odinofagia costituisce una red flag maggiore.",
+        "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+      }
+    ]
+  },
+  "DEG-006": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quale reperto principale emerge dalla FEES sui liquidi sottili (innesco faringeo e punteggio PAS)?",
+            "suggerimento": "Osserva il timing dell’innesco faringeo e distingui tra penetrazione (PAS 3) e aspirazione."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale spiega la penetrazione laringea sui liquidi in questa paziente post-ictus?",
+            "suggerimento": "Collega il ritardo dell’innesco del riflesso faringeo alla velocità di transito dei liquidi sottili."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Considera che il quadro neurologico è subacuto stabile e non vi è aspirazione franca."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Lieve ritardo dell’innesco faringeo con penetrazione laringea sui liquidi (PAS 3) senza aspirazione franca",
+              "terms": [
+                "ritardo",
+                "innesco",
+                "faringeo",
+                "penetrazione",
+                "pas 3",
+                "senza aspirazione"
+              ],
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Danno neurologico post-ictus che ritarda l’innesco del riflesso mentre i liquidi sottili raggiungono prematuramente il vestibolo laringeo",
+              "terms": [
+                "ictus",
+                "neurogena",
+                "riflesso",
+                "liquidi",
+                "transito",
+                "veloce"
+              ],
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Presa in carico logopedica con compensi posturali (chin-tuck), modifica della consistenza dei liquidi e monitoraggio evolutivo",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "postural",
+                "chin-tuck",
+                "flessione",
+                "addens",
+                "consistenza",
+                "monitoraggio"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q1",
+              "triggerTerms": [
+                "aspirazione silente",
+                "pas 7",
+                "pas 8"
+              ],
+              "where": "Hai indicato un’aspirazione silente o severa.",
+              "why": "Il referto FEES documenta una penetrazione laringea transitoria (PAS 3) senza aspirazione tracheale franca.",
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza logopedica: la disfagia neurogena post-ictus in fase subacuta stabile con PAS 3 sui liquidi si gestisce con presa in carico logopedica, compensi posturali e modifica dei liquidi.",
+          "tutorSolution": {
+            "q1": "La FEES mostra **lieve ritardo dell’innesco faringeo** sui liquidi sottili con **penetrazione laringea (PAS 3)** efficacemente schiarita, **senza aspirazione franca**.",
+            "q2": "L’esito dell’**ictus ischemico** rallenta l’innesco del riflesso faringeo: i **liquidi sottili**, molto rapidi, raggiungono il vestibolo laringeo prima che la chiusura glottica sia completata.",
+            "q3": "È indicata la **presa in carico logopedica** con **compensi posturali** (flessione anteriore del capo / chin-tuck), **modifica della consistenza dei liquidi** (addensamento) e **monitoraggio evolutivo**."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-deg-006-1",
+        "term": "Penetrazione Laringea (PAS 3)",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Ingresso del bolo nel vestibolo laringeo senza superare il piano delle corde vocali e non espulso: distinta dall’aspirazione (passaggio sottoglottico).",
+        "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+      }
+    ]
+  },
+  "DIA-004": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quali reperti principali emergono dalla videofluoroscopia (VFSS: scala PAS, Yale Vallecole e detersione alla seconda deglutizione)?",
+            "suggerimento": "Osserva la sede del ristagno (vallecole), l’effetto della seconda deglutizione e il punteggio PAS."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale spiega il ristagno vallecolare residuo dopo la deglutizione dei semisolidi?",
+            "suggerimento": "Pensa alla spinta della base lingua e alla contrazione faringea durante il transito."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Considera l’assenza di aspirazione tracheale e la buona detersione con doppia deglutizione."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Lieve ristagno vallecolare post-deglutitorio ripulito con doppia deglutizione, senza aspirazione tracheale (PAS 2)",
+              "terms": [
+                "ristagno",
+                "vallecol",
+                "doppia deglutizione",
+                "senza aspirazione",
+                "pas 2"
+              ],
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Ridotta efficacia di propulsione della base lingua / contrazione faringea post-ictus che lascia residuo nelle vallecole",
+              "terms": [
+                "base lingua",
+                "propulsione",
+                "faringe",
+                "ictus",
+                "residuo"
+              ],
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Presa in carico logopedica con strategie di detersione (doppia deglutizione), rinforzo linguale/faringeo e monitoraggio",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "doppia deglutizione",
+                "detersione",
+                "rinforzo",
+                "monitoraggio"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q1",
+              "triggerTerms": [
+                "aspirazione tracheale",
+                "pas 7",
+                "pas 8"
+              ],
+              "where": "Hai segnalato un’aspirazione tracheale.",
+              "why": "La VFSS documenta solo un lieve ristagno vallecolare (PAS 2) senza aspirazione tracheale.",
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza logopedica: il ristagno vallecolare lieve senza aspirazione (PAS 2) alla VFSS si gestisce con presa in carico logopedica e strategie di detersione.",
+          "tutorSolution": {
+            "q1": "La VFSS mostra un **lieve ristagno vallecolare post-deglutitorio** sui semisolidi, ripulito dalla **doppia deglutizione**, **senza aspirazione tracheale (PAS 2)**.",
+            "q2": "Il ristagno dipende da una lieve riduzione della **propulsione della base lingua** e della contrazione faringea in esito di ictus.",
+            "q3": "È indicata la **presa in carico logopedica** con **strategie di detersione** (doppia deglutizione, alternanza di consistenze) ed esercizi di **rinforzo oro-faringeo**."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-dia-004-1",
+        "term": "Ristagno Vallecolare (VFSS)",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Residuo di bolo nelle vallecole glosso-epiglottiche dopo la deglutizione, indice di ridotta spinta della base lingua.",
+        "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+      }
+    ]
+  },
+  "DIA-005": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quali reperti principali emergono dalla TC collo con mezzo di contrasto (lesione laringo-ipofaringea, riduzione del lume e linfonodi)?",
+            "suggerimento": "Individua la lesione descritta a livello laringo-ipofaringeo e lo stato dei linfonodi."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale sospetto clinico prioritario configura questo quadro radiologico insieme al tabagismo del paziente?",
+            "suggerimento": "Collega la massa stenosante con impregnazione patologica e la linfoadenopatia sospetta a una red flag oncologica."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Integra il referto radiologico, i sintomi e i fattori di rischio per decidere il primo passo più appropriato."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Neoformazione espansiva stenosante laringo-ipofaringea con impregnazione patologica e linfoadenopatia laterocervicale sospetta",
+              "terms": [
+                "neoformazione",
+                "massa",
+                "stenosante",
+                "laringo",
+                "ipofaring",
+                "linfoadenopatia"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Sospetta neoplasia laringo-ipofaringea (red flag oncologica maggiore)",
+              "terms": [
+                "neoplas",
+                "tumore",
+                "oncolog",
+                "malign",
+                "red flag",
+                "ostruzione"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Invio urgente a valutazione specialistica ORL / Oncologica; nessun trattamento logopedico prima della diagnosi medica",
+              "terms": [
+                "invio",
+                "urgent",
+                "orl",
+                "oncolog",
+                "medico",
+                "biopsia",
+                "nessun trattamento logopedico",
+                "controindicat"
+              ],
+              "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "presa in carico logopedica",
+                "riabilitazione vocale",
+                "sovte"
+              ],
+              "where": "Hai proposto riabilitazione logopedica prima della gestione medica.",
+              "why": "Una neoformazione stenosante con linfoadenopatia sospetta è una red flag oncologica: richiede invio urgente ORL/oncologico, non logopedia preliminare.",
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            }
+          ],
+          "trapExplanation": "Quadro radiologico di esclusiva pertinenza medica/chirurgica urgente: la neoformazione stenosante laringo-ipofaringea con linfoadenopatia sospetta richiede invio immediato ORL/oncologico.",
+          "tutorSolution": {
+            "q1": "La TC collo con mdc mostra una **neoformazione espansiva stenosante laringo-ipofaringea** con impregnazione patologica e **linfoadenopatia laterocervicale sospetta**.",
+            "q2": "In un forte fumatore, il quadro configura un forte **sospetto oncologico** (red flag maggiore) che spiega la disfonia e la disfagia meccanica.",
+            "q3": "La condotta corretta è l’**invio urgente a valutazione specialistica ORL / Oncologica** per biopsia e stadiazione; **nessun trattamento logopedico** va avviato prima dell’inquadramento medico."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-dia-005-1",
+        "term": "Linfoadenopatia Laterocervicale Sospetta",
+        "category": "Segni Strumentali & Scale",
+        "definition": "Ingrandimento patologico dei linfonodi del collo associato a lesione espansiva delle vie aero-digestive superiori: costituisce una red flag per invio specialistico urgente.",
+        "kb_ref": "deg_pat_semeiotica_esofagea_disfagia_organica_funzionale"
+      }
+    ]
+  },
+  "DIA-006": {
+    "tiers": {
+      "base": {
+        "difficulty": "Base",
+        "count": 3,
+        "title": "Livello Base — 3 Domande Guidate",
+        "questions": [
+          {
+            "num": 1,
+            "argomento": "Lettura del dato / segno principale",
+            "domanda": "Quali reperti principali emergono dalla RM encefalo di controllo e dal bilancio articolatorio (intelligibilità e diadococinesia)?",
+            "suggerimento": "Verifica la sede della lesione e l’assenza di segni acuti evolutivi."
+          },
+          {
+            "num": 2,
+            "argomento": "Meccanismo o causa essenziale",
+            "domanda": "Quale meccanismo essenziale lega la lesione capsulare sinistra stabilizzata alla disartria lieve-moderata della paziente?",
+            "suggerimento": "Collega il danno delle vie cortico-bulbari in sede capsulare alla precisione articolatoria."
+          },
+          {
+            "num": 3,
+            "argomento": "Primo passo operativo",
+            "domanda": "Alla luce di tutti i dati raccolti, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio, e perché?",
+            "suggerimento": "Considera la stabilità clinica e radiologica (assenza di lesioni acute) e il bisogno comunicativo della paziente."
+          }
+        ],
+        "rubric": {
+          "q1_groups": [
+            {
+              "label": "Esito ischemico lacunare capsulare sinistro stabilizzato, senza lesioni acute evolutive",
+              "terms": [
+                "ischemico",
+                "capsulare",
+                "sinistr",
+                "stabilizzat",
+                "cronica",
+                "senza lesioni acute"
+              ],
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "q2_groups": [
+            {
+              "label": "Coinvolgimento delle vie motorie cortico-bulbari che causa ipocinesia e imprecisione articolatoria (disartria)",
+              "terms": [
+                "disartria",
+                "articolat",
+                "cortico-bulbar",
+                "motori",
+                "ipocinesia",
+                "imprecisione"
+              ],
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "q3_groups": [
+            {
+              "label": "Presa in carico logopedica per rieducazione articolatoria, controllo del ritmo e coordinazione pneumo-fonatoria",
+              "terms": [
+                "presa in carico",
+                "logoped",
+                "articolat",
+                "ritmo",
+                "pneumo-fonatoria",
+                "riabilit"
+              ],
+              "kb_ref": "fis_laringe_muscoli_corde_vocali"
+            }
+          ],
+          "specificMistakes": [
+            {
+              "q": "q3",
+              "triggerTerms": [
+                "emergenza",
+                "pronto soccorso",
+                "controindicata la logopedia"
+              ],
+              "where": "Hai trattato il caso come un’emergenza acuta non riabilitabile.",
+              "why": "La RM documenta un esito stabilizzato senza lesioni acute: la paziente è idonea alla presa in carico logopedica.",
+              "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
+            }
+          ],
+          "trapExplanation": "Caso di piena pertinenza logopedica: l’esito ischemico capsulare stabilizzato alla RM encefalo con disartria lieve-moderata è idoneo alla rieducazione logopedica.",
+          "tutorSolution": {
+            "q1": "La RM encefalo mostra un **esito ischemico lacunare capsulare sinistro stabilizzato**, con **assenza di lesioni acute evolutive**.",
+            "q2": "La lesione capsulare interessa le vie motorie cortico-bulbari, determinando **ipocinesia e lieve imprecisione articolatoria** (**disartria** lieve-moderata).",
+            "q3": "È indicata la **presa in carico logopedica** per **rieducazione articolatoria**, controllo del ritmo d’eloquio, **coordinazione pneumo-fonatoria** e strategie comunicative funzionali."
+          }
+        }
+      }
+    },
+    "unlockedDefinitions": [
+      {
+        "id": "def-dia-006-1",
+        "term": "Disartria da Lesione Capsulare Stabile",
+        "category": "Fisiopatologia & Red Flags",
+        "definition": "Disturbo motorio dell’eloquio (imprecisione articolatoria, alterazione del ritmo) conseguente a lesione delle vie cortico-bulbari in fase cronica stabilizzata.",
+        "kb_ref": "deg_pat_paresi_faringea_lesioni_laringee_cordali"
       }
     ]
   }

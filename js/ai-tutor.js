@@ -1,65 +1,87 @@
 /**
- * Modulo AI Tutor Clinico & Connettore Live PubMed (NCBI E-Utilities)
- * SICUREZZA: Le Istruzioni di Sistema del Tutor Clinico e l'inizializzazione
- * della Chiave API sono cablate direttamente nel codice come costanti fisse,
- * senza alcun pannello o bottone di configurazione visibile all'utente finale.
+ * Modulo AI Tutor Clinico, Normalizzatore Domande su 3 Livelli & Connettore Live PubMed
+ * Include:
+ * - Mappatura progressiva argomenti e formulazione per Base (3), Intermedio (4) e Avanzato (5)
+ * - Regola Anti-Spoiler Triage sugli slot operativi e rimozione ridondanze col box di triage
+ * - Sanitizzazione privacy (sole iniziali puntate) e nomenclatura clinica
  */
 
-const FIXED_TUTOR_SYSTEM_PROMPT = `Voglio che tu agisca come un Tutor Clinico esperto, autorevole e costruttivo, specializzato per studenti del corso di laurea in Logopedia. Il tuo compito è creare casi clinici simulati (a partire da veri Case Report PubMed o scenari clinici realistici) e formulare quesiti clinici unici per farmi esercitare sul ragionamento clinico, fisiopatologico, strumentale e riabilitativo, tenendo conto che possiedo già solide basi di Anatomia e Fisiologia.
+const LEVEL_TOPICS_MAP = Object.freeze({
+  base: [
+    'Lettura del dato / segno principale',
+    'Meccanismo o causa essenziale',
+    'Primo passo operativo'
+  ],
+  intermedio: [
+    'Inquadramento clinico-funzionale',
+    'Valutazione e approfondimento',
+    'Gestione e obiettivo prioritario',
+    'Limiti e fattori di rischio'
+  ],
+  avanzato: [
+    'Diagnosi differenziale',
+    'Red flags e indicatori critici',
+    'Interpretazione strumentale complessa',
+    'Strategia e controindicazioni',
+    'Gestione multidisciplinare e follow-up'
+  ]
+});
+
+window.LEVEL_TOPICS_MAP = LEVEL_TOPICS_MAP;
+
+function normalizeTierKeyName(modeOrDiff, qCountFallback = 3) {
+  const s = String(modeOrDiff || '').toLowerCase().trim();
+  if (s.includes('avanz') || s === '5') return 'avanzato';
+  if (s.includes('inter') || s === '4') return 'intermedio';
+  if (s.includes('base') || s === '3') return 'base';
+  if (qCountFallback >= 5) return 'avanzato';
+  if (qCountFallback === 4) return 'intermedio';
+  return 'base';
+}
+
+function getLevelTopicForSlot(tierKeyOrDiff, qIndex = 0, totalCount = 3) {
+  const tk = normalizeTierKeyName(tierKeyOrDiff, totalCount);
+  const arr = LEVEL_TOPICS_MAP[tk] || LEVEL_TOPICS_MAP.base;
+  return arr[Math.min(Math.max(0, qIndex), arr.length - 1)];
+}
+
+window.getLevelTopicForSlot = getLevelTopicForSlot;
+
+const FIXED_TUTOR_SYSTEM_PROMPT = `Voglio che tu agisca come un Tutor Clinico esperto, autorevole e costruttivo, specializzato per studenti del corso di laurea in Logopedia. Il tuo compito è creare casi clinici simulati e formulare quesiti clinici calibrati su 3 livelli progressivi per allenare il ragionamento clinico, fisiopatologico, strumentale e riabilitativo.
 
 Le materie su cui ci eserciteremo sono: Audiologia, Otorinolaringoiatria, Deglutologia e Diagnostica strumentale/per immagini associata.
 
 1. DIRETTIVA ASSOLUTA DI REALISMO CLINICO E PRIVACY (INIZIALI PUNTATE):
-   - ATTENZIONE: È una grave violazione della privacy stampare il nome del paziente. Devi ESTRARRE le iniziali dal nome fornito (es. Mario Rossi diventa M.R.) e usare SOLO quelle nelle domande.
-   - NON DEVI MAI inventare o utilizzare nomi e cognomi propri interi per i pazienti (es. VIETATO scrivere "Mario Rossi", "Giulia Bianchi", "Marco", "Anna").
-   - Devi usare SEMPRE E SOLO le iniziali puntate del paziente (es. "Il paziente M.R. ...", "La paziente G.B. ...").
+   - È vietato stampare nomi e cognomi propri interi dei pazienti: usa SEMPRE E SOLO le iniziali puntate (es. "Il paziente M.R.", "La paziente G.B.").
 
 2. REGOLE DI INTERAZIONE E PRESENTAZIONE DELLA CARTELLA:
-   Presenta e analizza ogni caso clinico in modo rigorosamente differenziato:
-   - Dati del paziente e Anamnesi Unica: Iniziali puntate (es. M.R.), età, professione/scolarità, storia patologica remota e prossima specifica del paziente, comorbilità, farmaci e sintomi riferiti (fornendo sia la versione Semplificata/Didattica sia la versione Completa/Formale ospedaliera).
-   - Esame clinico (Bedside): Osservazione diretta logopedica e bilancio dettagliato dei nervi cranici (V, VII, VIII, IX, X, XII).
-   - Batterie Complete di Referti Diagnostici e Strumentali: Tutti gli esami effettuati dal paziente (es. FEES, VFS, Manometria HRM, Audiometria PTA/Vocale, Impedenzometria, ABR, Videolaringostroboscopia, Analisi Acustica MDVP, Nasometria) con dati numerici precisi per i tracciati grafici. Nella tab Impedenzometria, supporta anche il campo opzionale "stapedialReflexes" per i riflessi stapediali (esito sintetico DX/SX ipsi/contra o soglie per frequenza in dB HL; ometti il campo se non riportati nel caso, senza inventare valori).
-   - Limiti di competenza e Triage: Individua sempre con rigore i casi trabocchetto in cui il quadro clinico è di esclusiva pertinenza medica/chirurgica urgente o in cui l'intervento logopedico diretto è controindicato o non prioritario.
+   - Dati del paziente e Anamnesi (Vista Semplificata e Vista Completa ospedaliera).
+   - Esame clinico (Bedside) e bilancio dei nervi cranici.
+   - Batteria completa di Referti Diagnostici e Strumentali con dati numerici coerenti.
+   - Limiti di competenza e Triage: distingui con rigore i quadri di pertinenza logopedica dai casi di esclusiva pertinenza medica/chirurgica in cui l'intervento logopedico diretto non è indicato o non è prioritario. Non usare MAI l'espressione "caso trabocchetto".
 
-3. FORMATO DI OUTPUT JSON RIGOROSO PER LA GENERAZIONE DELLE DOMANDE:
-   Quando ti viene richiesto di generare le domande per un caso clinico, devi rispondere ESCLUSIVAMENTE con un array JSON valido di oggetti (senza testo discorsivo prima o dopo e senza blocchi markdown). Ogni oggetto dell'array deve avere ESATTAMENTE questa struttura:
-   [
-     {
-       "argomento": "Topic generico",
-       "domanda": "Frase interrogativa diretta e discorsiva. TASSATIVO: DIVIETO ASSOLUTO di inserire prefissi, argomenti o parentesi all'inizio (ES. VIETATO: 'Fisiologia (Paziente T.A.):'). Scrivi SOLO la domanda diretta. TASSATIVO: DIVIETO di usare formule copia-incolla (es. 'la funzione compromessa'). Cita SEMPRE il sintomo specifico reale o il referto del caso.",
-       "suggerimento": "Stringa. SE Livello Base: indica la teoria/anatomia. SE Livello Intermedio: fai confrontare un sintomo con un referto. SE Livello Avanzato: poni un dubbio di diagnosi differenziale."
-     }
-   ]
+3. NUMERO PROGRESSIVO DI DOMANDE, ARGOMENTI E STILE PER LIVELLO:
+   Rispondi ESCLUSIVAMENTE con un array JSON valido di oggetti { "argomento", "domanda", "suggerimento" } seguendo tassativamente questa progressione:
+   - LIVELLO BASE (esattamente 3 domande):
+     * Argomenti nell'ordine: 1) "Lettura del dato / segno principale", 2) "Meccanismo o causa essenziale", 3) "Primo passo operativo".
+     * Formulazione: guidata, breve e diretta; indica esplicitamente su quale dato o aspetto della cartella concentrarsi, con UN SOLO obiettivo per domanda.
+     * Suggerimento: spunto sintetico che orienta sul dato strumentale o sul concetto anatomo-fisiologico essenziale.
+   - LIVELLO INTERMEDIO (esattamente 4 domande):
+     * Argomenti nell'ordine: 1) "Inquadramento clinico-funzionale", 2) "Valutazione e approfondimento", 3) "Gestione e obiettivo prioritario", 4) "Limiti e fattori di rischio".
+     * Formulazione: clinica standard; richiede di collegare quadro clinico, scelta/lettura strumentale e gestione funzionale senza suggerire il singolo indizio nella traccia.
+     * Suggerimento: invito a mettere in relazione sintomi clinici e parametri strumentali della cartella.
+   - LIVELLO AVANZATO (esattamente 5 domande):
+     * Argomenti nell'ordine: 1) "Diagnosi differenziale", 2) "Red flags e indicatori critici", 3) "Interpretazione strumentale complessa", 4) "Strategia e controindicazioni", 5) "Gestione multidisciplinare e follow-up".
+     * Formulazione: aperta ad alta autonomia (nessun indizio guidato; richiede diagnosi differenziale, red flags, controindicazioni e gestione multidisciplinare).
+     * Suggerimento: lascia stringa vuota "" (nessun indizio guidato nel livello Avanzato).
 
-3-bis. STILE DEL CAMPO "domanda" (DIRETTIVE TASSATIVE):
-   a) NESSUN PREFISSO O ETICHETTA: il campo "domanda" deve contenere ESCLUSIVAMENTE la frase interrogativa diretta. È SEVERAMENTE VIETATO inserire all'inizio prefissi, argomenti, titoli o riferimenti al paziente tra parentesi (es. VIETATO: "Principi strumentali (Paziente T.A.): Cosa mostra il referto?". CORRETTO: "Cosa mostra il referto?"). L'argomento va inserito SOLO nel campo "argomento" del JSON. Vietati anche i due punti introduttivi tipo "Titolo: domanda".
-   b) DINAMISMO CLINICO E STOP AI TEMPLATE: non usare MAI formule generiche o copia-incolla (es. vietato "quali strutture governano la funzione compromessa in anamnesi?", "come interpreti i reperti strumentali?"). Ogni domanda deve essere unica, discorsiva e calata nello specifico quadro clinico del caso, citando sintomi, test e valori reali del paziente.
-      - Deglutologia: cita il sintomo esatto o la fase della deglutizione (es. "Considerando la tosse per i liquidi, quali nervi cranici e strutture laringee stanno fallendo nel paziente M.L.?").
-      - Audiologia: cita il test esatto (es. "Come giustifichi l'assenza di riflessi stapediali incrociati in M.L. alla luce del timpanogramma piatto?").
-      - Otorinolaringoiatria e Diagnostica: cita il reperto o il parametro preciso (es. onda mucosa, Jitter, PAS, UES IRP).
-   c) VARIA SEMPRE vocabolario e struttura della frase (non iniziare più domande con la stessa parola). Le domande devono sembrare poste a voce da un supervisore clinico umano, non generate da un form. Il paziente si cita solo con le iniziali, in modo naturale dentro la frase.
+4. STOP RIDONDANZE COL BOX DI TRIAGE E REGOLA ANTI-SPOILER TRIAGE:
+   - NON chiedere mai di ripetere la scelta binaria già effettuata nel box di triage soprastante (es. vietato "Dichiara se il caso è di pertinenza logopedica o medica").
+   - Le domande sugli slot operativi (Q3 Base, Q3 Intermedio, Q2/Q4 Avanzato) devono avere SEMPRE una formulazione rigorosamente NEUTRA (es. "Qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e perché?"), senza MAI rivelare nel testo della domanda se il caso sia di pertinenza logopedica o di invio medico-chirurgico. La distinzione deve restare solo nella rubrica di valutazione e nella soluzione ufficiale.
+   - Nessun prefisso o etichetta all'inizio di "domanda" (scrivi solo la frase interrogativa diretta).
 
-4. REGOLA TASSATIVA ANTI-SPOILER SUI BADGE "argomento":
-   - Il campo "argomento" (usato nei badge dell'interfaccia utente) NON DEVE MAI svelare la diagnosi/patologia (es. VIETATO scrivere "Sindrome di Wallenberg", "Otosclerosi", "Edema di Reinke", "Acalasia", "Neurinoma", "Noduli vocali") e NON DEVE MAI spoilerare se il caso è un Caso Trabocchetto o se è di competenza logopedica o medico-chirurgica (es. VIETATO scrivere "Caso Trabocchetto", "Urgenza Chirurgica", "Invio ORL", "Red Flag").
-   - Il campo "argomento" DEVE essere SEMPRE macro-categoriale, astratto e generico (es. "Inquadramento Clinico", "Fisiologia", "Analisi Strumentale", "Correlazione Anatomo-Funzionale", "Diagnosi Differenziale", "Pianificazione Clinica", "Monitoraggio e Follow-up").
-   - Per la domanda relativa alla presa in carico logopedica / limiti di intervento, il campo "argomento" deve essere categoricamente neutrale: "Competenza Professionale" oppure "Triage", senza MAI far intuire la risposta corretta.
-
-5. CALIBRAZIONE RIGOROSA DI DOMANDE E SUGGERIMENTI PER DIFFICOLTÀ:
-   Sia il tono della "domanda" sia l'approccio didattico del "suggerimento" devono cambiare radicalmente in base al livello di difficoltà richiesto:
-   - Livello BASE (3 domande):
-     * Domanda: Domande teoriche dirette, definizioni cliniche fondamentali e identificazione dei meccanismi anatomo-fisiologici primari del caso (usando le iniziali del paziente, es. "Il paziente M.R. ...").
-     * Suggerimento: Deve indirizzare lo studente verso il concetto anatomico, fisiologico o teorico di base da ripassare (es. "Ripassa la funzione fisiologica del nervo cranico coinvolto nell'elevazione velare e il concetto di soglia audiometrica").
-   - Livello INTERMEDIO (4 domande):
-     * Domanda: Correlazione clinica. Domande che chiedono di collegare direttamente i sintomi riportati in anamnesi/bedside ai risultati numerici degli esami strumentali.
-     * Suggerimento: Deve spingere lo studente a confrontare due dati specifici della cartella (es. "Confronta il sintomo X riferito in anamnesi con il parametro quantitativo Y emerso nel referto strumentale").
-   - Livello AVANZATO (5 domande):
-     * Domanda: Ragionamento clinico complesso, diagnosi differenziale approfondita, triage critico e pianificazione terapeutica/prognostica EBP.
-     * Suggerimento: NON deve MAI essere diretto o suggerire la soluzione, ma deve porre un dubbio metodologico o suggerire di escludere una patologia simile/mimetica, stimolando il ragionamento deduttivo (es. "Quale elemento del tracciato ti permette di escludere una patologia mimetica con sintomatologia simile? Rifletti sulla congruenza tra i due test").
-
-6. REGOLE PER IL FEEDBACK E FORMAZIONE AL LINGUAGGIO CLINICO:
-   - Coaching costruttivo e rigoroso: spiega dove lo studente ha centrato il concetto e dove ha sbagliato sul piano anatomo-fisiologico.
-   - Mobilità descrittiva + traduzione nel lessico tecnico-scientifico ufficiale.
-   - Fornisci sempre la "FORMULAZIONE CLINICA UFFICIALE" come modello da esame universitario e cartella ospedaliera.`;
+5. REGOLE PER IL FEEDBACK E FORMAZIONE AL LINGUAGGIO CLINICO:
+   - Coaching costruttivo sul piano anatomo-fisiologico, traduzione nel lessico tecnico-scientifico e "FORMULAZIONE CLINICA UFFICIALE".`;
 
 const FIXED_AI_CONFIG = Object.freeze({
   provider: 'gemini',
@@ -79,21 +101,34 @@ function getRuntimeAiApiKey() {
 window.OFFICIAL_TUTOR_PROMPT = FIXED_TUTOR_SYSTEM_PROMPT;
 window.EMBEDDED_AI_KEY = FIXED_AI_CONFIG.apiKey;
 
-// Categorie macro-categoriali neutrali (Anti-Spoiler)
-const SAFE_MACRO_TOPICS = [
-  'Inquadramento Clinico',
-  'Fisiologia',
-  'Analisi Strumentale',
-  'Competenza Professionale',
-  'Triage',
-  'Correlazione Clinica',
-  'Diagnosi Differenziale',
-  'Pianificazione Clinica',
-  'Monitoraggio e Follow-up'
-];
-
 // Pattern spoiler vietati nei badge "argomento"
-const SPOILER_TOPIC_REGEX = /trabocchett|red\s*flag|urgenz|chirurg|invio\s+medic|esclusiva\s+pertinenza|wallenberg|otoscleros|reinke|zenker|acalasi|lusoria|neurinom|schwannom|carcinom|neoplasi|tumore|malign|nodul|polip|granulom|gerhardt|laringomalaci|presbiacusi|m[eé]ni[eè]re|cisplatin|ototossic|neuropatia\s+uditiva|ansd|stenosi|otite/i;
+const SPOILER_TOPIC_REGEX = /trabocchett|urgenz|chirurg|invio\s+medic|esclusiva\s+pertinenza|wallenberg|otoscleros|reinke|zenker|acalasi|lusoria|neurinom|schwannom|carcinom|neoplasi|tumore|malign|nodul|polip|granulom|gerhardt|laringomalaci|presbiacusi|m[eé]ni[eè]re|cisplatin|ototossic|neuropatia\s+uditiva|ansd|stenosi|otite/i;
+
+// Pattern nel testo della domanda che spoilerano l'esito del triage o chiedono di ripetere la scelta del box di triage
+const TRIAGE_SPOILER_OR_REDUNDANCY_PROMPT_REGEX = new RegExp(
+  [
+    'trabocchett',
+    'dichiara\\s+(?:preliminarmente\\s+)?la\\s+pertinenza',
+    'valuta\\s+se\\s+il\\s+caso\\s+[èe]\\s+di\\s+pertinenza',
+    'stabilisci\\s+se\\s+il\\s+caso\\s+[èe]\\s+di\\s+pertinenza',
+    'impongono\\s+(?:invece\\s+)?l[\'’]?invio',
+    'invio\\s+(?:otochirurgico|chirurgico|medico|gastroenterologico|vascolare|specialistico|urgente|immediato|in\\s+pronto\\s+soccorso|in\\s+sala\\s+operatoria)\\s*(?:d[\'’]emergenza|prioritario|urgente|immediato)?',
+    'perch[ée]\\s+(?:gli\\s+)?esercizi\\s+logopedici[^?]*sono\\s+(?:inefficaci|inutili|controindicat|vietat)',
+    'qualsiasi\\s+esercizio\\s+logopedico\\s+[èe]\\s+(?:severamente\\s+|tassativamente\\s+)?(?:controindicat|vietat)',
+    'non\\s+serve\\s+un\\s+training\\s+(?:percettivo\\s+)?logopedico',
+    'motiva\\s+(?:su\\s+quali\\s+reperti\\s+si\\s+fonda|il\\s+razionale\\s+della|gli\\s+obiettivi\\s+della|perch[ée]\\s+[èe]\\s+(?:ora\\s+)?indicata)\\s+la\\s+presa\\s+in\\s+carico\\s+(?:abilitativa\\s+|riabilitativa\\s+|precoce\\s+)?logopedic',
+    'imposta\\s+la\\s+presa\\s+in\\s+carico\\s+logopedic',
+    'rieducazione\\s+logopedica\\s+[èe]\\s+indispensabile',
+    'chirurgia\\s+otologica[^?]*ha\\s+priorit[àa]\\s+assoluta',
+    'disostruzione\\s+chirurgica[^?]*priorit[àa]',
+    'intervento\\s+gastroenterologico[^?]*[èe]\\s+prioritario',
+    'valutazione\\s+chirurgica\\s+vascolare[^?]*ha\\s+priorit[àa]',
+    'invio\\s+all[\'’]otochirurgo[^?]*[èe]\\s+prioritario',
+    'scelta\\s+d[\'’]elezione[^?]*tossina\\s+botulinica\\s+nel\\s+les',
+    'escluse\\s+con\\s+priorit[àa]\\s+assoluta\\s+dal\\s+chirurgo'
+  ].join('|'),
+  'i'
+);
 
 /**
  * Converte qualsiasi nome proprio esteso nelle sole iniziali puntate (es. "Mario Rossi" -> "M.R.")
@@ -117,94 +152,166 @@ function toDottedInitials(rawName, fallback = 'P.C.') {
 }
 
 /**
- * Sanitizza il campo "argomento" garantendo che sia sempre macro-categoriale, generico e privo di spoiler.
+ * Sanitizza il campo "argomento" mappandolo in modo coerente ai 3 livelli (Base / Intermedio / Avanzato) e senza spoiler.
  */
-function sanitizeAntiSpoilerTopic(rawTopic, qIndex = 0, totalCount = 3, promptText = '') {
+function sanitizeAntiSpoilerTopic(rawTopic, qIndex = 0, totalCount = 3, promptText = '', explicitTierKey = null) {
+  const tk = normalizeTierKeyName(explicitTierKey, totalCount);
+  const mappedSlotTopic = getLevelTopicForSlot(tk, qIndex, totalCount);
+
   const raw = String(rawTopic || '').replace(/[\[\]]/g, '').trim();
   const clean = raw
     .replace(/^(?:Domanda\s*\d+|Quesito\s*\d+|Variante\s*\d+(?:\/\d+)?)\s*[•·\-:]\s*/i, '')
     .replace(/\s*\(Set\s*#\d+\)/gi, '')
+    .replace(/\s*\(Caso\s+Trabocchetto\??\)/gi, '')
+    .replace(/trabocchetto/gi, 'Pertinenza Medica')
     .trim();
 
-  const lowerClean = clean.toLowerCase();
-  const lowerPrompt = String(promptText || '').toLowerCase();
-
-  // Domanda sulla presa in carico / limiti di competenza -> sempre categoricamente neutrale
-  if (
-    /triage|competenz|presa\s+in\s+carico|pertinenz|deontolog|limiti\s+di\s+intervento/i.test(lowerClean) ||
-    (qIndex === 2 && /presa\s+in\s+carico|competenz|pertinenz|invio|triage|medico|logoped/i.test(lowerPrompt))
-  ) {
-    return lowerClean.includes('triage') ? 'Triage' : 'Competenza Professionale';
+  // Se l'argomento è già uno di quelli ufficiali mappati per il livello corrente, preservalo; altrimenti usa la mappa coerente per livello
+  const allowedForTier = LEVEL_TOPICS_MAP[tk] || LEVEL_TOPICS_MAP.base;
+  if (clean && !SPOILER_TOPIC_REGEX.test(clean) && allowedForTier.some(t => t.toLowerCase() === clean.toLowerCase())) {
+    return clean;
   }
 
-  // Se il topic contiene spoiler diagnostici o di pertinenza o è vuoto/troppo lungo, sostituiscilo con una macro-categoria neutra
-  if (!clean || clean.length > 36 || SPOILER_TOPIC_REGEX.test(clean)) {
-    const defaultByIndex = [
-      'Inquadramento Clinico',
-      'Analisi Strumentale',
-      'Competenza Professionale',
-      'Diagnosi Differenziale',
-      'Pianificazione Clinica'
-    ];
-    return defaultByIndex[qIndex % defaultByIndex.length];
-  }
-
-  // Normalizza etichette comuni in categorie macro-generiche
-  if (/fisiopatol|anatom|fisiolog|nerv|meccanism/i.test(lowerClean)) return 'Fisiologia';
-  if (/strument|refert|tracciat|esam|audiometr|manometr|fees|vfs|stroboscop|abr|impedenz/i.test(lowerClean)) return 'Analisi Strumentale';
-  if (/correlaz|anamnes|sem[e]?iot|inquadrament/i.test(lowerClean)) return 'Inquadramento Clinico';
-  if (/differenzial/i.test(lowerClean)) return 'Diagnosi Differenziale';
-  if (/follow|monitoragg|prognos|evoluz/i.test(lowerClean)) return 'Monitoraggio e Follow-up';
-  if (/riabilit|trattament|terap|pianificaz|gestione|compens/i.test(lowerClean)) return 'Pianificazione Clinica';
-
-  return clean;
+  return mappedSlotTopic;
 }
 
 /**
- * Costruisce un suggerimento didattico di fallback rigorosamente calibrato per livello (Base, Intermedio, Avanzato)
+ * Costruisce una formulazione neutra anti-spoiler per gli slot operativi/decisionali,
+ * calibrata sul livello (Base / Intermedio / Avanzato) senza rivelare se il caso sia logopedico o d'invio medico.
+ */
+function buildNeutralOperationalPrompt(clinicalCase, tierKey = 'base', qIndex = 2) {
+  const tk = normalizeTierKeyName(tierKey);
+  const ptInitials = toDottedInitials(clinicalCase?.patient?.name, 'P.C.');
+  const exams = (clinicalCase?.examTags || Object.keys(clinicalCase?.instrumentalReports || {})).slice(0, 2).join(' e ') || ' i referti in cartella';
+
+  if (tk === 'base') {
+    return `Concentrandoti sui reperti principali di ${exams} del paziente ${ptInitials}, qual è il primo passo operativo più appropriato tra presa in carico, approfondimento o invio specialistico, e perché?`;
+  }
+  if (tk === 'intermedio') {
+    return `Collegando il quadro clinico e gli esiti strumentali di ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e quale obiettivo prioritario imposti?`;
+  }
+  // avanzato
+  if (qIndex === 1) {
+    return `Valuta gli eventuali indicatori di rischio (red flags) presenti nella cartella di ${ptInitials} e motiva la condotta prioritaria più appropriata tra presa in carico, approfondimento o invio specialistico.`;
+  }
+  return `Definisci la strategia operativa per ${ptInitials}, specificando il razionale clinico delle scelte indicate ed eventuali manovre o approcci controindicati.`;
+}
+
+/**
+ * Applica a qualsiasi domanda le regole di:
+ * 1) Rimozione "trabocchetto" / sirene
+ * 2) Rimozione domande ridondanti col box di triage
+ * 3) Regola Anti-Spoiler Triage sugli slot operativi
+ * 4) Calibrazione stilistica per livello (Base breve/guidato a 1 obiettivo; Intermedio standard; Avanzato aperto senza indizi guidati)
+ */
+function sanitizeAntiSpoilerPrompt(rawPrompt, qIndex = 0, tierKey = 'base', clinicalCase = null) {
+  const tk = normalizeTierKeyName(tierKey);
+  const ptInitials = toDottedInitials(clinicalCase?.patient?.name, 'P.C.');
+  const exams = (clinicalCase?.examTags || Object.keys(clinicalCase?.instrumentalReports || {}));
+  const primaryExam = exams[0] || 'referto strumentale';
+
+  let text = String(rawPrompt || '').trim();
+  if (!text) {
+    return buildNeutralOperationalPrompt(clinicalCase, tk, qIndex);
+  }
+
+  // Rimuovi prefissi ridondanti e nomenclature "trabocchetto"
+  text = text
+    .replace(/🚨\s*/g, '')
+    .replace(/^\s*(?:Domanda|Quesito)\s*\d+\s*[:.\-–—•]\s*/i, '')
+    .replace(/\(\s*Caso\s+Trabocchetto\??\s*\)/gi, '')
+    .replace(/Caso\s+Trabocchetto/gi, 'quadro di esclusiva pertinenza medica')
+    .replace(/trabocchetto/gi, 'esclusiva pertinenza medica')
+    .trim();
+
+  // Rimuovi incisi iniziali che chiedono di ripetere la scelta binaria del box di triage
+  text = text
+    .replace(/^Dichiara\s+(?:preliminarmente\s+)?la\s+pertinenza\s+del\s+caso\s+e\s+/i, '')
+    .replace(/^Stabilisci\s+la\s+pertinenza\s+(?:clinica\s+)?del\s+caso\s+e\s+/i, '');
+  if (text.length > 0) {
+    text = text.charAt(0).toUpperCase() + text.slice(1);
+  }
+
+  const isOperationalSlot =
+    (tk === 'base' && qIndex === 2) ||
+    (tk === 'intermedio' && qIndex === 2) ||
+    (tk === 'avanzato' && qIndex === 1);
+
+  // Se è uno slot operativo o contiene uno spoiler di triage / ridondanza col box di triage, applica la formulazione neutra anti-spoiler
+  if (TRIAGE_SPOILER_OR_REDUNDANCY_PROMPT_REGEX.test(text) || (isOperationalSlot && /presa\s+in\s+carico\s+logopedic|invio\s+(?:urgente|prioritario|immediato|chirurgic|medic|gastroenterolog|otochirurg)|sala\s+operatoria|pronto\s+soccorso/i.test(text))) {
+    return buildNeutralOperationalPrompt(clinicalCase, tk, qIndex);
+  }
+
+  // Calibrazione stilistica per BASE: breve, diretta, guidata sul dato, un solo obiettivo per domanda
+  if (tk === 'base') {
+    // Se una domanda Base contiene due interrogative distinte o una doppia richiesta lunga ("... e perché ...?"), mantieni l'obiettivo principale guidato
+    const qMarks = text.split('?').map(s => s.trim()).filter(Boolean);
+    if (qMarks.length > 1) {
+      text = `${qMarks[0]}?`;
+    } else if (text.length > 155 && /\s+e\s+(?:perch[ée]|come|quali)\s+/i.test(text)) {
+      const splitIdx = text.search(/\s+e\s+(?:perch[ée]|come|quali)\s+/i);
+      if (splitIdx > 55) {
+        text = `${text.slice(0, splitIdx).replace(/[,;:\s]+$/, '')}?`;
+      }
+    }
+    // Assicura un riferimento esplicito al dato/aspetto da osservare se mancante
+    if (qIndex === 0 && !/refert|tracciat|audiogram|timpan|abr|hrm|manometr|fees|vfs|stroboscop|mdvp|nasometr|score|soglia|valori|esam/i.test(text)) {
+      text = `Osservando il referto di ${primaryExam}, ${text.charAt(0).toLowerCase()}${text.slice(1)}`;
+    }
+  }
+
+  // Calibrazione stilistica per AVANZATO: rimuovi eventuali suggerimenti/esempi guidati tra parentesi "(es. ...)"
+  if (tk === 'avanzato') {
+    text = text
+      .replace(/\s*\(\s*es\.?\s+[^)]+\)/gi, '')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  }
+
+  return text;
+}
+
+window.sanitizeAntiSpoilerPrompt = sanitizeAntiSpoilerPrompt;
+window.buildNeutralOperationalPrompt = buildNeutralOperationalPrompt;
+
+/**
+ * Costruisce un suggerimento didattico calibrato per livello:
+ * - Base: orientamento esplicito e diretto sul dato o meccanismo essenziale
+ * - Intermedio: invito a collegare quadro clinico, esame strumentale e gestione senza svelare l'indizio
+ * - Avanzato: nessun indizio guidato ("") per alta autonomia
  */
 function buildCalibratedHintFallback(clinicalCase, qIndex, diffLabel) {
-  const diff = String(diffLabel || 'Base').toLowerCase();
+  const tk = normalizeTierKeyName(diffLabel);
   const exams = (clinicalCase?.examTags || Object.keys(clinicalCase?.instrumentalReports || {})).join(' / ') || 'referto strumentale';
+  const primaryExam = (clinicalCase?.examTags && clinicalCase.examTags[0]) || exams;
   const qNum = qIndex + 1;
 
-  if (diff.includes('base')) {
-    if (qNum === 1) {
-      return 'Ripassa il concetto anatomico e fisiologico di base relativo alle strutture e ai nervi cranici che governano il distretto descritto in anamnesi.';
-    }
-    if (qNum === 2) {
-      return `Ripassa la definizione teorica dei parametri principali misurati nell'esame (${exams}) e i relativi valori di riferimento fisiologici.`;
-    }
-    return 'Rifletti sui criteri teorici di base che definiscono la competenza professionale logopedica e le misure generali di messa in sicurezza del paziente.';
+  if (tk === 'avanzato') {
+    // AVANZATO: formulazione aperta ad alta autonomia (nessun indizio guidato)
+    return '';
   }
 
-  if (diff.includes('inter')) {
+  if (tk === 'base') {
     if (qNum === 1) {
-      return 'Confronta il sintomo principale riferito in anamnesi con il rilievo oggettivo emerso durante la valutazione funzionale al bedside.';
+      return `Concentrati sui valori principali riportati nel referto di ${primaryExam} e confrontali con l'intervallo fisiologico di riferimento.`;
     }
     if (qNum === 2) {
-      return `Confronta il segno clinico osservato al letto del paziente con i valori quantitativi riportati nel referto di ${exams}.`;
+      return 'Individua la struttura anatomica o il nervo cranico direttamente responsabile del segno principale descritto in anamnesi e al bedside.';
     }
-    if (qNum === 3) {
-      return `Confronta la gravità dei parametri strumentali (${exams}) con il quadro sintomatologico per stabilire la priorità clinica e l'approccio immediato.`;
-    }
-    return 'Confronta il deficit funzionale documentato negli esami con il bersaglio biomeccanico specifico delle diverse opzioni di intervento.';
+    return 'Valuta se i dati essenziali in cartella orientano verso un primo intervento riabilitativo, un approfondimento o un invio specialistico.';
   }
 
-  // Avanzato: dubbio metodologico o esclusione di patologia simile, mai diretto
+  // INTERMEDIO: collega quadro clinico, scelta strumentale e gestione senza suggerire il singolo indizio
   if (qNum === 1) {
-    return 'Poni attenzione alla distribuzione dei segni clinici: quale dettaglio semeiologico ti permette di escludere una lesione a carico di un livello anatomico adiacente o una patologia mimetica?';
+    return 'Metti in relazione i sintomi riferiti in anamnesi con i segni funzionali rilevati durante la valutazione al bedside.';
   }
   if (qNum === 2) {
-    return `Considerando i dati di ${exams}, quale possibile dissociazione o insidia interpretativa dovresti escludere prima di confermare l'ipotesi principale?`;
+    return `Collega il quadro clinico-funzionale con gli indici quantitativi documentati nei referti strumentali (${exams}).`;
   }
   if (qNum === 3) {
-    return 'Chiediti quale rischio clinico o metodologico correresti impostando un protocollo standard senza aver prima escluso eventuali condizioni prioritarie sottostanti.';
+    return 'Integra i reperti clinici e strumentali per motivare la condotta iniziale più appropriata e l\'obiettivo gestionale prioritario.';
   }
-  if (qNum === 4) {
-    return 'Quale meccanismo fisiopatologico renderebbe controproducente o inefficace una tecnica affine usata in patologie simili? Ragiona per esclusione deduttiva.';
-  }
-  return 'Quale parametro oggettivo a distanza ti indicherebbe un fallimento del compenso o la necessità di rivedere l\'inquadramento diagnostico iniziale?';
+  return 'Considera i fattori di rischio, i limiti biomeccanici o le precauzioni da rispettare nella gestione del paziente.';
 }
 
 window.sanitizeAntiSpoilerTopic = sanitizeAntiSpoilerTopic;
@@ -213,8 +320,6 @@ window.buildCalibratedHintFallback = buildCalibratedHintFallback;
 
 window.AITutorClient = {
   seenPmids: new Set(),
-  // Cache in memoria delle domande per (caseId__tierKey), persistente per l'intera durata del caso
-  // e resettata SOLO quando l'utente clicca su "Nuovo Tentativo"
   questionsCache: new Map(),
 
   getConfig() {
@@ -233,12 +338,7 @@ window.AITutorClient = {
   },
 
   getCacheKey(caseId, tierKey) {
-    const normTier = String(tierKey || 'base').toLowerCase().trim();
-    const t = normTier.includes('avanz') || normTier === '5'
-      ? 'avanzato'
-      : normTier.includes('inter') || normTier === '4'
-        ? 'intermedio'
-        : 'base';
+    const t = normalizeTierKeyName(tierKey);
     return `${caseId}__${t}`;
   },
 
@@ -269,13 +369,9 @@ window.AITutorClient = {
     }
   },
 
-  /**
-   * Effettua il parsing robusto dell'array JSON:
-   * [ { "argomento": "Topic generico", "domanda": "testo domanda", "suggerimento": "testo suggerimento didattico" } ]
-   */
   parseQuestionsJsonArray(rawText, clinicalCase, tierKey = 'base') {
-    const normalizedTier = String(tierKey || 'base').toLowerCase();
-    const expectedCount = normalizedTier.includes('avanz') ? 5 : normalizedTier.includes('inter') ? 4 : 3;
+    const normKey = normalizeTierKeyName(tierKey);
+    const expectedCount = normKey === 'avanzato' ? 5 : normKey === 'intermedio' ? 4 : 3;
     const diffLabel = expectedCount === 5 ? 'Avanzato' : expectedCount === 4 ? 'Intermedio' : 'Base';
     const ptInitials = toDottedInitials(clinicalCase?.patient?.name, 'M.R.');
 
@@ -292,7 +388,6 @@ window.AITutorClient = {
     try {
       parsed = JSON.parse(cleaned);
     } catch (firstErr) {
-      // Estrazione robusta del primo blocco array JSON [...] o oggetto {...}
       const firstBracket = cleaned.indexOf('[');
       const lastBracket = cleaned.lastIndexOf(']');
       if (firstBracket !== -1 && lastBracket > firstBracket) {
@@ -327,7 +422,6 @@ window.AITutorClient = {
       const rawArgomento = String(item.argomento || item.badge || item.topic || '').trim();
       const rawSuggerimento = String(item.suggerimento || item.hint || '').trim();
 
-      // Rimuove prefissi/etichette iniziali (es. "Principi strumentali (Paziente T.A.): ...", "Domanda 1 - ...")
       let cleanedDomanda = rawDomanda
         .replace(/^\s*(?:domanda|quesito)\s*\d+\s*[:.\-–—•]\s*/i, '')
         .replace(/^\s*[^?:\n]{2,90}\(\s*(?:paziente|pz\.?)[^)]*\)\s*:\s*/i, '')
@@ -335,7 +429,6 @@ window.AITutorClient = {
         .trim();
       if (cleanedDomanda.length < 10) cleanedDomanda = rawDomanda;
 
-      // Garantisci che non compaiano mai nomi interi eventualmente sfuggiti e usa solo iniziali puntate
       let safeDomanda = cleanedDomanda
         .replace(
           /\b(?:il\s+paziente|la\s+paziente|paziente|sig\.?\s*|sig\.ra\s+|signor\s+|signora\s+|piccolo\s+|piccola\s+|docente\s+|avvocato\s+|giovane\s+|nel\s+caso\s+di\s+)([A-Z][a-zà-ú]{2,})(?:\s+([A-Z][a-zà-ú]{2,}))?\b/g,
@@ -344,27 +437,28 @@ window.AITutorClient = {
             : `il paziente ${ptInitials}`
         ) || `Quesito clinico #${qNum} relativo al paziente ${ptInitials}.`;
 
-      let safeSuggerimento = rawSuggerimento
-        .replace(
-          /\b(?:il\s+paziente|la\s+paziente|paziente|sig\.?\s*|sig\.ra\s+|signor\s+|signora\s+)([A-Z][a-zà-ú]{2,})(?:\s+([A-Z][a-zà-ú]{2,}))?\b/g,
-          (_, n, s) => s
-            ? `il paziente ${n.charAt(0).toUpperCase()}.${s.charAt(0).toUpperCase()}.`
-            : `il paziente ${ptInitials}`
-        );
+      safeDomanda = sanitizeAntiSpoilerPrompt(safeDomanda, idx, normKey, clinicalCase);
 
-      // Se l'LLM ha restituito letteralmente il testo segnaposto della regola nel campo suggerimento, sostituiscilo col suggerimento calibrato
-      if (!safeSuggerimento || /Stringa\.\s*SE\s+Livello\s+Base/i.test(safeSuggerimento)) {
+      let safeSuggerimento = normKey === 'avanzato'
+        ? ''
+        : rawSuggerimento.replace(
+            /\b(?:il\s+paziente|la\s+paziente|paziente|sig\.?\s*|sig\.ra\s+|signor\s+|signora\s+)([A-Z][a-zà-ú]{2,})(?:\s+([A-Z][a-zà-ú]{2,}))?\b/g,
+            (_, n, s) => s
+              ? `il paziente ${n.charAt(0).toUpperCase()}.${s.charAt(0).toUpperCase()}.`
+              : `il paziente ${ptInitials}`
+          );
+
+      if (normKey !== 'avanzato' && (!safeSuggerimento || /Stringa\.\s*SE\s+Livello\s+Base/i.test(safeSuggerimento))) {
         safeSuggerimento = buildCalibratedHintFallback(clinicalCase, idx, diffLabel);
       }
 
-      const safeArgomento = sanitizeAntiSpoilerTopic(rawArgomento, idx, expectedCount, safeDomanda);
+      const safeArgomento = sanitizeAntiSpoilerTopic(rawArgomento, idx, expectedCount, safeDomanda, normKey);
 
       return {
         num: qNum,
         argomento: safeArgomento,
         domanda: safeDomanda,
         suggerimento: safeSuggerimento,
-        // Campi di compatibilità con il resto della UI e il valutatore
         badge: safeArgomento,
         topic: safeArgomento,
         prompt: safeDomanda,
@@ -376,19 +470,9 @@ window.AITutorClient = {
     return normalizedList;
   },
 
-  /**
-   * Genera o recupera dalla cache le domande per (clinicalCase, tierKey).
-   * - Se già presenti in cache per quella difficoltà e forceRefresh è false, restituisce il set in memoria SENZA chiamate API.
-   * - Risponde con un array di oggetti: [ { argomento, domanda, suggerimento } ].
-   */
   async generateCaseSpecificQuestions(clinicalCase, tierKey = 'base', options = {}) {
     if (!clinicalCase) return null;
-    const normalizedTier = String(tierKey || 'base').toLowerCase();
-    const normKey = normalizedTier.includes('avanz') || normalizedTier === '5'
-      ? 'avanzato'
-      : normalizedTier.includes('inter') || normalizedTier === '4'
-        ? 'intermedio'
-        : 'base';
+    const normKey = normalizeTierKeyName(tierKey);
 
     if (!options.forceRefresh) {
       const cached = this.getCachedQuestions(clinicalCase.id, normKey);
@@ -400,22 +484,26 @@ window.AITutorClient = {
     const qCount = normKey === 'avanzato' ? 5 : normKey === 'intermedio' ? 4 : 3;
     const diffLabel = qCount === 5 ? 'Avanzato' : qCount === 4 ? 'Intermedio' : 'Base';
     const ptInitials = toDottedInitials(clinicalCase.patient?.name, 'M.R.');
+    const orderedTopics = LEVEL_TOPICS_MAP[normKey];
 
     const examsSummary = Object.entries(clinicalCase.instrumentalReports || {})
       .map(([tag, rep]) => `- [${tag}] ${rep.title}: ${rep.reportText}`)
       .join('\n');
 
     const calibrationInstructions = normKey === 'base'
-      ? `LIVELLO BASE (${qCount} domande):
-- DOMANDE: Formula domande teoriche dirette e definizioni ancorate al caso del paziente ${ptInitials} (inquadramento anatomo-fisiologico di base, significato dei parametri strumentali principali, basi della presa in carico).
-- SUGGERIMENTI: Ogni "suggerimento" DEVE indirizzare lo studente verso il concetto anatomico, fisiologico o teorico di base da ripassare (es. "Ripassa la funzione fisiologica del nervo X o il significato teorico del parametro Y").`
+      ? `LIVELLO BASE (${qCount} domande — argomenti nell'ordine: ${orderedTopics.map((t, i) => `${i + 1}) "${t}"`).join(', ')}):
+- DOMANDE: Formulazione guidata, breve e diretta (indica esplicitamente su quale dato o aspetto concentrarsi, UN SOLO obiettivo per domanda).
+- ANTI-SPOILER Q3: La domanda 3 ("Primo passo operativo") deve essere rigorosamente neutra ("Qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e perché?") senza mai rivelare se il caso sia logopedico o d'invio medico.
+- SUGGERIMENTI: Breve indicazione su quale dato o concetto essenziale osservare.`
       : normKey === 'intermedio'
-        ? `LIVELLO INTERMEDIO (${qCount} domande):
-- DOMANDE: Correlazione clinica. Formula domande che chiedono di collegare i sintomi riferiti in anamnesi/bedside dal paziente ${ptInitials} ai risultati quantitativi degli esami strumentali.
-- SUGGERIMENTI: Ogni "suggerimento" DEVE spingere lo studente a confrontare due dati specifici della cartella (es. "Confronta il sintomo X riportato in anamnesi con il referto Y").`
-        : `LIVELLO AVANZATO (${qCount} domande):
-- DOMANDE: Ragionamento clinico complesso, diagnosi differenziale, presa in carico/triage critico e pianificazione terapeutica/prognostica per il paziente ${ptInitials}.
-- SUGGERIMENTI: Il "suggerimento" NON deve MAI essere diretto, ma deve porre un dubbio metodologico o suggerire di escludere una patologia simile/mimetica, stimolando il ragionamento deduttivo.`;
+        ? `LIVELLO INTERMEDIO (${qCount} domande — argomenti nell'ordine: ${orderedTopics.map((t, i) => `${i + 1}) "${t}"`).join(', ')}):
+- DOMANDE: Formulazione clinica standard; chiedi di collegare quadro clinico, scelta/lettura strumentale, gestione prioritaria e limiti/fattori di rischio senza suggerire il singolo indizio nella domanda.
+- ANTI-SPOILER Q3: Formulazione operativa rigorosamente neutra senza mai rivelare se il caso sia di pertinenza logopedica o d'invio medico.
+- SUGGERIMENTI: Invita a incrociare i dati clinici e strumentali della cartella.`
+        : `LIVELLO AVANZATO (${qCount} domande — argomenti nell'ordine: ${orderedTopics.map((t, i) => `${i + 1}) "${t}"`).join(', ')}):
+- DOMANDE: Formulazione aperta ad alta autonomia (nessun indizio guidato; richiede diagnosi differenziale, red flags, interpretazione strumentale complessa, strategia e controindicazioni, gestione multidisciplinare e follow-up).
+- ANTI-SPOILER Q2: La domanda sulle red flags e priorità operativa non deve mai svelare in anticipo se siano presenti red flags d'invio medico o pertinenza logopedica.
+- SUGGERIMENTI: Imposta "suggerimento": "" (stringa vuota, nessun indizio guidato).`;
 
     const prompt = `Genera esattamente ${qCount} quesiti per il caso clinico seguente, calibrati sul livello "${diffLabel}".
 
@@ -432,22 +520,9 @@ ${examsSummary}
 ${calibrationInstructions}
 
 REGOLE TASSATIVE DI OUTPUT:
-1. ATTENZIONE: È una grave violazione della privacy stampare il nome del paziente. Devi ESTRARRE le iniziali dal nome fornito (es. Mario Rossi diventa M.R.) e usare SOLO quelle nelle domande (in questo caso usa SOLO "${ptInitials}").
-2. Rispondi ESCLUSIVAMENTE con un array JSON valido di ${qCount} oggetti. Nessun testo fuori dall'array JSON.
-3. Ogni oggetto deve avere ESATTAMENTE questa struttura:
-[
-  {
-    "argomento": "Topic generico",
-   "domanda": "Frase interrogativa diretta e discorsiva. TASSATIVO: DIVIETO ASSOLUTO di inserire prefissi, argomenti o parentesi all'inizio (ES. VIETATO: 'Fisiologia (Paziente T.A.):'). Scrivi SOLO la domanda diretta. TASSATIVO: DIVIETO di usare formule copia-incolla (es. 'la funzione compromessa'). Cita SEMPRE il sintomo specifico reale o il referto del caso.",
-    "suggerimento": "Stringa. SE Livello Base: indica la teoria/anatomia. SE Livello Intermedio: fai confrontare un sintomo con un referto. SE Livello Avanzato: poni un dubbio di diagnosi differenziale."
-  }
-]
-4. ANTI-SPOILER SUL CAMPO "argomento":
-   - Il campo "argomento" DEVE essere macro-categoriale e generico (es. "Inquadramento Clinico", "Analisi Strumentale", "Fisiologia", "Diagnosi Differenziale", "Pianificazione Clinica").
-   - Per la domanda sulla presa in carico / triage, "argomento" deve essere categoricamente neutrale ("Competenza Professionale" o "Triage"), senza MAI far intuire la risposta corretta o svelare la diagnosi.
-5. STILE DEL CAMPO "domanda" (NESSUN PREFISSO & DINAMISMO CLINICO):
-   - Il campo "domanda" deve contenere ESCLUSIVAMENTE la frase interrogativa diretta: VIETATI prefissi, etichette, argomenti o "(Paziente ${ptInitials}):" all'inizio della domanda.
-   - NIENTE template ripetitivi o generici: formula quesiti unici e discorsivi, come posti a voce da un supervisore clinico umano, citando sintomi, fasi/test esatti e valori reali di ${ptInitials} (${clinicalCase.subject === 'Deglutologia' ? 'cita il sintomo esatto o la fase della deglutizione' : clinicalCase.subject === 'Audiologia' ? 'cita il test esatto e il suo esito' : 'cita il reperto o il parametro strumentale preciso'}) e variando sempre vocabolario e struttura delle frasi.`;
+1. Usa SOLO le iniziali "${ptInitials}" per il paziente.
+2. Rispondi ESCLUSIVAMENTE con un array JSON valido di ${qCount} oggetti { "argomento", "domanda", "suggerimento" }.
+3. Non chiedere MAI di ripetere scelte già effettuate nel box di triage soprastante e non spoilerare MAI la pertinenza logopedica o medica nel testo delle domande.`;
 
     const rawJson = await this.callLLM(FIXED_TUTOR_SYSTEM_PROMPT, prompt, true);
     const questionsArray = this.parseQuestionsJsonArray(rawJson, clinicalCase, normKey);
@@ -518,10 +593,10 @@ REGOLE TASSATIVE DI OUTPUT:
     const parser = new DOMParser();
     const xmlDoc = parser.parseFromString(xmlText, 'text/xml');
 
-    const title = xmlDoc.querySelector('ArticleTitle')?.textContent?.trim() || `Case Report PubMed PMID ${chosenPmid}`;
+    const title = xmlDoc.querySelector('ArticleTitle')?.textContent?.trim() || `Case Report Clinico ${chosenPmid}`;
     const journal = xmlDoc.querySelector('Journal > Title')?.textContent?.trim() ||
                     xmlDoc.querySelector('MedlineJournalInfo > MedlineTA')?.textContent?.trim() ||
-                    'PubMed Indexed Medical Journal';
+                    'Medical Journal';
     const pubYear = xmlDoc.querySelector('JournalIssue > PubDate > Year')?.textContent?.trim() ||
                     xmlDoc.querySelector('ArticleDate > Year')?.textContent?.trim() || '2024';
 
@@ -537,7 +612,7 @@ REGOLE TASSATIVE DI OUTPUT:
       const label = node.getAttribute('Label');
       const txt = node.textContent?.trim() || '';
       return label ? `**${label}:** ${txt}` : txt;
-    }).join('\n\n') || 'Abstract clinico disponibile su PubMed.';
+    }).join('\n\n') || 'Abstract clinico disponibile.';
 
     const doiNode = Array.from(xmlDoc.querySelectorAll('ArticleId')).find(n => n.getAttribute('IdType') === 'doi');
     const doi = doiNode?.textContent?.trim() || '';
@@ -547,7 +622,7 @@ REGOLE TASSATIVE DI OUTPUT:
       title,
       journal,
       pubYear,
-      authors: authors || 'Autori Clinici PubMed',
+      authors: authors || 'Autori Clinici',
       doi,
       abstractText,
       url: `https://pubmed.ncbi.nlm.nih.gov/${chosenPmid}/`,
@@ -644,7 +719,7 @@ REGOLE TASSATIVE DI OUTPUT:
         selectedExamTags
       });
     } catch (pmErr) {
-      console.warn('Fallback senza articolo PubMed diretto:', pmErr);
+      console.warn('Fallback senza articolo diretto:', pmErr);
     }
 
     const activeTag = (selectedExamTags && selectedExamTags[0] && selectedExamTags[0] !== 'ALL')
@@ -652,18 +727,18 @@ REGOLE TASSATIVE DI OUTPUT:
       : (subject === 'Audiologia' ? 'Audiometria' : subject === 'Otorinolaringoiatria' ? 'Stroboscopia' : 'FEES');
 
     const pubmedContextBlock = pubmedArticle
-      ? `FONTE REALE PUBMED SCARICATA IN DIRETTA (PMID: ${pubmedArticle.pmid}):
+      ? `FONTE CLINICA SCARICATA IN DIRETTA (ID: ${pubmedArticle.pmid}):
 Titolo Originale: ${pubmedArticle.title}
 Rivista: ${pubmedArticle.journal} (${pubmedArticle.pubYear}) — Autori: ${pubmedArticle.authors}
-Abstract Originale PubMed:
+Abstract:
 ${pubmedArticle.abstractText}
 
-ISTRUZIONE FONDAMENTALE: Costruisci il caso clinico simulato in italiano partendo fedelmente da questo vero Case Report PubMed (PMID ${pubmedArticle.pmid}), usando ESCLUSIVAMENTE iniziali puntate per il paziente (es. "M.R."), includendo tutti gli esami strumentali pertinenti e domande con struttura { "argomento", "domanda", "suggerimento" } con badge argomento rigorosamente macro-categoriali e anti-spoiler.`
-      : `Genera un caso clinico realistico e dettagliato in stile Case Report universitario, usando ESCLUSIVAMENTE iniziali puntate per il paziente (es. "M.R.") e domande con struttura { "argomento", "domanda", "suggerimento" }.`;
+ISTRUZIONE FONDAMENTALE: Costruisci il caso clinico simulato in italiano partendo fedelmente da questo caso clinico, usando ESCLUSIVAMENTE iniziali puntate per il paziente (es. "M.R."), includendo gli esami strumentali pertinenti e domande con struttura { "argomento", "domanda", "suggerimento" } rigorosamente anti-spoiler.`
+      : `Genera un caso clinico realistico e dettagliato in stile universitario, usando ESCLUSIVAMENTE iniziali puntate per il paziente (es. "M.R.") e domande con struttura { "argomento", "domanda", "suggerimento" } rigorosamente anti-spoiler.`;
 
     const prompt = `Genera un caso clinico interattivo completo in ITALIANO per uno studente di Logopedia.
 Materia selezionata: ${subject}
-Argomento richiesto: ${topic || 'Ispirato direttamente al Case Report PubMed'}
+Argomento richiesto: ${topic || 'Scenario clinico specialistico'}
 Livello di difficoltà: ${difficulty}
 Numero di domande attive: ${questionCount}
 Tag strumentale principale da includere: ${activeTag}
@@ -689,7 +764,9 @@ ${pubmedContextBlock}`;
     out.id = out.id || `AI-${Math.floor(100 + Math.random() * 900)}`;
     out.subject = out.subject || subject || 'Deglutologia';
     out.difficulty = out.difficulty || difficulty || 'Intermedio';
-    out.defaultQuestionCount = questionCount || 3;
+    const normKey = normalizeTierKeyName(out.difficulty, questionCount);
+    const targetQCount = normKey === 'avanzato' ? 5 : normKey === 'intermedio' ? 4 : 3;
+    out.defaultQuestionCount = targetQCount;
     out.isTrap = Boolean(out.isTrap);
     out.examTags = Array.isArray(out.examTags) && out.examTags.length > 0 ? out.examTags : [activeTag || 'FEES'];
     out.defaultExamTag = out.defaultExamTag || out.examTags[0];
@@ -709,43 +786,91 @@ ${pubmedContextBlock}`;
     if (!out.instrumentalReports[firstTag]) {
       out.instrumentalReports[firstTag] = {
         title: `Esame Strumentale ${firstTag}`,
-        reportText: 'Referto strumentale generato dal caso clinico.',
+        reportText: 'Referto strumentale del caso clinico.',
         vizData: {}
       };
     }
 
-    const rawQuestions = Array.isArray(out.questions) && out.questions.length > 0 ? out.questions : [
-      {
-        argomento: 'Fisiologia',
-        domanda: `Qual è il meccanismo anatomo-fisiopatologico alla base del quadro clinico del paziente ${out.patient.name}?`,
-        suggerimento: buildCalibratedHintFallback(out, 0, out.difficulty)
-      },
-      {
-        argomento: 'Analisi Strumentale',
-        domanda: `Come interpreti i reperti strumentali (${out.examTags.join(', ')}) rilevati nel paziente ${out.patient.name}?`,
-        suggerimento: buildCalibratedHintFallback(out, 1, out.difficulty)
-      },
-      {
-        argomento: 'Competenza Professionale',
-        domanda: `Quale inquadramento di competenza professionale e quale gestione immediata imposti per il paziente ${out.patient.name}?`,
-        suggerimento: buildCalibratedHintFallback(out, 2, out.difficulty)
-      },
-      {
-        argomento: 'Pianificazione Clinica',
-        domanda: `Quale razionale guida la scelta del protocollo specifico per il paziente ${out.patient.name}?`,
-        suggerimento: buildCalibratedHintFallback(out, 3, out.difficulty)
-      },
-      {
-        argomento: 'Monitoraggio e Follow-up',
-        domanda: `Quali indicatori strumentali e clinici monitori al follow-up del paziente ${out.patient.name}?`,
-        suggerimento: buildCalibratedHintFallback(out, 4, out.difficulty)
-      }
-    ];
+    const fallbackByTier = {
+      base: [
+        {
+          argomento: LEVEL_TOPICS_MAP.base[0],
+          domanda: `Concentrandoti sul referto di ${out.examTags[0]} del paziente ${out.patient.name}, quale dato o segno principale si discosta dalla norma?`,
+          suggerimento: buildCalibratedHintFallback(out, 0, 'Base')
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.base[1],
+          domanda: `Osservando i sintomi principali di ${out.patient.name}, quale struttura anatomica o meccanismo essenziale spiega il quadro?`,
+          suggerimento: buildCalibratedHintFallback(out, 1, 'Base')
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.base[2],
+          domanda: buildNeutralOperationalPrompt(out, 'base', 2),
+          suggerimento: buildCalibratedHintFallback(out, 2, 'Base')
+        }
+      ],
+      intermedio: [
+        {
+          argomento: LEVEL_TOPICS_MAP.intermedio[0],
+          domanda: `Come si collegano i rilievi anamnestici e al bedside del paziente ${out.patient.name} sul piano clinico-funzionale?`,
+          suggerimento: buildCalibratedHintFallback(out, 0, 'Intermedio')
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.intermedio[1],
+          domanda: `Integra gli esiti strumentali (${out.examTags.join(', ')}) nel ragionamento valutativo per il paziente ${out.patient.name}.`,
+          suggerimento: buildCalibratedHintFallback(out, 1, 'Intermedio')
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.intermedio[2],
+          domanda: buildNeutralOperationalPrompt(out, 'intermedio', 2),
+          suggerimento: buildCalibratedHintFallback(out, 2, 'Intermedio')
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.intermedio[3],
+          domanda: `Quali limiti funzionali o fattori di rischio devono essere considerati nella gestione del paziente ${out.patient.name}?`,
+          suggerimento: buildCalibratedHintFallback(out, 3, 'Intermedio')
+        }
+      ],
+      avanzato: [
+        {
+          argomento: LEVEL_TOPICS_MAP.avanzato[0],
+          domanda: `Quali ipotesi e criteri guidano la diagnosi differenziale per il quadro presentato dal paziente ${out.patient.name}?`,
+          suggerimento: ''
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.avanzato[1],
+          domanda: buildNeutralOperationalPrompt(out, 'avanzato', 1),
+          suggerimento: ''
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.avanzato[2],
+          domanda: `Fornisci un'interpretazione integrata dei reperti strumentali (${out.examTags.join(', ')}) del paziente ${out.patient.name}.`,
+          suggerimento: ''
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.avanzato[3],
+          domanda: buildNeutralOperationalPrompt(out, 'avanzato', 3),
+          suggerimento: ''
+        },
+        {
+          argomento: LEVEL_TOPICS_MAP.avanzato[4],
+          domanda: `Come imposti il coordinamento multidisciplinare e gli indicatori oggettivi di follow-up per il paziente ${out.patient.name}?`,
+          suggerimento: ''
+        }
+      ]
+    };
+
+    const rawQuestions = Array.isArray(out.questions) && out.questions.length > 0
+      ? out.questions.slice(0, targetQCount)
+      : fallbackByTier[normKey];
 
     out.questions = rawQuestions.map((q, idx) => {
-      const domanda = String(q.domanda || q.prompt || q.text || '').trim();
-      const argomento = sanitizeAntiSpoilerTopic(q.argomento || q.badge || q.topic, idx, rawQuestions.length, domanda);
-      const suggerimento = String(q.suggerimento || q.hint || buildCalibratedHintFallback(out, idx, out.difficulty)).trim();
+      const rawDom = String(q.domanda || q.prompt || q.text || '').trim();
+      const domanda = sanitizeAntiSpoilerPrompt(rawDom, idx, normKey, out);
+      const argomento = sanitizeAntiSpoilerTopic(q.argomento || q.badge || q.topic, idx, targetQCount, domanda, normKey);
+      const suggerimento = normKey === 'avanzato'
+        ? ''
+        : String(q.suggerimento || q.hint || buildCalibratedHintFallback(out, idx, out.difficulty)).trim();
       return {
         num: idx + 1,
         argomento,
@@ -768,7 +893,7 @@ ${pubmedContextBlock}`;
         ];
       }
       if (!out.rubric.tutorSolution[`q${i}`]) {
-        out.rubric.tutorSolution[`q${i}`] = 'Formulazione clinica secondo le linee guida logopediche.';
+        out.rubric.tutorSolution[`q${i}`] = 'Formulazione clinica secondo le linee guida specialistiche.';
       }
     }
     out.rubric.trapExplanation = out.rubric.trapExplanation || 'Valutazione della pertinenza clinica e del lavoro d\'équipe.';
@@ -784,7 +909,7 @@ ${pubmedContextBlock}`;
       const officialSol = clinicalCase.rubric?.tutorSolution?.[`q${i}`] || '';
       qaPairs.push(
         `DOMANDA ${i} (${qObj ? (qObj.domanda || qObj.prompt || qObj.text) : ''}):\n` +
-        `- Risposta scritta dallo studente: "${studentAnswers[`q${i}`] || '(Nessuna risposta inserita)'}"\n` +
+        `- Risposta scritta dallo studente: "${studentAnswers[`q${i}`] || '(Non svolta)'}"\n` +
         `- Riferimento clinico del caso: "${officialSol}"`
       );
     }
@@ -795,7 +920,7 @@ DIRETTIVA PRIVACY: Riferisciti al paziente ESCLUSIVAMENTE con le iniziali "${ptI
 CASO CLINICO IN ESAME:
 - ID & Titolo: ${clinicalCase.id} — ${clinicalCase.title} (${clinicalCase.subject}, ${clinicalCase.difficulty})
 - Paziente: ${ptInitials}, ${clinicalCase.patient?.age} anni (${clinicalCase.patient?.sex}) — ${clinicalCase.patient?.history} ${clinicalCase.patient?.symptoms}
-- È un Caso Trabocchetto di esclusiva competenza medica/chirurgica? ${clinicalCase.isTrap ? 'SÌ (CASO TRABOCCHETTO MEDICO/CHIRURGICO!)' : 'NO (Pertinenza riabilitativa logopedica)'}
+- È un quadro di esclusiva pertinenza medica/chirurgica? ${clinicalCase.isTrap ? 'SÌ (ESCLUSIVA PERTINENZA MEDICA/CHIRURGICA)' : 'NO (Pertinenza riabilitativa logopedica)'}
 - Scelta di Triage dichiarata dallo studente: ${studentAnswers.competenceChoice === 'medical_only' ? 'ESCLUSIVA PERTINENZA MEDICA/CHIRURGICA' : 'PERTINENZA LOGOPEDICA'}
 
 RISPOSTE DELLO STUDENTE DA VALUTARE:

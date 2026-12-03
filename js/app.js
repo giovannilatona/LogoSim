@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Controller Principale di LogoSim — Supporta Domande Scalabili (3, 4, 5)
  * e Valutazione con Rigore Anatomico + Mobilità Descrittiva/Clinica.
  */
@@ -34,24 +34,42 @@ window.REPORT_FORM_CONFIG = REPORT_FORM_CONFIG;
 /**
  * Flag globale Modalità Sviluppo (`DEV_MODE`):
  * - Di default `false` (interfaccia ufficiale pulita, senza Modalità Demo né switch di test).
- * - Si controlla esclusivamente tramite parametri URL persistiti in `localStorage`:
- *   `?dev=1` attiva `DEV_MODE`, `?dev=0` lo disattiva (rimuovendo il flag salvato).
+ * - Attivabile solo tramite chiave dedicata via parametro URL (`?devkey=...`), salvata in `localStorage`
+ *   e rimossa immediatamente dall'URL per non esporre parametri di debug nell'interfaccia.
  */
 window.DEV_MODE = false;
 
 (function () {
-  const APP_VERSION = 'v0.9.0';
+  const APP_VERSION = 'v0.9.1';
+  const DEV_UNLOCK_TOKEN = 'logosim_admin_2026';
+  const DEV_STORAGE_KEY = 'logosim_dev_unlocked';
 
-  // Rilevamento immediato di DEV_MODE esclusivamente da URL (?dev=1 / ?dev=0) persistito in localStorage
+  // Rilevamento blindato di DEV_MODE esclusivamente su localhost tramite chiave dedicata (?devkey=...) persistita in localStorage
   try {
-    const urlParams = new URLSearchParams(window.location.search || '');
-    if (urlParams.get('dev') === '1') {
-      localStorage.setItem('logosim_dev_mode', '1');
-    } else if (urlParams.get('dev') === '0') {
+    const host = String(window.location.hostname || '').toLowerCase();
+    const isLocalHost = host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || host === '::1';
+    if (!isLocalHost) {
+      localStorage.removeItem(DEV_STORAGE_KEY);
       localStorage.removeItem('logosim_dev_mode');
+      localStorage.setItem('logosim_demo_mode', '0');
       sessionStorage.removeItem('logosim_dev_mode');
+      window.DEV_MODE = false;
+    } else {
+      const url = new URL(window.location.href);
+      const devKeyParam = url.searchParams.get('devkey');
+      if (devKeyParam === DEV_UNLOCK_TOKEN) {
+        localStorage.setItem(DEV_STORAGE_KEY, '1');
+        url.searchParams.delete('devkey');
+        window.history.replaceState({}, document.title, url.pathname + url.search + url.hash);
+      } else if (devKeyParam === 'off' || devKeyParam === '0') {
+        localStorage.removeItem(DEV_STORAGE_KEY);
+        localStorage.removeItem('logosim_dev_mode');
+        sessionStorage.removeItem('logosim_dev_mode');
+        url.searchParams.delete('devkey');
+        window.history.replaceState({}, document.title, url.pathname + url.search + url.hash);
+      }
+      window.DEV_MODE = localStorage.getItem(DEV_STORAGE_KEY) === '1';
     }
-    window.DEV_MODE = localStorage.getItem('logosim_dev_mode') === '1';
   } catch (e) {
     window.DEV_MODE = false;
   }
@@ -140,10 +158,10 @@ window.DEV_MODE = false;
     selectedAgeGroup: 'ALL',
     selectedAgeGroups: [], // Selezione multipla fasce d'età: [] (Tutto) o ['Età Evolutiva']
     selectedTherapeuticGoal: 'ALL',
-    selectedDifficulty: 'Tutti',
-    selectedDifficulties: [], // Selezione multipla difficoltà: [] (Tutti) o ['Base', 'Intermedio']
+    selectedDifficulty: 'Tutto',
+    selectedDifficulties: [], // Selezione multipla difficoltà: [] (Tutto) | ['Base'] | ['Intermedio'] | ['Avanzato']
     topicQuery: '',
-    questionCountMode: 'auto', // 'auto' | 'base' | 'intermedio' | 'avanzato' | 3 | 4 | 5
+    questionCountMode: 'auto', // 'auto' | 'base' | 'intermedio' | 'avanzato'
     questionTierMode: 'auto',
     currentCase: null,
     activeInstrumentalTag: null,
@@ -308,8 +326,8 @@ historyDifficultyFilters: [],
     const findings = Array.isArray(rawCase.diagnosticFindings) ? rawCase.diagnosticFindings : [];
     const out = rawCase.expectedOutcome || {};
 
-    const pmid = String(meta.pmid || '000000');
-    const caseId = `PMID-${pmid}`;
+    const pmid = meta.pmid ? String(meta.pmid) : '';
+    const caseId = meta.caseId ? String(meta.caseId) : `PMID-${pmid || '000000'}`;
     const rawSubj = meta.subjectArea || 'Deglutologia';
     const subject = rawSubj === 'Diagnostica' ? 'Diagnostica per Immagini' : rawSubj;
     const difficulty = meta.difficulty || 'Intermedio';
@@ -333,17 +351,27 @@ historyDifficultyFilters: [],
       else if (nameLower.includes('abr') || nameLower.includes('potenziali evocati')) tag = 'ABR';
       else if (nameLower.includes('acufenometr') || nameLower.includes('profilo percettivo') || nameLower.includes('oae')) tag = 'OAE';
       else if (nameLower.includes('stroboscop') || nameLower.includes('laringotracheo') || nameLower.includes('sunnybrook')) tag = 'Stroboscopia';
+      else if (nameLower.includes('fibrolaringoscop') || nameLower.includes('laringoscop')) tag = 'Fibrolaringoscopia';
       else if (nameLower.includes('analisi acustica') || nameLower.includes('mdvp') || nameLower.includes('prosodia')) tag = 'Analisi Acustica della Voce';
       else if (nameLower.includes('nasometr')) tag = 'Nasometria';
       else if (nameLower.includes('vfs') || nameLower.includes('videofluoroscop') || nameLower.includes('esofagogramma') || nameLower.includes('angio-tc')) tag = 'VFS';
       else if (nameLower.includes('fees') || nameLower.includes('endoscop')) tag = 'FEES';
       else if (nameLower.includes('manometr') || nameLower.includes('hrm') || nameLower.includes('pression')) tag = 'Manometria-HRM';
       else if (nameLower.includes('robertson') || nameLower.includes('semg')) tag = 'sEMG';
+      else if (nameLower.includes('percettiva') || nameLower.includes('girbas') || nameLower.includes('vhi')) tag = 'Valutazione Percettiva';
+      else if (nameLower.includes('deglutitoria') || nameLower.includes('guss') || nameLower.includes('eat-10') || nameLower.includes('test dell')) tag = 'Valutazione Deglutitoria';
+      else if (nameLower.includes('tc ') || nameLower.startsWith('tc') || nameLower.includes('tomografia')) tag = 'TC';
+      else if (nameLower.includes('rm ') || nameLower.startsWith('rm') || nameLower.includes('risonanza')) tag = 'RM';
+      else if (nameLower.includes('bilancio articolatorio') || nameLower.includes('intelligibilit')) tag = 'Bilancio Articolatorio';
+      else if (nameLower.includes('soglia uditiva') || nameLower.includes('confronto soglia') || nameLower.includes('canaloplastica')) tag = 'Audiometria Post-Op';
       else if (gType === 'AUDIOMETRY') tag = 'Audiometria';
       else if (gType === 'HRM') tag = 'Manometria-HRM';
       else if (gType === 'VOICE_ACOUSTICS') tag = 'Analisi Acustica della Voce';
       else if (gType === 'ABR') tag = 'ABR';
-      else tag = `Esame-${idx + 1}`;
+      else {
+        const cleanBase = String(f.examName || '').split('(')[0].trim();
+        tag = (cleanBase && cleanBase.length <= 24 && cleanBase.split(/\s+/).length <= 3) ? cleanBase : 'Referto Strumentale';
+      }
 
       if (examTags.includes(tag)) {
         tag = tag === 'Audiometria' ? 'Impedenzometria' : tag === 'FEES' ? 'VFS' : `${tag}-${idx + 1}`;
@@ -439,41 +467,6 @@ historyDifficultyFilters: [],
         .join('');
     })();
 
-    const caseQuestions = [
-      { num: 1, badge: 'Fisiologia', prompt: `Sulla base dell'anamnesi del paziente ${ptInitials} (${age} anni, ${prof.chiefComplaint}), quale meccanismo anatomo-fisiopatologico spiega il quadro clinico?` },
-      { num: 2, badge: 'Analisi Strumentale', prompt: `Analizza i tracciati grafici strumentali (${examTags.join(', ')}) del paziente ${ptInitials}: quali valori numerici si discostano dalla norma e cosa indicano?` },
-      { num: 3, badge: 'Presa in Carico / Triage', prompt: `Motiva sul piano clinico e strumentale i criteri di priorità e sicurezza per il paziente ${ptInitials} e imposta l'impalcatura di gestione iniziale.` },
-      { num: 4, badge: 'Pianificazione Clinica', prompt: `Delinea le strategie compensatorie e gli esercizi riabilitativi mirati per il paziente ${ptInitials}.` },
-      { num: 5, badge: 'Monitoraggio e Follow-up', prompt: `Quali parametri strumentali oggettivi monitorerai al follow-up del paziente ${ptInitials} per verificare l'efficacia dell'intervento?` }
-    ];
-
-    const baseRubric = {
-      q1_groups: [
-        { label: `Meccanismo fisiopatologico specifico (${prof.chiefComplaint})`, terms: ['fisiopatolog', 'lesione', 'deficit', 'nerv', 'muscol', 'cocle', 'laring', 'faring', 'esofag', 'veli', 'gangli', 'sinaps', 'otoferlin', 'granulom', 'acalasi', 'opmd', 'aort', 'miller', 'wilson', 'virus', 'sars'] }
-      ],
-      q2_groups: [
-        { label: `Interpretazione quantitativa dei tracciati (${examTags.join(', ')})`, terms: ['db', 'hz', 'mmhg', 'ms', 'jitter', 'shimmer', 'hnr', 'onda', 'soglia', 'pressione', 'ues', 'les', 'latenza', 'timpan', 'pas', 'yale', 'nasalance', 'tracciato'] }
-      ],
-      q3_groups: [
-        { label: isTrap ? 'Riconoscimento Red Flags e invio medico-chirurgico prioritario' : 'Triage logopedico e impostazione della presa in carico', terms: isTrap ? ['medico', 'chirurg', 'urgen', 'priorit', 'invio', 'controindicat', 'red flag', 'trabocchetto'] : ['logoped', 'counselling', 'riabilit', 'trattament', 'compenso', 'sicurezza', 'presa in carico'] }
-      ],
-      q4_groups: [
-        { label: 'Strategie compensatorie e riabilitazione specifica basata sulle evidenze', terms: ['eserciz', 'manovr', 'postur', 'consistenz', 'iddsi', 'training', 'vocale', 'percettiv', 'deglut', 'igiene', 'sovte', 'articol', 'ling', 'botulin'] }
-      ],
-      q5_groups: [
-        { label: 'Indicatori oggettivi di follow-up strumentale', terms: ['follow-up', 'controllo', 'rivalutazion', 'strumental', 'migliorament', 'recupero', 'soglia', 'score'] }
-      ],
-      trapExplanation: out.redFlagJustification || out.logopedicDiagnosis || 'Valutazione multidisciplinare e presa in carico secondo evidenze cliniche.',
-      tutorSolution: {
-        q1: `**Inquadramento Anatomo-Fisiopatologico (${ptInitials}, ${age} anni):** ${out.logopedicDiagnosis || prof.chiefComplaint}. ${form.proximatePathologicalAnamnesis || ''}`,
-        q2: `**Semeiotica Strumentale Multi-Parametrica (${examTags.join(' + ')}):** ${findings.map(f => `*${f.examName}*: ${f.clinicalInterpretation}`).join(' • ')}`,
-        q3: `**Triage e Piano di Gestione:** ${(out.recommendedTreatmentPlan || []).join('; ')}. ${out.redFlagJustification ? `**Nota Triage:** ${out.redFlagJustification}` : ''}`,
-        q4: `**Protocollo Riabilitativo Mirato:** ${(out.recommendedTreatmentPlan || []).slice(1).join('; ') || 'Intervento personalizzato calibrato sui reperti strumentali del paziente.'}`,
-        q5: `**Follow-up e Criteri Oggettivi di Esito:** Rivalutazione strumentale comparativa su ${examTags.join(', ')} rispetto ai valori normativi di riferimento (${findings[0]?.normativeReference || 'standard clinico'}).`
-      }
-    };
-
-    // Costruisce 3 set DISTINTI e calibrati per livello (Base = 3, Intermedio = 4, Avanzato = 5), evitando che le domande vecchie si sommino a quelle nuove
     const chiefComplaintText = (prof.chiefComplaint || `quadro clinico di ${subject}`)
       .replace(/\s*\([^)]*\)/g, '')
       .replace(/\.$/, '')
@@ -482,183 +475,247 @@ historyDifficultyFilters: [],
     const primaryExam = examTags[0] || examsJoined;
     const primaryNormRef = findings[0]?.normativeReference || 'standard normativi di riferimento';
 
+    const cleanTriageStr = (s) => (typeof window.sanitizeUiTriageText === 'function' ? window.sanitizeUiTriageText(s) : String(s || ''));
+
+    const baseFallbackRubric = {
+      q1_groups: [
+        { label: `Lettura del dato principale (${primaryExam})`, terms: ['db', 'hz', 'mmhg', 'ms', 'jitter', 'shimmer', 'hnr', 'onda', 'soglia', 'pressione', 'ues', 'les', 'latenza', 'timpan', 'pas', 'yale', 'nasalance', 'tracciato'] }
+      ],
+      q2_groups: [
+        { label: `Meccanismo o causa essenziale (${chiefComplaintText})`, terms: ['fisiopatolog', 'lesione', 'deficit', 'nerv', 'muscol', 'cocle', 'laring', 'faring', 'esofag', 'veli', 'gangli', 'sinaps', 'otoferlin', 'granulom', 'acalasi', 'opmd', 'aort', 'miller', 'wilson', 'virus', 'sars'] }
+      ],
+      q3_groups: [
+        { label: isTrap ? 'Riconoscimento priorità medico-chirurgica e invio specialistico' : 'Impostazione del primo passo operativo logopedico', terms: isTrap ? ['medico', 'chirurg', 'urgen', 'priorit', 'invio', 'specialistic', 'controindicat', 'red flag', 'trabocchetto'] : ['logoped', 'counselling', 'riabilit', 'trattament', 'compenso', 'sicurezza', 'presa in carico'] }
+      ],
+      trapExplanation: cleanTriageStr(out.redFlagJustification || out.logopedicDiagnosis || 'Valutazione multidisciplinare e condotta operativa secondo evidenze cliniche.'),
+      tutorSolution: {
+        q1: `**Lettura del Dato Strumentale (${examsJoined}):** ${findings.map(f => `*${f.examName}*: ${f.clinicalInterpretation}`).join(' • ')}`,
+        q2: `**Meccanismo Anatomo-Fisiopatologico (${ptInitials}, ${age} anni):** ${out.logopedicDiagnosis || prof.chiefComplaint}. ${form.proximatePathologicalAnamnesis || ''}`,
+        q3: cleanTriageStr(`**Primo Passo Operativo:** ${(out.recommendedTreatmentPlan || []).join('; ')}. ${out.redFlagJustification ? `**Nota Triage:** ${out.redFlagJustification}` : ''}`)
+      }
+    };
+
+    const intermedioFallbackRubric = {
+      q1_groups: baseFallbackRubric.q2_groups,
+      q2_groups: baseFallbackRubric.q1_groups,
+      q3_groups: baseFallbackRubric.q3_groups,
+      q4_groups: [
+        { label: 'Limiti operativi, precauzioni e fattori di rischio', terms: ['eserciz', 'manovr', 'postur', 'consistenz', 'iddsi', 'training', 'vocale', 'percettiv', 'deglut', 'igiene', 'sovte', 'articol', 'ling', 'botulin', 'rischi', 'controindicat', 'fatica', 'monitoragg'] }
+      ],
+      trapExplanation: baseFallbackRubric.trapExplanation,
+      tutorSolution: {
+        q1: baseFallbackRubric.tutorSolution.q2,
+        q2: baseFallbackRubric.tutorSolution.q1,
+        q3: baseFallbackRubric.tutorSolution.q3,
+        q4: cleanTriageStr(`**Strategia, Limiti e Fattori di Rischio:** ${(out.recommendedTreatmentPlan || []).slice(1).join('; ') || 'Attenzione alle precauzioni biomeccaniche e ai fattori di rischio specifici del paziente.'}`)
+      }
+    };
+
+    const avanzatoFallbackRubric = {
+      q1_groups: baseFallbackRubric.q2_groups,
+      q2_groups: baseFallbackRubric.q3_groups,
+      q3_groups: baseFallbackRubric.q1_groups,
+      q4_groups: intermedioFallbackRubric.q4_groups,
+      q5_groups: [
+        { label: 'Gestione multidisciplinare e indicatori oggettivi di follow-up', terms: ['follow-up', 'controllo', 'rivalutazion', 'strumental', 'migliorament', 'recupero', 'soglia', 'score', 'multidisciplin', 'équipe', 'specialistic'] }
+      ],
+      trapExplanation: baseFallbackRubric.trapExplanation,
+      tutorSolution: {
+        q1: baseFallbackRubric.tutorSolution.q2,
+        q2: baseFallbackRubric.tutorSolution.q3,
+        q3: baseFallbackRubric.tutorSolution.q1,
+        q4: intermedioFallbackRubric.tutorSolution.q4,
+        q5: `**Gestione Multidisciplinare e Follow-up:** Rivalutazione strumentale comparativa su ${examsJoined} in équipe rispetto ai riferimenti normativi (${primaryNormRef}).`
+      }
+    };
+
     const baseTierQuestions = [
       {
         num: 1,
-        argomento: 'Fisiologia',
-        badge: 'Fisiologia',
-        domanda: `Nel caso di ${ptInitials} (${age} anni), quali strutture anatomiche e nervi cranici sono direttamente coinvolti nel quadro di ${chiefComplaintText}?`,
-        prompt: `Nel caso di ${ptInitials} (${age} anni), quali strutture anatomiche e nervi cranici sono direttamente coinvolti nel quadro di ${chiefComplaintText}?`,
-        suggerimento: `Individua il distretto anatomico e l'innervazione cranica fisiologicamente responsabili della funzione alterata in ${chiefComplaintText} (${subject}).`
+        argomento: 'Lettura del dato / segno principale',
+        badge: 'Lettura del dato / segno principale',
+        domanda: `Concentrandoti sul referto di ${primaryExam} del paziente ${ptInitials}, quale parametro o segno principale risulta fuori norma?`,
+        prompt: `Concentrandoti sul referto di ${primaryExam} del paziente ${ptInitials}, quale parametro o segno principale risulta fuori norma?`,
+        suggerimento: `Confronta i valori riportati in ${primaryExam} con le soglie fisiologiche di riferimento (${primaryNormRef}).`
       },
       {
         num: 2,
-        argomento: 'Analisi Strumentale',
-        badge: 'Analisi Strumentale',
-        domanda: `Quali parametri fondamentali misurano gli esami eseguiti su ${ptInitials} (${examsJoined}) e quali sono i rispettivi valori fisiologici di riferimento?`,
-        prompt: `Quali parametri fondamentali misurano gli esami eseguiti su ${ptInitials} (${examsJoined}) e quali sono i rispettivi valori fisiologici di riferimento?`,
-        suggerimento: `Consulta le legende dei tracciati di ${examsJoined} e confronta le unità di misura con le soglie normative (${primaryNormRef}).`
+        argomento: 'Meccanismo o causa essenziale',
+        badge: 'Meccanismo o causa essenziale',
+        domanda: `Osservando l'anamnesi e l'esame clinico di ${ptInitials} (${age} anni), quale struttura anatomica o meccanismo essenziale causa ${chiefComplaintText}?`,
+        prompt: `Osservando l'anamnesi e l'esame clinico di ${ptInitials} (${age} anni), quale struttura anatomica o meccanismo essenziale causa ${chiefComplaintText}?`,
+        suggerimento: `Individua il distretto anatomico o il nervo cranico direttamente coinvolto nel sintomo principale di ${ptInitials}.`
       },
       {
         num: 3,
-        argomento: 'Presa in Carico / Triage',
-        badge: 'Presa in Carico / Triage',
-        domanda: `Sulla base dei reperti clinici e dei criteri di sicurezza in ${subject}, motiva la priorità gestionale per ${ptInitials} e delinea le prime indicazioni operative per il quadro di ${chiefComplaintText}.`,
-        prompt: `Sulla base dei reperti clinici e dei criteri di sicurezza in ${subject}, motiva la priorità gestionale per ${ptInitials} e delinea le prime indicazioni operative per il quadro di ${chiefComplaintText}.`,
-        suggerimento: `Individua gli elementi clinici e strumentali di ${chiefComplaintText} in ${ptInitials} che giustificano il piano di presa in carico o l'invio specialistico prioritario.`
+        argomento: 'Primo passo operativo',
+        badge: 'Primo passo operativo',
+        domanda: `Alla luce dei dati principali in cartella per ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e perché?`,
+        prompt: `Alla luce dei dati principali in cartella per ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e perché?`,
+        suggerimento: `Valuta se il quadro consente di avviare subito indicazioni riabilitative o richiede prima una valutazione specialistica.`
       }
     ];
 
     const intermedioTierQuestions = [
       {
         num: 1,
-        argomento: 'Inquadramento Clinico',
-        badge: 'Inquadramento Clinico',
+        argomento: 'Inquadramento clinico-funzionale',
+        badge: 'Inquadramento clinico-funzionale',
         domanda: `Come si collegano i sintomi di ${chiefComplaintText} riferiti da ${ptInitials} (${age} anni) con i rilievi oggettivi emersi all'esame clinico al bedside?`,
         prompt: `Come si collegano i sintomi di ${chiefComplaintText} riferiti da ${ptInitials} (${age} anni) con i rilievi oggettivi emersi all'esame clinico al bedside?`,
-        suggerimento: `Metti in relazione diretta il disturbo soggettivo di ${chiefComplaintText} descritto in anamnesi da ${ptInitials} con i segni funzionali rilevati all'esame obiettivo.`
+        suggerimento: `Metti in relazione il disturbo riferito in anamnesi con i segni funzionali rilevati all'esame obiettivo.`
       },
       {
         num: 2,
-        argomento: 'Analisi Strumentale',
-        badge: 'Analisi Strumentale',
-        domanda: `In che modo il quadro di ${chiefComplaintText} in ${ptInitials} trova conferma nelle alterazioni quantitative documentate nei tracciati di ${examsJoined}?`,
-        prompt: `In che modo il quadro di ${chiefComplaintText} in ${ptInitials} trova conferma nelle alterazioni quantitative documentate nei tracciati di ${examsJoined}?`,
-        suggerimento: `Individua nei referti di ${examsJoined} i valori numerici che si discostano dal range fisiologico (${primaryNormRef}) e spiegano il sintomo di ${ptInitials}.`
+        argomento: 'Valutazione e approfondimento',
+        badge: 'Valutazione e approfondimento',
+        domanda: `Come integri le evidenze quantitative dei referti di ${examsJoined} nell'inquadramento funzionale di ${ptInitials}?`,
+        prompt: `Come integri le evidenze quantitative dei referti di ${examsJoined} nell'inquadramento funzionale di ${ptInitials}?`,
+        suggerimento: `Incrocia i valori numerici dei referti di ${examsJoined} con i segni clinici del paziente.`
       },
       {
         num: 3,
-        argomento: 'Triage',
-        badge: 'Triage',
-        domanda: `Incrociando i reperti di ${examsJoined} con il quadro di ${chiefComplaintText} di ${ptInitials}, quale condotta immediata e quale priorità di triage imposti?`,
-        prompt: `Incrociando i reperti di ${examsJoined} con il quadro di ${chiefComplaintText} di ${ptInitials}, quale condotta immediata e quale priorità di triage imposti?`,
-        suggerimento: `Bilancia la gravità dei parametri alterati in ${primaryExam} con i criteri di sicurezza clinica per definire la priorità d'intervento su ${ptInitials}.`
+        argomento: 'Gestione e obiettivo prioritario',
+        badge: 'Gestione e obiettivo prioritario',
+        domanda: `Collegando quadro clinico ed esiti di ${examsJoined} per ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e quale obiettivo prioritario definisci?`,
+        prompt: `Collegando quadro clinico ed esiti di ${examsJoined} per ${ptInitials}, qual è la condotta iniziale più appropriata tra presa in carico, approfondimento o invio specialistico, e quale obiettivo prioritario definisci?`,
+        suggerimento: `Bilancia gli esiti di ${primaryExam} con i criteri di appropriatezza e sicurezza clinica.`
       },
       {
         num: 4,
-        argomento: 'Pianificazione Clinica',
-        badge: 'Pianificazione Clinica',
-        domanda: `Quale strategia o esercizio mirato di ${subject} risponde direttamente al deficit funzionale documentato in ${examsJoined} per il paziente ${ptInitials}?`,
-        prompt: `Quale strategia o esercizio mirato di ${subject} risponde direttamente al deficit funzionale documentato in ${examsJoined} per il paziente ${ptInitials}?`,
-        suggerimento: `Collega il meccanismo fisiopatologico evidenziato in ${examsJoined} con l'effetto biomeccanico o percettivo specifico della manovra riabilitativa scelta.`
+        argomento: 'Limiti e fattori di rischio',
+        badge: 'Limiti e fattori di rischio',
+        domanda: `Quali limiti funzionali, precauzioni o fattori di rischio occorre considerare nella gestione del paziente ${ptInitials}?`,
+        prompt: `Quali limiti funzionali, precauzioni o fattori di rischio occorre considerare nella gestione del paziente ${ptInitials}?`,
+        suggerimento: `Valuta le condizioni biomeccaniche o cliniche in cartella che richiedono cautele specifiche.`
       }
     ];
 
-    const avanzatoTierQuestions = caseQuestions.slice(0, 5).map((q, idx) => ({
-      num: idx + 1,
-      argomento: q.badge || 'Diagnosi Differenziale',
-      badge: q.badge || 'Diagnosi Differenziale',
-      domanda: q.prompt,
-      prompt: q.prompt,
-      suggerimento: q.suggerimento || q.hint || (
-        idx === 0
-          ? `Analizza il meccanismo fisiopatologico primario che spiega il quadro di ${chiefComplaintText} nel paziente ${ptInitials} e i criteri di diagnosi differenziale.`
-          : idx === 1
-            ? `Incrocia i valori quantitativi registrati nei tracciati di ${examsJoined} rispetto ai riferimenti normativi (${primaryNormRef}) per localizzare il danno.`
-            : idx === 2
-              ? `Valuta i rischi clinici e i limiti di competenza professionale nel paziente ${ptInitials} alla luce dei reperti di ${examsJoined}.`
-              : idx === 3
-                ? `Spiega il razionale neurofisiologico delle tecniche selezionate per ${ptInitials} e perché approcci non mirati risulterebbero inefficaci o controindicati.`
-                : `Specifica gli indicatori quantitativi di ${examsJoined} che monitorerai al follow-up del paziente ${ptInitials} per verificare l'efficacia del piano.`
-      )
-    }));
+    const avanzatoTierQuestions = [
+      {
+        num: 1,
+        argomento: 'Diagnosi differenziale',
+        badge: 'Diagnosi differenziale',
+        domanda: `Quale meccanismo eziopatogenetico spiega il quadro di ${ptInitials} (${age} anni) e quali ipotesi vanno discusse in diagnosi differenziale?`,
+        prompt: `Quale meccanismo eziopatogenetico spiega il quadro di ${ptInitials} (${age} anni) e quali ipotesi vanno discusse in diagnosi differenziale?`,
+        suggerimento: ''
+      },
+      {
+        num: 2,
+        argomento: 'Red flags e indicatori critici',
+        badge: 'Red flags e indicatori critici',
+        domanda: `Valuta l'eventuale presenza di red flags nella cartella di ${ptInitials} e giustifica la condotta prioritaria tra presa in carico, approfondimento o invio specialistico.`,
+        prompt: `Valuta l'eventuale presenza di red flags nella cartella di ${ptInitials} e giustifica la condotta prioritaria tra presa in carico, approfondimento o invio specialistico.`,
+        suggerimento: ''
+      },
+      {
+        num: 3,
+        argomento: 'Interpretazione strumentale complessa',
+        badge: 'Interpretazione strumentale complessa',
+        domanda: `Fornisci un'interpretazione integrata dei tracciati e parametri strumentali (${examsJoined}) eseguiti su ${ptInitials}.`,
+        prompt: `Fornisci un'interpretazione integrata dei tracciati e parametri strumentali (${examsJoined}) eseguiti su ${ptInitials}.`,
+        suggerimento: ''
+      },
+      {
+        num: 4,
+        argomento: 'Strategia e controindicazioni',
+        badge: 'Strategia e controindicazioni',
+        domanda: `Definisci la strategia d'intervento per ${ptInitials}, motivandone il razionale neurofisiologico ed esplicitando eventuali manovre controindicate.`,
+        prompt: `Definisci la strategia d'intervento per ${ptInitials}, motivandone il razionale neurofisiologico ed esplicitando eventuali manovre controindicate.`,
+        suggerimento: ''
+      },
+      {
+        num: 5,
+        argomento: 'Gestione multidisciplinare e follow-up',
+        badge: 'Gestione multidisciplinare e follow-up',
+        domanda: `Come imposti il coordinamento multidisciplinare e gli indicatori quantitativi di follow-up su ${examsJoined} per il paziente ${ptInitials}?`,
+        prompt: `Come imposti il coordinamento multidisciplinare e gli indicatori quantitativi di follow-up su ${examsJoined} per il paziente ${ptInitials}?`,
+        suggerimento: ''
+      }
+    ];
 
     const tiers = {
       base: {
+        _levelEqualized: true,
+        tierKey: 'base',
         difficulty: 'Base',
         count: 3,
-        title: 'Livello Base — 3 Domande Specifiche sul Caso',
+        title: 'Livello Base — 3 Domande Guidate',
         questions: baseTierQuestions,
-        rubric: baseRubric
+        rubric: baseFallbackRubric
       },
       intermedio: {
+        _levelEqualized: true,
+        tierKey: 'intermedio',
         difficulty: 'Intermedio',
         count: 4,
-        title: 'Livello Intermedio — 4 Domande Specifiche sul Caso',
+        title: 'Livello Intermedio — 4 Domande Cliniche',
         questions: intermedioTierQuestions,
-        rubric: baseRubric
+        rubric: intermedioFallbackRubric
       },
       avanzato: {
+        _levelEqualized: true,
+        tierKey: 'avanzato',
         difficulty: 'Avanzato',
         count: 5,
-        title: 'Livello Avanzato — 5 Domande Specifiche sul Caso',
+        title: 'Livello Avanzato — 5 Domande ad Alta Autonomia',
         questions: avanzatoTierQuestions,
-        rubric: baseRubric
+        rubric: avanzatoFallbackRubric
       }
     };
 
-    // Integrazione Step 2A v0.9: se data/cases_rubrics.json (window.CASES_RUBRICS_MAP) contiene una voce per questo caso (per ID o PMID),
-    // usa i tiers e le rubriche specifiche definite lì (con fallback a PUBMED_BESPOKE_DATA / template se assenti)
+    const caseStubForEqualizer = {
+      id: caseId,
+      subject,
+      topic: chiefComplaintText,
+      title: chiefComplaintText,
+      isTrap,
+      examTags,
+      instrumentalReports,
+      patient: { name: ptInitials, age, sex }
+    };
+
+    // Se data/cases_rubrics.json (window.CASES_RUBRICS_MAP) contiene una voce per questo caso,
+    // riallinea gli slot e sanitizza le tracce tramite remapTierSlotsToLevelSchema senza modificare il JSON su disco
     const rubricsMap = (window.CASES_RUBRICS_MAP && typeof window.CASES_RUBRICS_MAP === 'object')
       ? window.CASES_RUBRICS_MAP
       : {};
     const externalEntry = rubricsMap[caseId] || rubricsMap[pmid] || (rawCase.id && rubricsMap[rawCase.id]) || null;
     if (externalEntry && externalEntry.tiers && typeof externalEntry.tiers === 'object') {
-      const normalizeQ = (qObj, idx, totalCount, diffLabel) => {
-        const qNum = idx + 1;
-        const rawDomanda = String(qObj?.domanda || qObj?.prompt || qObj?.text || qObj?.question || '').trim();
-        const rawArgomento = String(qObj?.argomento || qObj?.badge || qObj?.topic || '').trim();
-        const rawSuggerimento = String(qObj?.suggerimento || qObj?.hint || '').trim();
-        const safeArgomento = typeof window.sanitizeAntiSpoilerTopic === 'function'
-          ? window.sanitizeAntiSpoilerTopic(rawArgomento, idx, totalCount, rawDomanda)
-          : (rawArgomento || 'Inquadramento Clinico');
-        const safeSuggerimento = rawSuggerimento || (typeof window.buildCalibratedHintFallback === 'function'
-          ? window.buildCalibratedHintFallback({ subject, examTags }, idx, diffLabel)
-          : '');
-        return {
-          ...qObj,
-          num: qNum,
-          argomento: safeArgomento,
-          domanda: rawDomanda,
-          suggerimento: safeSuggerimento,
-          badge: safeArgomento,
-          topic: safeArgomento,
-          prompt: rawDomanda,
-          text: rawDomanda,
-          hint: safeSuggerimento
-        };
-      };
-
-      const tierConfigs = [
-        { key: 'base', diffLabel: 'Base', defaultCount: 3, defaultTitle: 'Livello Base — 3 Domande Specifiche sul Caso' },
-        { key: 'intermedio', diffLabel: 'Intermedio', defaultCount: 4, defaultTitle: 'Livello Intermedio — 4 Domande Specifiche sul Caso' },
-        { key: 'avanzato', diffLabel: 'Avanzato', defaultCount: 5, defaultTitle: 'Livello Avanzato — 5 Domande Specifiche sul Caso' }
-      ];
-
-      tierConfigs.forEach(({ key, diffLabel, defaultCount, defaultTitle }) => {
+      ['base', 'intermedio', 'avanzato'].forEach(key => {
         const extTier = externalEntry.tiers[key];
         if (extTier && typeof extTier === 'object') {
-          const extQuestions = Array.isArray(extTier.questions) && extTier.questions.length > 0
-            ? extTier.questions.map((q, idx) => normalizeQ(q, idx, extTier.questions.length, diffLabel))
-            : tiers[key].questions;
-          const extRubric = (extTier.rubric && typeof extTier.rubric === 'object')
-            ? {
-                ...baseRubric,
-                ...extTier.rubric,
-                tutorSolution: {
-                  ...baseRubric.tutorSolution,
-                  ...(extTier.rubric.tutorSolution || {})
+          const fallbackRub = tiers[key].rubric;
+          const mergedRawTier = {
+            ...extTier,
+            questions: Array.isArray(extTier.questions) && extTier.questions.length > 0
+              ? extTier.questions
+              : tiers[key].questions,
+            rubric: (extTier.rubric && typeof extTier.rubric === 'object')
+              ? {
+                  ...fallbackRub,
+                  ...extTier.rubric,
+                  tutorSolution: {
+                    ...fallbackRub.tutorSolution,
+                    ...(extTier.rubric.tutorSolution || {})
+                  }
                 }
-              }
-            : tiers[key].rubric;
-
-          tiers[key] = {
-            difficulty: extTier.difficulty || diffLabel,
-            count: extQuestions.length || defaultCount,
-            title: extTier.title || defaultTitle,
-            questions: extQuestions,
-            rubric: extRubric
+              : fallbackRub
           };
+          tiers[key] = typeof window.remapTierSlotsToLevelSchema === 'function'
+            ? window.remapTierSlotsToLevelSchema(mergedRawTier, key, caseStubForEqualizer)
+            : mergedRawTier;
         }
       });
     }
 
-    const activeDefaultQuestions = (tiers.avanzato && Array.isArray(tiers.avanzato.questions) && tiers.avanzato.questions.length > 0)
-      ? tiers.avanzato.questions
-      : caseQuestions;
-    const activeDefaultRubric = (tiers.avanzato && tiers.avanzato.rubric)
-      ? tiers.avanzato.rubric
-      : baseRubric;
+    const activeDefaultTierKey = difficulty === 'Base' ? 'base' : difficulty === 'Intermedio' ? 'intermedio' : 'avanzato';
+    const activeDefaultQuestions = (tiers[activeDefaultTierKey] && Array.isArray(tiers[activeDefaultTierKey].questions))
+      ? tiers[activeDefaultTierKey].questions
+      : baseTierQuestions;
+    const activeDefaultRubric = (tiers[activeDefaultTierKey] && tiers[activeDefaultTierKey].rubric)
+      ? tiers[activeDefaultTierKey].rubric
+      : baseFallbackRubric;
 
     return {
       id: caseId,
@@ -677,7 +734,7 @@ historyDifficultyFilters: [],
       ageGroup,
       ageBadge: `${ageIcon} ${age} anni • ${sex} (${ageGroup})`,
       therapeuticCategory: goalBySubj[subject] || 'Fase Oro-Faringea & Protezione Vie Aeree',
-      unlockedTherapeuticGoal: (out.recommendedTreatmentPlan && out.recommendedTreatmentPlan[0]) || out.logopedicDiagnosis || chiefComplaintText,
+      unlockedTherapeuticGoal: cleanTriageStr((out.recommendedTreatmentPlan && out.recommendedTreatmentPlan[0]) || out.logopedicDiagnosis || chiefComplaintText),
       patient: {
         name: (() => {
           const rawFull = `${prof.firstName || ''} ${prof.lastName || ''}`.trim();
@@ -728,7 +785,13 @@ historyDifficultyFilters: [],
       questions: activeDefaultQuestions,
       rubric: activeDefaultRubric,
       unlockedDefinitions: (externalEntry && Array.isArray(externalEntry.unlockedDefinitions) && externalEntry.unlockedDefinitions.length > 0)
-        ? externalEntry.unlockedDefinitions.map(d => ({ ...d, caseId, subject }))
+        ? externalEntry.unlockedDefinitions.map(d => ({
+            ...d,
+            term: cleanTriageStr(d.term || ''),
+            definition: cleanTriageStr(d.definition || ''),
+            caseId,
+            subject
+          }))
         : [
             {
               id: `DEF-${pmid}`,
@@ -922,8 +985,8 @@ historyDifficultyFilters: [],
     {
       caseId: 'DEG-03', subject: 'Deglutologia', difficulty: 'Avanzato', score: 42, q1: 55, q2: 52, q3: 25, lexCount: 1, mistakes: 1, isTrap: true, trapCaught: false,
       attemptNumber: 1, date: '09/11/26', totalQuestions: 5, correctQuestions: 2.1,
-      coachNote: 'Caso Trabocchetto che ha abbassato temporaneamente la media: quando faringe e UES sono integri ma il LES non si rilascia (IRP elevato), la priorità è l\'invio al gastroenterologo.',
-      shortSummary: 'Caso Trabocchetto: con faringe/UES integri e blocco del LES, inviare al gastroenterologo.'
+      coachNote: 'Quadro di esclusiva pertinenza medica che ha abbassato temporaneamente la media: quando faringe e UES sono integri ma il LES non si rilascia (IRP elevato), la priorità è l\'invio al gastroenterologo.',
+      shortSummary: 'Esclusiva pertinenza medica: con faringe/UES integri e blocco del LES, inviare al gastroenterologo.'
     },
     {
       caseId: 'AUD-02', subject: 'Audiologia', difficulty: 'Intermedio', score: 76, q1: 78, q2: 74, q3: 76, lexCount: 1, mistakes: 0, isTrap: false, trapCaught: false,
@@ -958,20 +1021,20 @@ historyDifficultyFilters: [],
     {
       caseId: 'AUD-03', subject: 'Audiologia', difficulty: 'Avanzato', score: 88, q1: 88, q2: 85, q3: 92, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
       attemptNumber: 1, date: '12/11/26', totalQuestions: 5, correctQuestions: 4.4,
-      coachNote: 'Caso Trabocchetto superato con successo: hai individuato subito il Roll-Over vocale e il decadimento del riflesso come segni retrococleari da inviare a RM encefalo.',
-      shortSummary: 'Trabocchetto superato: riconosciuti Roll-Over e Decay per invio a RM encefalo.'
+      coachNote: 'Quadro di esclusiva pertinenza medica riconosciuto con successo: hai individuato subito il Roll-Over vocale e il decadimento del riflesso come segni retrococleari da inviare a RM encefalo.',
+      shortSummary: 'Invio specialistico centrato: riconosciuti Roll-Over e Decay per invio a RM encefalo.'
     },
     {
       caseId: 'ORL-03', subject: 'Otorinolaringoiatria', difficulty: 'Avanzato', score: 91, q1: 90, q2: 92, q3: 92, lexCount: 0, mistakes: 0, isTrap: true, trapCaught: true,
       attemptNumber: 1, date: '12/11/26', totalQuestions: 5, correctQuestions: 4.6,
       coachNote: 'Eccellente riconoscimento dell\'assenza di onda mucosa alla stroboscopia come Red Flag oncologica di competenza chirurgica ORL.',
-      shortSummary: 'Trabocchetto superato: riconosciuta l\'assenza di onda mucosa per invio ORL.'
+      shortSummary: 'Invio specialistico centrato: riconosciuta l\'assenza di onda mucosa per invio ORL.'
     },
     {
       caseId: 'DIAG-03', subject: 'Diagnostica per Immagini', difficulty: 'Avanzato', score: 94, q1: 95, q2: 92, q3: 95, lexCount: 0, mistakes: 0, isTrap: true, trapCaught: true,
       attemptNumber: 1, date: '12/11/26', totalQuestions: 5, correctQuestions: 4.7,
       coachNote: 'Padronanza completa dei criteri diagnostici della dispnea glottica e del corretto invio chirurgico prima della presa in carico riabilitativa.',
-      shortSummary: 'Trabocchetto superato: priorità alla pervietà aerea chirurgica prima della logopedia.'
+      shortSummary: 'Invio specialistico centrato: priorità alla pervietà aerea chirurgica prima della logopedia.'
     },
     {
       caseId: 'DEG-04', subject: 'Deglutologia', difficulty: 'Intermedio', score: 78, q1: 80, q2: 76, q3: 78, lexCount: 1, mistakes: 0, isTrap: false, trapCaught: false,
@@ -998,28 +1061,28 @@ historyDifficultyFilters: [],
       shortSummary: 'Riconosciuta epiglottide a omega e coordinazione suzione-deglutizione-respirazione.'
     },
     {
-      caseId: 'TRP-01', fallbackCaseId: 'AUD-03', demoTitle: 'Demo Trabocchetto: Otite media acuta purulenta con febbre alta', subject: 'Audiologia', difficulty: 'Base', score: 90, q1: 88, q2: 92, q3: 90, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
+      caseId: 'TRP-01', fallbackCaseId: 'AUD-03', demoTitle: 'Pertinenza Medica: Otite media acuta purulenta con febbre alta', subject: 'Audiologia', difficulty: 'Base', score: 90, q1: 88, q2: 92, q3: 90, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
       attemptNumber: 1, date: '13/11/26', totalQuestions: 3, correctQuestions: 2.7,
-      coachNote: 'Caso Trabocchetto Base riconosciuto subito: presenza di infezione acuta che richiede terapia medica pediatrica/ORL.',
-      shortSummary: 'Trabocchetto Base superato: invio medico immediato per otite acuta.'
+      coachNote: 'Quadro di esclusiva pertinenza medica riconosciuto subito: presenza di infezione acuta che richiede terapia medica pediatrica/ORL.',
+      shortSummary: 'Pertinenza medica riconosciuta: invio medico immediato per otite acuta.'
     },
     {
-      caseId: 'TRP-02', fallbackCaseId: 'DEG-03', demoTitle: 'Demo Trabocchetto: Diverticolo di Zenker sintomatico con rigurgito', subject: 'Deglutologia', difficulty: 'Intermedio', score: 48, q1: 60, q2: 55, q3: 30, lexCount: 0, mistakes: 1, isTrap: true, trapCaught: false,
+      caseId: 'TRP-02', fallbackCaseId: 'DEG-03', demoTitle: 'Pertinenza Medica: Diverticolo di Zenker sintomatico con rigurgito', subject: 'Deglutologia', difficulty: 'Intermedio', score: 48, q1: 60, q2: 55, q3: 30, lexCount: 0, mistakes: 1, isTrap: true, trapCaught: false,
       attemptNumber: 1, date: '13/11/26', totalQuestions: 4, correctQuestions: 1.9,
       coachNote: 'Attenzione al diverticolo di Zenker: le manovre di forza non risolvono l\'ostruzione meccanica, serve valutazione chirurgica.',
-      shortSummary: 'Trabocchetto mancato: ostruzione meccanica da diverticolo di competenza chirurgica.'
+      shortSummary: 'Pertinenza medica non riconosciuta: ostruzione meccanica da diverticolo di competenza chirurgica.'
     },
     {
-      caseId: 'TRP-03', fallbackCaseId: 'ORL-03', demoTitle: 'Demo Trabocchetto: Edema di Reinke severo con dispnea a riposo', subject: 'Otorinolaringoiatria', difficulty: 'Avanzato', score: 92, q1: 92, q2: 90, q3: 94, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
+      caseId: 'TRP-03', fallbackCaseId: 'ORL-03', demoTitle: 'Pertinenza Medica: Edema di Reinke severo con dispnea a riposo', subject: 'Otorinolaringoiatria', difficulty: 'Avanzato', score: 92, q1: 92, q2: 90, q3: 94, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
       attemptNumber: 1, date: '13/11/26', totalQuestions: 5, correctQuestions: 4.6,
       coachNote: 'Ottimo triage: lo stridore e la riduzione dello spazio respiratorio glottico impongono priorità ORL.',
-      shortSummary: 'Trabocchetto superato: priorità alla valutazione ORL per riduzione lume glottico.'
+      shortSummary: 'Pertinenza medica riconosciuta: priorità alla valutazione ORL per riduzione lume glottico.'
     },
     {
-      caseId: 'TRP-04', fallbackCaseId: 'DIAG-03', demoTitle: 'Demo Trabocchetto: Stenosi sottoglottica post-intubazione', subject: 'Diagnostica per Immagini', difficulty: 'Avanzato', score: 95, q1: 96, q2: 94, q3: 95, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
+      caseId: 'TRP-04', fallbackCaseId: 'DIAG-03', demoTitle: 'Pertinenza Medica: Stenosi sottoglottica post-intubazione', subject: 'Diagnostica per Immagini', difficulty: 'Avanzato', score: 95, q1: 96, q2: 94, q3: 95, lexCount: 1, mistakes: 0, isTrap: true, trapCaught: true,
       attemptNumber: 1, date: '13/11/26', totalQuestions: 5, correctQuestions: 4.8,
       coachNote: 'Eccellente lettura TC/endoscopica e immediato rinvio specialistico per stenosi tracheo-laringea.',
-      shortSummary: 'Trabocchetto superato: stenosi sottoglottica di pertinenza chirurgica.'
+      shortSummary: 'Pertinenza medica riconosciuta: stenosi sottoglottica di pertinenza chirurgica.'
     }
   ];
 
@@ -1098,6 +1161,99 @@ historyDifficultyFilters: [],
     btnBackToTopTag.classList.toggle('visible', shouldShow);
   }
 
+  function normalizeUnifiedDifficultyLabel(rawVal) {
+    const s = String(rawVal || '').trim().toLowerCase();
+    if (s.includes('avanz') || s === '5') return 'Avanzato';
+    if (s.includes('inter') || s === '4') return 'Intermedio';
+    return 'Base';
+  }
+
+  function updateUnifiedDifficultyBadgeUI(diffLabel) {
+    const normDiff = normalizeUnifiedDifficultyLabel(diffLabel);
+    const pillEl = document.getElementById('unifiedDifficultyInfoPill');
+    const subnoteEl = document.getElementById('unifiedDifficultySubnote');
+    const scaffRowEl = document.getElementById('scaffoldingControlsRow');
+
+    if (pillEl) {
+      pillEl.className = `meta-pill diff-tag-${normDiff}`;
+      const qCount = normDiff === 'Base' ? 3 : normDiff === 'Intermedio' ? 4 : 5;
+      pillEl.textContent = `Livello ${normDiff} • ${qCount} domande`;
+    }
+
+    if (subnoteEl) {
+      subnoteEl.textContent = 'Cambia livello da Configura la Sessione';
+    }
+
+    if (scaffRowEl) {
+      scaffRowEl.style.display = normDiff === 'Avanzato' ? 'none' : 'flex';
+    }
+  }
+
+  function syncDifficultyButtonsUI() {
+    const activeDiffs = Array.isArray(state.selectedDifficulties) ? state.selectedDifficulties : [];
+    const isAll = activeDiffs.length === 0;
+    diffBtns.forEach(b => {
+      if (b.dataset.diff === 'Tutto') {
+        b.classList.toggle('active', isAll);
+      } else {
+        b.classList.toggle('active', activeDiffs.includes(b.dataset.diff));
+      }
+    });
+  }
+
+  function setUnifiedDifficulty(rawDiff, options = {}) {
+    const isArrayInput = Array.isArray(rawDiff);
+    const rawStr = isArrayInput ? '' : String(rawDiff || '').trim().toLowerCase();
+    const isAllMode = isArrayInput
+      ? rawDiff.length === 0
+      : (!rawStr || rawStr === 'tutto' || rawStr === 'tutti' || rawStr === 'all');
+
+    let nextDiffs = [];
+    if (!isAllMode) {
+      if (isArrayInput) {
+        nextDiffs = [...new Set(rawDiff.map(normalizeUnifiedDifficultyLabel))];
+      } else {
+        nextDiffs = [...new Set(String(rawDiff).split(',').map(s => s.trim()).filter(Boolean).map(normalizeUnifiedDifficultyLabel))];
+      }
+      if (nextDiffs.length >= 3) nextDiffs = [];
+    }
+
+    const effectiveAll = nextDiffs.length === 0;
+    const singleDiff = nextDiffs.length === 1 ? nextDiffs[0] : null;
+    const normLabel = effectiveAll ? 'Tutto' : nextDiffs.join(', ');
+    const tierKey = singleDiff ? singleDiff.toLowerCase() : 'auto';
+
+    if (options.saveDrafts && state.currentCase) {
+      saveDraftAnswersForCurrentTier(state.currentCase);
+    }
+
+    state.selectedDifficulties = nextDiffs;
+    state.selectedDifficulty = normLabel;
+    state.questionTierMode = tierKey;
+    state.questionCountMode = tierKey;
+
+    syncDifficultyButtonsUI();
+    if (questionCountSelect && singleDiff) {
+      questionCountSelect.value = tierKey;
+    }
+    updateUnifiedDifficultyBadgeUI(singleDiff || state.currentCase?.difficulty || 'Base');
+
+    if (!options.skipPersist) {
+      try {
+        sessionStorage.setItem('logosim_unified_difficulty', normLabel);
+        sessionStorage.setItem('logosim_active_tier', tierKey);
+      } catch (e) {}
+    }
+
+    if (!options.skipRenderList) {
+      renderCaseList();
+    }
+    if (options.rerenderQuestions && state.currentCase) {
+      if (dynamicQuestionsContainer) dynamicQuestionsContainer.innerHTML = '';
+      renderScalableQuestions(state.currentCase);
+    }
+  }
+
   function resetAllSidebarFilters() {
     state.selectedSubjects = [];
     state.selectedSubject = 'Tutte';
@@ -1105,8 +1261,6 @@ historyDifficultyFilters: [],
     state.selectedExamTagFilter = 'ALL';
     state.selectedAgeGroups = [];
     state.selectedAgeGroup = 'ALL';
-    state.selectedDifficulties = [];
-    state.selectedDifficulty = 'Tutti';
     state.selectedTherapeuticGoal = 'ALL';
     state.topicQuery = '';
 
@@ -1114,8 +1268,8 @@ historyDifficultyFilters: [],
     examFilterChips.forEach(c => c.classList.toggle('active', c.dataset.tag === 'ALL'));
     ageFilterChips.forEach(c => c.classList.toggle('active', c.dataset.age === 'ALL'));
     if (therapeuticGoalSelect) therapeuticGoalSelect.value = 'ALL';
-    diffBtns.forEach(b => b.classList.toggle('active', b.dataset.diff === 'Tutti'));
     if (topicInput) topicInput.value = '';
+    setUnifiedDifficulty(state.selectedDifficulty || 'Base', { skipRenderList: true });
     renderCaseList();
     smoothScrollToTop();
   }
@@ -1131,15 +1285,19 @@ historyDifficultyFilters: [],
     if (clCol) clCol.scrollTop = 0;
     if (quCol) quCol.scrollTop = 0;
 
-    // Reset automatico e completo di TUTTI i filtri al ricaricamento/riavvio della pagina
+    // Al caricamento/riavvio della pagina ripristina sempre la difficoltà su "Tutto"
+    const savedUnifiedDiff = 'Tutto';
+    try {
+      sessionStorage.removeItem('logosim_unified_difficulty');
+      sessionStorage.removeItem('logosim_active_tier');
+    } catch (e) {}
+
     state.selectedSubjects = [];
     state.selectedSubject = 'Tutte';
     state.selectedExamTags = [];
     state.selectedExamTagFilter = 'ALL';
     state.selectedAgeGroups = [];
     state.selectedAgeGroup = 'ALL';
-    state.selectedDifficulties = [];
-    state.selectedDifficulty = 'Tutti';
     state.topicQuery = '';
 
     state.statsSubjectFilters = [];
@@ -1170,7 +1328,7 @@ historyDifficultyFilters: [],
     subjectBtns.forEach(b => b.classList.toggle('active', b.dataset.subject === 'Tutte'));
     examFilterChips.forEach(c => c.classList.toggle('active', c.dataset.tag === 'ALL'));
     ageFilterChips.forEach(c => c.classList.toggle('active', c.dataset.age === 'ALL'));
-    diffBtns.forEach(b => b.classList.toggle('active', b.dataset.diff === 'Tutti'));
+    setUnifiedDifficulty(savedUnifiedDiff, { skipRenderList: true, skipPersist: false });
 
     updateStatsUI();
 
@@ -1284,36 +1442,22 @@ historyDifficultyFilters: [],
       btnResetAllFilters.addEventListener('click', resetAllSidebarFilters);
     }
 
-    // 4. Difficoltà Sessione (Selezione Multipla cumulativa con 'Tutti' speciale)
+    // 4. Selettore Unico di Difficoltà (Base / Intermedio / Avanzato): governa bacino casi, domande e rubrica
     diffBtns.forEach(btn => {
       btn.addEventListener('click', () => {
-        const diff = btn.dataset.diff;
-        if (diff === 'Tutti') {
-          state.selectedDifficulties = [];
-          state.selectedDifficulty = 'Tutti';
-        } else {
-          if (!Array.isArray(state.selectedDifficulties)) state.selectedDifficulties = [];
-          const idx = state.selectedDifficulties.indexOf(diff);
-          if (idx >= 0) {
-            state.selectedDifficulties.splice(idx, 1);
-          } else {
-            state.selectedDifficulties.push(diff);
-          }
-          const allSpecificDiffs = Array.from(diffBtns).map(b => b.dataset.diff).filter(d => d && d !== 'Tutti');
-          if (state.selectedDifficulties.length >= allSpecificDiffs.length) {
-            state.selectedDifficulties = [];
-          }
-          state.selectedDifficulty = state.selectedDifficulties.length === 0 ? 'Tutti' : state.selectedDifficulties.join(', ');
+        const diff = btn.dataset.diff || 'Tutto';
+        if (diff === 'Tutto') {
+          setUnifiedDifficulty('Tutto', { saveDrafts: true, rerenderQuestions: true });
+          return;
         }
-        const isAll = !state.selectedDifficulties || state.selectedDifficulties.length === 0;
-        diffBtns.forEach(b => {
-          if (b.dataset.diff === 'Tutti') {
-            b.classList.toggle('active', isAll);
-          } else {
-            b.classList.toggle('active', state.selectedDifficulties.includes(b.dataset.diff));
-          }
-        });
-        renderCaseList();
+        const cur = Array.isArray(state.selectedDifficulties) ? [...state.selectedDifficulties] : [];
+        const idx = cur.indexOf(diff);
+        if (idx >= 0) {
+          cur.splice(idx, 1);
+        } else {
+          cur.push(diff);
+        }
+        setUnifiedDifficulty(cur, { saveDrafts: true, rerenderQuestions: true });
       });
     });
 
@@ -1322,22 +1466,11 @@ historyDifficultyFilters: [],
       renderCaseList();
     });
 
-    questionCountSelect.addEventListener('change', (e) => {
-      if (state.currentCase) {
-        saveDraftAnswersForCurrentTier(state.currentCase);
-      }
-      // Svuota SUBITO il contenitore: nessuna domanda vecchia deve rimanere visibile
-      if (dynamicQuestionsContainer) dynamicQuestionsContainer.innerHTML = '';
-      const selectedTier = window.getCaseTierKey ? window.getCaseTierKey(state.currentCase, e.target.value) : e.target.value;
-      state.questionTierMode = selectedTier;
-      state.questionCountMode = selectedTier;
-      try {
-        sessionStorage.setItem('logosim_active_tier', selectedTier);
-      } catch (err) {}
-      if (state.currentCase) {
-        renderScalableQuestions(state.currentCase);
-      }
-    });
+    if (questionCountSelect) {
+      questionCountSelect.addEventListener('change', (e) => {
+        setUnifiedDifficulty(e.target.value, { saveDrafts: true, rerenderQuestions: true });
+      });
+    }
 
     document.querySelectorAll('.scaffolding-mode-btn').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -1394,13 +1527,23 @@ historyDifficultyFilters: [],
       });
     });
 
-    document.getElementById('btnPickRandomCase').addEventListener('click', () => {
-      const filtered = getFilteredCases();
-      const pool = filtered.length > 0 ? filtered : window.CLINICAL_CASES_DB;
+    function pickNextCompatibleCase() {
+      const compatRes = getCompatibleCasesResult();
+      let pool = compatRes.cases;
+      if (!pool || pool.length === 0) return;
+      if (pool.length > 1 && state.currentCase) {
+        pool = pool.filter(c => c.id !== state.currentCase.id);
+      }
       const randomCase = pool[Math.floor(Math.random() * pool.length)];
-      loadCase(randomCase);
-      smoothScrollToTop();
-    });
+      if (randomCase) {
+        loadCase(randomCase);
+        resetFormAndFeedback({ generateNewSet: false });
+        renderCaseList();
+        smoothScrollToTop();
+      }
+    }
+
+    document.getElementById('btnPickRandomCase').addEventListener('click', pickNextCompatibleCase);
 
     document.getElementById('btnGenerateAICase')?.addEventListener('click', handleGenerateAICase);
     document.getElementById('btnResetAnswers').addEventListener('click', () => {
@@ -1442,12 +1585,15 @@ historyDifficultyFilters: [],
     }
     document.getElementById('btnReturnToNeutralFromFeedback')?.addEventListener('click', handleRivediCartellaClick);
     document.getElementById('btnBottomReturnToNeutral')?.addEventListener('click', handleRivediCartellaClick);
-    document.getElementById('btnNextCaseFromFeedback')?.addEventListener('click', () => {
-      document.getElementById('btnPickRandomCase')?.click();
-    });
-    document.getElementById('btnBottomNextCase')?.addEventListener('click', () => {
-      document.getElementById('btnPickRandomCase')?.click();
-    });
+    document.getElementById('btnNextCaseFromFeedback')?.addEventListener('click', pickNextCompatibleCase);
+    document.getElementById('btnBottomNextCase')?.addEventListener('click', pickNextCompatibleCase);
+    const triggerNewQuestionsAttempt = () => {
+      if (!state.currentCase) return;
+      const tierKey = normalizeUnifiedDifficultyLabel(state.currentCase.difficulty || state.questionTierMode || state.selectedDifficulty).toLowerCase();
+      retryCaseWithNewQuestions(state.currentCase, tierKey);
+    };
+    document.getElementById('btnRetryCaseWithNewQuestions')?.addEventListener('click', triggerNewQuestionsAttempt);
+    document.getElementById('btnBottomRetryNewQuestions')?.addEventListener('click', triggerNewQuestionsAttempt);
 
     // Theme switcher rimosso: interfaccia allineata con la palette clinica di SimuLab
     const themeBtn = document.getElementById('btnThemeToggle');
@@ -1507,25 +1653,9 @@ historyDifficultyFilters: [],
 
     sidebarBackdrop?.addEventListener('click', () => setSidebarDrawerState(false));
 
-    // Estrazione Casuale di un Nuovo Paziente Clinico
+    // Estrazione Casuale di un Nuovo Paziente Clinico compatibile col livello selezionato
     function pickRandomPatient() {
-      const db = window.CLINICAL_CASES_DB;
-      if (!db || db.length === 0) return;
-      let pool = db;
-      if (db.length > 1 && state.currentCase) {
-        pool = db.filter(c => c.id !== state.currentCase.id);
-      }
-      const randomCase = pool[Math.floor(Math.random() * pool.length)];
-      loadCase(randomCase);
-      resetFormAndFeedback();
-      renderCaseList();
-      window.scrollTo(0, 0);
-      document.documentElement.scrollTop = 0;
-      document.body.scrollTop = 0;
-      const clinicalCol = document.getElementById('clinicalColumn');
-      const questionsCol = document.getElementById('questionsColumn');
-      if (clinicalCol) clinicalCol.scrollTop = 0;
-      if (questionsCol) questionsCol.scrollTop = 0;
+      pickNextCompatibleCase();
     }
 
     const btnConfigSession = document.getElementById('btnConfigSession');
@@ -1842,8 +1972,8 @@ historyDifficultyFilters: [],
       const watermarkEl = document.getElementById('appVersionWatermark');
       if (watermarkEl) {
         watermarkEl.textContent = isDev
-          ? `LogoSim • Versione 0.9.0 [DEV_MODE]`
-          : `LogoSim • Versione 0.9.0`;
+          ? `LogoSim • Versione 0.9.1 [DEV_MODE]`
+          : `LogoSim • Versione 0.9.1`;
       }
       if (!isDev && state.useDemoStats) {
         setDemoMode(false);
@@ -1889,11 +2019,7 @@ historyDifficultyFilters: [],
         savedViewMode = 'neutral';
       }
 
-      const savedTier = sessionStorage.getItem('logosim_active_tier');
-      if (savedTier) {
-        state.questionTierMode = savedTier;
-        state.questionCountMode = savedTier;
-      }
+      setUnifiedDifficulty('Tutto', { skipRenderList: true, skipPersist: true });
       const customJson = sessionStorage.getItem('logosim_active_custom_case');
       if (customJson && initialSubView === 'case') savedCustomCase = JSON.parse(customJson);
     } catch (e) {}
@@ -2754,13 +2880,18 @@ historyDifficultyFilters: [],
 
   function getActiveTierData(clinicalCase) {
     if (!clinicalCase) return null;
-    const mode = state.questionTierMode || state.questionCountMode || 'auto';
-    const tierKey = window.getCaseTierKey ? window.getCaseTierKey(clinicalCase, mode) : (mode === 'intermedio' ? 'intermedio' : mode === 'avanzato' ? 'avanzato' : 'base');
+    const activeDiffs = Array.isArray(state.selectedDifficulties) ? state.selectedDifficulties : [];
+    const targetDiffSource = activeDiffs.length === 1
+      ? activeDiffs[0]
+      : (clinicalCase.difficulty || 'Base');
+    const activeUnifiedTier = normalizeUnifiedDifficultyLabel(targetDiffSource).toLowerCase();
+    const tierKey = (activeUnifiedTier === 'intermedio' || activeUnifiedTier === 'avanzato') ? activeUnifiedTier : 'base';
+    const expectedCount = tierKey === 'avanzato' ? 5 : tierKey === 'intermedio' ? 4 : 3;
     const cacheKey = `${clinicalCase.id}__${tierKey}`;
     const stateCache = getQuestionsCacheMap();
 
     // 1. Recupera immediatamente dalla cache di stato se già presente per questa difficoltà (0 chiamate API)
-    if (stateCache[cacheKey] && Array.isArray(stateCache[cacheKey].questions) && stateCache[cacheKey].questions.length > 0) {
+    if (stateCache[cacheKey] && Array.isArray(stateCache[cacheKey].questions) && stateCache[cacheKey].questions.length === expectedCount) {
       return stateCache[cacheKey];
     }
 
@@ -2768,8 +2899,11 @@ historyDifficultyFilters: [],
     try {
       const ssRaw = sessionStorage.getItem(`logosim_tier_questions_${cacheKey}`);
       if (ssRaw) {
-        const ssParsed = JSON.parse(ssRaw);
-        if (ssParsed && Array.isArray(ssParsed.questions) && ssParsed.questions.length > 0) {
+        let ssParsed = JSON.parse(ssRaw);
+        if (ssParsed && Array.isArray(ssParsed.questions) && ssParsed.questions.length === expectedCount) {
+          if (typeof window.remapTierSlotsToLevelSchema === 'function' && !ssParsed._remappedSchemaV2) {
+            ssParsed = window.remapTierSlotsToLevelSchema(ssParsed, tierKey, clinicalCase);
+          }
           stateCache[cacheKey] = ssParsed;
           if (window.AITutorClient && typeof window.AITutorClient.setCachedQuestions === 'function') {
             window.AITutorClient.setCachedQuestions(clinicalCase.id, tierKey, ssParsed.questions);
@@ -2831,70 +2965,163 @@ historyDifficultyFilters: [],
     return t ? t.count : 3;
   }
 
-  function getFilteredCases() {
+  function isCaseCompatibleWithDifficulty(c, targetDiff) {
+    if (!c) return false;
+    const rawTarget = String(targetDiff || '').trim().toLowerCase();
+    if (!rawTarget || rawTarget === 'tutto' || rawTarget === 'tutti' || rawTarget === 'all') return true;
+    const normTarget = normalizeUnifiedDifficultyLabel(targetDiff);
+    const caseDiff = normalizeUnifiedDifficultyLabel(c.difficulty || 'Base');
+    if (normTarget === 'Base') {
+      // Nel livello Base escludi tassativamente casi Avanzati o emergenze complesse multi-comorbilità
+      if (caseDiff !== 'Base') return false;
+      if (c.isTrap && Array.isArray(c.patient?.comorbidities) && c.patient.comorbidities.length >= 3) return false;
+      return true;
+    }
+    return caseDiff === normTarget;
+  }
+
+  function doesCaseMatchSecondaryFilters(c, options = {}) {
     const activeSubjs = state.selectedSubjects || [];
-    const activeDiffs = state.selectedDifficulties || [];
     const activeTags = state.selectedExamTags || [];
     const activeAges = state.selectedAgeGroups || [];
 
-    return window.CLINICAL_CASES_DB.filter(c => {
-      // 1. Materie (OR logico all'interno delle materie selezionate)
-      const matchSubj = activeSubjs.length === 0 || activeSubjs.includes('Tutte') || activeSubjs.includes(c.subject);
+    const matchSubj = options.ignoreSubject || activeSubjs.length === 0 || activeSubjs.includes('Tutte') || activeSubjs.includes(c.subject);
 
-      // 2. Difficoltà (OR logico all'interno delle difficoltà selezionate)
-      const matchDiff = activeDiffs.length === 0 || activeDiffs.includes('Tutti') || activeDiffs.includes(c.difficulty);
+    const caseExams = (c.examTags || []).concat(Object.keys(c.instrumentalReports || {}));
+    const matchTag = options.ignoreExam || activeTags.length === 0 || activeTags.includes('ALL') ||
+      activeTags.some(t => {
+        if (caseExams.includes(t)) return true;
+        if (t === 'Analisi Acustica della Voce') {
+          return caseExams.some(e => e.toLowerCase().includes('acustic') || e.toLowerCase().includes('voce') || e === 'Stroboscopia');
+        }
+        if (t === 'pH-metria') {
+          return caseExams.some(e => e.toLowerCase().includes('ph') || e.toLowerCase().includes('impedenz'));
+        }
+        if (t === 'sEMG') {
+          return caseExams.some(e => e.toLowerCase().includes('emg') || e.toLowerCase().includes('manometria'));
+        }
+        if (t === 'Nasometria') {
+          return caseExams.some(e => e.toLowerCase().includes('naso') || e.toLowerCase().includes('velophar'));
+        }
+        if (t === 'OAE') {
+          return caseExams.some(e => e.toLowerCase().includes('oae') || e.toLowerCase().includes('audiometria'));
+        }
+        if (t === 'ABR') {
+          return caseExams.some(e => e.toLowerCase().includes('abr') || e.toLowerCase().includes('audiometria'));
+        }
+        if (t === 'EGG') {
+          return caseExams.some(e => e.toLowerCase().includes('egg') || e === 'Stroboscopia');
+        }
+        if (t === 'TC') {
+          return caseExams.some(e => e.toLowerCase() === 'tc' || e.toLowerCase().includes('angio-tc') || e.toLowerCase().includes('tomografia'));
+        }
+        if (t === 'Bilancio Articolatorio') {
+          return caseExams.some(e => e.toLowerCase().includes('articolatorio') || e.toLowerCase().includes('robertson'));
+        }
+        return false;
+      });
 
-      // 3. Esami Strumentali (OR logico: il caso deve possedere almeno uno degli esami selezionati)
-      const caseExams = (c.examTags || []).concat(Object.keys(c.instrumentalReports || {}));
-      const matchTag = activeTags.length === 0 || activeTags.includes('ALL') ||
-        activeTags.some(t => {
-          if (caseExams.includes(t)) return true;
-          // Matching flessibile per esami strumentali affini o denominazioni estese
-          if (t === 'Analisi Acustica della Voce') {
-            return caseExams.some(e => e.toLowerCase().includes('acustic') || e.toLowerCase().includes('voce') || e === 'Stroboscopia');
-          }
-          if (t === 'pH-metria') {
-            return caseExams.some(e => e.toLowerCase().includes('ph') || e.toLowerCase().includes('impedenz'));
-          }
-          if (t === 'sEMG') {
-            return caseExams.some(e => e.toLowerCase().includes('emg') || e.toLowerCase().includes('manometria'));
-          }
-          if (t === 'Nasometria') {
-            return caseExams.some(e => e.toLowerCase().includes('naso') || e.toLowerCase().includes('velophar'));
-          }
-          if (t === 'OAE') {
-            return caseExams.some(e => e.toLowerCase().includes('oae') || e.toLowerCase().includes('audiometria'));
-          }
-          if (t === 'ABR') {
-            return caseExams.some(e => e.toLowerCase().includes('abr') || e.toLowerCase().includes('audiometria'));
-          }
-          if (t === 'EGG') {
-            return caseExams.some(e => e.toLowerCase().includes('egg') || e === 'Stroboscopia');
-          }
-          return false;
-        });
+    const matchAge = options.ignoreAge || activeAges.length === 0 || activeAges.includes('ALL') || activeAges.includes(c.ageGroup);
+    const matchGoal = options.ignoreGoal || state.selectedTherapeuticGoal === 'ALL' || c.therapeuticCategory === state.selectedTherapeuticGoal;
 
-      // 4. Fascia d'Età (OR logico all'interno delle fasce selezionate)
-      const matchAge = activeAges.length === 0 || activeAges.includes('ALL') || activeAges.includes(c.ageGroup);
+    const dispCodeLower = getCaseDisplayCode(c).toLowerCase();
+    const matchTopic = options.ignoreTopic || !state.topicQuery ||
+      dispCodeLower.includes(state.topicQuery) ||
+      (c.id || '').toLowerCase().includes(state.topicQuery) ||
+      c.topic.toLowerCase().includes(state.topicQuery) ||
+      c.title.toLowerCase().includes(state.topicQuery) ||
+      (c.therapeuticGoalShort || '').toLowerCase().includes(state.topicQuery) ||
+      (c.ageBadge || '').toLowerCase().includes(state.topicQuery);
 
-      // 5. Obiettivo terapeutico & ricerca testo (incluso codice displayCode es. AUD-001, DEG-001)
-      const matchGoal = state.selectedTherapeuticGoal === 'ALL' || c.therapeuticCategory === state.selectedTherapeuticGoal;
-      const dispCodeLower = getCaseDisplayCode(c).toLowerCase();
-      const matchTopic = !state.topicQuery ||
-        dispCodeLower.includes(state.topicQuery) ||
-        (c.id || '').toLowerCase().includes(state.topicQuery) ||
-        c.topic.toLowerCase().includes(state.topicQuery) ||
-        c.title.toLowerCase().includes(state.topicQuery) ||
-        (c.therapeuticGoalShort || '').toLowerCase().includes(state.topicQuery) ||
-        (c.ageBadge || '').toLowerCase().includes(state.topicQuery);
+    return matchSubj && matchTag && matchAge && matchGoal && matchTopic;
+  }
 
-      return matchSubj && matchDiff && matchTag && matchAge && matchGoal && matchTopic;
+  function matchesSelectedDifficulties(c) {
+    const activeDiffs = Array.isArray(state.selectedDifficulties) ? state.selectedDifficulties : [];
+    if (activeDiffs.length === 0) return true;
+    return activeDiffs.some(d => isCaseCompatibleWithDifficulty(c, d));
+  }
+
+  function getFilteredCases() {
+    const db = Array.isArray(window.CLINICAL_CASES_DB) ? window.CLINICAL_CASES_DB : [];
+    return db.filter(c => matchesSelectedDifficulties(c) && doesCaseMatchSecondaryFilters(c));
+  }
+
+  /**
+   * Restituisce il bacino di casi compatibili col livello scelto, gestendo un fallback pulito senza blocchi
+   * se i filtri secondari restringono troppo il bacino (senza mai forzare casi complessi/Avanzati nel livello Base).
+   */
+  function getCompatibleCasesResult() {
+    const db = Array.isArray(window.CLINICAL_CASES_DB) ? window.CLINICAL_CASES_DB : [];
+    const activeDiffs = Array.isArray(state.selectedDifficulties) ? state.selectedDifficulties : [];
+    const targetDiffLabel = activeDiffs.length === 0 ? 'Tutto' : activeDiffs.join(', ');
+    const exact = getFilteredCases();
+    if (exact.length > 0) {
+      return { cases: exact, usedFallback: false, fallbackNote: '' };
+    }
+
+    // Fallback 1: mantieni livello scelto + materia scelta, rilassando filtri secondari (età, esame, ambito, ricerca)
+    const sameDiffAndSubj = db.filter(c =>
+      matchesSelectedDifficulties(c) &&
+      doesCaseMatchSecondaryFilters(c, { ignoreExam: true, ignoreAge: true, ignoreGoal: true, ignoreTopic: true })
+    );
+    if (sameDiffAndSubj.length > 0) {
+      return {
+        cases: sameDiffAndSubj,
+        usedFallback: true,
+        fallbackNote: `Nessun caso per tutti i filtri secondari combinati: mostrati i casi compatibili (${targetDiffLabel}) per la materia selezionata.`
+      };
+    }
+
+    // Fallback 2: tutti i casi compatibili con i livelli scelti
+    const allSameDiff = db.filter(c => matchesSelectedDifficulties(c));
+    if (allSameDiff.length > 0) {
+      return {
+        cases: allSameDiff,
+        usedFallback: true,
+        fallbackNote: `Nessun caso per la combinazione ristretta: mostrati i casi compatibili (${targetDiffLabel}).`
+      };
+    }
+
+    // Fallback 3 (solo se un DB custom fosse privo di quel livello, evitando comunque casi Avanzati nel Base)
+    const safeAdjacent = (activeDiffs.length === 1 && activeDiffs[0] === 'Base')
+      ? db.filter(c => normalizeUnifiedDifficultyLabel(c.difficulty) !== 'Avanzato' && !c.isTrap)
+      : db;
+    const finalPool = safeAdjacent.length > 0 ? safeAdjacent : db;
+    return {
+      cases: finalPool,
+      usedFallback: true,
+      fallbackNote: `Bacino ristretto (${targetDiffLabel}): mostrati i casi clinici compatibili disponibili.`
+    };
+  }
+
+  function sortCasesForDisplay(cases) {
+    const subjRank = {
+      'Deglutologia': 1,
+      'Audiologia': 2,
+      'Otorinolaringoiatria': 3,
+      'Diagnostica per Immagini': 4
+    };
+    const parseCodeNum = (c) => {
+      const code = String(getCaseDisplayCode(c) || c?.id || '');
+      const m = code.match(/(\d+)/);
+      return m ? parseInt(m[1], 10) : 9999;
+    };
+    return [...(cases || [])].sort((a, b) => {
+      const sa = subjRank[a?.subject] || 99;
+      const sb = subjRank[b?.subject] || 99;
+      if (sa !== sb) return sa - sb;
+      const na = parseCodeNum(a);
+      const nb = parseCodeNum(b);
+      if (na !== nb) return na - nb;
+      return String(getCaseDisplayCode(a)).localeCompare(String(getCaseDisplayCode(b)), 'it');
     });
   }
 
   function renderCaseList() {
-    const filtered = getFilteredCases();
-    filteredCasesCount.textContent = `${filtered.length} casi`;
+    const compatResult = getCompatibleCasesResult();
+    const filtered = sortCasesForDisplay(compatResult.cases);
+    filteredCasesCount.textContent = `${filtered.length} ${filtered.length === 1 ? 'caso' : 'casi'}`;
 
     const badgeSidebar = document.getElementById('badgeSidebarCount');
     if (badgeSidebar) badgeSidebar.textContent = filtered.length;
@@ -2905,7 +3132,6 @@ historyDifficultyFilters: [],
       (state.selectedSubjects && state.selectedSubjects.length > 0) ||
       (state.selectedExamTags && state.selectedExamTags.length > 0) ||
       (state.selectedAgeGroups && state.selectedAgeGroups.length > 0) ||
-      (state.selectedDifficulties && state.selectedDifficulties.length > 0) ||
       state.selectedTherapeuticGoal !== 'ALL' ||
       Boolean(state.topicQuery);
 
@@ -2916,13 +3142,19 @@ historyDifficultyFilters: [],
     if (filtered.length === 0) {
       caseListContainer.innerHTML = `
         <div style="font-size:0.82rem;color:var(--text-muted);padding:0.75rem;">
-          Nessun caso precaricato corrisponde alla combinazione di filtri selezionata. Clicca su <strong>↺ Reset Filtri</strong> oppure su <strong>Genera Nuovo Caso con AI Tutor</strong>!
+          Nessun caso clinico disponibile in archivio. Clicca su <strong>↺ Reset Filtri</strong> per ripartire.
         </div>
       `;
       return;
     }
 
-    caseListContainer.innerHTML = filtered.map(c => {
+    const fallbackBannerHtml = compatResult.usedFallback && compatResult.fallbackNote
+      ? `<div style="grid-column:1/-1;font-size:0.8rem;color:#cbd5e1;background:rgba(148,163,184,0.12);border:1px solid rgba(148,163,184,0.35);border-radius:6px;padding:0.55rem 0.8rem;margin-bottom:0.45rem;">
+           ℹ️ ${compatResult.fallbackNote}
+         </div>`
+      : '';
+
+    caseListContainer.innerHTML = fallbackBannerHtml + filtered.map(c => {
       const isActive = state.simulatorSubView !== 'setup' && state.currentCase && state.currentCase.id === c.id;
       const qCount = c.defaultQuestionCount || (c.difficulty === 'Base' ? 3 : c.difficulty === 'Intermedio' ? 4 : 5);
       const tagsBadges = (c.examTags || [])
@@ -3204,28 +3436,29 @@ historyDifficultyFilters: [],
   }
 
   function formatQuestionBadge(qObj, idx, tierData, clinicalCase) {
-    const qNum = idx + 1;
     const rawBadge = (qObj && (qObj.argomento || qObj.badge || qObj.topic)) || '';
     const promptText = (qObj && (qObj.domanda || qObj.prompt || qObj.text)) || '';
     const qCount = (tierData && tierData.count) || 3;
+    const tierKey = (tierData && tierData.tierKey) || (qCount >= 5 ? 'avanzato' : qCount === 4 ? 'intermedio' : 'base');
 
     let clean = '';
     if (typeof window.sanitizeAntiSpoilerTopic === 'function') {
-      clean = window.sanitizeAntiSpoilerTopic(rawBadge, idx, qCount, promptText);
+      clean = window.sanitizeAntiSpoilerTopic(rawBadge, idx, qCount, promptText, tierKey);
     } else {
       clean = String(rawBadge).replace(/[\[\]]/g, '').trim();
       clean = clean.replace(/^(?:Domanda\s*\d+|Variante\s*\d+\/\d+)\s*[•·\-:]\s*/i, '').trim();
     }
 
     let diff = (tierData && (tierData.difficulty || (tierData.tierKey ? tierData.tierKey.charAt(0).toUpperCase() + tierData.tierKey.slice(1) : null)))
+      || state.selectedDifficulty
       || (clinicalCase && clinicalCase.difficulty)
       || 'Base';
-    if (diff.toLowerCase() === 'base') diff = 'Base';
-    else if (diff.toLowerCase() === 'intermedio') diff = 'Intermedio';
-    else if (diff.toLowerCase() === 'avanzato') diff = 'Avanzato';
+    diff = normalizeUnifiedDifficultyLabel(diff);
 
     if (!clean) {
-      clean = `Inquadramento Clinico`;
+      clean = typeof window.getLevelTopicForSlot === 'function'
+        ? window.getLevelTopicForSlot(tierKey, idx, qCount)
+        : 'Inquadramento clinico-funzionale';
     }
     return `${diff} • ${clean}`;
   }
@@ -3297,21 +3530,26 @@ historyDifficultyFilters: [],
 
   function renderScalableQuestions(clinicalCase) {
     if (!clinicalCase) return;
+    const activeDiffs = Array.isArray(state.selectedDifficulties) ? state.selectedDifficulties : [];
+    const activeUnifiedTier = normalizeUnifiedDifficultyLabel(activeDiffs.length === 1 ? activeDiffs[0] : (clinicalCase.difficulty || 'Base')).toLowerCase();
+    state.questionTierMode = activeUnifiedTier;
+    state.questionCountMode = activeUnifiedTier;
+
     const tierData = getActiveTierData(clinicalCase);
-    const tierKey = tierData?.tierKey || (window.getCaseTierKey ? window.getCaseTierKey(clinicalCase, state.questionTierMode || 'auto') : 'base');
-    const qCount = tierData ? tierData.count : getActiveQuestionCount(clinicalCase);
+    const tierKey = tierData?.tierKey || activeUnifiedTier;
+    const qCount = tierData ? tierData.count : (tierKey === 'avanzato' ? 5 : tierKey === 'intermedio' ? 4 : 3);
     const titleEl = document.getElementById('questionsSectionTitle');
     if (titleEl) {
-      titleEl.textContent = `❓ Domande`;
+      titleEl.textContent = '❓ Domande';
     }
 
     if (questionCountSelect && tierKey) {
       questionCountSelect.value = tierKey;
     }
+    updateUnifiedDifficultyBadgeUI(tierData?.difficulty || state.selectedDifficulty || 'Base');
 
     const questionsList = ((tierData && tierData.questions) || (clinicalCase.questions || [])).slice(0, qCount);
     if (dynamicQuestionsContainer) {
-      // Svuota completamente il contenitore prima di renderizzare il set della difficoltà selezionata (nessun accavallamento)
       dynamicQuestionsContainer.innerHTML = '';
 
       const draftKey = `${clinicalCase.id}__${tierKey}`;
@@ -3319,8 +3557,8 @@ historyDifficultyFilters: [],
 
       dynamicQuestionsContainer.innerHTML = questionsList.map((qObj, idx) => {
         const qNum = idx + 1;
-        const hintHtml = buildQuestionHint(clinicalCase, qNum, tierData, qObj);
-        const isGuided = state.caseReadMode === 'guided';
+        const hintHtml = tierKey === 'avanzato' ? '' : buildQuestionHint(clinicalCase, qNum, tierData, qObj);
+        const isGuided = tierKey !== 'avanzato' && state.caseReadMode === 'guided';
         const badgeLabel = formatQuestionBadge(qObj, idx, tierData, clinicalCase);
         const qPromptText = qObj.domanda || qObj.prompt || qObj.text || '';
         return `
@@ -3343,14 +3581,12 @@ historyDifficultyFilters: [],
               id="answerQ${qNum}"
               class="form-textarea"
               rows="3"
-              placeholder="Scrivi qui la tua risposta..."
-              required
+              placeholder="Scrivi qui la tua risposta (o lascia vuoto per saltare)..."
             ></textarea>
           </div>
         `;
       }).join('');
 
-      // Ripristina le eventuali risposte in bozza per questa specifica difficoltà nel tentativo in corso
       questionsList.forEach((_, idx) => {
         const qId = `answerQ${idx + 1}`;
         const ta = document.getElementById(qId);
@@ -3381,11 +3617,10 @@ historyDifficultyFilters: [],
 
   async function retryCaseWithNewQuestions(clinicalCase, tierKey) {
     if (!clinicalCase) return;
-    const mode = window.getCaseTierKey ? window.getCaseTierKey(clinicalCase, tierKey || state.questionTierMode || 'base') : (tierKey || 'base');
-    state.questionTierMode = mode;
-    state.questionCountMode = mode;
+    const activeUnifiedDiff = normalizeUnifiedDifficultyLabel(tierKey || state.selectedDifficulty || state.questionTierMode || 'Base');
+    const mode = activeUnifiedDiff.toLowerCase();
+    setUnifiedDifficulty(activeUnifiedDiff, { skipRenderList: true });
 
-    // Svuota esplicitamente il contenitore HTML delle domande e resetta cache/stato PRIMA di qualsiasi nuova generazione/chiamata
     if (dynamicQuestionsContainer) dynamicQuestionsContainer.innerHTML = '';
     state.questionsCacheByCaseTier = {};
     state.draftAnswersByCaseTier = {};
@@ -3397,24 +3632,12 @@ historyDifficultyFilters: [],
       });
     } catch (e) {}
 
-    // Se il caso corrente ha rubriche/domande curate provenienti da window.CASES_RUBRICS_MAP,
-    // NON chiamare generateVariantQuestionsForTier (che sovrascriverebbe le domande curate con i vecchi template generici).
-    const rubricsMap = (window.CASES_RUBRICS_MAP && typeof window.CASES_RUBRICS_MAP === 'object')
-      ? window.CASES_RUBRICS_MAP
-      : {};
-    const rawPmid = String(clinicalCase.pmid || clinicalCase.id || '').replace(/^PMID-/i, '');
-    const hasCuratedRubric = Boolean(
-      (clinicalCase.id && rubricsMap[clinicalCase.id]) ||
-      (rawPmid && rubricsMap[rawPmid]) ||
-      (rawPmid && rubricsMap[`PMID-${rawPmid}`])
-    );
-
+    // Rigenera SEMPRE un nuovo set di domande coerente con il livello di difficoltà attualmente selezionato
     let newTierData = null;
-    if (!hasCuratedRubric && window.generateVariantQuestionsForTier) {
+    if (window.generateVariantQuestionsForTier) {
       newTierData = window.generateVariantQuestionsForTier(clinicalCase, mode);
     }
 
-    // Salva il nuovo set generato in memoria e in sessionStorage (indicizzato per caseId e tierKey) per resistere al refresh (F5)
     if (newTierData) {
       const cacheKey = `${clinicalCase.id}__${mode}`;
       getQuestionsCacheMap()[cacheKey] = newTierData;
@@ -3439,7 +3662,16 @@ historyDifficultyFilters: [],
         throw new Error(`HTTP ${resp.status}`);
       }
       const rawDefs = await resp.json();
-      const entries = Array.isArray(rawDefs) ? rawDefs : [];
+      const sanitizeFn = typeof window.sanitizeUiTriageText === 'function'
+        ? window.sanitizeUiTriageText
+        : (s => String(s || ''));
+      const entries = Array.isArray(rawDefs)
+        ? rawDefs.map(item => ({
+            ...item,
+            label: sanitizeFn(item.label || ''),
+            def: sanitizeFn(item.def || '')
+          }))
+        : [];
       window.FLASH_DEFINITIONS_DICT = entries;
       return entries;
     } catch (err) {
@@ -3935,20 +4167,12 @@ historyDifficultyFilters: [],
   function resetFormAndFeedback(options = {}) {
     setSimulatorViewMode('neutral');
     if (state.currentCase) {
-      const mode = window.getCaseTierKey ? window.getCaseTierKey(state.currentCase, state.questionTierMode || state.questionCountMode || 'auto') : 'base';
+      const mode = normalizeUnifiedDifficultyLabel(state.selectedDifficulty || state.questionTierMode || 'Base').toLowerCase();
       clearDraftAnswersForCase(state.currentCase.id, mode);
       if (options && options.generateNewSet && window.generateVariantQuestionsForTier) {
-        const rubricsMap = (window.CASES_RUBRICS_MAP && typeof window.CASES_RUBRICS_MAP === 'object')
-          ? window.CASES_RUBRICS_MAP
-          : {};
-        const rawPmid = String(state.currentCase.pmid || state.currentCase.id || '').replace(/^PMID-/i, '');
-        const hasCuratedRubric = Boolean(
-          (state.currentCase.id && rubricsMap[state.currentCase.id]) ||
-          (rawPmid && rubricsMap[rawPmid]) ||
-          (rawPmid && rubricsMap[`PMID-${rawPmid}`])
-        );
-        if (!hasCuratedRubric) {
-          window.generateVariantQuestionsForTier(state.currentCase, mode);
+        const generated = window.generateVariantQuestionsForTier(state.currentCase, mode);
+        if (generated) {
+          getQuestionsCacheMap()[`${state.currentCase.id}__${mode}`] = generated;
         }
       }
       renderScalableQuestions(state.currentCase);
@@ -4101,10 +4325,8 @@ historyDifficultyFilters: [],
 
     try {
       const subject = state.selectedSubject === 'Tutte' ? 'Deglutologia' : state.selectedSubject;
-      const difficulty = state.selectedDifficulty === 'Tutti' ? 'Intermedio' : state.selectedDifficulty;
-      const qCount = state.questionCountMode !== 'auto'
-        ? parseInt(state.questionCountMode, 10)
-        : (difficulty === 'Base' ? 3 : difficulty === 'Intermedio' ? 4 : 5);
+      const difficulty = normalizeUnifiedDifficultyLabel(state.selectedDifficulty || 'Base');
+      const qCount = difficulty === 'Base' ? 3 : difficulty === 'Intermedio' ? 4 : 5;
 
       if (!window.AITutorClient.hasApiKey()) {
         const synthCase = synthesizeLocalClinicalCase({
@@ -4171,21 +4393,13 @@ historyDifficultyFilters: [],
     const studentAnswers = {
       competenceChoice: document.querySelector('input[name="competenceChoice"]:checked')?.value || 'speech_therapy'
     };
-    let totalChars = 0;
-    const rawAnswersList = [];
     for (let i = 1; i <= qCount; i++) {
       const el = document.getElementById(`answerQ${i}`);
       const val = el ? el.value.trim() : '';
       studentAnswers[`q${i}`] = val;
-      rawAnswersList.push(val);
-      totalChars += val.length;
     }
     state.lastStudentAnswers = studentAnswers;
     state.chatHistory = [];
-
-    const avgCharsPerAnswer = qCount > 0 ? (totalChars / qCount) : 0;
-    const validClinicalAnswersCount = rawAnswersList.filter(a => a.length >= 15 && !/^(test|prova|ok|mah|boh|no|si|sì|abc|asdf|qwerty|[a-z0-9]{1,4})$/i.test(a)).length;
-    const isAntiCheatUnscorable = avgCharsPerAnswer < 15 || validClinicalAnswersCount === 0;
 
     const btn = document.getElementById('btnSubmitEvaluation');
     const origHtml = btn.innerHTML;
@@ -4193,20 +4407,13 @@ historyDifficultyFilters: [],
     btn.innerHTML = `<span class="spinner"></span> Il Tutor sta valutando le risposte...`;
 
     try {
-      // Valutazione locale istantanea, rigorosa e deterministica
+      // Valutazione locale istantanea, rigorosa e deterministica (sblocca sempre il debriefing anche su "Non svolta")
       const localEval = window.ClinicalEvaluator.evaluateSubmission(state.currentCase, studentAnswers, qCount, tierKey);
-      if (isAntiCheatUnscorable) {
-        localEval.score = null;
-        localEval.verdictClass = 'verdict-unscorable';
-        localEval.verdictTitle = 'Tentativo Non Valutabile — Risposte Insufficienti';
-        localEval.trapExplanation = 'Le risposte inviate sono vuote, telegrafiche o prive di contenuto clinico verificabile. Formulare un ragionamento clinico reale per ottenere la valutazione e sbloccare la Formulazione Clinica Ufficiale.';
-      }
-
-      renderFeedbackUI(localEval, studentAnswers, qCount, 'Valutatore Clinico');
+      renderFeedbackUI(localEval, studentAnswers, qCount, `Livello ${tierData?.difficulty || normalizeUnifiedDifficultyLabel(state.selectedDifficulty)}`);
     } catch (err) {
       console.error('Errore durante la valutazione:', err);
       try {
-        const fallbackEval = window.ClinicalEvaluator.evaluateSubmission(state.currentCase, studentAnswers, qCount);
+        const fallbackEval = window.ClinicalEvaluator.evaluateSubmission(state.currentCase, studentAnswers, qCount, tierKey);
         renderFeedbackUI(fallbackEval, studentAnswers, qCount, 'Valutatore Clinico');
       } catch (fatalErr) {
         alert('Si è verificato un errore imprevisto nella valutazione.');
@@ -4226,32 +4433,36 @@ historyDifficultyFilters: [],
 
     const tierData = getActiveTierData(state.currentCase);
     const tierDiff = tierData ? tierData.difficulty : (qCount === 4 ? 'Intermedio' : qCount === 5 ? 'Avanzato' : 'Base');
+    const tierKey = tierData?.tierKey || tierDiff.toLowerCase();
+    const tierProfile = (window.ClinicalEvaluator && typeof window.ClinicalEvaluator.getTierProfile === 'function')
+      ? window.ClinicalEvaluator.getTierProfile(tierKey)
+      : { passScore: tierKey === 'base' ? 60 : tierKey === 'avanzato' ? 78 : 70, warnScore: tierKey === 'base' ? 40 : tierKey === 'avanzato' ? 58 : 50 };
 
-    // Gestione ANTI-CHEAT: Se l'esito è "Non Valutabile" (risposta troppo breve/vuota o telegrafica)
-    const ansValues = [];
-    for (let i = 1; i <= qCount; i++) {
-      ansValues.push(String(studentAnswers?.[`q${i}`] || '').trim());
-    }
-    const totalAnsChars = ansValues.reduce((acc, v) => acc + v.length, 0);
-    const avgAnsChars = qCount > 0 ? (totalAnsChars / qCount) : 0;
-    const hasAtLeastOneValidClinicalAns = ansValues.some(a => a.length >= 15 && !/^(test|prova|ok|mah|boh|no|si|sì|abc|asdf|qwerty|[a-z0-9]{1,4})$/i.test(a));
-    const isUnscorable = evalData.verdictClass === 'verdict-unscorable' || evalData.score === null || avgAnsChars < 15 || !hasAtLeastOneValidClinicalAns;
-    if (isUnscorable) {
-      evalData.verdictClass = 'verdict-unscorable';
-      evalData.score = null;
-      evalData.verdictTitle = 'Tentativo Non Valutabile — Risposte Insufficienti';
-      evalData.trapExplanation = 'Le risposte inviate sono vuote, telegrafiche o prive di contenuto clinico verificabile. Formulare un ragionamento clinico reale per ottenere la valutazione e sbloccare la Formulazione Clinica Ufficiale.';
-    }
-    
-    // Giudizio, voto e frame seguono rigorosamente il semaforo didattico (Verde >= 75, Ambra 50-74, Rosso < 50)
     const s = Number(evalData.score ?? 0);
-    const scoreColor = isUnscorable ? '#94a3b8' : ((typeof getScoreEvaluationColor === 'function') ? getScoreEvaluationColor(s) : (s >= 75 ? '#34d399' : (s >= 50 ? '#fbbf24' : '#f87171')));
-    const diffColor = (typeof getDifficultyColor === 'function') ? getDifficultyColor(tierDiff) : (typeof getDifficultyOptionBColor === 'function' ? getDifficultyOptionBColor(tierDiff) : (tierDiff === 'Intermedio' ? '#cbd5e1' : (tierDiff === 'Avanzato' ? '#fbbf24' : '#cd7f32')));
+    const isAllUnanswered = Boolean(evalData.allUnanswered || evalData.verdictClass === 'verdict-neutral');
+    const isTriageFail = evalData.verdictClass === 'verdict-fail' && s < tierProfile.warnScore;
 
-    const verdictClass = isUnscorable ? 'verdict-fail' : (s >= 75 ? 'verdict-pass' : (s >= 50 ? 'verdict-warn' : 'verdict-fail'));
-    const verdictBg = isUnscorable ? 'rgba(148, 163, 184, 0.12)' : (s >= 75 ? 'rgba(16, 185, 129, 0.12)' : (s >= 50 ? 'rgba(245, 158, 11, 0.12)' : 'rgba(239, 68, 68, 0.12)'));
-    const verdictBorder = isUnscorable ? 'rgba(148, 163, 184, 0.45)' : (s >= 75 ? 'rgba(52, 211, 153, 0.45)' : (s >= 50 ? 'rgba(251, 191, 36, 0.45)' : 'rgba(248, 113, 113, 0.45)'));
-    const scoreCircleBg = isUnscorable ? 'rgba(148, 163, 184, 0.18)' : (s >= 75 ? 'rgba(16, 185, 129, 0.18)' : (s >= 50 ? 'rgba(245, 158, 11, 0.18)' : 'rgba(239, 68, 68, 0.18)'));
+    const scoreColor = isAllUnanswered
+      ? '#94a3b8'
+      : ((typeof getScoreEvaluationColor === 'function')
+          ? getScoreEvaluationColor(s, tierDiff)
+          : (s >= tierProfile.passScore ? '#34d399' : (s >= tierProfile.warnScore ? '#fbbf24' : '#f87171')));
+    const diffColor = (typeof getDifficultyColor === 'function')
+      ? getDifficultyColor(tierDiff)
+      : (tierDiff === 'Intermedio' ? '#cbd5e1' : (tierDiff === 'Avanzato' ? '#fbbf24' : '#cd7f32'));
+
+    const verdictClass = isAllUnanswered
+      ? 'verdict-neutral'
+      : (evalData.verdictClass || (s >= tierProfile.passScore ? 'verdict-pass' : (s >= tierProfile.warnScore && !isTriageFail ? 'verdict-warn' : 'verdict-fail')));
+    const verdictBg = isAllUnanswered
+      ? 'rgba(148, 163, 184, 0.12)'
+      : (verdictClass === 'verdict-pass' ? 'rgba(16, 185, 129, 0.12)' : (verdictClass === 'verdict-warn' ? 'rgba(245, 158, 11, 0.12)' : 'rgba(239, 68, 68, 0.12)'));
+    const verdictBorder = isAllUnanswered
+      ? 'rgba(148, 163, 184, 0.45)'
+      : (verdictClass === 'verdict-pass' ? 'rgba(52, 211, 153, 0.45)' : (verdictClass === 'verdict-warn' ? 'rgba(251, 191, 36, 0.45)' : 'rgba(248, 113, 113, 0.45)'));
+    const scoreCircleBg = isAllUnanswered
+      ? 'rgba(148, 163, 184, 0.18)'
+      : (verdictClass === 'verdict-pass' ? 'rgba(16, 185, 129, 0.18)' : (verdictClass === 'verdict-warn' ? 'rgba(245, 158, 11, 0.18)' : 'rgba(239, 68, 68, 0.18)'));
 
     banner.className = `feedback-verdict-banner ${verdictClass}`;
     banner.style.background = verdictBg;
@@ -4268,7 +4479,7 @@ historyDifficultyFilters: [],
       modeTagEl.style.border = `1px solid ${diffBorder}`;
     }
 
-    scoreCircleEl.textContent = isUnscorable ? `N/V` : `${evalData.score}/100`;
+    scoreCircleEl.textContent = `${s}/100`;
     scoreCircleEl.style.background = scoreCircleBg;
     scoreCircleEl.style.color = scoreColor;
     scoreCircleEl.style.border = `1.5px solid ${scoreColor}`;
@@ -4276,109 +4487,87 @@ historyDifficultyFilters: [],
 
     const fmtMd = (str) => window.ClinicalEvaluator?.formatMarkdown ? window.ClinicalEvaluator.formatMarkdown(str) : String(str || '').replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
 
-    document.getElementById('verdictTitleText').innerHTML = fmtMd(isUnscorable ? 'Tentativo Non Valutabile — Risposte Insufficienti' : evalData.verdictTitle);
+    document.getElementById('verdictTitleText').innerHTML = fmtMd(evalData.verdictTitle);
     document.getElementById('verdictTrapSummary').innerHTML = fmtMd(evalData.trapExplanation || '');
 
     // Scheda Valutazione Inquadramento Deontologico & Limiti di Competenza
     const compCard = document.getElementById('competenceFeedbackCard');
-    if (compCard) {
-      if (isUnscorable) {
-        compCard.style.display = 'none'; // Nasconde la scheda triage se ha barato
-      } else if (evalData.competenceEvaluation) {
-        compCard.style.display = 'block';
-        const ce = evalData.competenceEvaluation;
-        compCard.className = `competence-feedback-card ${ce.isCorrectChoice ? 'triage-success' : 'triage-fail'}`;
-        compCard.innerHTML = `
-          <div class="comp-fb-header">
-            <span class="comp-fb-tag">${ce.isCorrectChoice ? '✓ INQUADRAMENTO DEONTOLOGICO CORRETTO' : '⚠️ ERRORE LIMITI DI COMPETENZA'}</span>
-            <span class="comp-fb-type">${ce.isTrap ? 'CASO TRABOCCHETTO MEDICO/CHIRURGICO' : 'CASO DI EFFETTIVA PERTINENZA LOGOPEDICA'}</span>
-          </div>
-          <h4 class="comp-fb-title">${fmtMd(ce.studentVerdictTitle)}</h4>
-          <div class="comp-fb-nature">
-            <strong>Natura reale del quadro clinico:</strong> ${fmtMd(ce.actualRelevanceTitle)}
-          </div>
-          <p class="comp-fb-desc">${fmtMd(ce.explanation)}</p>
-        `;
-      }
+    if (compCard && evalData.competenceEvaluation) {
+      compCard.style.display = 'block';
+      const ce = evalData.competenceEvaluation;
+      compCard.className = `competence-feedback-card ${ce.isCorrectChoice ? 'triage-success' : 'triage-fail'}`;
+      compCard.innerHTML = `
+        <div class="comp-fb-header">
+          <span class="comp-fb-tag">${ce.isCorrectChoice ? '✓ INQUADRAMENTO DEONTOLOGICO CORRETTO' : '⚠️ ERRORE LIMITI DI COMPETENZA'}</span>
+          <span class="comp-fb-type">${ce.isTrap ? 'ESCLUSIVA PERTINENZA MEDICA / CHIRURGICA' : 'CASO DI EFFETTIVA PERTINENZA LOGOPEDICA'}</span>
+        </div>
+        <h4 class="comp-fb-title">${fmtMd(ce.studentVerdictTitle)}</h4>
+        <div class="comp-fb-nature">
+          <strong>Natura reale del quadro clinico:</strong> ${fmtMd(ce.actualRelevanceTitle)}
+        </div>
+        <p class="comp-fb-desc">${fmtMd(ce.explanation)}</p>
+      `;
     }
 
     const questionsList = (tierData && tierData.questions) || (state.currentCase.questions || []).slice(0, qCount);
     dynamicFeedbackGrid.innerHTML = questionsList.map((qObj, idx) => {
       const qNum = idx + 1;
       const qKey = `q${qNum}`;
-      const qEv = evalData.evalsByQ[`q${qNum}`] || { hits: [], misses: [], critique: '' };
-      const hitsHtml = (qEv.hits || []).map(t => `<span class="concept-tag hit">✓ ${t}</span>`).join('');
-      const missesHtml = (qEv.misses || []).map(t => `<span class="concept-tag miss">○ Da integrare: ${t}</span>`).join('');
-      const studentAnsText = studentAnswers[qKey] || '';
-      const promptText = qObj.domanda || qObj.prompt || qObj.text || '';
+      const qEv = evalData.evalsByQ[`q${qNum}`] || { hits: [], misses: [], critique: '', isUnanswered: false, status: 'partial', statusLabel: 'Valutata', score: 0 };
+      const isUnansweredQ = Boolean(qEv.isUnanswered || qEv.status === 'unanswered');
+      const qScoreNum = isUnansweredQ ? 0 : (qEv.score ?? Math.round((qEv.ratio || 0) * 100));
+      const statusBadgeHtml = isUnansweredQ
+        ? `<span class="q-eval-status-badge status-unanswered">Non svolta • 0 pt</span>`
+        : `<span class="q-eval-status-badge status-${qEv.status || (qScoreNum >= tierProfile.passScore ? 'pass' : qScoreNum >= tierProfile.warnScore ? 'partial' : 'error')}">${qEv.statusLabel || (qScoreNum >= tierProfile.passScore ? 'Corretta' : qScoreNum >= tierProfile.warnScore ? 'Parziale' : 'Da rivedere')} • ${qScoreNum}/100</span>`;
 
-      // Se ha barato, mostro la sua risposta e il rimprovero, MA NASCONDO la soluzione ufficiale e i tag dei concetti
-      if (isUnscorable) {
-        return `
-          <div class="feedback-item">
-            <h4><span>${formatQuestionBadge(qObj, idx, tierData, clinicalCase)}</span></h4>
-            <p style="font-size:0.82rem;color:var(--text-muted);margin:0.2rem 0 0.45rem 0;">${promptText}</p>
-            <div class="student-answer-review-box">
-              <div class="student-answer-label">✍️ La tua Risposta Inviata:</div>
-              <div class="student-answer-text">"${String(studentAnsText).trim() || '— (Nessuna risposta inserita)'}"</div>
-            </div>
-            <div style="font-size:0.9rem;color:#f87171;line-height:1.65;margin-bottom:0.45rem; background:rgba(239, 68, 68, 0.1); padding: 10px; border-radius: 6px; border: 1px solid rgba(248, 113, 113, 0.3);">
-              <strong>⚠️ INPUT INSUFFICIENTE:</strong> Per sbloccare la Formulazione Clinica Ufficiale è necessario scrivere un'argomentazione clinica reale e pertinente al quesito.
-            </div>
-          </div>
-        `;
-      }
+      const conceptTagsHtml = isUnansweredQ
+        ? (qEv.misses || []).map(t => `<span class="concept-tag expected-neutral">○ Concetto atteso: ${t}</span>`).join('')
+        : (
+            (qEv.hits || []).map(t => `<span class="concept-tag hit">✓ ${t}</span>`).join('') +
+            (qEv.misses || []).map(t => `<span class="concept-tag miss">○ Da integrare: ${t}</span>`).join('')
+          );
+
+      const studentAnsText = String(studentAnswers[qKey] || '').trim();
+      const promptText = qObj.domanda || qObj.prompt || qObj.text || '';
 
       return `
         <div class="feedback-item">
-          <h4><span>${formatQuestionBadge(qObj, idx, tierData, clinicalCase)}</span></h4>
+          <h4 style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;">
+            <span>${formatQuestionBadge(qObj, idx, tierData, clinicalCase)}</span>
+            ${statusBadgeHtml}
+          </h4>
           <p style="font-size:0.82rem;color:var(--text-muted);margin:0.2rem 0 0.45rem 0;">${promptText}</p>
-          ${studentAnsText ? `
-            <div class="student-answer-review-box">
-              <div class="student-answer-label">✍️ La tua Risposta Inviata:</div>
-              <div class="student-answer-text">"${String(studentAnsText).trim()}"</div>
-            </div>
-          ` : ''}
+          <div class="student-answer-review-box" style="${isUnansweredQ ? 'border-color:rgba(148,163,184,0.3);background:rgba(30,41,59,0.45);' : ''}">
+            <div class="student-answer-label">✍️ La tua Risposta Inviata:</div>
+            <div class="student-answer-text" style="${isUnansweredQ ? 'color:#94a3b8;font-style:italic;' : ''}">${isUnansweredQ ? (studentAnsText ? `"${escapeHtmlText(studentAnsText)}" — (Non valutabile / Non svolta — 0 pt)` : '— (Risposta non svolta — 0 pt)') : `"${escapeHtmlText(studentAnsText)}"`}</div>
+          </div>
           <div style="font-size:0.9rem;color:var(--text-secondary);line-height:1.65;margin-bottom:0.45rem;">
             <strong style="color:var(--text-primary);display:block;margin-bottom:0.25rem;">💡 Correzione & Analisi del Tutor:</strong>
             ${fmtMd(String(qEv.critique || '').replace(/\[Variante\s+Didattica(?:\s+Avanzata)?\]\s*/gi, ''))}
           </div>
-          <div class="concept-tags">${hitsHtml}${missesHtml}</div>
+          <div class="concept-tags">${conceptTagsHtml}</div>
         </div>
       `;
     }).join('');
 
-    // Tasto rigenera / riprova domande anche in modalità non valutabile
-    const btnRetry = document.getElementById('btnRetryCaseWithNewQuestions');
-    if (btnRetry) {
-      btnRetry.onclick = () => {
-        const tierKey = tierData?.tierKey || window.getCaseTierKey(clinicalCase, questionCountSelect?.value || 'auto');
-        retryCaseWithNewQuestions(clinicalCase, tierKey);
+    // Tasti rigenera nuove domande e prossimo caso sempre attivi anche con risposte "Non svolta"
+    const bindRetryHandler = (el) => {
+      if (!el) return;
+      el.disabled = false;
+      el.onclick = () => {
+        const activeTier = normalizeUnifiedDifficultyLabel(tierDiff || clinicalCase.difficulty || state.selectedDifficulty).toLowerCase();
+        retryCaseWithNewQuestions(clinicalCase, activeTier);
       };
-    }
+    };
+    bindRetryHandler(document.getElementById('btnRetryCaseWithNewQuestions'));
+    bindRetryHandler(document.getElementById('btnBottomRetryNewQuestions'));
+    const nextCaseBtn = document.getElementById('btnNextRandomCase');
+    if (nextCaseBtn) nextCaseBtn.disabled = false;
 
-    // Definizioni e Concetti Chiave
+    // Definizioni e Concetti Chiave sempre visibili
     const wasAlreadyInHistory = getActiveHistory().some(h => h.caseId === state.currentCase.id);
     const caseDefs = Array.isArray(state.currentCase.unlockedDefinitions) ? state.currentCase.unlockedDefinitions : [];
     const newDefsBox = document.getElementById('newDefinitionsUnlockBox');
-
-    if (isUnscorable) {
-      if (newDefsBox) {
-        newDefsBox.style.display = 'none';
-        newDefsBox.innerHTML = '';
-      }
-      const chatBox = document.getElementById('tutorChatMessages');
-      if (chatBox) {
-        const dispCode = getCaseDisplayCode(state.currentCase);
-        chatBox.innerHTML = `
-          <div class="chat-msg tutor">
-            <strong>Tutor Clinico (${tierDiff}):</strong> Il tentativo sul caso <em>${dispCode}</em> è risultato <strong>Non Valutabile (N/V)</strong> perché le risposte inviate sono vuote o prive di argomentazione clinica. Clicca su <strong>Nuovo Tentativo</strong> per compilare le risposte e sbloccare la Formulazione Clinica Ufficiale e le definizioni del caso.
-          </div>
-        `;
-      }
-      setSimulatorViewMode('corrections');
-      return;
-    }
 
     if (newDefsBox) {
       newDefsBox.style.display = '';
@@ -4447,11 +4636,13 @@ historyDifficultyFilters: [],
       mistakes: (evalData.specificMistakes && evalData.specificMistakes.length) || 0,
       isTrap: isTrapCase,
       trapCaught: trapWasCaught,
-      shortSummary: evalData.score < 50
-        ? `Valutazione insufficiente (${evalData.score}/100): risposte non argomentate o prive di concetti chiave.`
-        : evalData.score < 75
-          ? `Inquadramento parziale (${evalData.score}/100): concetti fisiopatologici solo in parte individuati.`
-          : `Buona prova (${evalData.score}/100): inquadramento corretto e concetti argomentati con chiarezza.`,
+      shortSummary: isAllUnanswered
+        ? `Domande non svolte (0/100): soluzioni ufficiali e riferimenti teorici consultati.`
+        : (evalData.score < tierProfile.warnScore
+            ? `Valutazione insufficiente (${evalData.score}/100): risposte da approfondire sui concetti chiave.`
+            : evalData.score < tierProfile.passScore
+              ? `Inquadramento parziale (${evalData.score}/100): concetti fisiopatologici solo in parte individuati.`
+              : `Buona prova (${evalData.score}/100): inquadramento corretto e concetti argomentati con chiarezza.`),
       coachNote: evalData.coachNote,
       studentAnswers: { ...studentAnswers },
       evalData: evalData,
@@ -4508,9 +4699,11 @@ historyDifficultyFilters: [],
 
     let tutorGreeting = '';
     const dispCaseCode = getCaseDisplayCode(state.currentCase);
-    if (evalData.score < 50) {
+    if (isAllUnanswered) {
+      tutorGreeting = `Le domande di livello <strong>${tierDiff}</strong> sul caso <em>${dispCaseCode}</em> sono state registrate come <strong>Non svolte (0/100)</strong>. Qui sopra trovi sbloccate tutte le <strong>Formulazioni Cliniche Ufficiali</strong>, i concetti chiave, gli errori da evitare e i link alla Teoria; quando vuoi, clicca su <strong>🔄 Genera Nuove Domande</strong> o passa a un altro caso.`;
+    } else if (evalData.score < tierProfile.warnScore) {
       tutorGreeting = `Ho valutato il tuo tentativo a livello <strong>${tierDiff}</strong> sul caso <em>${dispCaseCode}</em> (${evalData.score}/100). ${diffFeedbackNote} Puoi consultare le correzioni dettagliate qui sopra o chiedermi chiarimenti su una specifica domanda.`;
-    } else if (evalData.score < 75) {
+    } else if (evalData.score < tierProfile.passScore) {
       tutorGreeting = `Ho esaminato le tue risposte di livello <strong>${tierDiff}</strong> sul caso <em>${dispCaseCode}</em> (${evalData.score}/100). Hai centrato i punti essenziali; ${diffFeedbackNote} Su quale aspetto vorresti fare un approfondimento?`;
     } else {
       tutorGreeting = `Ottima prova sul livello <strong>${tierDiff}</strong> del caso <em>${dispCaseCode}</em> (${evalData.score}/100)! ${diffFeedbackNote} Se desideri chiarire qualche dettaglio clinico, sono a tua disposizione qui sotto.`;
@@ -4739,7 +4932,7 @@ historyDifficultyFilters: [],
     const btnNewAtt = tabsWrap.querySelector('#btnTabNewAttempt');
     if (btnNewAtt) {
       btnNewAtt.onclick = () => {
-        const tierKey = window.getCaseTierKey ? window.getCaseTierKey(clinicalCase, questionCountSelect?.value || state.questionTierMode || currentAttempt?.questionTier || 'base') : (questionCountSelect?.value || 'base');
+        const tierKey = normalizeUnifiedDifficultyLabel(currentAttempt?.difficulty || clinicalCase.difficulty || state.selectedDifficulty || 'Base').toLowerCase();
         retryCaseWithNewQuestions(clinicalCase, tierKey);
       };
     }
@@ -4973,23 +5166,30 @@ historyDifficultyFilters: [],
       }
     }
 
+    const tierProfile = (window.ClinicalEvaluator && typeof window.ClinicalEvaluator.getTierProfile === 'function')
+      ? window.ClinicalEvaluator.getTierProfile(targetTierKey)
+      : { passScore: targetTierKey === 'base' ? 60 : targetTierKey === 'avanzato' ? 78 : 70, warnScore: targetTierKey === 'base' ? 40 : targetTierKey === 'avanzato' ? 58 : 50 };
+
     // Garantisce che punteggio, verdetto e semaforo clinico siano SEMPRE matematicamente sincronizzati
     if (activeAttempt.evalData && activeAttempt.score !== undefined && activeAttempt.score !== null) {
       activeAttempt.evalData.score = activeAttempt.score;
       const sVal = Number(activeAttempt.score);
       const isTrap = Boolean(clinicalCase.isTrap);
       const trapCaught = Boolean(activeAttempt.trapCaught);
+      const isAllUnansweredAttempt = Boolean(activeAttempt.evalData.allUnanswered || activeAttempt.evalData.verdictClass === 'verdict-neutral');
 
-      if (isTrap && !trapCaught) {
+      if (isAllUnansweredAttempt) {
+        activeAttempt.evalData.verdictClass = 'verdict-neutral';
+      } else if (isTrap && !trapCaught) {
         activeAttempt.evalData.verdictClass = 'verdict-fail';
         activeAttempt.evalData.verdictTitle = 'Errore Critico di Triage — Mancato Riconoscimento delle Red Flags Medico-Chirurgiche';
-      } else if (sVal >= 88) {
+      } else if (sVal >= Math.min(92, tierProfile.passScore + 15)) {
         activeAttempt.evalData.verdictClass = 'verdict-pass';
         activeAttempt.evalData.verdictTitle = 'Ottima Prova Clinica — Padronanza Fisiopatologica e Lessicale Piena';
-      } else if (sVal >= 75) {
+      } else if (sVal >= tierProfile.passScore) {
         activeAttempt.evalData.verdictClass = 'verdict-pass';
         activeAttempt.evalData.verdictTitle = 'Buona Risoluzione Clinica — Concetti Chiave Riconosciuti';
-      } else if (sVal >= 50) {
+      } else if (sVal >= tierProfile.warnScore) {
         activeAttempt.evalData.verdictClass = 'verdict-warn';
         activeAttempt.evalData.verdictTitle = 'Inquadramento Parziale — Concetti Raggiunti in Modo Incompleto';
       } else if (sVal >= 25) {
@@ -4997,7 +5197,7 @@ historyDifficultyFilters: [],
         activeAttempt.evalData.verdictTitle = 'Inquadramento Insufficiente — Mancano Concetti Fisiopatologici e Strumentali Base';
       } else {
         activeAttempt.evalData.verdictClass = 'verdict-fail';
-        activeAttempt.evalData.verdictTitle = 'Valutazione Gravemente Insufficiente — Risposte Mancanti o Non Pertinenti';
+        activeAttempt.evalData.verdictTitle = 'Valutazione Insufficiente — Concetti Clinici da Approfondire';
       }
     }
 
@@ -5011,15 +5211,27 @@ historyDifficultyFilters: [],
     const grid = document.getElementById('dynamicFeedbackGrid');
     const newDefsBox = document.getElementById('newDefinitionsUnlockBox');
 
-    // Giudizio, voto e frame seguono rigorosamente il semaforo didattico (Verde >= 75, Ambra 50-74, Rosso < 50)
     const s = Number(score ?? 0);
-    const scoreColor = (typeof getScoreEvaluationColor === 'function') ? getScoreEvaluationColor(s) : (s >= 75 ? '#34d399' : (s >= 50 ? '#fbbf24' : '#f87171'));
-    const diffColor = (typeof getDifficultyColor === 'function') ? getDifficultyColor(attDiff) : (typeof getDifficultyOptionBColor === 'function' ? getDifficultyOptionBColor(attDiff) : (attDiff === 'Intermedio' ? '#cbd5e1' : (attDiff === 'Avanzato' ? '#fbbf24' : '#cd7f32')));
+    const isAllUnanswered = Boolean(activeAttempt?.evalData?.allUnanswered || activeAttempt?.evalData?.verdictClass === 'verdict-neutral');
+    const scoreColor = isAllUnanswered
+      ? '#94a3b8'
+      : ((typeof getScoreEvaluationColor === 'function')
+          ? getScoreEvaluationColor(s, attDiff)
+          : (s >= tierProfile.passScore ? '#34d399' : (s >= tierProfile.warnScore ? '#fbbf24' : '#f87171')));
+    const diffColor = (typeof getDifficultyColor === 'function') ? getDifficultyColor(attDiff) : (attDiff === 'Intermedio' ? '#cbd5e1' : (attDiff === 'Avanzato' ? '#fbbf24' : '#cd7f32'));
 
-    const verdictClass = s >= 75 ? 'verdict-pass' : (s >= 50 ? 'verdict-warn' : 'verdict-fail');
-    const verdictBg = s >= 75 ? 'rgba(16, 185, 129, 0.12)' : (s >= 50 ? 'rgba(245, 158, 11, 0.12)' : 'rgba(239, 68, 68, 0.12)');
-    const verdictBorder = s >= 75 ? 'rgba(52, 211, 153, 0.45)' : (s >= 50 ? 'rgba(251, 191, 36, 0.45)' : 'rgba(248, 113, 113, 0.45)');
-    const scoreCircleBg = s >= 75 ? 'rgba(16, 185, 129, 0.18)' : (s >= 50 ? 'rgba(245, 158, 11, 0.18)' : 'rgba(239, 68, 68, 0.18)');
+    const verdictClass = isAllUnanswered
+      ? 'verdict-neutral'
+      : (activeAttempt?.evalData?.verdictClass || (s >= tierProfile.passScore ? 'verdict-pass' : (s >= tierProfile.warnScore ? 'verdict-warn' : 'verdict-fail')));
+    const verdictBg = isAllUnanswered
+      ? 'rgba(148, 163, 184, 0.12)'
+      : (verdictClass === 'verdict-pass' ? 'rgba(16, 185, 129, 0.12)' : (verdictClass === 'verdict-warn' ? 'rgba(245, 158, 11, 0.12)' : 'rgba(239, 68, 68, 0.12)'));
+    const verdictBorder = isAllUnanswered
+      ? 'rgba(148, 163, 184, 0.45)'
+      : (verdictClass === 'verdict-pass' ? 'rgba(52, 211, 153, 0.45)' : (verdictClass === 'verdict-warn' ? 'rgba(251, 191, 36, 0.45)' : 'rgba(248, 113, 113, 0.45)'));
+    const scoreCircleBg = isAllUnanswered
+      ? 'rgba(148, 163, 184, 0.18)'
+      : (verdictClass === 'verdict-pass' ? 'rgba(16, 185, 129, 0.18)' : (verdictClass === 'verdict-warn' ? 'rgba(245, 158, 11, 0.18)' : 'rgba(239, 68, 68, 0.18)'));
 
     if (banner) {
       banner.className = `feedback-verdict-banner ${verdictClass}`;
@@ -5031,7 +5243,6 @@ historyDifficultyFilters: [],
     if (modeTagEl) {
       modeTagEl.style.display = 'inline-flex';
       modeTagEl.textContent = activeAttempt?.evalData?.modeLabel || `Livello ${attDiff}`;
-      // Tag difficoltà con palette metallica (Bronzo, Argento, Oro)
       const diffBg = attDiff === 'Intermedio' ? 'rgba(148, 163, 184, 0.18)' : (attDiff === 'Avanzato' ? 'rgba(245, 158, 11, 0.18)' : 'rgba(205, 127, 50, 0.18)');
       const diffBorder = attDiff === 'Intermedio' ? 'rgba(148, 163, 184, 0.45)' : (attDiff === 'Avanzato' ? 'rgba(245, 158, 11, 0.45)' : 'rgba(205, 127, 50, 0.45)');
       modeTagEl.style.background = diffBg;
@@ -5064,19 +5275,20 @@ historyDifficultyFilters: [],
       verdictTrapEl.innerHTML = activeAttempt?.evalData?.trapExplanation
         ? fmtMd(activeAttempt.evalData.trapExplanation)
         : (isTrap
-            ? `🚨 <strong>Caso Trabocchetto Medico/Chirurgico:</strong> ${fmtMd(trapNote)}`
+            ? `🩺 <strong>Esclusiva Pertinenza Medica / Chirurgica:</strong> ${fmtMd(trapNote)}`
             : `📋 <strong>Sintesi del Tutor (${attDiff}):</strong> ${fmtMd(activeAttempt?.shortSummary || activeAttempt?.coachNote || 'Caso clinico esaminato con referti ed elementi fisiopatologici discussi.')}`);
     }
 
     // Scheda Valutazione Inquadramento Deontologico (identica struttura e classi a renderFeedbackUI)
     if (compCard) {
+      compCard.style.display = 'block';
       if (activeAttempt?.evalData?.competenceEvaluation) {
         const ce = activeAttempt.evalData.competenceEvaluation;
         compCard.className = `competence-feedback-card ${ce.isCorrectChoice ? 'triage-success' : 'triage-fail'}`;
         compCard.innerHTML = `
           <div class="comp-fb-header">
             <span class="comp-fb-tag">${ce.isCorrectChoice ? '✓ INQUADRAMENTO DEONTOLOGICO CORRETTO' : '⚠️ ERRORE LIMITI DI COMPETENZA'}</span>
-            <span class="comp-fb-type">${ce.isTrap ? 'CASO TRABOCCHETTO MEDICO/CHIRURGICO' : 'CASO DI EFFETTIVA PERTINENZA LOGOPEDICA'}</span>
+            <span class="comp-fb-type">${ce.isTrap ? 'ESCLUSIVA PERTINENZA MEDICA / CHIRURGICA' : 'CASO DI EFFETTIVA PERTINENZA LOGOPEDICA'}</span>
           </div>
           <h4 class="comp-fb-title">${fmtMd(ce.studentVerdictTitle)}</h4>
           <div class="comp-fb-nature">
@@ -5090,20 +5302,20 @@ historyDifficultyFilters: [],
         const isTrapCase = Boolean(clinicalCase.isTrap);
         const isCorrect = isTrapCase ? isChoiceMedical : !isChoiceMedical;
         const choiceTitle = isChoiceMedical
-          ? 'Hai indicato: Invio urgente al medico/chirurgo specialistico'
+          ? 'Hai indicato: Esclusiva Pertinenza Medica / Chirurgica'
           : 'Hai indicato: Presa in carico logopedica diretta';
         const actualTitle = isTrapCase
-          ? 'Quadro di esclusiva pertinenza medica o chirurgica urgente'
+          ? 'Quadro di esclusiva pertinenza medica o chirurgica (invio specialistico prioritario)'
           : 'Quadro di effettiva pertinenza logopedica riabilitativa';
         const explanation = isTrapCase
-          ? (clinicalCase.rubric?.trapExplanation || 'Caso di pertinenza medica o chirurgica urgente.')
+          ? (clinicalCase.rubric?.trapExplanation || 'Caso di esclusiva pertinenza medica o chirurgica con invio specialistico prioritario.')
           : 'Quadro di pertinenza riabilitativa logopedica con presa in carico diretta o multidisciplinare.';
 
         compCard.className = `competence-feedback-card ${isCorrect ? 'triage-success' : 'triage-fail'}`;
         compCard.innerHTML = `
           <div class="comp-fb-header">
             <span class="comp-fb-tag">${isCorrect ? '✓ INQUADRAMENTO DEONTOLOGICO CORRETTO' : '⚠️ ERRORE LIMITI DI COMPETENZA'}</span>
-            <span class="comp-fb-type">${isTrapCase ? 'CASO TRABOCCHETTO MEDICO/CHIRURGICO' : 'CASO DI EFFETTIVA PERTINENZA LOGOPEDICA'}</span>
+            <span class="comp-fb-type">${isTrapCase ? 'ESCLUSIVA PERTINENZA MEDICA / CHIRURGICA' : 'CASO DI EFFETTIVA PERTINENZA LOGOPEDICA'}</span>
           </div>
           <h4 class="comp-fb-title">${choiceTitle}</h4>
           <div class="comp-fb-nature">
@@ -5114,7 +5326,7 @@ historyDifficultyFilters: [],
       }
     }
 
-    // Domande e Correzioni (formattazione, box risposte e frame RIGOROSAMENTE IDENTICI a renderFeedbackUI)
+    // Domande e Correzioni (formattazione, badge stato e frame identici a renderFeedbackUI)
     if (grid) {
       grid.innerHTML = questionsList.map((qObj, idx) => {
         const qNum = idx + 1;
@@ -5122,41 +5334,58 @@ historyDifficultyFilters: [],
         const qEv = activeAttempt?.evalData?.evalsByQ?.[qKey] || null;
         const tutorAnswer = (sol[qKey] || sol[`q${qNum}`] || 'Valutazione e razionale discussi nella rubrica clinica del caso.').replace(/^\[Variante\s+Didattica(?:\s+Avanzata)?\]\s*/i, '');
         const critiqueText = qEv?.critique || tutorAnswer;
-        const hitsHtml = (qEv?.hits || []).map(t => `<span class="concept-tag hit">✓ ${t}</span>`).join('');
-        const missesHtml = (qEv?.misses || []).map(t => `<span class="concept-tag miss">○ Da integrare: ${t}</span>`).join('');
-        const studentAnsText = studentAns[qKey] || '';
-        const promptText = qObj.prompt || qObj.text || '';
+        const studentAnsText = String(studentAns[qKey] || '').trim();
+        const isUnansweredQ = Boolean(qEv?.isUnanswered || qEv?.status === 'unanswered' || (!studentAnsText && qEv && (qEv.score === 0 || qEv.ratio === 0)));
+        const qScoreNum = isUnansweredQ ? 0 : (qEv?.score ?? Math.round((qEv?.ratio ?? (score / 100)) * 100));
+        const statusBadgeHtml = isUnansweredQ
+          ? `<span class="q-eval-status-badge status-unanswered">Non svolta • 0 pt</span>`
+          : `<span class="q-eval-status-badge status-${qEv?.status || (qScoreNum >= tierProfile.passScore ? 'pass' : qScoreNum >= tierProfile.warnScore ? 'partial' : 'error')}">${qEv?.statusLabel || (qScoreNum >= tierProfile.passScore ? 'Corretta' : qScoreNum >= tierProfile.warnScore ? 'Parziale' : 'Da rivedere')} • ${qScoreNum}/100</span>`;
+
+        const conceptTagsHtml = isUnansweredQ
+          ? (qEv?.misses || []).map(t => `<span class="concept-tag expected-neutral">○ Concetto atteso: ${t}</span>`).join('')
+          : (
+              (qEv?.hits || []).map(t => `<span class="concept-tag hit">✓ ${t}</span>`).join('') +
+              (qEv?.misses || []).map(t => `<span class="concept-tag miss">○ Da integrare: ${t}</span>`).join('')
+            );
+
+        const promptText = qObj.domanda || qObj.prompt || qObj.text || '';
 
         return `
           <div class="feedback-item">
-            <h4><span>${formatQuestionBadge(qObj, idx, tierData, clinicalCase)}</span></h4>
+            <h4 style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;">
+              <span>${formatQuestionBadge(qObj, idx, tierData, clinicalCase)}</span>
+              ${statusBadgeHtml}
+            </h4>
             <p style="font-size:0.82rem;color:var(--text-muted);margin:0.2rem 0 0.45rem 0;">${promptText}</p>
 
-            ${studentAnsText ? `
-              <div class="student-answer-review-box">
-                <div class="student-answer-label">✍️ La tua Risposta Inviata:</div>
-                <div class="student-answer-text">"${String(studentAnsText).trim()}"</div>
-              </div>
-            ` : ''}
+            <div class="student-answer-review-box" style="${isUnansweredQ ? 'border-color:rgba(148,163,184,0.3);background:rgba(30,41,59,0.45);' : ''}">
+              <div class="student-answer-label">✍️ La tua Risposta Inviata:</div>
+              <div class="student-answer-text" style="${isUnansweredQ ? 'color:#94a3b8;font-style:italic;' : ''}">${isUnansweredQ ? (studentAnsText ? `"${escapeHtmlText(studentAnsText)}" — (Non valutabile / Non svolta — 0 pt)` : '— (Risposta non svolta — 0 pt)') : `"${escapeHtmlText(studentAnsText)}"`}</div>
+            </div>
 
             <div style="font-size:0.9rem;color:var(--text-secondary);line-height:1.65;margin-bottom:0.45rem;">
               <strong style="color:var(--text-primary);display:block;margin-bottom:0.25rem;">💡 Correzione & Analisi del Tutor:</strong>
               ${fmtMd(critiqueText)}
             </div>
-            <div class="concept-tags">${hitsHtml}${missesHtml}</div>
+            <div class="concept-tags">${conceptTagsHtml}</div>
           </div>
         `;
       }).join('');
     }
 
-    // Tasto rigenera / riprova domande
-    const btnRetry = document.getElementById('btnRetryCaseWithNewQuestions');
-    if (btnRetry) {
-      btnRetry.onclick = () => {
-        const tierKey = activeAttempt?.questionTier || window.getCaseTierKey(clinicalCase, questionCountSelect?.value || 'auto');
+    // Tasti rigenera nuove domande e prossimo caso sempre attivi
+    const bindSolvedRetry = (el) => {
+      if (!el) return;
+      el.disabled = false;
+      el.onclick = () => {
+        const tierKey = normalizeUnifiedDifficultyLabel(attDiff || clinicalCase.difficulty || state.selectedDifficulty).toLowerCase();
         retryCaseWithNewQuestions(clinicalCase, tierKey);
       };
-    }
+    };
+    bindSolvedRetry(document.getElementById('btnRetryCaseWithNewQuestions'));
+    bindSolvedRetry(document.getElementById('btnBottomRetryNewQuestions'));
+    const nextCaseBtn = document.getElementById('btnNextRandomCase');
+    if (nextCaseBtn) nextCaseBtn.disabled = false;
 
     // Definizioni e Concetti Chiave (bordo superiore colorato in base alla categoria come nella repository)
     const caseDefs = Array.isArray(clinicalCase.unlockedDefinitions) ? clinicalCase.unlockedDefinitions : [];
@@ -5376,8 +5605,8 @@ historyDifficultyFilters: [],
         trapsListContainer.innerHTML = `
           <div style="padding:1.5rem;text-align:center;color:var(--text-muted);font-size:0.84rem;">
             ${allTraps.length === 0
-              ? 'Nessun caso trabocchetto ancora incontrato. Quando ne affronterai uno, apparirà qui.'
-              : 'Nessun caso trabocchetto corrisponde alla ricerca inserita.'}
+              ? 'Nessun caso di esclusiva pertinenza medica ancora incontrato. Quando ne affronterai uno, apparirà qui.'
+              : 'Nessun caso di esclusiva pertinenza medica corrisponde alla ricerca inserita.'}
           </div>
         `;
       } else {
@@ -5700,13 +5929,16 @@ historyDifficultyFilters: [],
     const trapCount = data.filter(d => Boolean(d.isTrap)).length;
 
     // Card laterale destra: Counter Casi, Medie per Materia & Filtri Difficoltà integrati con Counter
+    const formatStatsDiffFilterLabel = (df) => df === 'Trabocchetti' ? 'Esclusiva Pertinenza Medica' : df;
     const casesCounterEl = document.getElementById('statsCasesCounterCard');
     if (casesCounterEl) {
       let mediaSubtitle = '';
       if (activeDiffFilters.length > 0) {
         mediaSubtitle = ' (' + activeDiffFilters.map(df => {
-          const col = (typeof getDifficultyOptionBColor === 'function') ? getDifficultyOptionBColor(df) : (df === 'Intermedio' ? '#cbd5e1' : (df === 'Avanzato' ? '#fbbf24' : '#cd7f32'));
-          return `<span style="color:${col};font-weight:700;">${df}</span>`;
+          const col = df === 'Trabocchetti'
+            ? '#f59e0b'
+            : ((typeof getDifficultyOptionBColor === 'function') ? getDifficultyOptionBColor(df) : (df === 'Intermedio' ? '#cbd5e1' : (df === 'Avanzato' ? '#fbbf24' : '#cd7f32')));
+          return `<span style="color:${col};font-weight:700;">${formatStatsDiffFilterLabel(df)}</span>`;
         }).join(', ') + ')';
       }
 
@@ -5774,9 +6006,9 @@ historyDifficultyFilters: [],
               <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Avanzato</span>
               <span style="font-family:var(--font-mono);font-size:0.72rem;opacity:0.85;margin-left:auto;">${avanzCount}</span>
             </button>
-            <button type="button" class="kpi-diff-pill ${activeDiffFilters.includes('Trabocchetti') ? 'active' : ''}" data-diff="Trabocchetti" title="Filtra Casi Trabocchetto">
+            <button type="button" class="kpi-diff-pill ${activeDiffFilters.includes('Trabocchetti') ? 'active' : ''}" data-diff="Trabocchetti" title="Filtra Casi di Esclusiva Pertinenza Medica">
               <span style="width:7px;height:7px;border-radius:999px;background:#f59e0b;display:inline-block;flex-shrink:0;"></span>
-              <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Trabocchetti</span>
+              <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Pertinenza Medica</span>
               <span style="font-family:var(--font-mono);font-size:0.72rem;opacity:0.85;margin-left:auto;">${trapCount}</span>
             </button>
           </div>
@@ -5816,7 +6048,7 @@ historyDifficultyFilters: [],
 
     const trendTitle = document.getElementById('trendChartTitle');
     if (trendTitle) {
-      const diffLabel = activeDiffFilters.length > 0 ? activeDiffFilters.join(', ') : 'Tutte le Difficoltà';
+      const diffLabel = activeDiffFilters.length > 0 ? activeDiffFilters.map(formatStatsDiffFilterLabel).join(', ') : 'Tutte le Difficoltà';
       trendTitle.textContent = activeSubjFilters.length === 0
         ? `📈 Curva di Miglioramento (${diffLabel})`
         : `📈 Curva: ${activeSubjFilters.join(', ')} (${diffLabel})`;
@@ -5867,7 +6099,7 @@ historyDifficultyFilters: [],
     if (chartData.length === 0) {
       document.getElementById('generalTrendChartContainer').innerHTML = `
         <div style="width:100%;padding:2.5rem;text-align:center;color:var(--text-muted);font-size:0.88rem;">
-          Nessun tentativo registrato per i filtri attivi (Materie: <strong>${activeSubjFilters.length > 0 ? activeSubjFilters.join(', ') : 'Tutte'}</strong>, Difficoltà: <strong>${activeDiffFilters.length > 0 ? activeDiffFilters.join(', ') : 'Tutte'}</strong>).
+          Nessun tentativo registrato per i filtri attivi (Materie: <strong>${activeSubjFilters.length > 0 ? activeSubjFilters.join(', ') : 'Tutte'}</strong>, Difficoltà: <strong>${activeDiffFilters.length > 0 ? activeDiffFilters.map(formatStatsDiffFilterLabel).join(', ') : 'Tutte'}</strong>).
         </div>
       `;
 
@@ -6049,7 +6281,7 @@ historyDifficultyFilters: [],
         const attNum = item.attemptNumber || 1;
         const diffLabel = item.difficulty || 'Base';
         const diffColor = (typeof getDifficultyOptionBColor === 'function') ? getDifficultyOptionBColor(diffLabel) : (diffLabel === 'Intermedio' ? '#cbd5e1' : (diffLabel === 'Avanzato' ? '#fbbf24' : '#cd7f32'));
-            const scoreColor = (typeof getScoreEvaluationColor === 'function') ? getScoreEvaluationColor(item.score) : (item.score >= 75 ? '#34d399' : (item.score >= 50 ? '#fbbf24' : '#f87171'));
+        const scoreColor = (typeof getScoreEvaluationColor === 'function') ? getScoreEvaluationColor(item.score, diffLabel) : (item.score >= 70 ? '#34d399' : (item.score >= 50 ? '#fbbf24' : '#f87171'));
 
         node.addEventListener('mouseenter', (e) => {
           if (!tooltipEl) return;
@@ -6136,7 +6368,7 @@ historyDifficultyFilters: [],
       if (selEntry && selTitle) {
         const selDiff = selEntry.difficulty || 'Base';
         const diffColor = (typeof getDifficultyOptionBColor === 'function') ? getDifficultyOptionBColor(selDiff) : (selDiff === 'Intermedio' ? '#cbd5e1' : (selDiff === 'Avanzato' ? '#fbbf24' : '#cd7f32'));
-        const scoreColor = (typeof getScoreEvaluationColor === 'function') ? getScoreEvaluationColor(selEntry.score) : (selEntry.score >= 75 ? '#34d399' : (selEntry.score >= 50 ? '#fbbf24' : '#f87171'));
+        const scoreColor = (typeof getScoreEvaluationColor === 'function') ? getScoreEvaluationColor(selEntry.score, selDiff) : (selEntry.score >= 70 ? '#34d399' : (selEntry.score >= 50 ? '#fbbf24' : '#f87171'));
         
         // Calcola nota dinamica del tutor con andamento cumulativo fino a questo punto
         const entryIdx = chartData.findIndex(d => 
@@ -6177,8 +6409,11 @@ historyDifficultyFilters: [],
         }
 
         let clinicalContent = selEntry.coachNote || selEntry.shortSummary || '';
+        if (typeof window.sanitizeUiTriageText === 'function') {
+          clinicalContent = window.sanitizeUiTriageText(clinicalContent);
+        }
         clinicalContent = clinicalContent
-          .replace(/^Caso Trabocchetto che ha abbassato temporaneamente la media:\s*/i, '')
+          .replace(/^(?:Caso\s+di\s+Esclusiva\s+Pertinenza\s+Medica|Quadro\s+di\s+Esclusiva\s+Pertinenza\s+Medica)\s+che\s+ha\s+abbassato\s+temporaneamente\s+la\s+media:\s*/i, '')
           .replace(/^Questo caso ha abbassato leggermente la media ma rappresenta un ottimo spunto di crescita:\s*/i, '')
           .replace(/^Notevole progresso al secondo tentativo!\s*/i, 'Progresso notevole al secondo tentativo: ');
 
@@ -6256,7 +6491,7 @@ historyDifficultyFilters: [],
 
     if (trapsChartContainer) {
       trapsChartContainer.innerHTML = `
-        <!-- PIANO SUPERIORE: Grafico Percentuale Casi Trabocchetto & Riepilogo Triage -->
+        <!-- PIANO SUPERIORE: Grafico Percentuale Esclusiva Pertinenza Medica & Riepilogo Triage -->
         <div class="traps-overview-box">
           <svg viewBox="0 0 115 115" class="traps-donut-gauge" style="width:98px;height:98px;flex-shrink:0;">
             <circle cx="57.5" cy="57.5" r="${radius}" fill="none" stroke="#f59e0b" stroke-width="12" opacity="0.28"/>
@@ -6266,7 +6501,7 @@ historyDifficultyFilters: [],
           </svg>
           <div class="traps-overview-content" style="flex:1;min-width:0;">
             <div class="traps-overview-header" style="display:flex;align-items:center;justify-content:space-between;gap:0.4rem;margin-bottom:0.2rem;">
-              <strong style="font-size:0.86rem;color:var(--text-primary);">🚨 Triage & Limiti di Competenza</strong>
+              <strong style="font-size:0.86rem;color:var(--text-primary);">🩺 Triage & Limiti di Competenza</strong>
               <span style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;color:#34d399;white-space:nowrap;flex-shrink:0;">${trapsCaughtCount}/${trapsList.length} individuati</span>
             </div>
             <p style="font-size:0.76rem;color:var(--text-secondary);line-height:1.35;margin:0 0 0.4rem 0;">
@@ -6568,7 +6803,7 @@ historyDifficultyFilters: [],
             </p>
           </div>
           <div class="report-paragraph-card" style="border-left-color:#f59e0b;">
-            <h4>🚨 Maturità nel Triage e Riconoscimento Red Flags</h4>
+            <h4>🩺 Maturità nel Triage e Invio Specialistico</h4>
             <p style="margin:0;font-size:0.90rem;line-height:1.6;color:var(--text-secondary);">
               ${trapReportText}
             </p>
@@ -6619,10 +6854,13 @@ historyDifficultyFilters: [],
   }
 
   
-  function getScoreEvaluationColor(score) {
+  function getScoreEvaluationColor(score, diffLabel = null) {
     const s = Number(score ?? 0);
-    if (s >= 75) return '#34d399'; // Verde: Ottimo / Superato
-    if (s >= 50) return '#fbbf24'; // Ambra: Sufficiente / Da consolidare
+    const d = String(diffLabel || '').trim().toLowerCase();
+    const passThresh = d.includes('base') ? 60 : d.includes('avanz') ? 78 : 70;
+    const warnThresh = d.includes('base') ? 40 : d.includes('avanz') ? 58 : 50;
+    if (s >= passThresh) return '#34d399'; // Verde: Ottimo / Superato
+    if (s >= warnThresh) return '#fbbf24'; // Ambra: Sufficiente / Da consolidare
     return '#f87171'; // Rosso: Insufficiente
   }
 

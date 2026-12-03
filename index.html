@@ -183,7 +183,7 @@
             <div>
               <h4 class="home-flow-title" style="color: #818cf8;">Inquadramento e Ragionamento</h4>
               <p class="home-flow-desc">
-                Rispondi ai quesiti su fisiopatologia, referti e trattamento. Attenzione ai casi trabocchetto: prima di procedere, verifica sempre che non ci siano priorità mediche o chirurgiche urgenti.
+                Rispondi ai quesiti su fisiopatologia, referti e trattamento. Valuta sempre la pertinenza clinica: prima di procedere, verifica che non vi siano quadri di esclusiva pertinenza medica o invio specialistico prioritario.
               </p>
             </div>
           </div>
@@ -232,7 +232,7 @@
             </div>
 
             <div class="home-criterion-card">
-              <span class="home-criterion-icon">🚨</span>
+              <span class="home-criterion-icon">🩺</span>
               <div>
                 <strong class="home-criterion-title" style="color: #fbbf24;">Sensibilità Deontologica e Red Flags</strong>
                 <p class="home-criterion-desc">
@@ -334,6 +334,12 @@
               <button type="button" class="exam-filter-chip" data-tag="pH-metria">#pH-metria</button>
               <button type="button" class="exam-filter-chip" data-tag="Nasometria">#Nasometria</button>
               <button type="button" class="exam-filter-chip" data-tag="sEMG">#sEMG</button>
+              <button type="button" class="exam-filter-chip" data-tag="Fibrolaringoscopia">#Fibrolaringoscopia</button>
+              <button type="button" class="exam-filter-chip" data-tag="Valutazione Percettiva">#Valutazione Percettiva</button>
+              <button type="button" class="exam-filter-chip" data-tag="Valutazione Deglutitoria">#Valutazione Deglutitoria</button>
+              <button type="button" class="exam-filter-chip" data-tag="TC">#TC</button>
+              <button type="button" class="exam-filter-chip" data-tag="RM">#RM</button>
+              <button type="button" class="exam-filter-chip" data-tag="Bilancio Articolatorio">#Bilancio Articolatorio</button>
             </div>
           </div>
 
@@ -388,15 +394,18 @@
 
           <div class="setup-section-divider"></div>
 
-          <!-- Difficoltà suggerita del caso -->
+          <!-- Selettore Unico di Difficoltà (Caso + Domande + Soglie di Valutazione) -->
           <div class="form-group" style="margin-bottom: 0;">
-            <label class="form-label-centered">Difficoltà suggerita del caso</label>
+            <label class="form-label-centered">Livello di Difficoltà (Caso, Quesiti e Valutazione)</label>
             <div class="difficulty-selector" id="difficultySelector">
-              <button type="button" class="diff-btn active" data-diff="Tutti">Tutto</button>
-              <button type="button" class="diff-btn" data-diff="Base">Base</button>
-              <button type="button" class="diff-btn" data-diff="Intermedio">Intermedio</button>
-              <button type="button" class="diff-btn" data-diff="Avanzato">Avanzato</button>
+              <button type="button" class="diff-btn active" data-diff="Tutto">Tutto</button>
+              <button type="button" class="diff-btn" data-diff="Base">Base (3 domande)</button>
+              <button type="button" class="diff-btn" data-diff="Intermedio">Intermedio (4 domande)</button>
+              <button type="button" class="diff-btn" data-diff="Avanzato">Avanzato (5 domande)</button>
             </div>
+            <p id="unifiedDifficultyHint" style="font-size:0.76rem;color:var(--text-muted);text-align:center;margin:0.45rem 0 0 0;">
+              Regola la complessità dei casi, il numero di domande e il rigore della valutazione.
+            </p>
           </div>
         </div>
         <!-- Archivio Casi Precaricati Filtrati -->
@@ -530,18 +539,18 @@
               Pulisci
             </button>
           </div>
-          <!-- Impostazioni delle Domande posizionate sotto il titolo "❓ Domande" -->
+          <!-- Barra livello unificato attivo + Suggerimenti alle Domande -->
           <div class="questions-settings-bar" style="display:flex;flex-direction:column;align-items:flex-start;gap:0.55rem;padding:0.75rem 0.95rem;background:rgba(255,255,255,0.025);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);width:100%;box-sizing:border-box;">
-            <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
-              <label for="questionCountSelect" style="font-size:0.8rem;color:var(--text-secondary);font-weight:600;">Difficoltà quesiti:</label>
-              <select id="questionCountSelect" class="form-select" style="width:auto;padding:0.35rem 0.65rem;font-size:0.8rem;">
-                <option value="base">Base (3 quesiti)</option>
-                <option value="intermedio">Intermedio (4 quesiti)</option>
-                <option value="avanzato">Avanzato (5 quesiti)</option>
-              </select>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:0.5rem;flex-wrap:wrap;width:100%;">
+              <span id="unifiedDifficultyInfoPill" class="meta-pill diff-tag-Base" style="font-size:0.77rem;font-weight:700;">
+                Livello Base • 3 domande
+              </span>
+              <span id="unifiedDifficultySubnote" style="font-size:0.74rem;color:var(--text-muted);">
+                Cambia livello da Configura la Sessione
+              </span>
             </div>
             <!-- Scelta Suggerimenti alle Domande -->
-            <div style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;">
+            <div id="scaffoldingControlsRow" style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;">
               <span style="font-size:0.77rem;font-weight:600;color:var(--text-secondary);">💡 Suggerimenti del Tutor:</span>
               <button type="button" class="btn btn-secondary btn-sm scaffolding-mode-btn active" data-readmode="guided" title="Mostra gli indizi e spunti di ragionamento">
                 🟢 Con suggerimenti
@@ -573,8 +582,8 @@
             <label class="comp-radio-card" id="labelChoiceMedical">
               <input type="radio" name="competenceChoice" value="medical_only" />
               <div>
-                <span class="comp-radio-title">🚨 CASO TRABOCCHETTO: Esclusiva Pertinenza Medica / Chirurgica</span>
-                <span class="comp-radio-desc">Intervento logopedico diretto controindicato o non prioritario: invio urgente al medico.</span>
+                <span class="comp-radio-title">🩺 Esclusiva Pertinenza Medica / Chirurgica</span>
+                <span class="comp-radio-desc">Intervento logopedico diretto non indicato o non prioritario: invio al medico / valutazione specialistica.</span>
               </div>
             </label>
           </div>
@@ -600,10 +609,11 @@
           <button type="button" class="btn btn-secondary btn-sm" id="btnReturnToNeutralFromFeedback" title="Apri o chiudi la cartella clinica del paziente">
             📋 Rivedi Cartella Clinica del Paziente
           </button>
-          <button type="button" class="btn btn-primary btn-sm" id="btnNextCaseFromFeedback" title="Estrai un altro caso dal database">
+          <button type="button" class="btn btn-primary btn-sm" id="btnNextCaseFromFeedback" title="Estrai un altro caso compatibile col livello scelto">
             🎲 Svolgi un Altro Caso
           </button>
         </div>
+      </div>
       <div class="feedback-section visible" id="feedbackSection" style="display:block;">
       <div id="correctionsAttemptsTabsWrap" class="corrections-attempts-tabs" style="display:none;"></div>
         <div class="feedback-verdict-banner" id="verdictBanner">
@@ -615,7 +625,7 @@
           <div class="verdict-score-circle" id="verdictScoreValue">0/100</div>
         </div>
 
-        <!-- Scheda Valutazione Inquadramento Deontologico & Limiti di Competenza (Pertinenza Logopedica vs Trabocchetto) -->
+        <!-- Scheda Valutazione Inquadramento Deontologico & Limiti di Competenza (Pertinenza Logopedica vs Esclusiva Pertinenza Medica) -->
         <div id="competenceFeedbackCard" style="margin-top:1rem;margin-bottom:1.25rem;"></div>
 
         <div class="feedback-grid" id="dynamicFeedbackGrid"></div>
@@ -640,14 +650,19 @@
           </div>
         </div>
 
-        <!-- Barra Inferiore per Prossimo Caso o Cartella Clinica -->
+        <!-- Barra Inferiore per Prossimo Caso, Nuove Domande o Cartella Clinica -->
         <div style="display:flex;justify-content:space-between;align-items:center;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border-subtle);flex-wrap:wrap;gap:0.75rem;">
           <button type="button" class="btn btn-secondary btn-sm" id="btnBottomReturnToNeutral" title="Torna alla cartella clinica per riesaminare anamnesi, esami e domande">
             ← Rivedi Cartella Clinica del Paziente
           </button>
-          <button type="button" class="btn btn-primary btn-sm" id="btnBottomNextCase">
-            🎲 Prossimo Caso Clinico →
-          </button>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
+            <button type="button" class="btn btn-secondary btn-sm" id="btnBottomRetryNewQuestions" title="Genera nuove domande per il livello selezionato">
+              🔄 Genera Nuove Domande
+            </button>
+            <button type="button" class="btn btn-primary btn-sm" id="btnBottomNextCase">
+              🎲 Prossimo Caso Clinico →
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -662,7 +677,7 @@
         </div>
         <h2 style="font-size:1.35rem;font-weight:800;">📊 Andamento Clinico e Aree di Miglioramento</h2>
         <p style="font-size:0.86rem;color:var(--text-muted);">
-          Monitora i risultati nelle singole materie, la gestione dei Casi Trabocchetto e le indicazioni del Tutor.
+          Monitora i risultati nelle singole materie, il riconoscimento dei casi di Esclusiva Pertinenza Medica e le indicazioni del Tutor.
         </p>
       </div>
 
@@ -712,12 +727,12 @@
       <div class="kpi-card" id="statsCasesCounterCard" style="justify-content:space-between;"></div>
     </div>
 
-    <!-- Riga 3: Casi Trabocchetto & Competenze Trasversali (Sinistra) + Elenco Scorrevole Casi Trabocchetto Incontrati (Destra) -->
+    <!-- Riga 3: Pertinenza Medica / Invio Specialistico & Competenze Trasversali (Sinistra) + Elenco Casi di Esclusiva Pertinenza Medica Incontrati (Destra) -->
     <div class="stats-row-traps-split">
       <div class="chart-card chart-card-compact" style="display:flex;flex-direction:column;">
         <div class="chart-card-header" style="margin-bottom:0.65rem;">
           <div>
-            <h3>🚨 Casi Trabocchetto & Competenze Trasversali</h3>
+            <h3>🩺 Pertinenza Medica / Invio Specialistico &amp; Competenze Trasversali</h3>
           </div>
         </div>
         <div id="trapsDonutChartContainer" style="width:100%;flex:1;display:flex;flex-direction:column;gap:0.75rem;"></div>
@@ -726,7 +741,7 @@
       <div class="chart-card chart-card-compact" style="display:flex;flex-direction:column;">
         <div class="chart-card-header" style="margin-bottom:0.65rem;">
           <div>
-            <h3>📋 Elenco Casi Trabocchetto Incontrati</h3>
+            <h3>📋 Casi di Esclusiva Pertinenza Medica Incontrati</h3>
           </div>
           <span class="meta-pill" id="trapsListCountPill">0 casi</span>
         </div>
@@ -1072,7 +1087,7 @@
     </div>
   </div>
 
-  <footer class="app-version-watermark" id="appVersionWatermark" aria-hidden="true">LogoSim • Versione 0.9.0</footer>
+  <footer class="app-version-watermark" id="appVersionWatermark" aria-hidden="true">LogoSim • Versione 0.9.1</footer>
 
   <!-- Moduli JavaScript Esterni -->
   <script src="js/visualizers.js"></script>
