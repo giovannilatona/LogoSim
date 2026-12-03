@@ -146,17 +146,27 @@ window.DEV_MODE = false;
     }
   } catch (e) {}
 
-  // Caricamento persistente dello storico reale da localStorage
+  // Caricamento persistente dello storico reale da localStorage con protezione da dati corrotti/incompatibili
   let savedStats = { completed: 0, totalScore: 0, trapsSeen: 0, trapsCaught: 0, history: [] };
   try {
     const rawStats = localStorage.getItem('logosim_stats');
     if (rawStats) {
       const parsed = JSON.parse(rawStats);
-      if (parsed && Array.isArray(parsed.history)) {
-        savedStats = parsed;
+      if (parsed && typeof parsed === 'object' && Array.isArray(parsed.history)) {
+        savedStats = {
+          completed: Number(parsed.completed) || 0,
+          totalScore: Number(parsed.totalScore) || 0,
+          trapsSeen: Number(parsed.trapsSeen) || 0,
+          trapsCaught: Number(parsed.trapsCaught) || 0,
+          history: parsed.history.filter(h => h && typeof h === 'object' && h.caseId)
+        };
+      } else {
+        localStorage.removeItem('logosim_stats');
       }
     }
-  } catch (e) {}
+  } catch (e) {
+    try { localStorage.removeItem('logosim_stats'); } catch (_) {}
+  }
 
   const state = {
     selectedSubject: 'Tutte',
@@ -223,9 +233,15 @@ historyDifficultyFilters: [],
     fcProgress: (() => {
       try {
         const raw = localStorage.getItem('logosim_flash_progress');
-        const parsed = raw ? JSON.parse(raw) : {};
-        return (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) ? parsed : {};
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+          return parsed;
+        }
+        localStorage.removeItem('logosim_flash_progress');
+        return {};
       } catch (e) {
+        try { localStorage.removeItem('logosim_flash_progress'); } catch (_) {}
         return {};
       }
     })(),
@@ -2041,8 +2057,20 @@ historyDifficultyFilters: [],
       }
 
       setUnifiedDifficulty('Tutto', { skipRenderList: true, skipPersist: true });
-      const customJson = sessionStorage.getItem('logosim_active_custom_case');
-      if (customJson && initialSubView === 'case') savedCustomCase = JSON.parse(customJson);
+      try {
+        const customJson = sessionStorage.getItem('logosim_active_custom_case');
+        if (customJson && initialSubView === 'case') {
+          const parsedCustom = JSON.parse(customJson);
+          if (parsedCustom && typeof parsedCustom === 'object' && parsedCustom.id) {
+            savedCustomCase = parsedCustom;
+          } else {
+            sessionStorage.removeItem('logosim_active_custom_case');
+          }
+        }
+      } catch (customErr) {
+        savedCustomCase = null;
+        try { sessionStorage.removeItem('logosim_active_custom_case'); } catch (_) {}
+      }
     } catch (e) {}
 
     function isViewCurrentlyActive(viewName) {
@@ -2934,8 +2962,11 @@ historyDifficultyFilters: [],
           }
           return ssParsed;
         }
+        sessionStorage.removeItem(`logosim_tier_questions_${cacheKey}`);
       }
-    } catch (e) {}
+    } catch (e) {
+      try { sessionStorage.removeItem(`logosim_tier_questions_${cacheKey}`); } catch (_) {}
+    }
 
     // 2. Verifica se AITutorClient ha già in memoria il set per questa difficoltà
     if (window.AITutorClient && typeof window.AITutorClient.getCachedQuestions === 'function') {
